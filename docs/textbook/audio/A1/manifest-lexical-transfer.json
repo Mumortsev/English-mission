@@ -1,0 +1,354 @@
+{
+  "A1-LEX-R01": [
+    {
+      "text": "class. I'm in the English class.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "town. I'm from a small town.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "day. It's a good day.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "place. This is a nice place.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "thing. One more thing.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "about. A book about dogs.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R03": [
+    {
+      "text": "talk. I talk to my friends.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "important. This is important.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "business. He has a small business.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "information. I need information.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "hard. I work hard.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "great. That's a great idea.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R05": [
+    {
+      "text": "food. I like Italian food.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "order. My order is ready.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "kind. What kind of tea?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "something. I'd like something to drink.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "anything. Do you need anything?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "nothing. There is nothing in my bag.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R06": [
+    {
+      "text": "way. Which way is it?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "into. Go into the shop.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "out. Go out of the room.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "side. On the left side.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "top. At the top of the stairs.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "over. Go over the bridge.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R07": [
+    {
+      "text": "large. A large room.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "high. A high wall.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "little. A little dog.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "most. Most rooms have Wi-Fi.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "than. Cheaper than mine.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "almost. It's almost six.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R08": [
+    {
+      "text": "life. Life in this town is quiet.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "world. People around the world.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "become. She became a teacher last year.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "spend. We spent an hour there.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "break. I broke my phone yesterday.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "ago. Two days ago.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R09": [
+    {
+      "text": "still. I'm still at home.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "already. I'm already here.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "just. I'm just looking.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "real. A real flower, not a picture.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "group. A group of students.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "point. The meeting point is by the door.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ],
+  "A1-LEX-R10": [
+    {
+      "text": "plan. That's a good plan.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "idea. I have an idea.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "soon. See you soon!",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "sure. Are you sure?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "love. I love music.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    },
+    {
+      "text": "reason. What's the reason?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.65
+    }
+  ]
+}
