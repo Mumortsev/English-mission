@@ -70,7 +70,7 @@ I need a pen. The pen on the table is mine.; She's a doctor.; I like music.; Thi
 Представьте комнату: впервые назовите три предмета, затем уточните их цвет и владельца. Напишите шесть предложений, используя a/an и the.
 
 ### Отсроченная проверка (ключ закрыть)
-1. a/an umbrella; 2. a/an European city; 3. I saw ___ dog. ___ dog was small. 4. Исправьте: these book. Ключи: an; a; a, The; these books / this book.
+1. Choose a/an: umbrella; 2. a/an European city; 3. I saw ___ dog. ___ dog was small. 4. Исправьте: these book. Ключи: an; a; a, The; these books / this book.
 
 ## A2-GR01-1. Past Simple и Present Perfect
 
@@ -138,7 +138,7 @@ There are a few seats left, so we can sit. — There are few seats left, so we m
 Опишите проблему с организацией ужина на шесть человек: четыре стула, немного риса, слишком маленькая кастрюля, достаточное количество воды. Предложите решения.
 
 ### Отсроченная проверка (ключ закрыть)
-1. ___ much/many furniture; 2. It's not cheap ___. 3. There are ___ (a few/few) tickets, so we can still go. 4. Исправьте: too much people. Ключи: much; enough; a few; too many people.
+1. How ___ (much/many) furniture do we need?; 2. It's not cheap ___. 3. There are ___ (a few/few) tickets, so we can still go. 4. Исправьте: too much people. Ключи: much; enough; a few; too many people.
 
 ## B1-GR01-1. Рассказ: Past Simple, Continuous, Perfect
 
