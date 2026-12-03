@@ -29,7 +29,7 @@ The library is next to the park. It is open from ten in the morning to six in th
 
 ### Говорение и письмо
 
-Попросите библиотечную карточку и уточните время работы. Заполните анкету из пяти полей и напишите три фразы о себе.
+Попросите библиотечную карточку и уточните время работы. Заполните анкету: first name, surname, address, phone, city (вымышленные данные) и напишите три фразы о себе.
 
 <details>
 <summary>Ключи</summary>

@@ -14,7 +14,7 @@
 
 The shop assistant has three parcels behind the desk. A large brown parcel is for Mr Hall. A small white parcel is for Ms Wood. The blue parcel is for Ali. Ali comes into the shop at four o'clock. He shows the assistant a message on his phone. The assistant checks the number and gives him the blue parcel. Ali says thank you and puts it in his bag.
 
-**Вопросы:** 1. How many parcels? 2. Who has the white parcel? 3. What colour is Ali's parcel? 4. What does Ali show?
+**Вопросы:** 1. How many parcels? 2. Who is the white parcel for? 3. What colour is Ali's parcel? 4. What does Ali show?
 
 ### Аудирование
 
