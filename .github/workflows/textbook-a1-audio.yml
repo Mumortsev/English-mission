@@ -1,0 +1,44 @@
+name: Render textbook A1 audio
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate-textbook-a1-audio.py'
+      - 'docs/textbook/audio/A1/manifest-*.json'
+      - '.github/workflows/textbook-a1-audio.yml'
+permissions:
+  contents: write
+concurrency:
+  group: textbook-a1-audio
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local speech engine
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install kokoro-onnx numpy
+      - name: Download open model and voices
+        run: |
+          mkdir -p /tmp/a1-tts
+          curl --fail --location --retry 3 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx -o /tmp/a1-tts/model.onnx
+          curl --fail --location --retry 3 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin -o /tmp/a1-tts/voices.bin
+      - name: Render and technically verify recordings
+        run: python scripts/generate-textbook-a1-audio.py /tmp/a1-tts/model.onnx /tmp/a1-tts/voices.bin
+      - name: Save textbook audio only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/textbook/audio/A1/*.mp3 docs/textbook/audio/A1/render-report.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Render A1 textbook audio and technical verification report"
+          git pull --rebase origin main
+          git push origin HEAD:main

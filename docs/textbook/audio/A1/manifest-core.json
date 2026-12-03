@@ -1,0 +1,1412 @@
+{
+  "A1-R01": [
+    {
+      "text": "Hi, I'm Max. I'm from Sweden. My sister is in room fourteen. I'm in room four.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R02": [
+    {
+      "text": "The red suitcase belongs to Mr Lee. The blue bag is Ms Brown's. There are three books in the blue bag.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R03": [
+    {
+      "text": "The café opens at nine on weekdays. On Saturdays it opens at ten. It is closed on Sundays.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R04": [
+    {
+      "text": "Your appointment is on Friday the fifth of June at three forty-five in the afternoon. The fee is fifty pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R05": [
+    {
+      "text": "I'm sorry, we haven't got any sandwiches. The salad is six pounds and the tea is two pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R06": [
+    {
+      "text": "Go straight past the café. Turn left at the bridge. The library is on your right, opposite the school.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R07": [
+    {
+      "text": "The brown jacket is too small. The larger one is forty-two pounds. We also have a black one for thirty-eight pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R08": [
+    {
+      "text": "I went to the library at ten. I saw my neighbour there. We had coffee at eleven, but we didn't have lunch together.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R09": [
+    {
+      "text": "I'm standing by the main door. I'm wearing a red jacket. My friend is waiting near the ticket office.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R10": [
+    {
+      "text": "I'm going to visit the museum tomorrow. It opens at ten. Let's meet outside at quarter to ten.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R11": [
+    {
+      "text": "Your room is ready now. It's on the first floor. There is no lift today, but we can help with your bags.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-R12": [
+    {
+      "text": "The bus leaves at eleven thirty from stop five. It costs three pounds. The return bus leaves the museum at four fifteen.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-EXT01": [
+    {
+      "text": "Hello, this is the library. Your new card is ready. Please come after eleven on Friday. Bring your passport. You do not need to bring any money. We close at five on Friday.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-EXT02": [
+    {
+      "text": "Good afternoon. Bus sixteen is late today. It leaves from stop three at a quarter to three. The swimming pool is the fourth stop. A single ticket is two pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-EXT03": [
+    {
+      "text": "Hi Mia! I'm at the front door. Is your flat number twelve or twenty? I have some bread and apples for lunch. My sister is not with me today.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-EXT04": [
+    {
+      "text": "Hello, your parcel is at Green Street shop, not King Street shop. It is a small brown box. Please show order number fifty-six. You can collect it before seven this evening.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-L02-1": [
+    {
+      "text": "Hi, this is Emma. I'm at the library on Park Street, near the front door. Our English class starts at ten fifteen, not ten fifty. Please bring your notebook. I'll wait here until ten.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Hello, it's Tom. I'm outside the sports centre on Green Street. The café is closed, so let's meet by the ticket office at half past eleven. You don't need your sports bag today.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-L02-2": [
+    {
+      "text": "Hello. Can I help you?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Yes, please. I'm looking for a blue jacket.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "What size do you need?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Medium, please.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Here's a blue jacket in medium. It's forty-five pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "That's a little expensive. Have you got a grey one?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Yes. This grey one is thirty-five pounds, and it's the same size.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Can I try it on?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "Of course. The changing room is next to the window.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    },
+    {
+      "text": "It fits well. I'll take the grey one, please.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-C01": [
+    {
+      "text": "Hi, I'm Ben. I live in York. I work at a hotel. I don't work on Sundays. My phone is in a small green bag.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-C02": [
+    {
+      "text": "Hello, the café near the station is closed today. Let's meet at the small restaurant opposite the bank at half past twelve. I'd like some soup and tea. Please bring cash because the restaurant can't take card payments today.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-C03": [
+    {
+      "text": "Hi, this is Jo. Yesterday I bought a new coat, but it's too small. I'm at the shop now. My sister is looking at shoes, and I'm waiting for the assistant. The blue coat is cheaper than the black one. I want to try it on.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-C04": [
+    {
+      "text": "Hi Dan, the Saturday dance class is full. We have another class on Sunday at eleven. It costs six pounds. You can pay at the desk. Please wear comfortable shoes and bring a bottle of water. Call us before six today if you want to book.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.4
+    }
+  ],
+  "A1-PH01": [
+    {
+      "text": "sheep",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "leave",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "feet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "ship",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH01-MODEL": [
+    {
+      "text": "ship",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sheep",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "live near the station",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "leave home",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "feet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "beat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "Is this seat free?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "Yes, sit here.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH02": [
+    {
+      "text": "vest",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wine",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wheel",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "verse",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "vine",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "vet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "veal",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH02-MODEL": [
+    {
+      "text": "west",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "vest",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wine",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "vine",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "vet",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wheel",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "veal",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "worse",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "verse",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH03": [
+    {
+      "text": "thin",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "tree",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "thought",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "den",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "though",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "three",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "tin",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "then",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH03-MODEL": [
+    {
+      "text": "thin",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "tin",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "three",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "tree",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "thought",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "taught",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "then",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "den",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "though",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "dough",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH04": [
+    {
+      "text": "books",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bag",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "boxes",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "works",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "rise",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cap",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "watches",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "live",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH04-MODEL": [
+    {
+      "text": "books",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bags",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "boxes",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "works",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "lives",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "watches",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "rice",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "rise",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cap",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cab",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH-NUM": [
+    {
+      "text": "thirty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fourteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fifty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sixteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seventy",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "eighteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "ninety",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "thirteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH-NUM-MODEL": [
+    {
+      "text": "thirteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "thirty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fourteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "forty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fifteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fifty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sixteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sixty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seventeen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seventy",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "eighteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "eighty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "nineteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "ninety",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH-ED": [
+    {
+      "text": "helped",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "opened",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "started",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "missed",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cleaned",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "decided",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "A1-PH-ED-MODEL": [
+    {
+      "text": "worked",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "watched",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "played",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "called",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "wanted",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "needed",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "I worked until six.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "I called my friend.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "I waited for the bus.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z01-TEST": [
+    {
+      "text": "L. E. O.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "M. I. A.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "B. E. N.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z02-MODEL": [
+    {
+      "text": "cat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "map",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bag",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "pen",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bed",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "red",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "big",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "six",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "hot",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "box",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "dog",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cup",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bus",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sun",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "shop",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fish",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "chair",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "lunch",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "three",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "this",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "one",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "two",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "said",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "have",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z02-TEST": [
+    {
+      "text": "shop",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "cat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "bus",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "pen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z03-TEST": [
+    {
+      "text": "nineteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "eight",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "fifteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "eleven",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "three",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z03-PRACTICE": [
+    {
+      "text": "four",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "twelve",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "nine",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "sixteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "twenty",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "seven",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "room fourteen",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "room eight",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "zero five two one",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ],
+  "Z04-TEST": [
+    {
+      "text": "Hi, I'm Max. I'm from Italy. Room nine.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    }
+  ]
+}
