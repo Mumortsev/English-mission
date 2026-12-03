@@ -364,7 +364,7 @@ I have a dog. The dog is small. I like music.
 A/an вводит предмет; the обозначает уже известный или определимый; общее множественное и неисчисляемое часто без артикля.
 
 ### Проверка без подсказки
-1. I saw ___ cat. ___ cat was black
+1. I have ___ cat. ___ cat is black
 2. I like ___ books (вообще)
 3. ___ water in this glass is cold
 4. She is ___ doctor
