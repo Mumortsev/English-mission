@@ -1,0 +1,98 @@
+{
+  "A1-K003": [
+    {
+      "text": "Hello. I'm Sara Hill. I'm from Ireland. My class is in room nine. My teacher is Mr Green.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K007": [
+    {
+      "text": "Hello. We have your green bag. There are two books and a phone in it. It's at desk three.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K011": [
+    {
+      "text": "I'm Tom. I work in a shop. I start at nine. I usually go to work by bus. I don't work on Saturdays.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K014": [
+    {
+      "text": "Hi, this is Ben. Let's meet on Thursday at half past six. The class is in room fourteen. It's five pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K017": [
+    {
+      "text": "Good morning. We have tea, soup and fruit today. Sorry, there's no cheese sandwich. Soup is four pounds and tea is two pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K019": [
+    {
+      "text": "Excuse me. The museum is on King Street. Go straight, then turn left at the café. The museum is next to the bank.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K021": [
+    {
+      "text": "Hello. The red jacket is thirty pounds. It's size small. The green jacket is twenty-five pounds. It's size large. You can try it on.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K024": [
+    {
+      "text": "Yesterday I visited my sister. We had lunch at one. We went to the park. It was cold, so we went home at three.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K026": [
+    {
+      "text": "Hi, I'm at home. I'm making tea. Ben is reading a book. We usually go out on Fridays, but today we're staying at home.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K029": [
+    {
+      "text": "Hi, I'm going to play tennis on Sunday at eleven. The swimming pool is closed on Saturday. We can meet at the sports centre at half past ten.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K032": [
+    {
+      "text": "Hello, this is reception. We have a towel for room twelve. Please come to the desk. Your taxi is at the front door at half past nine.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ],
+  "A1-K033": [
+    {
+      "text": "Hi, it's Jo. The bus is late. Let's meet at the museum at eleven, not ten fifteen. Your ticket is six pounds. Please bring water.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9
+    }
+  ]
+}
