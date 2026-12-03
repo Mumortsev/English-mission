@@ -1,0 +1,357 @@
+{
+  "A1-LISTEN-R07": [
+    {
+      "text": "Good afternoon. We need a room for two people, with two beds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Room one is large. It's sixty pounds, but it has one bed.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Do you have a room with two beds?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, room six has two beds. It's fifty pounds, and breakfast is seven pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is there a cheaper room with two beds?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Room eight is forty-five pounds, but it's small and has no window.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Room six, please. It's bigger.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "OK. Room six for two people.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R08": [
+    {
+      "text": "Hi, Mia. Did you go to the park yesterday?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No. I went to the beach with my brother. We took the bus at ten.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Was the weather good?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "It was cold in the morning. We had lunch in a small café.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Did you swim?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, we didn't. We played a game and took some photos.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "What time did you get home?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "At six. We were tired, but happy.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R09": [
+    {
+      "text": "Hi, Dad! Where are you?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "I'm in the supermarket. I'm buying some milk. Is your sister at home?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes. She's doing her homework. Mum is in the garden.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is she reading?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, she's watering the flowers. Our dog is sleeping next to her.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "And what are you doing?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "I'm making lunch. We need some bread, too.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "OK. I'm getting some bread now.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R10": [
+    {
+      "text": "Hi, Tom. Are you going to play football on Sunday?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, I'm going to visit my grandmother in the morning.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Are you free in the afternoon? Let's go to the park.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Good idea. Can we meet at two?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Sorry, I have a music lesson at two. How about four?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Four is fine. I'm going to bring a ball.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Great. Let's meet next to the big tree.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "See you on Sunday.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R11": [
+    {
+      "text": "Hello. I'm here for a parcel. My name is Nina Fox.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "What's your order number?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "It's forty-seven. Here's the message on my phone.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Thanks. Is this small white box yours?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, my parcel is a large brown box.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Sorry, here it is. You need to pay three pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Can I pay by card?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, of course. Please sign here.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Thank you. Have a nice day.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R12": [
+    {
+      "text": "Good morning. The ten fifteen bus to the museum is not running today.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is there another bus?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, bus twelve leaves at eleven from stop three.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "How much is a return ticket?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "It's four pounds. The museum closes at five today.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "OK. I need to meet my friend at twelve. Is there a café near the museum?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, it's opposite the main door.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Great. I'm going to send my friend a message now.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ]
+}
