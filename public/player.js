@@ -48,11 +48,13 @@ function body(step,state) {
     case 'scene': return (step.pass ? ticket({...state.pass??flightPass,gate:'C8',time:'15:10'}) : '')+
       (travel ? travelTicketCard(travel) : '')+
       (step.lines?.length?button('▶ Включить весь диалог','id="play-all"','primary'):'')+
-      '<div class="dialogue">'+(step.lines??[]).map(key=>'<article><b>'+e(recordings[key]?.speaker)+'</b>'+recording(key,true)+'</article>').join('')+'</div>';
+      '<div class="dialogue">'+(step.lines??[]).map(key=>'<article><b>'+e(recordings[key]?.speaker)+'</b>'+recording(key,true)+'</article>').join('')+'</div>'+
+      (step.audioGroups??[]).map(group=>'<section><h2>'+e(group.title)+'</h2><div class="options">'+
+        group.items.map(item=>button(e(item.label),'data-audio="'+e(item.id)+'" aria-label="Прослушать '+e(item.label)+'"')).join('')+'</div></section>').join('');
     case 'vocab': return '<div class="word-grid">'+step.words.map(w=>'<article class="word"><strong lang="en">'+e(w.en)+'</strong><p>'+e(w.ru)+'</p><small lang="en">'+e(w.example)+'</small></article>').join('')+'</div>';
     case 'choice': return '<div class="options">'+step.options.map((x,i)=>button(e(x),'data-choice="'+i+'"')).join('')+'</div>';
     case 'build': return '<div id="built" class="token-box" lang="en" aria-label="Собранная фраза"></div><div class="options">'+step.tokens.map((x,i)=>button(e(x),'data-token="'+i+'" lang="en"')).join('')+'</div>'+button('Очистить','id="clear-tokens"');
-    case 'match': return '<div class="match">'+step.pairs.map((pair,i)=>'<label><span aria-hidden="true">'+(matchIcons[pair.icon]??'▣')+'</span><span class="sr">'+e(pair.ru??('Предмет '+(i+1)))+'</span><select data-match aria-label="Сопоставить предмет '+(i+1)+'"><option value="">Выберите слово</option>'+
+    case 'match': return '<div class="match">'+step.pairs.map((pair,i)=>'<label>'+(pair.label?'<strong>'+e(pair.label)+'</strong>':'<span aria-hidden="true">'+(matchIcons[pair.icon]??'▣')+'</span><span class="sr">'+e(pair.ru??('Предмет '+(i+1)))+'</span>')+'<select data-match aria-label="Сопоставить '+e(pair.label??('предмет '+(i+1)))+'"><option value="">Выберите слово</option>'+
       step.pairs.slice().reverse().map(w=>'<option>'+e(w.en)+'</option>').join('')+'</select></label>').join('')+'</div>';
     case 'board': return '<div class="board"><div class="board-header"><span>FLIGHT</span><span>DESTINATION</span><span>TIME</span><span>GATE</span></div>'+step.rows.map(row=>'<button type="button" data-gate-row="'+e(row.gate)+'"><span>'+e(row.flight)+'</span><span>'+e(row.city)+'</span><span>'+e(row.time)+'</span><strong>'+e(row.gate)+'</strong></button>').join('')+'</div>';
     case 'clock': return clock(step.time)+textInput();
@@ -69,6 +71,8 @@ export function renderStep(step,state) {
   return '<h1 tabindex="-1">'+e(step.title??'Вспомните ответ')+'</h1>'+String(step.prompt??'').split('\n\n').map(paragraph=>'<p class="step-prompt">'+e(paragraph)+'</p>').join('')+
     (step.audio?recording(step.audio,false):'')+body(step,state)+
     '<div id="feedback" aria-live="polite"></div><div class="step-actions">'+
+    (step.zeroDiagnostic&&step.type!=='speak'?button(step.audio?'Звук недоступен':'Не знаю','id="zero-skip"')+(step.audio?button('Не знаю','id="zero-unknown"'):''):
+      step.localOnly&&step.audio?button('Звук недоступен','id="zero-skip"'):'')+
     (step.hint&&!step.assessment&&!step.transfer?button('Подсказка','id="hint"'):'')+
     (step.audio&&!step.assessment&&!step.transfer?button('Текст аудио','id="reveal-audio"'):'')+
     (isPassive?button(step.kind==='issue'?'Взять талон':'Продолжить','id="continue"','primary'):
@@ -90,6 +94,8 @@ export function bindStep(step,state,{next,mistake,cloud}) {
   let submitted=false;
   let speech='unverified';
   let transcript='';
+  let audioPlayed=false;
+  let meaningMatched=false;
   const setFeedback=(html,style)=>{get('feedback').innerHTML='<div class="feedback '+style+'">'+html+'</div>';};
   const showAudio=()=> {
     const clip=recordings[audioKey];
@@ -104,6 +110,11 @@ export function bindStep(step,state,{next,mistake,cloud}) {
   function showResult(correct,message,answer) {
     if (submitted) return;
     attempts++;
+    if (step.zeroDiagnostic) {
+      success=correct;
+      finish();
+      return;
+    }
     if(get('skip-speech'))get('skip-speech').hidden=true;
     if (step.assessment) {
       success=correct;
@@ -120,6 +131,7 @@ export function bindStep(step,state,{next,mistake,cloud}) {
       get('continue').hidden=false;
       if(get('check'))get('check').hidden=true;
       if(get('reveal-audio'))get('reveal-audio').hidden=false;
+      if(get('zero-skip'))get('zero-skip').hidden=true;
       node.querySelectorAll('textarea,select,[data-choice],[data-token],[data-gate-row],[data-move],#clear-tokens,#record,#recognize').forEach(el=>el.disabled=true);
       return;
     }
@@ -134,23 +146,31 @@ export function bindStep(step,state,{next,mistake,cloud}) {
       get('guided-next').onclick=()=>{assisted=true;finish();};
     };
   }
-  function finish() {
+  function finish(extra = {}) {
     const independent=success&&attempts===1&&!hints&&!assisted;
+    const form = step.meaningAnswers ? {communicated:success||meaningMatched,formCorrect:success} : {};
     const voice = step.type==='speak'
       ? {speech:speech==='recognized' && get('answer').value!==transcript?'edited-transcript':speech}
       : {};
-    next({correct:success,hints,attempts,independent,...voice});
+    next({correct:success,hints,attempts,independent,...voice,...form,...extra});
   }
-  if(get('skip-speech'))get('skip-speech').onclick=finish;
+  if(get('skip-speech'))get('skip-speech').onclick=()=>finish({skipped:true});
+  if(get('zero-skip'))get('zero-skip').onclick=()=>finish({skipped:true,audioUnavailable:!!audioKey});
+  if(get('zero-unknown'))get('zero-unknown').onclick=()=>finish({skipped:true,audioUnavailable:!audioPlayed});
   get('continue').onclick=()=>{if(passive.includes(step.type))success=true;finish();};
   async function check(value) {
     if(busy||success||submitted||!String(value??'').trim()) {
       if(!busy&&!success)setFeedback('Введите ответ или заполните все поля.','tip');
       return;
     }
+    if((step.zeroDiagnostic||step.localOnly)&&audioKey&&!audioPlayed) {
+      setFeedback('Сначала прослушайте запись. Если звук недоступен, отметьте это кнопкой.','tip');
+      return;
+    }
     const local=accepts(step.answers,value);
+    meaningMatched=accepts(step.meaningAnswers,value);
     const open=['dialogue','challenge','write','speak'].includes(step.type);
-    const canAsk=open&&!step.assessment&&!step.transfer;
+    const canAsk=open&&!step.assessment&&!step.transfer&&!step.localOnly;
     busy=true;
     if(get('check'))get('check').disabled=true;
     try {
@@ -164,7 +184,7 @@ export function bindStep(step,state,{next,mistake,cloud}) {
       const scripted=success?(step.reply??characterReplies[step.id]):'';
       const replyText=evaluation?.reply||scripted;
       const reply=replyText?'<br><span lang="en">'+e(replyText)+'</span>':'';
-      showResult(success,info+details+reply,value);
+      showResult(success,!success&&meaningMatched?'Смысл понятен. Проверьте форму: '+e(step.explanation):info+details+reply,value);
     } finally {busy=false;if(get('check'))get('check').disabled=false;}
   }
   function play(keys) {
@@ -176,8 +196,9 @@ export function bindStep(step,state,{next,mistake,cloud}) {
       audio=new Audio(recordings[keys[index++]].file);
       audio.playbackRate=state.settings.rate;
       audio.addEventListener('ended',advance,{once:true});
+      audio.addEventListener('playing',()=>{audioPlayed=true;},{once:true});
       try { await audio.play(); }
-      catch { if(node.isConnected)setFeedback('Аудио не запустилось. Повторите или откройте текст.','tip'); if(get('reveal-audio'))get('reveal-audio').hidden=false; }
+      catch { if(node.isConnected)setFeedback(step.zeroDiagnostic?'Запись не запустилась. Попробуйте снова или отметьте, что звук недоступен.':'Аудио не запустилось. Повторите попытку.','tip'); if(get('reveal-audio'))get('reveal-audio').hidden=false; }
     }
     void advance();
   }

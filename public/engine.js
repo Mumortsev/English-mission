@@ -20,7 +20,7 @@ export function schedule(previous, success, now = Date.now()) {
   return {level, due: now + intervals[level] * 86400000};
 }
 export function emptyProgress() {
-  return {version:1, missions:{}, results:{}, review:{}, evidence:{}, travelTicket:null, mistakes:[], pass:null, diagnostic:null, settings:{ test:false, mode:'auto', rate:1, offline:false }};
+  return {version:1, missions:{}, results:{}, review:{}, evidence:{}, travelTicket:null, mistakes:[], pass:null, diagnostic:null, zero:null, settings:{ test:false, mode:'auto', rate:1, offline:false }};
 }
 export function readProgress(storage) {
   const defaults = emptyProgress();

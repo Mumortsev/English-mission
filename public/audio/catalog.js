@@ -1,3 +1,4 @@
+import { zeroRecordings } from './zero.js';
 import { welcomeRecordings } from './welcome.js';
 
 // Display text uses airport notation. The recordings pronounce flight IDs digit by digit.
@@ -27,4 +28,5 @@ export const recordings = {
     [key, { file: `./audio/${key}.mp3`, en, ru, speaker }]
   )),
   ...welcomeRecordings,
+  ...zeroRecordings,
 };

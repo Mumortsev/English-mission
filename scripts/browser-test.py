@@ -23,6 +23,8 @@ with sync_playwright() as pw:
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(base_url, wait_until="networkidle")
+    expect(page.get_by_role("heading", name="Mission Zero")).to_be_visible()
+    page.evaluate("location.hash = 'home'")
     expect(page.get_by_role("heading", name="Ваш английский. Ваше путешествие.")).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
     page.wait_for_function("navigator.serviceWorker.controller !== null")
@@ -130,13 +132,10 @@ with sync_playwright() as pw:
     assert page.evaluate("JSON.parse(localStorage.getItem('english-mission-v1')).review['b03-r01'].level") == 1
     for path,heading in [
         ("words","Дорожные выражения"),("settings","Настройки"),("errors","Мои ошибки"),
-        ("ai","Mission AI"),("review","Повторение"),("diagnostic","Входная диагностика"),
+        ("ai","Mission AI"),("review","Повторение"),("diagnostic","Mission Zero"),
     ]:
         page.evaluate("(route) => location.hash = route", path)
         expect(page.get_by_role("heading", name=heading, exact=True)).to_be_visible()
-    for answer in [0, 1, 2, 1]:
-        page.locator(f'[data-diag="{answer}"]').click()
-    expect(page.get_by_role("heading", name="4 из 4")).to_be_visible()
     page.evaluate("location.hash = 'words'")
     page.locator("#word-filter").fill("aisle seat")
     expect(page.locator("#word-results article")).to_have_count(1)
@@ -156,7 +155,7 @@ with sync_playwright() as pw:
     page.evaluate("location.hash = 'settings'")
     page.once("dialog", lambda dialog: dialog.accept())
     page.locator("#reset").click()
-    expect(page.get_by_role("link", name="Начать путешествие")).to_be_visible()
+    expect(page.get_by_role("heading", name="Mission Zero")).to_be_visible()
     assert not errors, errors
     desktop = browser.new_page(viewport={"width": 1440, "height": 980})
     desktop.add_init_script("""localStorage.setItem('english-mission-v1', JSON.stringify({

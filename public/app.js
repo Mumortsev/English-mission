@@ -1,6 +1,8 @@
 import { missions, chapters, firstMissionReviews, welcomeCheckpoints } from './content.js';
 import { stepsOf, flightPass, schedule, readProgress, emptyProgress, assessSteps, addEvidence } from './engine.js';
 import { renderStep, bindStep, resetMedia } from './player.js';
+import { zeroLessons } from './lessons/zero.js';
+import { firstRoute, nextZeroQuestion, zeroRecommendations, zeroAudioStatus } from './zero-engine.js';
 
 const root = document.querySelector('#app');
 const pages = [
@@ -11,19 +13,25 @@ const pages = [
 const assets = ['./art/check-in.webp','./art/gate.webp'];
 const course = missions.flatMap(mission=>[mission,...welcomeCheckpoints.filter(check=>check.after===mission.id)]);
 const stepLists = Object.fromEntries(missions.map(m => [m.id,stepsOf(m)]));
-const reviewLists = Object.fromEntries(missions.map(m=>[m.id,m.review??firstMissionReviews[m.id]??[]]));
+const reviewLists = Object.fromEntries([...missions,...zeroLessons].map(m=>[m.id,m.review??firstMissionReviews[m.id]??[]]));
 const reviewSteps = Object.values(reviewLists).flat();
-const allSteps = [...Object.values(stepLists).flat(),...reviewSteps];
-const terms = [...new Map(allSteps.flatMap(s => s.words ?? []).map(word=>[word.en,word])).values()];
-const materialFor = m => m.variants?.[(state.missions[m.id]?.variant??0)%m.variants.length] ?? m;
+const allSteps = [...Object.values(stepLists).flat(),...zeroLessons.flatMap(m=>[...stepsOf(m),...m.retry.steps]),...reviewSteps];
+const glossary = new Map();
+for (const word of allSteps.flatMap(step=>step.words??[])) {
+  if(!glossary.has(word.en)) glossary.set(word.en,word);
+}
+const terms=[...glossary.values()];
+function materialFor(m) {
+  const variant=state.missions[m.id]?.variant??0;
+  if(m.zero && variant%2) return {...m,stages:[...m.stages.slice(0,-1),m.retry]};
+  return m.variants?.[variant%m.variants.length] ?? m;
+}
 const stepsFor = m => stepLists[m.id] ?? stepsOf(materialFor(m));
 let state = readProgress(localStorage);
 let query = '';
 let reviewItem;
 let mentor = [];
 let aiStatus;
-let diagnosticIndex = 0;
-let diagnosticScore = 0;
 let lastRoute = '';
 let storageError = false;
 let pwaReady = false;
@@ -32,6 +40,7 @@ export const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'
 const e = esc;
 const href = (path,title,cls='button') => '<a class="'+cls+'" href="#'+path+'">'+title+'</a>';
 const chapterLabel = 'ГЛАВА 1 / WELCOME';
+const zeroLabel = 'ПОДГОТОВКА К WELCOME';
 const stageMinutes=[2,4,4,5,4,4,1];
 
 function save() {
@@ -68,7 +77,7 @@ function home() {
     href(active?missionHref(active):'passport',active?(state.missions[active.id]?.index?'Продолжить миссию':'Начать путешествие'):'Открыть English Passport','button primary')+
     '</div><div class="hero-tag"><span>✈</span> ТЕРМИНАЛ ВЫЛЕТА <b>EM204</b></div></section>'+
     '<section class="journey-heading"><div><div class="eyebrow">'+chapterLabel+'</div><h2>Миссии Welcome</h2></div>'+href('map','Вся карта','text-link')+'</section><div class="mission-grid">'+missions.map(missionCard).join('')+'</div>'+
-    '<section class="lower-card"><div><h3>С чего начать?</h3><p>Короткая диагностика подскажет, какие фразы стоит потренировать.</p></div>'+href('diagnostic','Пройти диагностику','button subtle')+'</section>';
+    '<section class="lower-card"><div><h3>Mission Zero</h3><p>Короткая диагностика подскажет, какие фразы стоит потренировать.</p></div>'+href('diagnostic','Открыть подготовку','button subtle')+'</section>';
 }
 function mapPage() {
   const entry = item => '<li>'+(locked(item)?e(item.title)+' <small>После предыдущего этапа</small>':href(missionHref(item),e(item.title),'text-link')+(done(item)?' <small>✓</small>':''))+'</li>';
@@ -156,42 +165,69 @@ function settings() {
     '<label class="line">Имитировать офлайн для ИИ <input id="offline" type="checkbox" '+(state.settings.offline?'checked':'')+'></label>'+
     '<p>'+e(modeName())+' · '+(pwaReady?'Миссии сохранены офлайн':'Офлайн-копия ещё не готова')+'</p>'+
     (aiStatus?.usage ? '<p>Сегодня на сервере: '+e(aiStatus.usage.requests)+' запросов · '+e(aiStatus.usage.tokens)+' токенов · '+e(aiStatus.usage.rub.toFixed(5))+' ₽</p>':'')+
-    '</section><section class="panel"><h2>Прогресс на этом устройстве</h2><p>Можно начать заново или пройти входную диагностику.</p><div class="options">'+href('diagnostic','Диагностика','button subtle')+'<button id="reset" class="button danger">Сбросить прогресс</button></div></section>';
+    '</section><section class="panel"><h2>Прогресс на этом устройстве</h2><p>Можно начать заново или пройти входную диагностику.</p><div class="options">'+href('diagnostic','Mission Zero','button subtle')+'<button id="reset" class="button danger">Сбросить прогресс</button></div></section>';
 }
-const diagnostic = [
-  ['Попросите место у окна.',['Can I have a window seat?','Where is the window?','There are two suitcases.'],0],
-  ['Что означает “Turn right at the café”?',['Остановитесь у кафе','Поверните направо у кафе','Поверните налево у кафе'],1],
-  ['Как сообщить, что у вас два чемодана?',['I have two luggage.','I have two suitcase.','I have two suitcases.'],2],
-  ['Во сколько начинается посадка в “Boarding starts at a quarter to three”?',['15:15','14:45','14:15'],1],
-];
 function diagnosticPage() {
-  const task = diagnostic[diagnosticIndex];
-  const score = state.diagnostic ?? 0;
-  return top('ПЕРЕД ПОЛЁТОМ','Входная диагностика','Четыре ситуации из первых миссий.')+
-    (task?'<section class="panel"><div class="eyebrow">ВОПРОС '+(diagnosticIndex+1)+' / 4</div><h2>'+e(task[0])+'</h2><div class="options">'+task[1].map((x,i)=>'<button class="button subtle" data-diag="'+i+'">'+e(x)+'</button>').join('')+'</div></section>':
-    '<section class="panel"><h2>'+score+' из 4</h2><p>'+(score<3?'Начните с Check-in и воспользуйтесь подсказками на репетиции.':'Начните с Check-in и попробуйте самостоятельные задания без подсказок.')+'</p>'+href(missionHref(missions[0]),'К первой миссии','button primary')+' <button id="redo-diagnostic" class="button subtle">Пройти снова</button></section>');
+  const zero=state.zero;
+  const attempts=zero?.attempts??{};
+  const task=nextZeroQuestion(attempts);
+  const begin=top(zeroLabel,'Mission Zero');
+  if(zero?.status==='running'&&task) {
+    return begin+'<section class="panel lesson-panel"><div class="eyebrow">'+
+      (task.type==='speak'?'УСТНЫЙ ОТВЕТ ПО ЖЕЛАНИЮ':task.id.startsWith('z-dx')?'УТОЧНЯЮЩЕЕ ЗАДАНИЕ':'ЗАДАНИЕ '+(Object.keys(attempts).length+1)+' / 10')+
+      '</div>'+renderStep(task,state)+'</section><button id="zero-welcome" class="button subtle">Пропустить диагностику</button>';
+  }
+  if(zero?.status!=='done') return begin+
+    '<section class="panel"><h2>Проверьте, что уже знаете</h2><p>Это не экзамен. Если не знаете ответ, нажмите «Не знаю». Мы подберём подходящую подготовку.</p>'+
+    '<p>Начнём с 10 коротких заданий. Если результат по теме неоднозначен, появится ещё один вопрос. Для аудирования включите звук. Микрофон понадобится только для устной практики по желанию.</p>'+
+    '<div class="options"><button id="start-zero" class="button primary">'+(Object.keys(attempts).length?'Продолжить диагностику':'Начать диагностику')+'</button>'+
+    '<button id="zero-welcome" class="button subtle">Пропустить и начать Welcome</button></div></section>'+
+    '<details class="panel"><summary>Выбрать подготовку самостоятельно</summary>'+zeroLessons.map(m=>'<div class="line">'+href(missionHref(m),e(m.title),'text-link')+'</div>').join('')+'</details>';
+
+  const recommendations=zeroRecommendations(attempts);
+  const target=recommendations.filter(row=>row.recommended);
+  const pending=target.filter(row=>!done(zeroLessons.find(m=>m.id===row.id)));
+  const audio=zeroAudioStatus(attempts);
+  const speech=attempts['z-d11']?.speech;
+  const speechText=speech==='self-review'?'есть запись для самосверки':
+    speech==='recognized'?'браузер распознал ответ':speech==='edited-transcript'?'распознанный текст исправлен вручную':'не проверено';
+  return begin+'<section class="panel"><h2>Ваш план подготовки</h2>'+
+    '<p>'+(pending.length?'Начните с рекомендованных блоков. Можно проходить их в несколько коротких занятий или сразу начать Welcome.':
+      target.length?'Рекомендованные блоки завершены. Можно начать Welcome.':'Базовых навыков достаточно, чтобы начать Welcome. Подготовительные блоки доступны по желанию.')+'</p>'+
+    recommendations.map(row=>{
+      const m=zeroLessons.find(lesson=>lesson.id===row.id);
+      const status=done(m)?'Проверка пройдена':row.recommended?'Рекомендован · '+row.checked+' из 2 самостоятельных ответов':'По желанию · 2 из 2 самостоятельных ответов';
+      return '<div class="line"><div>'+href(missionHref(m),e(m.title),'text-link')+'<br><small>'+m.time+' мин</small></div><span>'+status+'</span></div>';
+    }).join('')+
+    '<p>Аудирование: '+audio.correct+' из '+audio.checked+' проверенных; '+audio.unverified+' без проверки.</p><p>Говорение: '+e(speechText)+'.</p>'+
+    '<div class="options">'+(pending.length?href(missionHref(zeroLessons.find(m=>m.id===pending[0].id)),'К рекомендованному уроку','button primary'):'')+
+    '<button id="zero-welcome" class="button '+(pending.length?'subtle':'primary')+'">Перейти в Welcome</button>'+
+    '<button id="redo-zero" class="button subtle">Пройти диагностику снова</button></div></section>';
+}
+function finalSteps(m,list) {
+  return m.zero?list.filter(step=>step.transfer):m.variants?list:list.filter(step=>step.stage===5);
 }
 function lessonResult(m,list) {
-  const final=m.variants?list:list.filter(step=>step.stage===5);
+  const final=finalSteps(m,list);
   const status=m.threshold?assessSteps(final,state.results,m.threshold,materialFor(m).key):null;
   const next=course[course.indexOf(m)+1];
   const passed=status?.passed??true;
   const previousPass=done(m);
-  const after=next?href(missionHref(next),e(next.title),'button primary'):href('passport','Открыть English Passport','button primary');
-  const speech=final.filter(step=>step.type==='speak').map(step=>state.results[step.id]?.speech);
+  const after=m.zero?href('diagnostic','К плану подготовки','button primary'):next?href(missionHref(next),e(next.title),'button primary'):href('passport','Открыть English Passport','button primary');
+  const speech=(m.zero?list:final).filter(step=>step.type==='speak').map(step=>state.results[step.id]?.speech);
   const corrections=final.filter(step=>step.answers?.length&&step.type!=='speak'&&!state.results[step.id]?.independent);
   const remedy=(m.variants?missions.slice(m.after==='on-the-plane'?0:4,m.after==='on-the-plane'?4:8):[m])
     .flatMap(mission=>reviewLists[mission.id].slice(0,2));
-  return top(chapterLabel,e(m.title),passed||previousPass?'Этап завершён':'Нужна ещё одна попытка')+
+  return top(m.zero?zeroLabel:chapterLabel,e(m.title),passed||previousPass?'Этап завершён':'Нужна ещё одна попытка')+
     '<section class="panel"><h2>'+ (m.id==='check-in'?'Вы зарегистрированы':m.id==='gate'?'Вы нашли новый выход':m.variants?'Итоги контрольной':'Итоги переноса')+'</h2>'+
-    '<p>Самостоятельно: '+(status?status.correct+' из '+status.total+' · порог '+status.needed+' · ключевая цель '+(status.target?'достигнута':'пока не достигнута'):final.filter(step=>state.results[step.id]?.independent).length+' из '+final.length)+'.</p>'+
+    '<p>Самостоятельно: '+(status?status.correct+' из '+status.total+' · порог '+status.needed+(m.zero?'':' · ключевая цель '+(status.target?'достигнута':'пока не достигнута')):final.filter(step=>state.results[step.id]?.independent).length+' из '+final.length)+'.</p>'+
     (state.missions[m.id]?.seconds?'<p>Активное время на заданиях: '+Math.max(1,Math.round(state.missions[m.id].seconds/60))+' мин.</p>':'')+
     (speech.length?'<p>Устная практика отдельно: '+speech.filter(x=>x==='self-review').length+' записано для самосверки, '+speech.filter(x=>['recognized','edited-transcript'].includes(x)).length+' распознано, '+speech.filter(x=>!x||x==='unverified').length+' без проверки речи.</p>':'')+
     (m.id==='check-in'&&state.pass?ticket(state.pass):'')+
     (corrections.length&&status?'<details><summary>Разбор заданий</summary>'+corrections.map(step=>'<p><strong>'+e(step.title)+'</strong><br>'+e(step.explanation)+'</p>').join('')+'</details>':'')+
     (!passed&&remedy.length?'<h3>Перед новой попыткой</h3><div class="options">'+remedy.map(step=>href('review/'+step.id,e(step.title),'button subtle')).join('')+'</div>':'')+
-    '<div class="options">'+(passed||previousPass?after:'')+href('review','К повторению','button subtle')+
-    (m.variants&&passed?'':'<button id="restart" class="button subtle">'+(m.variants?'Начать другой вариант':passed?'Пройти ещё раз':'Повторить перенос')+'</button>')+'</div></section>';
+    '<div class="options">'+(m.zero||passed||previousPass?after:'')+href('review','К повторению','button subtle')+
+    (m.variants&&passed?'':'<button id="restart" class="button subtle">'+(m.variants||m.zero&&!passed?'Начать другой вариант':passed?'Пройти ещё раз':'Повторить перенос')+'</button>')+'</div></section>';
 }
 function lesson(m, rawIndex) {
   if (!m) return top(chapterLabel,'Миссия недоступна')+href('map','К карте','button primary');
@@ -204,9 +240,9 @@ function lesson(m, rawIndex) {
   if (index >= list.length) return lessonResult(m,list);
   const step = list[index];
   const timings=m.time?[3,4,5,6,4,4,1]:stageMinutes;
-  return '<div class="lesson-top">'+href('map','‹ К карте','text-link')+'<span>'+e(m.title)+'</span><span>'+ (index+1)+' / '+list.length+'</span></div>'+
+  return '<div class="lesson-top">'+href(m.zero?'diagnostic':'map',m.zero?'‹ К подготовке':'‹ К карте','text-link')+'<span>'+e(m.title)+'</span><span>'+ (index+1)+' / '+list.length+'</span></div>'+
     '<progress aria-label="Прогресс миссии" max="'+list.length+'" value="'+index+'"></progress><div class="stage-nav">'+materialFor(m).stages.map((s,i)=>'<span class="'+(i===step.stage?'current':i<step.stage?'past':'')+'" title="'+e(s.title)+'">'+ (state.settings.test?href(missionHref(m)+'/'+list.findIndex(x=>x.stage===i),String(i+1),'stage-link'):i+1)+'</span>').join('')+'</div>'+
-    '<section class="panel lesson-panel"><div class="eyebrow">'+(m.variants?'ВАРИАНТ '+((state.missions[m.id]?.variant??0)%m.variants.length+1)+' · 75% И КЛЮЧЕВАЯ ЦЕЛЬ':'ЭТАП '+(step.stage+1)+' / '+e(m.stages[step.stage].title)+' · '+timings[step.stage]+' мин')+'</div>'+
+    '<section class="panel lesson-panel"><div class="eyebrow">'+(m.variants?'ВАРИАНТ '+((state.missions[m.id]?.variant??0)%m.variants.length+1)+' · 75% И КЛЮЧЕВАЯ ЦЕЛЬ':'ЭТАП '+(step.stage+1)+' / '+e(materialFor(m).stages[step.stage].title)+(m.zero?'':' · '+timings[step.stage]+' мин'))+'</div>'+
     (step.type==='dialogue'&&['check-in','gate'].includes(m.id)?'<div class="speaker-strip"><img src="'+assets[m.id==='check-in'?0:1]+'" alt=""><span><strong>'+(m.id==='check-in'?'Майя':'Лео')+'</strong><small>'+e(modeName())+'</small></span></div>':'')+renderStep(step,state)+'</section>';
 }
 function storeStep(step, result, reviewMode) {
@@ -228,9 +264,9 @@ function storeStep(step, result, reviewMode) {
   save();
 }
 function render() {
-  const route = location.hash.slice(1) || 'home';
+  const route = location.hash.slice(1) || firstRoute(state);
   const [page,id,raw] = route.split('/');
-  const m = course.find(x=>x.id===id);
+  const m = course.find(x=>x.id===id)??zeroLessons.find(x=>x.id===id);
   if (route!==lastRoute) { resetMedia(); root.classList.remove('menu-open'); lastRoute=route; }
   const pagesHtml = {home,map:mapPage,words,review:()=>review(id?decodeURIComponent(id):undefined),errors,passport,ai,settings,diagnostic:diagnosticPage,lesson:()=>lesson(m,raw)};
   const content = (pagesHtml[page] ?? home)();
@@ -254,7 +290,7 @@ function render() {
   };
   if(page==='settings') bindSettings();
   if(page==='ai') bindMentor();
-  if(page==='diagnostic') bindDiagnostic();
+  if(page==='diagnostic') bindZero();
 }
 function mistake(step,answer) {
   state.mistakes.push({id:step.id,title:step.title??'Повторение',answer:String(answer).slice(0,200),explanation:step.explanation??step.answers?.[0]??''});
@@ -270,8 +306,8 @@ function bindLesson(m,rawIndex) {
   const restart=document.querySelector('#restart');
   if(restart) restart.onclick=()=>{
     const failed=m.threshold&&!done(m);
-    const start=failed&&!m.variants?list.findIndex(step=>step.stage===5):0;
-    state.missions[m.id]={...current,index:start,variant:(current.variant??0)+(m.variants?1:0)};
+    const start=failed&&!m.variants?list.findIndex(step=>m.zero?step.transfer:step.stage===5):0;
+    state.missions[m.id]={...current,index:start,variant:(current.variant??0)+(m.variants||m.zero?1:0)};
     save(); render();
   };
   if(!list[index]) return;
@@ -285,9 +321,9 @@ function bindLesson(m,rawIndex) {
       storeStep(step,result,false);
       if(step.kind==='issue') state.pass={...flightPass};
       if(step.travelTicket) state.travelTicket=step.travelTicket;
-      const final=m.variants?list:list.filter(item=>item.stage===5);
+      const final=finalSteps(m,list);
       const passed=index+1===list.length&&(!m.threshold||assessSteps(final,state.results,m.threshold,materialFor(m).key).passed);
-      if(passed) for(const card of reviewLists[m.id]??[]) state.review[card.id]??=schedule(null,true);
+      if(passed||m.zero&&index+1===list.length) for(const card of reviewLists[m.id]??[]) state.review[card.id]??=schedule(null,true);
       state.missions[m.id]={...current,index:index+1,done:done(m)||passed,
         seconds:(current.seconds??0)+Math.min(300,Math.round((performance.now()-startTime)/1000))};
       save(); render(); document.querySelector('.lesson-panel h1, .page-title h1')?.focus(); window.scrollTo(0,0);
@@ -330,18 +366,30 @@ function bindSettings(){
   }
   document.querySelector('#reset').onclick=()=>{
     if(!confirm('Сбросить прогресс, результаты и настройки на этом устройстве?'))return;
-    state=emptyProgress(); mentor=[]; diagnosticIndex=0; diagnosticScore=0; save(); location.hash='home';
+    state=emptyProgress(); mentor=[]; save(); location.hash='diagnostic';
   };
 }
-function bindDiagnostic(){
-  document.querySelectorAll('[data-diag]').forEach(btn=>btn.onclick=()=>{
-    if(+btn.dataset.diag===diagnostic[diagnosticIndex][2]) diagnosticScore++;
-    diagnosticIndex++;
-    if(diagnosticIndex===diagnostic.length){state.diagnostic=diagnosticScore;save();}
-    render();
+function bindZero() {
+  const start=document.querySelector('#start-zero');
+  const redo=document.querySelector('#redo-zero');
+  const enter=document.querySelector('#zero-welcome');
+  const update=value=>{state.zero=value;save();render();document.querySelector('.lesson-panel h1, .page-title h1')?.focus();window.scrollTo(0,0);};
+  if(start)start.onclick=()=>update({...state.zero,status:'running',attempts:state.zero?.attempts??{}});
+  if(redo)redo.onclick=()=>update({...state.zero,status:'running',attempts:{}});
+  if(enter)enter.onclick=()=>{
+    state.zero={...state.zero,status:state.zero?.status==='done'?'done':'skipped',enteredWelcome:true};
+    save();
+    location.hash=missionHref(course.find(m=>!done(m))??missions[0]);
+  };
+  if(state.zero?.status!=='running')return;
+  const task=nextZeroQuestion(state.zero.attempts);
+  if(task)bindStep(task,state,{
+    cloud,mistake:()=>{},next:result=>{
+      resetMedia();
+      const attempts={...state.zero.attempts,[task.id]:result};
+      update({...state.zero,attempts,status:nextZeroQuestion(attempts)?'running':'done'});
+    },
   });
-  const retry=document.querySelector('#redo-diagnostic');
-  if(retry)retry.onclick=()=>{diagnosticIndex=0;diagnosticScore=0;render();};
 }
 async function refreshStatus(){
   try {const response=await fetch('./api/status',{cache:'no-store',signal:AbortSignal.timeout(3500)}); if(response.ok&&response.headers.get('content-type')?.includes('application/json'))aiStatus=await response.json();}
