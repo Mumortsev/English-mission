@@ -12,7 +12,7 @@
 3. The blue bag is ___ (cheap) than the red one.
 4. We ___ at home yesterday.
 5. I ___ (see) my sister yesterday.
-6. She ___ (buy) a ticket.
+6. She ___ (buy) a ticket yesterday.
 7. Did he ___ (go) home?
 8. He ___ (not visit) Jo yesterday.
 9. She ___ (wait) now.

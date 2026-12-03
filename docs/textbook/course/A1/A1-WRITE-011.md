@@ -14,9 +14,9 @@ I work in a shop. I start work at nine. I usually have lunch at one. I don't wor
 
 ### 2. Разбор типичной ошибки
 
-She work in shop. She don't work Sunday. She usually is at home.
+She work in shop. She don't work Sunday. She is usually at home.
 
-Для she в утверждении works; в отрицании doesn't work. Для be наречие частоты обычно после be. Название места и дня оформите по модели.
+Для she в утверждении works; в отрицании doesn't work. В нейтральной фразе наречие частоты обычно после be; She usually is at home также возможно при особом акценте. Не считайте этот вариант безусловной ошибкой. Название места и дня оформите по модели.
 
 Перепишите исправленный вариант, затем сравните с образцом.
 

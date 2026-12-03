@@ -8,7 +8,7 @@
 
 ### 1. Образец
 
-Hi! This is my blue bag. I have two books and a phone in it. The bag is mine. — Tom
+Hi! This is my blue bag. I have two books and a phone in it. It's my bag. — Tom
 
 Отметьте, какие факты переданы, найдите начало каждой фразы и её глагол. Объясните смысл образца по-русски; не переводите каждое слово отдельно.
 
@@ -39,7 +39,7 @@ This my bag blue. I have two book. It is Tom bag.
 3. two books.
 4. Tom's bag.
 
-Hi! This is my black bag. I have two pens and a book in it. The bag is mine.
+Hi! This is my black bag. I have two pens and a book in it. It's my bag.
 
 Допускаются другие естественные варианты, если выполнена цель и переданы факты.
 
