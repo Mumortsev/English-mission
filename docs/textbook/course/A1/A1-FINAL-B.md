@@ -1,51 +1,202 @@
-# A1-FINAL-B. Итоговая проверка, форма B
+# A1-FINAL-B. Итоговая проверка A1 — отсроченная форма B
 
-[Предыдущее: A1-FINAL-A](A1-FINAL-A.md) · [Оглавление A1](../A1.md) · [Следующий уровень](../A2.md)
+[Оглавление A1](../A1.md) · [Критерии оценивания](../A1_ASSESSMENT_GUIDE.md)
 
-Занятие 134 из 134. Направление: итоговый контроль.
+**Охват:** весь A1. Выполните через 7–14 дней после формы A, после исправления ошибок. Не используйте словарь, переводчик или ключи. Для звука допускается два прослушивания; для A1 допустима просьба о повторе в устной части. Ответы на восприятие можно записывать кратко на английском или русском, если проверяется именно смысл. Без проверенного звука или независимого собеседника соответствующий навык не подтверждён.
 
-Отсроченная форма B: выполните после исправления ошибок, не в тот же день, что форму A. Не используйте переводчик. При отсутствии звука или собеседника отметьте соответствующий навык «не проверен». Оценивайте навыки раздельно, не объединяйте их так, чтобы сильная грамматика скрыла слабое понимание речи. Для промежуточного контроля проектный ориентир — 4/5 по восприятию, 8/10 по форме и продуктивным навыкам, без существенной смысловой ошибки; это не подтверждённый порог CEFR. Для итоговых форм используйте [критерии исходных работ](../../GENERAL_ASSESSMENT.md#как-оценивать). Письмо и говорение: цель, точность ключевых фактов, понятность/связность, уместность языка, самостоятельность/взаимодействие. Не засчитывайте непроверенное.
+## Чтение (15 баллов)
 
-Чтение: Green Museum. Open Tue–Sun 9 am–5 pm, Mon closed. Adults £6; children under six free. Ticket office near the entrance. No café.
-Вопросы: Which day is closed? What time does it open? What does an adult ticket cost? Where is the ticket office?
-**Аудирование:** Вопросы: имя, место, время встречи, число билетов.
+### Текст 1
+
+GREEN SPORTS CENTRE
+Mon–Fri 8–20; Sat 10–17; Sun 10–14.
+Swimming £5. Tennis £6. Bring a towel for swimming.
+
+1. Weekday opening time?
+2. Saturday closing time?
+3. Sunday closing time?
+4. Tennis price?
+5. What to bring for swimming?
+
+### Текст 2
+
+Hi Sam! I'm at the museum now. It opens at nine. My friend is coming at half past nine. She has three tickets. Let's meet at the front door. — Sara
+
+6. Where is Sara?
+7. Opening time?
+8. Friend's arrival time?
+9. Number of tickets?
+10. Meeting place?
+
+### Текст 3
+
+Mia works in a school. She lives next to the park. She usually goes to work by bus. Yesterday she walked to work. After work she bought a book and went home at six.
+
+11. Workplace?
+12. Where does she live?
+13. Usual transport?
+14. How did she go yesterday?
+15. What did she buy?
+
+## Аудирование (12 баллов)
+
+Не открывайте скрипты. Каждый файл прослушайте дважды. Если он отсутствует, используйте независимого диктора или отметьте слух непроверенным.
+
+### Запись 1
+[Аудио 1](../../audio/A1/A1-FINAL-B-L1.mp3)
+
+1. Name?
+2. Place?
+3. Opening time?
+4. Number of tickets?
 
 <details>
-<summary>Скрипт — не открывать до слухового ответа</summary>
+<summary>Скрипт для диктора — скрыть до ответа</summary>
 
 I'm Sara. I'm standing outside the museum. It opens at nine, but my friend will arrive at half past nine. She has three tickets.
 
 </details>
 
+### Запись 2
+[Аудио 2](../../audio/A1/A1-FINAL-B-L2.mp3)
 
-Язык: 1 I ___ (be) ready. 2 My sister ___ (work) on Fridays. 3 Do you ___ (have) a pen? 4 There ___ a bank nearby. 5 We ___ (see) Jo yesterday. 6 She's ___ (read) now. 7 I need ___ (a/an) umbrella. 8 How ___ water? 9 Can you ___ (help)? 10 This room is ___ (big) than that one.
-Говорение: представьтесь в новом клубе, выясните место и время встречи. Собеседник предлагает 14:15, затем сообщает, что зал изменился на room 3.
-Письмо: сообщение с именем, местоположением, временем прибытия и просьбой подождать.
+5. Black price?
+6. Brown price?
+7. Size?
+8. Payment?
+
 <details>
-<summary>Ключи — после завершения</summary>
+<summary>Скрипт для диктора — скрыть до ответа</summary>
 
-Ключи: чтение Mon, 9 am, £6, near entrance. Слух Sara, outside museum, 9:30, three. Язык am, works, have, is, saw, reading, an, much, help, bigger.
+Hello. The black shoes are thirty-five pounds. The brown shoes are forty pounds. Both are size medium. Sorry, we only take cash today.
 
 </details>
 
+### Запись 3
+[Аудио 3](../../audio/A1/A1-FINAL-B-L3.mp3)
 
+9. Bus number?
+10. Stop number?
+11. New time?
+12. Destination?
 
-### Маршрут устранения ошибок в новом курсе
-- Тема прежнего блока 1: [A1-001](A1-001.md), [A1-003](A1-003.md).
-- Тема прежнего блока 2: [A1-004](A1-004.md), [A1-007](A1-007.md), [A1-012](A1-012.md), [A1-015](A1-015.md).
-- Тема прежнего блока 3: [A1-008](A1-008.md), [A1-011](A1-011.md).
-- Тема прежнего блока 4: [A1-013](A1-013.md), [A1-014](A1-014.md).
-- Тема прежнего блока 5: [A1-016](A1-016.md), [A1-017](A1-017.md).
-- Тема прежнего блока 6: [A1-015](A1-015.md), [A1-018](A1-018.md), [A1-019](A1-019.md).
-- Тема прежнего блока 7: [A1-020](A1-020.md), [A1-021](A1-021.md).
-- Тема прежнего блока 8: [A1-022](A1-022.md), [A1-023](A1-023.md), [A1-024](A1-024.md).
-- Тема прежнего блока 9: [A1-025](A1-025.md), [A1-026](A1-026.md).
-- Тема прежнего блока 10: [A1-027](A1-027.md), [A1-028](A1-028.md), [A1-029](A1-029.md).
-- Тема прежнего блока 11: [A1-030](A1-030.md), [A1-031](A1-031.md), [A1-032](A1-032.md).
-- Тема прежнего блока 12: [A1-033](A1-033.md).
+<details>
+<summary>Скрипт для диктора — скрыть до ответа</summary>
 
-Если не выполнена цель, вернитесь к конкретному уроку и отработайте новые факты; не повторяйте тот же тест до запоминания ответов. Независимые параллельные формы для всех промежуточных тестов ещё не подготовлены. Источник: [GENERAL_ASSESSMENT](../../GENERAL_ASSESSMENT.md).
+Good morning. Bus twenty is late. It leaves from stop three at ten forty. You can get to the library on this bus.
 
----
+</details>
 
-[Предыдущее: A1-FINAL-A](A1-FINAL-A.md) · [Оглавление A1](../A1.md) · [Следующий уровень](../A2.md)
+## Языковая форма (20 баллов)
+
+1. They ___ (be) at home.
+2. My sister ___ (work) at a café.
+3. Do you ___ (live) here?
+4. There ___ a bank near here.
+5. We ___ (buy) tickets yesterday.
+6. She is ___ (read) now.
+7. I'd like ___ (a/an) umbrella.
+8. How ___ water?
+9. She can ___ (dance).
+10. The red coat is ___ (big) than mine.
+11. My parents ___ not late. (are/do)
+12. He ___ (not drink) tea.
+13. ___ she go to the park yesterday?
+14. There isn't ___ bread. (some/any)
+15. This is Ben's phone. It's ___.
+16. We meet ___ Saturday.
+17. She is going ___ visit Jo.
+18. The bag is ___ the chair. (под)
+19. Can I ___ (have) water?
+20. It's cold, ___ we're staying home. (so/but)
+
+## Говорение (10 баллов)
+
+Часть 1: представьтесь, расскажите о семье или знакомом и двух привычках; задайте встречный вопрос. Часть 2: получите билет до библиотеки, уточните время, цену и остановку.
+
+<details>
+<summary>Карточка для собеседника (не открывать ученику)</summary>
+
+Часть 1. Представьтесь, расскажите о семье или знакомом и двух привычках. Собеседник спрашивает место и время работы/учёбы; задайте один встречный вопрос.
+Часть 2. Вам нужен билет на автобус до библиотеки. Собеседник: ticket £3, bus at ten forty, stop two. Затем: Sorry, stop three, not two. Уточните остановку, повторите время и цену, попросите билет.
+
+Задавайте реплики последовательно и реагируйте на ответы. Не диктуйте готовую фразу. Повторите или переформулируйте при просьбе ученика. Оцените понятность, достижение цели, факты, простые языковые средства и взаимодействие.
+
+</details>
+
+## Письмо (10 баллов)
+
+Часть 1. Заполните карточку клуба: first name, surname, city, email, phone (вымышленные сведения).
+Часть 2. Напишите другу 30–50 слов: вы у музея, свободны в 11, предложите место встречи, сообщите цену билета £6 и попросите ответить.
+
+<details>
+<summary>Ключи и модель — только после работы</summary>
+
+### Чтение
+1. 8
+2. 17:00
+3. 14:00
+4. £6
+5. towel
+6. museum
+7. nine
+8. 9:30
+9. three
+10. front door
+11. school
+12. next to park
+13. bus
+14. walked
+15. book
+
+### Слух
+1. Sara
+2. outside museum
+3. nine
+4. three
+5. £35
+6. £40
+7. medium
+8. cash
+9. 20
+10. 3
+11. 10:40
+12. library
+
+### Языковая форма
+1. are
+2. works
+3. live
+4. is
+5. bought
+6. reading
+7. an
+8. much
+9. dance
+10. bigger
+11. are
+12. doesn't drink
+13. Did
+14. any
+15. his
+16. on
+17. to
+18. under
+19. have
+20. so
+
+### Возможный письменный ответ
+Mia Fox; Bath; mia@example.com; 0700 654 321.
+Hi Sam! I'm outside the museum. I'm free at eleven. Let's meet at the front door. The ticket is £6. Can you come? Please tell me. See you soon!
+
+Допустимы иные естественные ответы, если задача выполнена. Для пунктов с двумя фактами начислите по 0,5. Не штрафуйте дважды за одну ошибку, если она не мешает другому независимому заданию.
+
+</details>
+
+## Результат и коррекция
+
+Чтение — 15; слух — 12; форма — 20; говорение — 10; письмо — 10. Указывайте отдельно. Проектный ориентир 12/15, 10/12, 16/20 по закрытым частям и 8/10 в каждом продуктивном навыке, без существенной смысловой ошибки. Это НЕ валидированный порог CEFR. Если навык непроверен, не присваивайте общий статус «уровень освоен».
+
+Маршрут: be и личные данные → 001–003; предметы → 004–007,012; привычки → 008–011; время → 013–014; наличие/еда/путь → 015–019; описание/прошлое/сейчас → 020–026; планы и услуги → 027–033.
+
+[Оглавление A1](../A1.md)

@@ -1,0 +1,114 @@
+{
+  "A1-C01-B-L1": [
+    {
+      "text": "Hi. I'm Nina Green. I'm from Italy. My class is in room twelve. It starts at ten fifteen.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C01-B-L2": [
+    {
+      "text": "Hello. I'm at the club. My phone is in a blue bag. There are two books in the bag. My friend is at the door.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C02-B-L1": [
+    {
+      "text": "Good afternoon. We have tea for two pounds and soup for five pounds. There isn't any bread today. You can pay by card.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C02-B-L2": [
+    {
+      "text": "Go straight. Turn right at the hotel. The pharmacy is next to the bank. It's open until six.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C03-B-L1": [
+    {
+      "text": "Yesterday I went to the cinema. I saw my friend there. We bought two tickets and went home at seven.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C03-B-L2": [
+    {
+      "text": "Hi. I'm in the shop now. I'm looking at a red coat. My sister is trying on a blue jacket. The blue jacket is cheaper.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C04-B-L1": [
+    {
+      "text": "Hi. I'm going to play tennis on Sunday. The class starts at eleven. It costs six pounds. Bring a bottle of water.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-C04-B-L2": [
+    {
+      "text": "Good evening. Your room is on the second floor. There is no lift today. You can leave your bags at reception. Breakfast is at eight.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-A-L1": [
+    {
+      "text": "Hello, I'm Ben. I'm waiting at the bus stop next to the library. My bus leaves at eleven fifteen. My friend is buying two tickets.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-A-L2": [
+    {
+      "text": "Good afternoon. The blue coat is thirty pounds. The grey coat is twenty-five pounds. Both are size large. You can pay by card.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-A-L3": [
+    {
+      "text": "Hi, this is Emma. I'm at the sports centre. The swimming class is full today. We have a dance class at two. It costs seven pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-B-L1": [
+    {
+      "text": "I'm Sara. I'm standing outside the museum. It opens at nine, but my friend will arrive at half past nine. She has three tickets.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-B-L2": [
+    {
+      "text": "Hello. The black shoes are thirty-five pounds. The brown shoes are forty pounds. Both are size medium. Sorry, we only take cash today.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ],
+  "A1-FINAL-B-L3": [
+    {
+      "text": "Good morning. Bus twenty is late. It leaves from stop three at ten forty. You can get to the library on this bus.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88
+    }
+  ]
+}
