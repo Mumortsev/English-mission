@@ -1,0 +1,329 @@
+{
+  "A1-LISTEN-R01": [
+    {
+      "text": "Hello. I'm Kate. What's your name?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Hi, I'm Leo. I'm from Italy.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Nice to meet you, Leo. Are you in room four?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes. Is Mr Bell the teacher?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, Ms Green is the teacher. Mr Bell is in room six.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Ms Green, room four. Thank you.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "You're welcome. See you.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R02": [
+    {
+      "text": "Hello. Is this your bag?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No. My bag is black. This bag is blue.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is that black bag yours?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Sorry, my bag has two red pens and a book.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "This bag has a phone and a pen.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, that's not my bag.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Look, a black bag with a book and two red pens.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, that's my bag. Thank you.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R03": [
+    {
+      "text": "Hi, Eva. Do you work here?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, I work in a bookshop. I start at nine.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Do you walk to work?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, I do. I live near the shop. Where do you work?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "I work at a school. I start at eight.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Do you work on Saturdays?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, I don't. I read and cook at home on Saturdays.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R04": [
+    {
+      "text": "Good morning. What time is the photo class on Friday?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "It's at a quarter past two, in room fifteen.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Sorry, I'm not free at two. Is there another class?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, on Saturday at eleven thirty.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "How much is it?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Six pounds. The Saturday class is in room fifty.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Fifty, not fifteen?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "That's right. See you on Saturday.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R05": [
+    {
+      "text": "Good morning. Can I have some coffee and an egg sandwich, please?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "I'm sorry, we don't have any eggs today. We have cheese sandwiches and fruit salad.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is there any milk in the fruit salad?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, just apples and bananas.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Great. I'd like that and some tea, please.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "That's four pounds for the salad and two pounds for the tea.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Six pounds? Can I pay now?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes, please.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ],
+  "A1-LISTEN-R06": [
+    {
+      "text": "Excuse me. Where is the cinema?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Go straight past the bank. Turn right at the café.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Is the cinema next to the hotel?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "No, the hotel is on your left. The cinema is on your right, opposite the hotel.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Right at the café, then the cinema on my right?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Yes. The ticket office is next to the main door.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "Thank you very much.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    }
+  ]
+}
