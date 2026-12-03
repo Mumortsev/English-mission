@@ -22,12 +22,12 @@ Swimming £5. Tennis £6. Bring a towel for swimming.
 
 ### Текст 2
 
-Hi Sam! I'm at the museum now. It opens at nine. My friend is coming at half past nine. She has three tickets. Let's meet at the front door. — Sara
+Hi Sam! I'm at the cinema now. The film starts at quarter past five. My brother is buying some juice. I have two seats for us. Let's meet at the side door. — Eva
 
-6. Where is Sara?
-7. Opening time?
-8. Friend's arrival time?
-9. Number of tickets?
+6. Where is Eva?
+7. Film start time?
+8. What is her brother buying?
+9. How many seats does Eva have?
 10. Meeting place?
 
 ### Текст 3
@@ -140,11 +140,11 @@ Good morning. Bus twenty is late. It leaves from stop three at ten forty. You ca
 3. 14:00
 4. £6
 5. towel
-6. museum
-7. nine
-8. 9:30
-9. three
-10. front door
+6. cinema
+7. 5:15 (17:15)
+8. some juice
+9. two
+10. side door
 11. school
 12. next to park
 13. bus

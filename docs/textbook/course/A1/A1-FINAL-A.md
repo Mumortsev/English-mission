@@ -22,17 +22,17 @@ Free entry. Café upstairs. New members: name and address.
 
 ### Текст 2
 
-Hi Jo! I'm at the station. My train leaves at eleven fifteen. My sister is buying two tickets. Let's meet at the museum at twelve. Please bring water. — Max
+Hi Jo! I'm at the park. My sister is taking photos. I'm free at half past three. Let's meet at the café opposite the park. Please bring my blue bag. — Max
 
 6. Where is Max?
-7. Train time?
-8. What is sister doing?
-9. Meeting place?
-10. What to bring?
+7. When is Max free?
+8. What is his sister doing?
+9. Where does he want to meet Jo?
+10. What should Jo bring?
 
 ### Текст 3
 
-Ben lives in York. He works at a hotel. He usually walks to work. Yesterday he went by bus because it was cold. He started at nine and went home at five.
+Leo lives in Bath. He works at a school. He usually walks to work. Yesterday he went by car because it was cold. He started at nine and went home at five.
 
 11. City?
 12. Workplace?
@@ -140,15 +140,15 @@ Hi, this is Emma. I'm at the sports centre. The swimming class is full today. We
 3. free
 4. upstairs
 5. name and address
-6. station
-7. 11:15
-8. buying two tickets
-9. museum
-10. water
-11. York
-12. hotel
+6. park
+7. 3:30 (15:30)
+8. taking photos
+9. café opposite the park
+10. Max's blue bag
+11. Bath
+12. school
 13. walks
-14. bus
+14. car
 15. five
 
 ### Слух
