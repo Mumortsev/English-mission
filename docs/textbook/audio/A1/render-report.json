@@ -1,1583 +1,1625 @@
 {
   "A1-001-PLUS-1": {
-    "duration_seconds": 23.27,
-    "bytes": 186860,
-    "sha256": "f89a63e1221e231babdebbedd4d966a6de87af93310acda728a8f3810e610b1e",
+    "duration_seconds": 23.28,
+    "bytes": 187052,
+    "sha256": "6544edeab8c24626715e9308e049b6ee5547482a0401b1ec1bdde309f2b2d7fe",
     "source_text_sha256": "6e263a2ff9269a0c960222674891e686f9b4fcb8f206152b1f43ee031ddf9a2c",
     "listening_review": "pending"
   },
   "A1-001-PLUS-2": {
     "duration_seconds": 2.35,
     "bytes": 19628,
-    "sha256": "f78c965fba25919029c85a59ce13cfa89c304316bbb71332d385dc28a54f9c4e",
+    "sha256": "b6ca1a2e5fcb2f129053af02c73dfcd99cb84488e13ea98685703913e6d21b30",
     "source_text_sha256": "560bb073fd59e72f662190a8f7b5367d843a842b354ea53f9be1ce2fb839a5dc",
     "listening_review": "pending"
   },
   "A1-003-PLUS-1": {
-    "duration_seconds": 18.93,
-    "bytes": 152108,
-    "sha256": "988a25aab15d882540bc621aac9c6fb90a119af1fba62a1153d6bd78a9610151",
+    "duration_seconds": 18.91,
+    "bytes": 151916,
+    "sha256": "940aea5beecc1e3f39c89d955b5339616ad71561382ab0953130de2636b9292f",
     "source_text_sha256": "53f4d058d8ba161cef627e7c05afd55b54090a1733deeb8c67c5180c9ab5ab92",
     "listening_review": "pending"
   },
   "A1-003-PLUS-2": {
     "duration_seconds": 19.14,
     "bytes": 153836,
-    "sha256": "37d886f93bbd36fcf9ce79e9ecbc0c4b4b75d9fd2c7c9dfdf5ba49cc40eaed3b",
+    "sha256": "f4172125d340e21c993209131cc49a81ed75a501da9c8fa576ce517f20a74541",
     "source_text_sha256": "04aa7fa9b8b2dddbcf5dbf57b8b465c4a0e3c8232066cf489deeb6234c331cae",
     "listening_review": "pending"
   },
   "A1-003-PLUS-3": {
-    "duration_seconds": 20.53,
-    "bytes": 164972,
-    "sha256": "6d6397726b6c3b8cfb69c0edc9ec23442565aeb8d1382368d58aea1eece11717",
+    "duration_seconds": 20.55,
+    "bytes": 165164,
+    "sha256": "ae4c5bebbfa15a464ba589eb9f36f5d45aa692288c856254e3ece38f0b666b15",
     "source_text_sha256": "86103ce2acfc99b89b3770029c8bea8970a9a6178781140102fbb1438d5ac125",
     "listening_review": "pending"
   },
   "A1-003-PLUS-4": {
     "duration_seconds": 15.31,
     "bytes": 123308,
-    "sha256": "c525f07687e3bf1d2b369b7f3f02ce7ca3f7f63e65af9b6b288131e571e34c56",
+    "sha256": "8c33eef96438117ea90722c28de9773064c455d1c58da55c4874e6905c30cd10",
     "source_text_sha256": "70ec36c0efe02c851904d07091cc7ea9c7e9b2b071ee1669585fb7ad8e27e2ef",
     "listening_review": "pending"
   },
   "A1-003-PLUS-5": {
     "duration_seconds": 20.36,
     "bytes": 163628,
-    "sha256": "0a76b52723c0ec265f05908a07d3d9367ed42c113e10bcbd6ed5feb8e301aa83",
+    "sha256": "db2bb28578c10b4e4b0454645fe342ce92379e5999d5f14d519c69ed71c727ee",
     "source_text_sha256": "e05df35b6d70c7f43f338ac50f0372f53aef52159b2c9c0d9c6f1e4b4a8c52f2",
     "listening_review": "pending"
   },
   "A1-003-PLUS-6": {
-    "duration_seconds": 11.0,
-    "bytes": 88748,
-    "sha256": "a7bacfe9b3c096db232b9092c138e0483f490b3e861df538569fdeb3a390bc00",
+    "duration_seconds": 10.99,
+    "bytes": 88556,
+    "sha256": "b5863b7199955e042532eeb7862bedd82f40cc8c1eea53850780b3a419123609",
     "source_text_sha256": "a27c8eccfc639f36acdd7772691f68cd5c011b587a5672e2d628930f70f87582",
     "listening_review": "pending"
   },
   "A1-004-PLUS-1": {
     "duration_seconds": 3.59,
     "bytes": 29420,
-    "sha256": "73e79945f72f17446b035d229697adc4be2db96168aa1331c8d75390e8564df2",
+    "sha256": "4522558f0d136f31eec472237a1b696bcf96c8e6d2df518ba4f6f7fac5097b2b",
     "source_text_sha256": "1ff23b0ef94728b1412ebad241f6255c57e0d3a2ea53a95fc4cb5b652405c4e4",
     "listening_review": "pending"
   },
   "A1-005-PLUS-1": {
-    "duration_seconds": 17.62,
-    "bytes": 141740,
-    "sha256": "5018bca78d778da8409ef0a5257be3d2917913aac3923f7f5b5ef6769633c8fd",
+    "duration_seconds": 17.66,
+    "bytes": 141932,
+    "sha256": "d5df6fccb6ea4b7cdadcded0eeecb820deb70ceab86f96e63c07d0eb0f2665ed",
     "source_text_sha256": "fa9f5f5487f94a3e7609af9e100c50bce48cd0b164603c75e540c1e03d66c461",
     "listening_review": "pending"
   },
   "A1-006-PLUS-1": {
-    "duration_seconds": 7.29,
-    "bytes": 58988,
-    "sha256": "c3e75b02eb9aeafd6e551efb4dad34f36d37d4d621e6afe191f1c27e3fba5488",
+    "duration_seconds": 7.31,
+    "bytes": 59180,
+    "sha256": "79c0744d1b0fd9a1a087c12485c22343660c9237cf63b5efbff21dfae002d3f7",
     "source_text_sha256": "a7413d351f0e2baf604f5be6966e8725f44dab10106849602d3e6dbbd7162bdc",
     "listening_review": "pending"
   },
   "A1-007-PLUS-1": {
-    "duration_seconds": 17.86,
-    "bytes": 143660,
-    "sha256": "a910f6f10da814025ad62565367bab776a304630bd48428bfe880b5c064f319c",
+    "duration_seconds": 18.09,
+    "bytes": 145388,
+    "sha256": "ba4b880a93363ab1cd186ac422bbad8999c6b220ee23790dd61ce605f92e83b1",
     "source_text_sha256": "e379bd1323caf7523891e8ba812a7e3e5b4046281de51c4710bf26b714c90510",
     "listening_review": "pending"
   },
   "A1-007-PLUS-2": {
-    "duration_seconds": 20.42,
-    "bytes": 164012,
-    "sha256": "dce77356351442d66df9653e1a85e65faa1e37ca1bef106b50aaac446cf4bfc8",
+    "duration_seconds": 20.39,
+    "bytes": 163820,
+    "sha256": "39fcd032b2c27d36eafa3609e45756cc16a82b66fbd5328dca0ee330def8464c",
     "source_text_sha256": "2a997b2ff6328eb6cf2b09608efcb49abf6d6ce3f2c1a2e3b34e0f2f59059753",
     "listening_review": "pending"
   },
   "A1-007-PLUS-3": {
     "duration_seconds": 19.19,
     "bytes": 154220,
-    "sha256": "539a006922a50ad3cfefced70069565632f3c83f6bcf4166f7d47b5598eac740",
+    "sha256": "447e0ccee0e28d831395b05da60afdff91b27e95939e98e8b3dedf52aa3ab18e",
     "source_text_sha256": "05dafd204960dd28c8102d90a11eefa95090787ad4a020a08a7ba8144a004656",
     "listening_review": "pending"
   },
   "A1-007-PLUS-4": {
     "duration_seconds": 9.66,
     "bytes": 77996,
-    "sha256": "446a50e063ce28068b75cb9ef236347143371fd1c93206bc64e8c16854921ecd",
+    "sha256": "e80d1554a3707ab9387ca158187c33df270a5dc9b81d6ba546d5109bf2010179",
     "source_text_sha256": "7f6a9fecc2582e3c4e2dea2c3870bac6f0f35f8db6b8dc1242e42d5f9eaeabd2",
     "listening_review": "pending"
   },
   "A1-010-PLUS-1": {
     "duration_seconds": 16.83,
     "bytes": 135404,
-    "sha256": "5320abdffd40ce07b2e6ff8af943bfa503a01f3d7a3b57d50d67634b5a3645a0",
+    "sha256": "f70ba937284dc6a66659117d6419528e00f6240d4b495e73c8ec2c343b6a98f9",
     "source_text_sha256": "548b7871a6281ba4942f39ff235b32f9452c4392b06adda1afbef041461ef425",
     "listening_review": "pending"
   },
   "A1-011-PLUS-1": {
     "duration_seconds": 19.6,
     "bytes": 157484,
-    "sha256": "844521c283c646780d6b51b004ce3846af8a4c84550569b484aec7b3e242feac",
+    "sha256": "d6110f9f95e8315dff2fa4c7e5fee66b6ac34cecce6cbf5929f7ac54668c064c",
     "source_text_sha256": "e034dae891724539b1506566e1b2af60226da5330292d4bd83fc6ca0358503c3",
     "listening_review": "pending"
   },
   "A1-011-PLUS-2": {
     "duration_seconds": 22.65,
     "bytes": 181868,
-    "sha256": "1eb8b9eaca49e478a2955dbb67ba55a1698aa9c4390b628ad23c3450f387e559",
+    "sha256": "1bc6c111a9412d321cf2b2dab5f335bf659d643a4b335a7deda2a1fd98a0bbf7",
     "source_text_sha256": "11666a63b56de5654540f9a90f37846b603aaf0f27f73537ffd26ae2f7b95d3e",
     "listening_review": "pending"
   },
   "A1-011-PLUS-3": {
-    "duration_seconds": 21.9,
+    "duration_seconds": 21.89,
     "bytes": 175916,
-    "sha256": "ce19959bab2a455e8515002557613d4ab3419c3a4f5b1edba8295db9c675b6db",
+    "sha256": "3506000d49cc6c05beb94fcd25b70ef848353116ff1bb21cb10ff9bc3b92cf6c",
     "source_text_sha256": "78136e3d156b74fc504774fce3c4f7dcacd3d5c54a272da7a8014254d6e977b7",
     "listening_review": "pending"
   },
   "A1-011-PLUS-4": {
-    "duration_seconds": 5.33,
-    "bytes": 43436,
-    "sha256": "dc7f18d7464e5210d23ad49ad1f0b654e19bf9f290361e59777af84f54774909",
+    "duration_seconds": 5.31,
+    "bytes": 43244,
+    "sha256": "f465ffe0c94cf9873000386a84a376f2fcdea8946cc8a305a62cfa6464f0c374",
     "source_text_sha256": "11a2ad440fef8e86e4b9790c208e4541ab112723658a1f50315a9eec16f8f14e",
     "listening_review": "pending"
   },
   "A1-011-PLUS-5": {
-    "duration_seconds": 21.1,
+    "duration_seconds": 21.12,
     "bytes": 169580,
-    "sha256": "3e72cb027f5428b9e775e74e79345c753f8b41a33f4368ff8f7d8b2b9081b438",
+    "sha256": "c21f905777d892e213c552045fc22441e6b03361067fa8dcb9488e0891169c09",
     "source_text_sha256": "08e6b97bb86841e7111cd6e258a3a895e423df943ccdfd296ad8aaa6dbcdd3c3",
     "listening_review": "pending"
   },
   "A1-011-PLUS-6": {
     "duration_seconds": 10.65,
     "bytes": 85868,
-    "sha256": "99ab39767a3e9fb6f01957868329c345ef895737fc45b5f2b1ed3ee590d05365",
+    "sha256": "b0fc726232469a147bf67041f7289421a6e3bd91b8f42eec0e9ececc9d62c320",
     "source_text_sha256": "1136cc8f6af4cf03c6447c447e354a2b31bf64764abe6dd88c627bd05a8280d3",
     "listening_review": "pending"
   },
   "A1-012-PLUS-1": {
     "duration_seconds": 15.4,
     "bytes": 123884,
-    "sha256": "e85655e38e8c9f8788d31c07672491fe12ca50cff1c39c831051bf55dc4aacb4",
+    "sha256": "63e10a67c2ab70afc0dab6a41c6e0cb20f803d567ce75432154b522d0747efd7",
     "source_text_sha256": "312bfad6d39aba0df54a46d8866f65448b606f6488876f131bcae5d0719ff145",
     "listening_review": "pending"
   },
   "A1-013-PLUS-1": {
-    "duration_seconds": 19.04,
+    "duration_seconds": 19.03,
     "bytes": 153068,
-    "sha256": "3cd867299a250be741967d6f5411cf8ecf78d92499ba9778d0fc9fda1fb735a3",
+    "sha256": "37567c881088d3b72041742d9313b74701dc0c773becb6613be29fd8dbf26650",
     "source_text_sha256": "146af9cd20241f3b84cbe34a2cb790f27b7b2568052d76fc63b5e71a21081af7",
     "listening_review": "pending"
   },
   "A1-014-PLUS-1": {
     "duration_seconds": 18.73,
     "bytes": 150572,
-    "sha256": "ef8e1ab639543e7769fab3418872ef76a39f7e931e01f2ca7e21b4a205f111e4",
+    "sha256": "9fd41ca861855b1b12531f3d7615e377fbcb3f41e2245deb180e0658b1cb1d98",
     "source_text_sha256": "1e46f0f26404da1f3daa7f5ca99096bf15156914d1e933b93f215a1a4b981623",
     "listening_review": "pending"
   },
   "A1-014-PLUS-2": {
     "duration_seconds": 18.44,
     "bytes": 148268,
-    "sha256": "d37664555b84fe65c9c699d4fc2c32706a5e4278289ca3089718db4c2d074a6b",
+    "sha256": "571e13ce52df3191d5af8f696ca0fd33ad9f47a94683fbd0a186414026a17cd8",
     "source_text_sha256": "14da7bacc98d5b4dce53d8aba8f1438c5058f332517495cc9e44733e70be3655",
     "listening_review": "pending"
   },
   "A1-014-PLUS-3": {
     "duration_seconds": 19.09,
     "bytes": 153452,
-    "sha256": "bb27f2628194c90f2eddb6a14ec1a727b9c1d6a6414ee9734737b4f8e8f5f473",
+    "sha256": "d4c3f1184c5de3a66254a7f3860b9f34cd8508006f3de803a8eb2405f31937c1",
     "source_text_sha256": "f905f38c6949762ac7b43e096a440a99008f61c4e35affd5f26da86a0fecfd5f",
     "listening_review": "pending"
   },
   "A1-014-PLUS-4": {
     "duration_seconds": 19.78,
     "bytes": 159020,
-    "sha256": "053d02818ebbfcae8bf9eca1c3a67ef7a575568181e9760b5e961d9e27db2a56",
+    "sha256": "6ed359fff68d100e76dbd40f9d9a04c97b19c95ad3a9ab73546fdc4a67b15e4c",
     "source_text_sha256": "c670f0f0b8a2c4b99a35c64e1cd76c7a1ac96e7faed3404b9fd4284fac9a2029",
     "listening_review": "pending"
   },
   "A1-014-PLUS-5": {
-    "duration_seconds": 20.09,
+    "duration_seconds": 20.07,
     "bytes": 161324,
-    "sha256": "09d114cdb93b176b56c53139e592132b3a6eac7633746fc4ce35f5d8b674b958",
+    "sha256": "d228af28791477f25e2e74d0042682044abc83033fce5fa7f22116b1b1483430",
     "source_text_sha256": "62e15e2ce9d370f9a06b60ca1732401a459dea877550fedfc97ffbbe587f5939",
     "listening_review": "pending"
   },
   "A1-014-PLUS-6": {
     "duration_seconds": 17.97,
     "bytes": 144428,
-    "sha256": "6c1861bd73f2457cc3ee5c6ce70f525154112d0758b51307c1d84fb290a4e695",
+    "sha256": "b2ae19945a5fcfe0d5467daaf446895a8fc31c1e431cde433c59451a0c316c6e",
     "source_text_sha256": "e0893723ea2093e0b405560d80895fbe2dff85475ef251cdebe11af92b04d310",
     "listening_review": "pending"
   },
   "A1-014-PLUS-7": {
-    "duration_seconds": 17.7,
-    "bytes": 142316,
-    "sha256": "9faab6226243149c20dc771964f4c9d9c0aa9a520bac6d90845b41f46fdd07d8",
+    "duration_seconds": 17.96,
+    "bytes": 144428,
+    "sha256": "67e7854735ef87bc3619a14c7d13558e11797240816c9a214a56e18854782db3",
     "source_text_sha256": "b5596f6a78c534280453c84437f5ff5a66a2ca19db109a8afc2f29afdd0c51bf",
     "listening_review": "pending"
   },
   "A1-014-PLUS-8": {
     "duration_seconds": 7.39,
     "bytes": 59948,
-    "sha256": "1a3ff4376510eb89917745addd44242ba5cecb5430d5caaeaa40f5490fccb3a0",
+    "sha256": "aedc2c47be9ae3c0357021b3b736801307bf8dfbe14c4da4cc1e8f9ba8b0e9bf",
     "source_text_sha256": "704e514742db9614e5eae79109ca19a8498975eacebb4a0195d0a59970a1950f",
     "listening_review": "pending"
   },
   "A1-016-PLUS-1": {
     "duration_seconds": 19.36,
     "bytes": 155564,
-    "sha256": "e76b3d378fbec52d97a685748937dcf01aa59138b9b0b46860f7295c68d59816",
+    "sha256": "eab803f9d1699c8d9a59fcfe367c95a2f7f8b2ace036fc37e7918adea9ce8de6",
     "source_text_sha256": "5d4787c321756fb19199982e100fa007b55862b9e5b2a273f786cf2952f7b239",
     "listening_review": "pending"
   },
   "A1-016-PLUS-2": {
     "duration_seconds": 10.17,
     "bytes": 82028,
-    "sha256": "1220748901a5ede1b2c59540cca1941836a3230387ea035a9055ee2667aae048",
+    "sha256": "dab5054811a787f384a5206b6a093f05e58caafbc0496470b9521f1410f66dcb",
     "source_text_sha256": "9c73ebd206f625f22301f5daa6d956b57a6181d8b9fe8a73fa2753821fcb02ec",
     "listening_review": "pending"
   },
   "A1-017-PLUS-1": {
-    "duration_seconds": 20.35,
-    "bytes": 163436,
-    "sha256": "e7e7f9625a8da72530805ccc28a1d2a8d0dd418fb6ceb1b9b44436391e521e6a",
+    "duration_seconds": 20.37,
+    "bytes": 163628,
+    "sha256": "9a0544916a175295362b3c3448c6faebd90fc85404b61abf5e47bdcdb45f94c7",
     "source_text_sha256": "49d6b887c7f9c63af824d2665d3bba8560e6f36eb66924e49f6b5a945446ae12",
     "listening_review": "pending"
   },
   "A1-017-PLUS-2": {
-    "duration_seconds": 19.64,
-    "bytes": 157868,
-    "sha256": "3d4fe6b615a5cfc0fec6b7133e4931eb04fd3b7962e4704e33346345f91185d8",
+    "duration_seconds": 19.75,
+    "bytes": 158636,
+    "sha256": "9ec3d9a1d88a4dc5764c66899ad413aaa70fbe42397024f0b9d97c538ec5753e",
     "source_text_sha256": "92dc22700f14dc4876d13a644c2b640d663a639b1f7f34de206c112647370581",
     "listening_review": "pending"
   },
   "A1-017-PLUS-3": {
-    "duration_seconds": 20.26,
-    "bytes": 162668,
-    "sha256": "78a87e7c0be822caeab4ab50bb4ba6f6876a8a8c04ba52bc7383404740eaab26",
+    "duration_seconds": 20.01,
+    "bytes": 160748,
+    "sha256": "fca6eaf47457e5588ebd77c99c78c56b5e2bcb51b340c8f00f88fa9cd1609265",
     "source_text_sha256": "8054c2f5588b89698e972a363e209c0dccdc703c6a96f7841420b06b069f0108",
     "listening_review": "pending"
   },
   "A1-017-PLUS-4": {
     "duration_seconds": 11.9,
     "bytes": 95852,
-    "sha256": "2dfbd385c2fcc281f1907948c87b2ce60f21e34d234a9d29468e591ca127a0fa",
+    "sha256": "dd74660ceffe083bfb16d402b002182cd6f0cf7e7e2ea51552ffbbb60256624c",
     "source_text_sha256": "bd2b50671e902823d45bc50698d2745169114dffec05539aa3fd998c5848c8c9",
     "listening_review": "pending"
   },
   "A1-017-PLUS-5": {
-    "duration_seconds": 21.71,
+    "duration_seconds": 21.72,
     "bytes": 174380,
-    "sha256": "8673d64cd9f3b170824f900ee16d6afcac12cc1fdc633b80a79106b048f9d510",
+    "sha256": "4d9b2142f8835e9be570ea956178b538709d7337d149f30850ef0623abf7d27a",
     "source_text_sha256": "e3664dd224ae6a37400a8866b3376c97288f71fc5d669667cd4ba154e8e4afb0",
     "listening_review": "pending"
   },
   "A1-017-PLUS-6": {
     "duration_seconds": 4.27,
     "bytes": 34796,
-    "sha256": "ed530c5c1bf09f7d3040a3d9b6d04a3adc91d57d8fe9c9219069571deb13eead",
+    "sha256": "aa9b3f8a27041b65ae117efd49ee603dc38e24cd2f305a507252ee452e3a83d4",
     "source_text_sha256": "c32986cae00a234e16a5eb16adfbb252ae68b2f086e836841c7bcd6ae4de4c50",
     "listening_review": "pending"
   },
   "A1-018-PLUS-1": {
-    "duration_seconds": 20.08,
-    "bytes": 161324,
-    "sha256": "ec88a8a093efda12ad1e79650585323c878dc8d2bd4ff3cd4dc61b13ea8b7d49",
+    "duration_seconds": 20.05,
+    "bytes": 161132,
+    "sha256": "a683d28659fd85782b2045d7d4ae4637adf83af4c6a926f26d478570ba63865a",
     "source_text_sha256": "c8868707d8a562bd92e940badb1b1abbeecaefb96a1f5533b1d0e39192a705d0",
     "listening_review": "pending"
   },
   "A1-018-PLUS-2": {
     "duration_seconds": 2.43,
     "bytes": 20204,
-    "sha256": "c5ae0124a07f1631dc959cb6eb35d070b6fe56206e1387f6d4d6694585bfd4e5",
+    "sha256": "5254cb4ef0b8ab1ce8ef9070d7fdad74f4e01f7d8b08001da10e678aa4496ba9",
     "source_text_sha256": "a7e87b5b7974c744599c6459d5df9ac42f980c83ec6555706f831daee4cf1ae5",
     "listening_review": "pending"
   },
   "A1-019-PLUS-1": {
-    "duration_seconds": 22.0,
-    "bytes": 176684,
-    "sha256": "6f08e04ec2c5c0203a41325de3278d8a1bd9a7201405dd1f09479aeb313d9339",
+    "duration_seconds": 22.24,
+    "bytes": 178604,
+    "sha256": "0df1a67cda2090898d7ff64aeb7ebf3de777b9bb7d5799c4557059664888120e",
     "source_text_sha256": "ba76c143a6e2d5e74fc1ff41b97386b5a69f3388f205fddb800eda2f521dbee7",
     "listening_review": "pending"
   },
   "A1-019-PLUS-2": {
-    "duration_seconds": 21.28,
-    "bytes": 170924,
-    "sha256": "5ee832ed13f63957cd0d8f8dcbecd209967bd0a3f68dc61030c2b1b8b10bd3b8",
+    "duration_seconds": 21.06,
+    "bytes": 169196,
+    "sha256": "22224d20820b5d20fbf6f43e424405c7625f1d6b2508fb5fff1a5b1c98c858e7",
     "source_text_sha256": "56ef5e5d83d77658b7112bceb9ed9ab8150f5786164140497d352e4337c8e838",
     "listening_review": "pending"
   },
   "A1-019-PLUS-3": {
-    "duration_seconds": 18.58,
-    "bytes": 149420,
-    "sha256": "b584ccac99d597c174cf679b58483113726f1a6cf1e1605cfb010cd0a4c0d859",
+    "duration_seconds": 18.57,
+    "bytes": 149228,
+    "sha256": "70007d573ef330a2376cc10974cf7581ceb9c6aec3d49f5c43d842c8e64f66fd",
     "source_text_sha256": "b50d7b673b8380a4c9b975c0a2f326c91c38a1fd330854949318a28268f017d0",
     "listening_review": "pending"
   },
   "A1-019-PLUS-4": {
     "duration_seconds": 6.9,
     "bytes": 55916,
-    "sha256": "cdea27d2e42fcbbbf39b504a5127020d9d61ff9d4bf202db5bea6f79d528bfc9",
+    "sha256": "910a31164a9f89592fedc8a88f85bba43d30ba16cc7c189c441c90d6eb7d12b8",
     "source_text_sha256": "6447780bcc2e79a38684670585c1b9fdc32a4b5415b152610321a04ca0c9d98f",
     "listening_review": "pending"
   },
   "A1-019-PLUS-5": {
     "duration_seconds": 20.96,
     "bytes": 168428,
-    "sha256": "1a9a687038748f2d938225e4c42e34dbc33590f8af1ebc75d4d89ce41ba3fb53",
+    "sha256": "96084b8a2b76b367b8465166bf0599e39ce0f38d01a4198e0607fb406775119a",
     "source_text_sha256": "9493b3447536af40e462a2940c6b683fdf83639d2ddcb621ae5ece8660fd55be",
     "listening_review": "pending"
   },
   "A1-019-PLUS-6": {
     "duration_seconds": 8.81,
     "bytes": 71084,
-    "sha256": "db8a6014842c230d9dc000c64c7dc39ee859e26ffacc43dab9911020bde4fd11",
+    "sha256": "dc40f34aa1ae44bcaf58544381643a4c48d77408bee4552f92a3a8c9144f4199",
     "source_text_sha256": "ed380084b0f2ee96664b08a056c051869214db4d5a230c96098e36de48b0e0c3",
     "listening_review": "pending"
   },
   "A1-020-PLUS-1": {
     "duration_seconds": 18.43,
     "bytes": 148076,
-    "sha256": "79a0db924c471c9467abcf93ba945639df1d098fd81c57dca513835310696eaf",
+    "sha256": "4107831dc65ebbcbe3c5c5c55b7f60b50387a905fadfac171e1a0ebcd0db2a6f",
     "source_text_sha256": "8fa9658113fdcdeacf5acbca62da18ce203448a35378d4c6700643530f187b3a",
     "listening_review": "pending"
   },
   "A1-020-PLUS-2": {
     "duration_seconds": 2.3,
     "bytes": 19052,
-    "sha256": "5b5c397a804fd0cab2543dd609501a41653ecfa1e632a3bb3eb8cd47a4fe0699",
+    "sha256": "0b79cd1e417c4d0265d6c04f1f221070195e200785cea37e19da193e227a6f55",
     "source_text_sha256": "35a3774423df83e89c4c1dfff7dd67bcd8d70fbf984c184d4ea22ba650e978d0",
     "listening_review": "pending"
   },
   "A1-021-PLUS-1": {
     "duration_seconds": 18.42,
     "bytes": 148076,
-    "sha256": "426b0129d158308e42b73dad6dea3697975126fc80b4a3ed6b5d1c0d149bd9d6",
+    "sha256": "c38bffb9a2b2df59a0d86f27754905298a8cb54fb8b23f583ca57cbf8e8497f4",
     "source_text_sha256": "8c923d4972d7ca06b889326f444aa7e6e0bee97ec3f75a2ecdd8a06614bc9aa9",
     "listening_review": "pending"
   },
   "A1-021-PLUS-2": {
-    "duration_seconds": 19.16,
-    "bytes": 154028,
-    "sha256": "4f72dad67e4a914c3fddf56d5dc22b580e5cbf683b3aeeff00f7746331028fcb",
+    "duration_seconds": 19.14,
+    "bytes": 153836,
+    "sha256": "a557c8df6c35db215fcff762f22c977cf1809e7d22a9caa4bbc6dbae3eb5e3e1",
     "source_text_sha256": "1af2ba2e3a33aecb3a67d294a4904c0370d2675a0b9aab72e5e5073c087d0863",
     "listening_review": "pending"
   },
   "A1-021-PLUS-3": {
-    "duration_seconds": 18.78,
-    "bytes": 150956,
-    "sha256": "2dfb833bc4d894ea9b178df7a2a17b73689e19abbd51220dfaeacb4dfffcde1f",
+    "duration_seconds": 18.77,
+    "bytes": 150764,
+    "sha256": "8b6e9b4540cfc0f77680ace63421382df27a843dfe96d7760591f52b9d1f26aa",
     "source_text_sha256": "9473d1c7117289ca0a79405407844b911e810fb06daac65941489f4d7a77eac3",
     "listening_review": "pending"
   },
   "A1-021-PLUS-4": {
-    "duration_seconds": 10.47,
-    "bytes": 84524,
-    "sha256": "46ea81d00e88183677c1a8e1f7be330026642e2e48f3fd101f51a2e89942d45d",
+    "duration_seconds": 10.49,
+    "bytes": 84716,
+    "sha256": "c427c1eb48c40bc677afb02b5f117e364c0369d7cd104c96f300cdc1688379c8",
     "source_text_sha256": "dc8c515bc083a3b6832d590c782526a16a7b081d3d62439f7449b876fbd69e6b",
     "listening_review": "pending"
   },
   "A1-021-PLUS-5": {
     "duration_seconds": 18.57,
     "bytes": 149228,
-    "sha256": "6ebd00587815ef2a31198c8d8084aa455185fa09c0f898af16f058464b4d61c2",
+    "sha256": "802e3f00cd0213fb3a5e1d9443f15c9f261f005f972a18e8b6391401066e5577",
     "source_text_sha256": "014d32013c62075aeccd9aab3f22de912db3676089a39c54fbd19ad72efe5597",
     "listening_review": "pending"
   },
   "A1-024-PLUS-1": {
     "duration_seconds": 19.08,
     "bytes": 153260,
-    "sha256": "422f22f3c7660284b7d4a2208cd05899533b0cd429b714b2a4d11abb48a8df41",
+    "sha256": "f030cc779d303a9b147eafd0f3a8fb2cf323a4907660ae5124b8e88f171442cb",
     "source_text_sha256": "b8480913834a24ccca11f6d1a45cbfa849a4e128314a0b6b483a7dd8a6ff006c",
     "listening_review": "pending"
   },
   "A1-024-PLUS-2": {
     "duration_seconds": 2.77,
     "bytes": 22892,
-    "sha256": "c9bfd11cd19087bf508f554f88e779a1b632008fc35b35eb5f2622cce629b197",
+    "sha256": "a281c2e5cf36f2a5499f5590f7992ddda28e725434704c5dbb153cd9fae88383",
     "source_text_sha256": "25f5b593e81eb8d5911fdaec53be25523ce562b80f5dc9655f62f10cdc29ff7e",
     "listening_review": "pending"
   },
   "A1-025-PLUS-1": {
-    "duration_seconds": 21.76,
-    "bytes": 174764,
-    "sha256": "2c47ea5291c9655cbe123748e0a0ca31890f49aeff5df584b587b8b63e897efd",
+    "duration_seconds": 21.77,
+    "bytes": 174956,
+    "sha256": "fb37cd7c2154c56931887bbd009cf5235637bb53e20e34d372d01711ae275d43",
     "source_text_sha256": "2711f9ff545e460f9c1e9d3ecb7faf577cc7e25da4220d0e02997724f7f6aa1c",
     "listening_review": "pending"
   },
   "A1-029-PLUS-1": {
-    "duration_seconds": 19.5,
+    "duration_seconds": 19.49,
     "bytes": 156716,
-    "sha256": "598ce123215323c8082fe3f80e6eaaa8a888ded140f10f9147c634ee9e016d41",
+    "sha256": "4e36bd72a2aa14bccd522ea1959bbcba78037aa28298c29c2ee9e4c121cb456c",
     "source_text_sha256": "a6a3c1d69b9df711a1d282cd7ae7c1c9ed70ff8e09bf0a1131946e60258f2363",
     "listening_review": "pending"
   },
   "A1-029-PLUS-2": {
-    "duration_seconds": 20.81,
-    "bytes": 167276,
-    "sha256": "5f9032cb71990c5f3b60f867e530fd76f21815ad92121528b6c79952bd0cf1b3",
+    "duration_seconds": 20.8,
+    "bytes": 167084,
+    "sha256": "6f0705d249e5e1c70f0478fd33515b9c56d86ba50e90f8b08e9ae2638ac800f0",
     "source_text_sha256": "1f205a6845160a3ef7ea019657fe9590af8651495f01f8d47d0f4958ba8f6591",
     "listening_review": "pending"
   },
   "A1-029-PLUS-3": {
     "duration_seconds": 19.71,
     "bytes": 158444,
-    "sha256": "7be2122adc21fa185a1ce727e1e4c099083b21c5b20aea9e0615bf03d32eb519",
+    "sha256": "5e676993fbb9045439f7a1d9864c07eb84b709dec554a75e98bc7b14f4ce3f11",
     "source_text_sha256": "7199f9910fa5fa5cdfbd5a01e16d99b5a56e39cecdc847f13646f541583375fd",
     "listening_review": "pending"
   },
   "A1-029-PLUS-4": {
-    "duration_seconds": 18.64,
-    "bytes": 149804,
-    "sha256": "672cd85f38e5032d80b9ae54c3c25876b228077c6b76e99e6b7c2d4f35da03b3",
+    "duration_seconds": 18.62,
+    "bytes": 149612,
+    "sha256": "69cf037a615bc17863f3909f63fc06c8d11e2ec37fee49092b3deb2395bf980f",
     "source_text_sha256": "b4fbfc812aaf09f54edc74c92ea8280d6fa527bd4da4bb6fff4e10a7a832b778",
     "listening_review": "pending"
   },
   "A1-029-PLUS-5": {
     "duration_seconds": 19.98,
     "bytes": 160556,
-    "sha256": "d9c8b85819d4dc37676d01d41390e4dd3f880d7ff10eb16f13c42f29be4219fc",
+    "sha256": "00696c4b0f6f1dcc1a54c79a437ce103a162aac1b298f92437a58f50344c9841",
     "source_text_sha256": "ea0f71bf3b2f5f4e9e75bbc39181df23495449582efa803066a0d6d3fcc3c397",
     "listening_review": "pending"
   },
   "A1-029-PLUS-6": {
     "duration_seconds": 9.47,
     "bytes": 76460,
-    "sha256": "8d91ee8f0bc141f3219fec9705d9b960d46f386761d1a70bd8b8a092ff8d1dea",
+    "sha256": "b777b12a78dee8f3fcb4bf9cc9a10f15e3543eddd47d43beac1c14d1f52e1950",
     "source_text_sha256": "37ebf1ebb4d834c66ae862ddf5673ac67d25319834d5cc77d77074f220f91d41",
     "listening_review": "pending"
   },
   "A1-029-PLUS-7": {
-    "duration_seconds": 21.22,
-    "bytes": 170540,
-    "sha256": "4d23b2f89a5641fa15f700c84c45dace1956c440cfb5c733b653bdf423785d34",
+    "duration_seconds": 21.21,
+    "bytes": 170348,
+    "sha256": "eb79ae299a1a7d6d00ef3e9831f9700d8e4aa2530725ab908c184b621f0b45db",
     "source_text_sha256": "a63aeebf93a7bc09b4a90ebadde4b64032dfeccdc7c1587df75f775ccdaaf522",
     "listening_review": "pending"
   },
   "A1-029-PLUS-8": {
     "duration_seconds": 2.63,
     "bytes": 21740,
-    "sha256": "8ebdbe1909f612f8bf14cf1c08e9b34ff428774e557d2e09738470022336c954",
+    "sha256": "300b837599419d2320b5bcf9077349c9de19c206ad757bce1a7d841d759fa530",
     "source_text_sha256": "7d3e62b29b942999b5adb7388fb644690d7b1e239581c2b334e7f2b0215b230a",
     "listening_review": "pending"
   },
   "A1-032-PLUS-1": {
-    "duration_seconds": 19.75,
-    "bytes": 158828,
-    "sha256": "812c2e5eecb02d297a3b9188c17ae96b9e0c98f4132b1cc1e83c0392f7e862b1",
+    "duration_seconds": 19.71,
+    "bytes": 158444,
+    "sha256": "06b2e867dbebfd5cc64fc5ccc3a36c7a021784ebd0dfa6e62b9b75bb176e4f76",
     "source_text_sha256": "4d873da6ff75840c8850eb22b3dc9f93b54124d31245e72150f62f6e73e4809a",
     "listening_review": "pending"
   },
   "A1-032-PLUS-2": {
-    "duration_seconds": 18.21,
-    "bytes": 146348,
-    "sha256": "ea64947ff0a8d25b1f1e23f6ad3af80f7161ead3995639de1cdda3da2e4e8943",
+    "duration_seconds": 18.45,
+    "bytes": 148268,
+    "sha256": "fef73f0db17a00a84c695499da979f3db683bcff398f1d64c9cfcc883828b613",
     "source_text_sha256": "db04e6452930cdfd50b3ef56d8d66602c0a2bf358db742e9803787668d13553d",
     "listening_review": "pending"
   },
   "A1-032-PLUS-3": {
-    "duration_seconds": 20.02,
-    "bytes": 160940,
-    "sha256": "b101c65ae1770e98d13ff439708b5b476b98892fc5ddfced85c25253343eda87",
+    "duration_seconds": 20.0,
+    "bytes": 160748,
+    "sha256": "12ccf05878c3aae3a3aa1590fad39684694a3f4607b162618c9168ae4ec2a318",
     "source_text_sha256": "9a2b2f9a412a5af09dd907be3b6d5d86a46962b2985d280fb9e32e6bc6aba01e",
     "listening_review": "pending"
   },
   "A1-032-PLUS-4": {
     "duration_seconds": 20.52,
     "bytes": 164972,
-    "sha256": "51e633cab22c5b2a29c62637ff0c5827e7f17c1baa5500e46db0eadc4b5745b9",
+    "sha256": "e7b42ead5b60290ee31d1e0142dfc3116b86ff3f54cfae09fe449c917441aef2",
     "source_text_sha256": "7d255185d1c4b44ae5ef05578c46b4bc733e6a2f9512146cc861829652b292d0",
     "listening_review": "pending"
   },
   "A1-032-PLUS-5": {
     "duration_seconds": 5.39,
     "bytes": 43820,
-    "sha256": "6ef0acfa5c18314bf34078c00e5b410af072202993936f81bb5b2f6147ca69bb",
+    "sha256": "67993654b2e0b5f96a6482289c20ff84866255567244fa10e42078e81928c7fa",
     "source_text_sha256": "df9d6d2d2a0b4430488d3b732da018a0627e13d87e42776389cd7bcb8670b9fd",
     "listening_review": "pending"
   },
   "A1-032-PLUS-6": {
     "duration_seconds": 22.38,
     "bytes": 179756,
-    "sha256": "58fb13edc6c8d32ce153d5aa55fcb6ced374c31e765d08392e24a27d8e365074",
+    "sha256": "a526efbab149cdbd37e18ab092c9a59774b642af07dbdad19a5fe27fb76a4c38",
     "source_text_sha256": "fb7eeae72e3ca63afdc69c966104feb05dfcfe6f26a14d66e72a670e78b6cf7d",
     "listening_review": "pending"
   },
   "A1-032-PLUS-7": {
     "duration_seconds": 5.69,
     "bytes": 46316,
-    "sha256": "da68f506119cbcee34a17f68e77ef7deed01a9c4137cbe98a681f7a33b6e611b",
+    "sha256": "855418268a8798ce8992ffc8710956e9e6c21d2ce3e8ebde70ff79f09298eae6",
     "source_text_sha256": "dc3433e6ce4cce9f5f5663c46a6a9d3d9f34bf1f8fc1e4cd8d0ce3f16d754709",
     "listening_review": "pending"
   },
   "A1-C01": {
     "duration_seconds": 8.97,
     "bytes": 72428,
-    "sha256": "90f0ef1692fb3492a38d54396b97660136e8ea1592c508d39fb116fc9a05038f",
+    "sha256": "82942dbaf34e6fd5349d62a9a59aa1a815440f82dc5aae41c6a2780b59a9b709",
     "source_text_sha256": "c4a66b4144ab0fffaf2379211651b8a5ff8c88a5454285d06aea5f04012a2682",
     "listening_review": "pending"
   },
   "A1-C01-B-L1": {
-    "duration_seconds": 7.81,
+    "duration_seconds": 7.82,
     "bytes": 63212,
-    "sha256": "cfa61148560df786226f388912a70225519477f200d489728aa07fd5c35e4a61",
+    "sha256": "2d62f387501b1578703fee8345cc8189eeac950f451c8b5a5ec3e83f5490de83",
     "source_text_sha256": "7e7c6bebf0fa17a9e15246c913937755ab45f50fcd90b733a033f132c6617c93",
     "listening_review": "pending"
   },
   "A1-C01-B-L2": {
-    "duration_seconds": 7.0,
+    "duration_seconds": 6.99,
     "bytes": 56684,
-    "sha256": "dd84461672d91b7e0386efe8828cd6a1b2d24c92729f738be6e3cfbfec89be23",
+    "sha256": "9c3cd73f693e70bf5831491a93ba5f5103f8a97231ff5668b419a8e9d771540c",
     "source_text_sha256": "d30ec655fd7754abbe71d5cb6843c3939e4aa279b845c7b72b47f12e4cd444eb",
     "listening_review": "pending"
   },
   "A1-C02": {
     "duration_seconds": 13.66,
     "bytes": 110060,
-    "sha256": "57d5e3aea517ae235227ef2112c5b65fd81111614adb09fdb5b212a2231a23f3",
+    "sha256": "f5dc8198a48c078fd4eab3e6d0b32ecc33c31bd220f1957ee13f68ea67e8e847",
     "source_text_sha256": "56cfd70a99aa771ff1b5a84717217213b260b9ae737f5a2a107e90d1f15cd83f",
     "listening_review": "pending"
   },
   "A1-C02-B-L1": {
     "duration_seconds": 8.7,
     "bytes": 70316,
-    "sha256": "bb204f5658a5a282c9f072e0a7ef89c8e99d04cae784950dc0091c1ffcf0de09",
+    "sha256": "a534623f4c00fe3d34b739b12e7795a717aed0a60c376ccb8b3452cedff37a8e",
     "source_text_sha256": "71a6e2cba5d8997ab7a06ebce71b88dd40b8092f9d7bce867648d5c46f139d14",
     "listening_review": "pending"
   },
   "A1-C02-B-L2": {
     "duration_seconds": 6.77,
     "bytes": 54956,
-    "sha256": "c5221091a0938041e56ef38dc5f94968fcbf62a9add8835a6eb6af54a9354660",
+    "sha256": "8345380657893cf7ab1c69e9226babe51867cdb27c36bf9592ea1a3331da0eb5",
     "source_text_sha256": "9417fd005f5f2c1cd8af2b783de2ce6f5c42c9212774928b0c38ca1a4e9269bf",
     "listening_review": "pending"
   },
   "A1-C03": {
     "duration_seconds": 15.58,
     "bytes": 125228,
-    "sha256": "81b49af2c7ae85a5f121841fe057c7d3c1f2543f27eb0cad33dad087f2d87df9",
+    "sha256": "211f7c19de9b81b35b8f4ff890c7858f3be8218791d88546da6bdbfd8cd0d765",
     "source_text_sha256": "4b174f401a1ebde781fe14fba731766fdd1f4fb1c5e60cc229c39d25bb07c697",
     "listening_review": "pending"
   },
   "A1-C03-B-L1": {
     "duration_seconds": 7.26,
     "bytes": 58796,
-    "sha256": "8c2eba2c00ca433bb67d26bf7394ac98265bbbe92c0168233c0e50b1d048c4c7",
+    "sha256": "544ad0de980475cc45f68d8ce1aa88c8ecb9dc9f83d3218430b342fed583048c",
     "source_text_sha256": "d6baea953f68502cf2c71c7bbf0bb0d6ba5bacd57ee514bdba3764e8552143d4",
     "listening_review": "pending"
   },
   "A1-C03-B-L2": {
     "duration_seconds": 8.01,
     "bytes": 64748,
-    "sha256": "661e596362050438f67325dcdeda4d78835eca1a03226e658da472b64ab7926f",
+    "sha256": "950a589787df61cbee73d05a37c0b7ca082829c0f43fdd60d3ea97a7e4c70072",
     "source_text_sha256": "8fc6238593d11e4ad4862b6fe68c64ee71330d4c8ef4e2bec72e2dacb71276cd",
     "listening_review": "pending"
   },
   "A1-C04": {
     "duration_seconds": 14.96,
     "bytes": 120428,
-    "sha256": "93fa5669392590dfbcea3c146fdc165999df0c45da530aa9310dbc2e73fc8bc7",
+    "sha256": "c10e51404f7bd658e98d99b7d9abab5f56baf7fb5ad557910dc609eb3c85fa3b",
     "source_text_sha256": "bebc561b83e7972e7dd9c5472f2b52b06e32b3dc45fb6df326725eb20932bbd8",
     "listening_review": "pending"
   },
   "A1-C04-B-L1": {
     "duration_seconds": 8.9,
     "bytes": 71852,
-    "sha256": "8b9076454d95dba22ae25f9d3fa7ecfabb2f3b996642c09f596602cced5e18bb",
+    "sha256": "ea9ed98b2ee48b4a50700404e28f750cbddc852926594aeb3e691a6051fd98c5",
     "source_text_sha256": "22f197892742c88b0b9ef8c9b2ca4695c71812c603fade9960fbafdc1d4c2657",
     "listening_review": "pending"
   },
   "A1-C04-B-L2": {
     "duration_seconds": 8.27,
     "bytes": 66860,
-    "sha256": "b0d980eb9d2fae70704a5ed7ca071bc43c970c15f6ee482a89176a3208d61e85",
+    "sha256": "4804e8ae545b6e189b4e67bdf9814cf8d9d68ab22ad071a3e08f16d7ae35ee62",
     "source_text_sha256": "8b4f591bb45cc146bc1ddb4bcda374d93ed567cfc6ee546eb513bd787cda4bdc",
     "listening_review": "pending"
   },
   "A1-EXT01": {
-    "duration_seconds": 12.6,
-    "bytes": 101612,
-    "sha256": "70f361678b8d1024bf092c40ac7c433c4c45355730e57374c79d7b8fe2794a32",
+    "duration_seconds": 12.59,
+    "bytes": 101420,
+    "sha256": "008d868baab5fff4b21d7a7bcc94c1faec0769e69b6496913987d1c3a1a24aac",
     "source_text_sha256": "9f9deb9a53d78afa85c9177548bca41af7f0c7b675974444e6a6d2439903ead3",
     "listening_review": "pending"
   },
   "A1-EXT02": {
     "duration_seconds": 10.46,
     "bytes": 84332,
-    "sha256": "77d8c55569718a00c3d8bcc0acc51f8b9b2d9ea6f11879442a0734468456420c",
+    "sha256": "49c640a122dca1bafe2dc086a9c8ed7bef7696170116d19726f2dacda9487d25",
     "source_text_sha256": "af80692eebc94c4a3d2661365b8ece654832ab838f776f9be5ba1f788a8f30cb",
     "listening_review": "pending"
   },
   "A1-EXT03": {
     "duration_seconds": 10.37,
     "bytes": 83756,
-    "sha256": "8a44dc88a291f85c69a6ef982030524aa26644615f781b4dc2c7957ea12f9317",
+    "sha256": "25d3f160e24692c6ed5aaf5e81e28a2892b2f4c3e0000e2114032623b88d82da",
     "source_text_sha256": "9bb7274720a9d5280042373b2e5004e82efc7d67a2e1eae433e6be56d4150122",
     "listening_review": "pending"
   },
   "A1-EXT04": {
     "duration_seconds": 11.38,
     "bytes": 91820,
-    "sha256": "d03d88e6d253ec53e369c0dea41903b2d70dd2db07759f52780ab87008deda45",
+    "sha256": "94431ef41c3f1c170871b3992462057db789ed7e626579f2b82dd9c7ec136e10",
     "source_text_sha256": "31e60f2e2931d505c8457fbad23f59cbb4e7d0956be5cc05604b53b4082cdfc3",
     "listening_review": "pending"
   },
   "A1-FINAL-A-L1": {
     "duration_seconds": 10.06,
     "bytes": 81260,
-    "sha256": "be2e9b5eef6064f14a3e1837e26071c279aab5fcb130edc4d10ed083e523546f",
+    "sha256": "fa72cf5376660c3a5b46f6ddfd3435063122ffa0ee4dd6bb6154b313a982624b",
     "source_text_sha256": "91b36dc0129b3e785a501a45421aec62ae6deec52c11e5c0966a160f22ce8e7b",
     "listening_review": "pending"
   },
   "A1-FINAL-A-L2": {
     "duration_seconds": 8.69,
     "bytes": 70124,
-    "sha256": "0ceb1902e2bbc7646d420795f2342a1c2d93c52ca8e8b019888385c6375b3797",
+    "sha256": "ecc8a3cc00f1ceb1c583c11a1b0e07cde11ce7b3b2aeb65883dae90f71f534d1",
     "source_text_sha256": "bd36dcb2b7f6dd6cc7b6030bbf01bda51ba11089ff0315ca7eed855f95c367ce",
     "listening_review": "pending"
   },
   "A1-FINAL-A-L3": {
     "duration_seconds": 9.78,
     "bytes": 78956,
-    "sha256": "51eaeef7d5a3dd277db2b6b50c5da6c2c815b701ab123382f37ee06e9b5151f2",
+    "sha256": "94a28c53992f387a839d2066485b2b157497b892a1fda7afa702b9187c1c92d6",
     "source_text_sha256": "e9f3556d3844b071ca21260ca1e7b25cf3b1d422724fae9434a8fd6558189b85",
     "listening_review": "pending"
   },
   "A1-FINAL-B-L1": {
-    "duration_seconds": 10.22,
-    "bytes": 82412,
-    "sha256": "358908a5f715f719152982857008d44eb175ae82bc9b7350eb83f044d0ff36c9",
+    "duration_seconds": 10.23,
+    "bytes": 82604,
+    "sha256": "3e6c8e4cf4ae30c9e85cde1949bbba1c97cb35ab78f90afc89e30f4a058bc373",
     "source_text_sha256": "ce66d4fcdc1189f88ae18cd4d19b31b83315c7a5460af1088b6a574b9e7fce6a",
     "listening_review": "pending"
   },
   "A1-FINAL-B-L2": {
     "duration_seconds": 9.42,
     "bytes": 76076,
-    "sha256": "db928094c4d6cde349224d78aaf5b7b0adc9c94a904cad77fee44d9d82085770",
+    "sha256": "fb5ab709aefafbf466d78889fbc4f7cd68559e3f064cceaba11575b997c350c8",
     "source_text_sha256": "72a1bf7caa075465e6e7fbc984d32a2713dc32c7f049e56160d8d11d4712657c",
     "listening_review": "pending"
   },
   "A1-FINAL-B-L3": {
     "duration_seconds": 8.57,
     "bytes": 69356,
-    "sha256": "867d841874daafaa868ce868449c6b3f8abe319121deea648bf852cc86cbfaa7",
+    "sha256": "90f6eb12f6b3f9a20950f2e91edc8ef4b2426861fc0248724ec34303ffe855c8",
     "source_text_sha256": "d97e062f5c236a518b79ab9e9704018662c42a9fb4118997b21a1118487ec3c5",
     "listening_review": "pending"
   },
   "A1-K003": {
     "duration_seconds": 6.71,
     "bytes": 54380,
-    "sha256": "c948a7612215083a4b16b9aad8c7254aa14dcc56075a30dc259a06bc40fd21cc",
+    "sha256": "77cd7405f0435688fb1d89cda62325b299b7cad46b77829125d8dec6e8ccb996",
     "source_text_sha256": "43725f37ca0aa0a006c73e731093acc6c8e863a7dabe814c94816136e554c5b4",
     "listening_review": "pending"
   },
   "A1-K007": {
     "duration_seconds": 5.34,
     "bytes": 43436,
-    "sha256": "eec1db3060c60edd26282a2b200a748f2ff056a73dbbcd999affaa4063c5f378",
+    "sha256": "b91445deaaa9cd93d5bfc6f4478bfb80fd43d034955c644e9120dcc881f932b6",
     "source_text_sha256": "89a44ae9df43b16e369b14499d7fd3aff1e7779d2cce64f2e28e2ebea7bc7474",
     "listening_review": "pending"
   },
   "A1-K011": {
     "duration_seconds": 7.36,
     "bytes": 59564,
-    "sha256": "13baad8b4935bc6d1c313bb30c931df31ebb342f783c991d1610e09c672cb43a",
+    "sha256": "65478f302dc2e6910ceffe6abc1e3de25d3b44835353091f815237ddf8652540",
     "source_text_sha256": "4211ec333aaed7a2ab9d339d638a52d0b5228b7ce3f512573e185661cbe76ea7",
     "listening_review": "pending"
   },
   "A1-K014": {
     "duration_seconds": 8.31,
     "bytes": 67244,
-    "sha256": "281a7f951ae6505f10f10d4be15cec47e0b55442cd66bca42d6b3538b6264b88",
+    "sha256": "b626fa9313b5562b0187666ed3b1a57cd0caa8d9392707bbab991dd9e288e209",
     "source_text_sha256": "20744035a04a0c2c4fad44f1bb5d4cb8b2a1afe60b021f9bb8c1219d35dbb1be",
     "listening_review": "pending"
   },
   "A1-K017": {
     "duration_seconds": 8.0,
     "bytes": 64748,
-    "sha256": "077da814e9a8e21afb898eaeceb4009705d049fdd6cb3ed3a097d6ba805f53e1",
+    "sha256": "096bf57407eeba2d279c2714280add694dfbc5925892d3763561c489c1bfa4b4",
     "source_text_sha256": "f2664103b266c5d1a03d8e3c826b84d28eca3b34c2aee2355f3c2ebe0df8ba96",
     "listening_review": "pending"
   },
   "A1-K019": {
     "duration_seconds": 7.36,
     "bytes": 59564,
-    "sha256": "bb8fa639eeb2c3674f1d23240772db29cf6585b10dc0873d742238ef5329b64c",
+    "sha256": "2488f9444dda8b070d95ce1f8a18f708f109cf70a3438b4210ce66c8e7e9ae73",
     "source_text_sha256": "1f3101971bd55b2c2d02a1b39f29c887e9fa63142657ea58e16bc9f7975b176e",
     "listening_review": "pending"
   },
   "A1-K021": {
     "duration_seconds": 9.18,
     "bytes": 74156,
-    "sha256": "7c2ddf885084a16e4cb58b83ec3811ae4209af55c728e1a09cdfe3189cdc1572",
+    "sha256": "d03de1ae99b015088c8ad74729cc6d623b3c4d9c6695c2a74361b4291152ccb9",
     "source_text_sha256": "5b2aacd17a058685e25681cece603b1c1d4cdf285fd4965880cdbe4d588e03a2",
     "listening_review": "pending"
   },
   "A1-K024": {
     "duration_seconds": 8.44,
     "bytes": 68204,
-    "sha256": "63522eaf8bb373572acd9ac98148ba08a2f0eef574b34218d4513ed8da46e432",
+    "sha256": "f37a574ebca0fc6447d0576fb0f07c3de6472ceaa669801c44f1f18f6eaa27f5",
     "source_text_sha256": "54861761e477ea136061a057cc03d9d8245457bb08b4476bbc3f13379a8f672a",
     "listening_review": "pending"
   },
   "A1-K026": {
     "duration_seconds": 8.91,
     "bytes": 72044,
-    "sha256": "67a9462017e8d5c52bbd55470c4b3875b63daf0a572a0b6edebe3c151cd47bfa",
+    "sha256": "f6618356bd9cfacd84a6714b4c5572be555791b7bea771ee7505492a656a4148",
     "source_text_sha256": "bd37e7f034c67036c4d992a4de634717446b170f9f8ff4178dccc51dc7ac9f78",
     "listening_review": "pending"
   },
   "A1-K029": {
     "duration_seconds": 8.86,
     "bytes": 71660,
-    "sha256": "89dd03072d2f53f25799a9053d6ace1f5c06901cd71a51e6a31654719f1aecb7",
+    "sha256": "21b84f7d3a14027ca2f3fcf53b5f6dc204244eb3bfd4278d92e088ec52f113b8",
     "source_text_sha256": "186d64c22ac73378501f6133249dc3d03d30a1717df3872eef722aede7a563c8",
     "listening_review": "pending"
   },
   "A1-K032": {
     "duration_seconds": 9.75,
     "bytes": 78764,
-    "sha256": "ce135d7f87498dabcc0fd6d43f6b7830b40a1c644b9594fbcbf7f09561463a49",
+    "sha256": "9e9bc3297af94e5ce5a25a6b99056ca74e5949f59c9162db5e84fb380c601517",
     "source_text_sha256": "0d857882a7b565fd891446c160868156e3a8ac0cf2bacfdf2cc4814c39a27259",
     "listening_review": "pending"
   },
   "A1-K033": {
-    "duration_seconds": 9.21,
-    "bytes": 74348,
-    "sha256": "df2614d5c87821241c58a1ab93b43c13987d51a9d56213fa56f929bbe0b54bad",
+    "duration_seconds": 9.12,
+    "bytes": 73772,
+    "sha256": "c52e99a6776cf9196f7a4fb479be74ae285420229de0254c62a5b075bb7a5e5a",
     "source_text_sha256": "8421bb283c8b92b2f10c190cec90b300a700af96299affd4ab5dfb67e524af30",
     "listening_review": "pending"
   },
   "A1-L02-1": {
     "duration_seconds": 24.8,
     "bytes": 199148,
-    "sha256": "5ecd8310b61680e82d8a226c1c48e4ad6902ffb404b1178a6dee1682e4a4fcaf",
+    "sha256": "6ca09f262959e63d3263ca5d4d45c025dcc29b5333b15ae1aa20b7e9553f11f5",
     "source_text_sha256": "60301e0b1c4e9d33685988687718601c3ad411a1075af4b7b7359f4dc7d38804",
     "listening_review": "pending"
   },
   "A1-L02-2": {
-    "duration_seconds": 33.66,
+    "duration_seconds": 33.67,
     "bytes": 269996,
-    "sha256": "87228fd70197df83157f62dab89a6141b293b6c47423c94970c0866658910941",
+    "sha256": "916716a62ae3ed2cb5b9fc5674baa0733794aa4df1b967808f8233962dae3215",
     "source_text_sha256": "16d9bfb166535e770b0dedc9b747ec72827add92068b15d9f1d1b89ec0e5b22b",
     "listening_review": "pending"
   },
   "A1-LEX-R01": {
-    "duration_seconds": 16.07,
-    "bytes": 129260,
-    "sha256": "f2d5b7787ff0febfa0e9d1c7140ebad6913d0a369864ca3838f43326c22eb9ae",
+    "duration_seconds": 16.08,
+    "bytes": 129452,
+    "sha256": "9607bb474e114374336349302de840b4bbea36b3b42f9ec5f36f2992a465e3e2",
     "source_text_sha256": "5fdaca9100ac272c83bb218f65c6e88b6946183ea07abdfe8c0b005eb5d52a74",
     "listening_review": "pending"
   },
   "A1-LEX-R03": {
     "duration_seconds": 17.73,
     "bytes": 142508,
-    "sha256": "e59f9decb74bda7f63dbd6b44fbfb64ac37234e8c3d345b974da6907da299c4d",
+    "sha256": "ed3dc56585f9ae7f6e025f587da8cff8fb631101e0ae930a9f96f86b58439677",
     "source_text_sha256": "0fdebdc6e29aef4ce6ae6e8b9aa3934412f2089ddc5285fa881cea67d5b172ef",
     "listening_review": "pending"
   },
   "A1-LEX-R05": {
     "duration_seconds": 17.82,
     "bytes": 143276,
-    "sha256": "ad6146ce809ce677d5e841dc10333299caea2dd3d78bd50ce41929ae09e1bd5c",
+    "sha256": "f075ae7d8c358b0dd07e61c9bfa2de2f9892c2a672f502860ca795cfd167fa89",
     "source_text_sha256": "ed4812385201009d705cca0ce710c1c831f230322f4343c91f3210842546f306",
     "listening_review": "pending"
   },
   "A1-LEX-R06": {
-    "duration_seconds": 16.47,
+    "duration_seconds": 16.48,
     "bytes": 132524,
-    "sha256": "5ea906f983d09b19589a36d36d9de414dd273ab0560b372be1e5b48dc29eceac",
+    "sha256": "17529fc3c02b798aed7f6f2eaef1f011a42f90ff864afc0ae1a0a65db069a1a5",
     "source_text_sha256": "2f235f26365839942b17e979e2b8fc06f5287996916c619d380b6d1391786a76",
     "listening_review": "pending"
   },
   "A1-LEX-R07": {
-    "duration_seconds": 16.35,
-    "bytes": 131564,
-    "sha256": "3f028ce59bf58c35d246156f9f81131b82e46c7103ee8f5beee94e6fb405d095",
+    "duration_seconds": 16.34,
+    "bytes": 131372,
+    "sha256": "3431a540692432f96d151372a92810d56a01e14ff84e4ba562429abc34966a21",
     "source_text_sha256": "939d0ada631992981bd1fefcd8b4ef9928fa6f224db8d4680e88a6383a9c0e44",
     "listening_review": "pending"
   },
   "A1-LEX-R08": {
     "duration_seconds": 18.16,
     "bytes": 145964,
-    "sha256": "32e68c0c6bddaf13713f487a7109e9fd34da7a3f39f9d57b8cda0c3062e3eb04",
+    "sha256": "ac7d7b3a0be2da95559629d9f0ac0625fc6407c1fe05763967a87dee3a4bd17c",
     "source_text_sha256": "e17bbce319a08560e16c52f849d43efde8d1f90dc7515892ab32e14c84fdc92f",
     "listening_review": "pending"
   },
   "A1-LEX-R09": {
-    "duration_seconds": 18.09,
-    "bytes": 145388,
-    "sha256": "621c49f33ef60d723cc9219531bf6e2bc6ab5e282f4b0a06e39d70c1c216d49a",
+    "duration_seconds": 18.1,
+    "bytes": 145580,
+    "sha256": "b226dce2b16f5627863fe25456d5d629b4afbe3484c5697b1f9a9fbe6901f978",
     "source_text_sha256": "b412592792ebb8887dd35e3d568d6c1168c9b698f2bddca19755bbdd8ee0ee29",
     "listening_review": "pending"
   },
   "A1-LEX-R10": {
     "duration_seconds": 15.43,
     "bytes": 124076,
-    "sha256": "819c77977fde91c752bbc9ed9e6fb2eccf5d2d29e6b01e5a0e58d7372348d481",
+    "sha256": "6bcaf46067f4942053cdd82919e6899992f171da6acb13829771edce1d2b2698",
     "source_text_sha256": "52d932752588d2f2707986e3e6fc333b927af2896bc606e3cb0507996d541de8",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R01": {
+    "duration_seconds": 25.33,
+    "bytes": 203372,
+    "sha256": "5e0b58c73b77e8cdf82c2d768f97d909ae8a0c5f31212250997eb70534ab7095",
+    "source_text_sha256": "8637e1eac116de7ff5a370f038b8b750666255e2361ab57d406b567f7b3221e8",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R02": {
+    "duration_seconds": 27.54,
+    "bytes": 221036,
+    "sha256": "892474eb68034d7a02c6f11ddbb5bfe1f8eaf8828d1c2de90d1b6028151cc82b",
+    "source_text_sha256": "842ce7357f468324cf79bf1991f65aa57d271a4d4567da3c4cfa782032c16594",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R03": {
+    "duration_seconds": 25.42,
+    "bytes": 204140,
+    "sha256": "013018aa64f2d148e9c436818386386fc732c98d8f4d18223c0634cf9897537f",
+    "source_text_sha256": "88acaefaeae760e930f2e8ae6943278aa4efd372963abe131cb490ceaded15b3",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R04": {
+    "duration_seconds": 30.01,
+    "bytes": 240812,
+    "sha256": "d5431fa876bbc4fd165346e384162cb2f339f5db4ccc103ff07ea6496d331959",
+    "source_text_sha256": "021c42b957b01de46ecf11432be97039a8d04dd26f10c47f2b6cd4e45ef85d16",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R05": {
+    "duration_seconds": 32.01,
+    "bytes": 256748,
+    "sha256": "0fd53dd97c0d0964cf8389aa414c4dbbea2ea1c290f6defc2fd1ca53f06e01ab",
+    "source_text_sha256": "6dcab1b6290831553d54bc0def57b8250fdecf43f73d2e2dac05073b021d11f9",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R06": {
+    "duration_seconds": 28.61,
+    "bytes": 229676,
+    "sha256": "8fce8d3a5e75f6513a6c99fe15893a1f14ed65197c26e7ec310186269a115813",
+    "source_text_sha256": "2331762bad57dab8011e3db789963e853eacb4e105e31aaa7cc9942007652320",
     "listening_review": "pending"
   },
   "A1-PH-ED": {
     "duration_seconds": 10.26,
     "bytes": 82796,
-    "sha256": "4114879ffd1906339edd85246e0a0f77271e2d682b25d3c41d88c4659225ff12",
+    "sha256": "a59eb0f10bde2e55bdb5131877dff5413dede76644c85b9d81a468c595f6842a",
     "source_text_sha256": "6f0c5676980ac87e72a58b33319c199c577bd338e4dd018789d6bdb9ee7b0e06",
     "listening_review": "pending"
   },
   "A1-PH-ED-MODEL": {
     "duration_seconds": 17.83,
     "bytes": 143276,
-    "sha256": "d9fe330e2aca85dcf91f740afb3f22784776d5b9859093eeccee06646c4aeb1c",
+    "sha256": "76fa77442aed185d28f4dc030d6ca011855e27cc10fd50821fe5bf0be27f443e",
     "source_text_sha256": "5ff0913cb75432cc3ce08827aeea99c81a05081e4aca87f951f3651f03e41d92",
     "listening_review": "pending"
   },
   "A1-PH-NUM": {
     "duration_seconds": 14.01,
     "bytes": 112748,
-    "sha256": "59ab2708568d90ff5ffdf6dd9e8da939633fe147a262b1260024e0cbb22e0713",
+    "sha256": "84f3a810c1f15bc7da5cd48460883f5ab33134a0e6086a8f5a2753c4186c2bc7",
     "source_text_sha256": "7e89448a05fb07fd1788ab0c131407601ff7df9c1d0edfaede27382460719e65",
     "listening_review": "pending"
   },
   "A1-PH-NUM-MODEL": {
-    "duration_seconds": 24.8,
-    "bytes": 199148,
-    "sha256": "f75be8b3e87188013238a618e5c07ff67c703800fd1583f57deea52b02871441",
+    "duration_seconds": 24.76,
+    "bytes": 198764,
+    "sha256": "932f37dab410266236ab4f399160a8b80e14449aa4ddfc7f7f21534330bfee11",
     "source_text_sha256": "5c5fa02320cf0d335143a29f427c6466a0201bafdfe0362b3bb977b8d16bea9d",
     "listening_review": "pending"
   },
   "A1-PH01": {
-    "duration_seconds": 11.98,
-    "bytes": 96620,
-    "sha256": "4032ba1ebc3ab52e5cf6418f3ce47f8cb3e32df3ac58aebb1b83e649b5b79632",
+    "duration_seconds": 11.96,
+    "bytes": 96428,
+    "sha256": "1bc169d2305e92562dc9dc5b03b522f39877254571e54d6993d495aec247abc1",
     "source_text_sha256": "cb3e0c5ec1eaaa22dd5f5f738685e1dc82d8dca7348fdf39356939373fa6e1bb",
     "listening_review": "pending"
   },
   "A1-PH01-MODEL": {
     "duration_seconds": 21.52,
     "bytes": 172844,
-    "sha256": "ae29331944802541ef555fe3d6c768cd12c9720b9363e5985ddd7302a4011406",
+    "sha256": "83d2d3f67308dd39e3b43a4ca1a0fcdf19aeb16f489c00a3db4464badb1a8732",
     "source_text_sha256": "a487ce92a7f489ebf03dfda723a8af61a9d766f9bf1aa80ca7358c31db0104e3",
     "listening_review": "pending"
   },
   "A1-PH02": {
     "duration_seconds": 12.42,
     "bytes": 100076,
-    "sha256": "a0a588dd12e9f16b7e9d123bcea47eff79a92ceb1695f2cb06ce93b7e8f904df",
+    "sha256": "e80851302422adeb9f1130dcf0c4163b5d15f0d9f15c900ea33a4593ef4b9b71",
     "source_text_sha256": "faf7a089df97abfdd3131d919f33bc8b8773c41fdf7acb36160de326d08bc910",
     "listening_review": "pending"
   },
   "A1-PH02-MODEL": {
-    "duration_seconds": 15.63,
-    "bytes": 125804,
-    "sha256": "ca4c33d2348232051e42803007c26f5c1aa6e067a8c0f422d9abc376b33eeb0f",
+    "duration_seconds": 15.61,
+    "bytes": 125612,
+    "sha256": "951b59b340ae7e65ab97d0c9ede47adc5cb15e867e3ca17276e89e4608a0e659",
     "source_text_sha256": "ae8493be190d795c76be59cb1c2bbb821d92d631bf01cc029ee06677b9c84378",
     "listening_review": "pending"
   },
   "A1-PH03": {
     "duration_seconds": 12.38,
     "bytes": 99692,
-    "sha256": "414f8322ca46d8e6e5208d0aa7b5018698c51500042cd8064d9c7803b46b2c18",
+    "sha256": "a2f6cec50b62e07ae2b92bdf94bee7f6765145f9fad2c94146f0cf68542789c7",
     "source_text_sha256": "ae63a4849e4ec4995762968def09125acfa0ac0032c402165969c14718e19031",
     "listening_review": "pending"
   },
   "A1-PH03-MODEL": {
-    "duration_seconds": 15.47,
-    "bytes": 124460,
-    "sha256": "5776fae5a501e205f28b3d59110caf1ce562df57299642a5b710a1a09ac70f2a",
+    "duration_seconds": 15.43,
+    "bytes": 124076,
+    "sha256": "fe3ede559bf1235b6f68fc34bda48aad9c5d26649e8062de93262669b6c63184",
     "source_text_sha256": "d130b6e4a5946974e4a463e7bf6c2110b666be35c61fd52427de311031666f15",
     "listening_review": "pending"
   },
   "A1-PH04": {
-    "duration_seconds": 12.94,
-    "bytes": 104108,
-    "sha256": "d4ce958458c7231cbea83747b11fbbf72f35cc867a860e6a6ada07de497032fe",
+    "duration_seconds": 12.96,
+    "bytes": 104300,
+    "sha256": "7010fcd6d5f3814283c8ea119c3527d32a404b7340fcbffb5e147c8947af6d4a",
     "source_text_sha256": "ca1e20ac2ab60c55ec37bbae76702a08938cc66dc3a161a5e7da34f99ba732df",
     "listening_review": "pending"
   },
   "A1-PH04-MODEL": {
     "duration_seconds": 16.28,
     "bytes": 130988,
-    "sha256": "ed6979d7966b33ab8559c838d43818193c434575e0eef8ea16d9d6ed869b597c",
+    "sha256": "d5588ff0019cddd25ce0e30d2f1e188df84c0081d0ec1aeba8fa7f905158b90e",
     "source_text_sha256": "475ef1cc62a2b991ef3b177eddf5a50a334b4407796223380c06c607dca13f35",
     "listening_review": "pending"
   },
   "A1-R01": {
     "duration_seconds": 6.85,
     "bytes": 55532,
-    "sha256": "bae350d8d6b32fd48365ecf12bbcb8c7abe866d708f1404bb19d8cfa4c097050",
+    "sha256": "c1d04c3e41bd2a91d56e24a772e196f4ee24f568b2ee162f67d2fdc4e7cf69b4",
     "source_text_sha256": "98e814f2501df927157d9620defa1b48978e75ade48faab7a7207d5657c309ca",
     "listening_review": "pending"
   },
   "A1-R02": {
     "duration_seconds": 7.01,
     "bytes": 56876,
-    "sha256": "a622e4646deaa0fa35210d496045bd1677266e366496f8a85eaeb1d1609d7017",
+    "sha256": "56a25aed83e6f1e254d08598ea1deeea9d0d95d2bf6c890188689c17d3e640c9",
     "source_text_sha256": "8d14ca28f6a001fb33af563ce3fb7e84c554b3d49cf3b9b6347027f1dfc380e6",
     "listening_review": "pending"
   },
   "A1-R03": {
     "duration_seconds": 8.45,
     "bytes": 68396,
-    "sha256": "3cb40c19479cf0a030f89e17fbae3652eb625741ff8ee2765a616f7f12b83c73",
+    "sha256": "86e133e6c06caceb9d66494b099d165e2ad204718f84c50a0ff86b099df589b7",
     "source_text_sha256": "06c9dab52659b530045f3e1d94b15bf03bc60a637a44362b776d8e107c82c8d4",
     "listening_review": "pending"
   },
   "A1-R04": {
     "duration_seconds": 7.09,
     "bytes": 57452,
-    "sha256": "a2fc4c51ed6b32e4967ca45911f987f68b8bba7cc23c46c1d07c6b3687cd13bc",
+    "sha256": "8b973f0470be302327a25d7f127bb983ee33fee6c5884c1a7dd474b4b432adaa",
     "source_text_sha256": "69abe5d2eb3b69f67b13f96fdb41197560356577a1916d70abc2c2e2e1b3d005",
     "listening_review": "pending"
   },
   "A1-R05": {
     "duration_seconds": 7.15,
     "bytes": 57836,
-    "sha256": "751227fa55e6fc7f71c2b75f88c84ca0907c0942c754db863677e28948ed9624",
+    "sha256": "03b928fc44d5a1d0d649b51178236970dbf68e0e71d6516d3e7b58bb2242de09",
     "source_text_sha256": "4e87a5056612cf549cd313e1d00b9f0b318e0e84b4d0bbd6223c5f7b5d08c71b",
     "listening_review": "pending"
   },
   "A1-R06": {
     "duration_seconds": 6.75,
     "bytes": 54764,
-    "sha256": "642e9c375d632ae60ba1c0d024e9eff14dda7a16942dd51f177a7e214226fb85",
+    "sha256": "faada2a114fef6c17724f5fbce4b8f0b57188fcd192813927ec9814cd2c1689e",
     "source_text_sha256": "29c736b3e482112c796780403cac2fd062439cfa9856775c9888f355f6a63e10",
     "listening_review": "pending"
   },
   "A1-R07": {
     "duration_seconds": 8.74,
     "bytes": 70700,
-    "sha256": "bd7572bd2b993356e26baa3ec64076d2a2077454853c2af33774122c6a0e6701",
+    "sha256": "9e40663ac25e12cd721f77fa2b73262a156e77364c3c876e3399e3fe01a967fe",
     "source_text_sha256": "2be0f1ee1a6960fc0485b8c45fa37562222509ad8ce6c8a4f5bc43c3bfd56051",
     "listening_review": "pending"
   },
   "A1-R08": {
     "duration_seconds": 6.91,
     "bytes": 55916,
-    "sha256": "6939a60ac8d14d00280c5d746ba0336533276c9ef9f023ec39fe9c6c70f00af4",
+    "sha256": "a11109c837b211a597f4ea022373c1863c9914eb42de0a370b659eafa996e7ff",
     "source_text_sha256": "9394d739b6b87ae162cd37c9b2b078940a742a29e9e97c8d2115eb50f0007056",
     "listening_review": "pending"
   },
   "A1-R09": {
     "duration_seconds": 7.64,
     "bytes": 61868,
-    "sha256": "9ac97123ea3098ba8f89626b2c833943004ffe64c7b628f138e61bca4eff6c9f",
+    "sha256": "b646a801b7fde362a2ab452f81ade9b04912ade73208816e65e5b935ca11ad30",
     "source_text_sha256": "4cd847c17a10536584a9e4c49bdf2b32c1eb3eecbfbe4fc93eed414a402d4a45",
     "listening_review": "pending"
   },
   "A1-R10": {
-    "duration_seconds": 6.62,
+    "duration_seconds": 6.61,
     "bytes": 53612,
-    "sha256": "02715470a7f776efad5ec8a1f12f08ad49aaf7b284a7ce9825af00e31a47343f",
+    "sha256": "8a6ffb70c0e8d6c7c0978fc74965a7dc7a1577990a51d9fc55d3b66f701d3514",
     "source_text_sha256": "e01be0ffdd9d159400ca447a9c77657c77d3ac400df94cb45d902e9fc01d35f5",
     "listening_review": "pending"
   },
   "A1-R11": {
     "duration_seconds": 7.59,
     "bytes": 61484,
-    "sha256": "11aa749f7862d159da3cecfaada4e6ea6417e48167701104cc9290deacc852c2",
+    "sha256": "eeeb67dbd0ba5eebf705924df8b0856becbc992f8cbf32fd43f26aa2e149b25f",
     "source_text_sha256": "b7ea039712215445ab281a5d53efc0e3cdec9c971e12e53224afb06fb2fb1857",
     "listening_review": "pending"
   },
   "A1-R12": {
     "duration_seconds": 8.13,
     "bytes": 65708,
-    "sha256": "d7445855b3befdc0e9d18914959a7905f50df9990c3299703ab49bddc942d5ed",
+    "sha256": "6c44a243b34db8143459f9dcaf602b5f02734ec068d7698ab96eb926fbda9b5e",
     "source_text_sha256": "cad75271a2ae0198bd5db16de695011072fd1715887b2685571e457d26da9e95",
     "listening_review": "pending"
   },
   "A1-SOUND-001": {
     "duration_seconds": 12.14,
     "bytes": 97772,
-    "sha256": "9bfd8527927f1a181050a059a9fd1fbcbdc588a2dcf799954c575b145f657097",
+    "sha256": "d9888cde4cf14519a59cd3c9c5f416f4b350777f8af249e8668543e4dbb101df",
     "source_text_sha256": "293e5aaccf819df68478ec3cc0951bb1c954d03ca548d04e51a5a02c919c4496",
     "listening_review": "pending"
   },
   "A1-SOUND-001-MODEL": {
     "duration_seconds": 12.14,
     "bytes": 97772,
-    "sha256": "96081cdd5c053701caf9d03be96f3d55ab532dfdd93d5c07228ae2ee4e3fbac3",
+    "sha256": "dc8dcd3d8cea129a6bb6d51a312b9bcb2ae12492e8edcd7ad80e2154a48f8f6b",
     "source_text_sha256": "3a4a0817a5f9b800172520da899e38501c755ec9dac948b8f43869dd6b9fc7b2",
     "listening_review": "pending"
   },
   "A1-SOUND-004": {
     "duration_seconds": 12.22,
     "bytes": 98540,
-    "sha256": "e0ad2ff20a20598978357d7a92ca26857908529a1097fac5ab54040ee6d00b30",
+    "sha256": "99ae23f7199722d83c9d4c2037490a7178ba3ffbd7ed5a5b53e73080cdcbe071",
     "source_text_sha256": "220e4343b7304aca8b09224cff675b96578866c84ceed288ead8d6db5690e29e",
     "listening_review": "pending"
   },
   "A1-SOUND-004-MODEL": {
-    "duration_seconds": 12.22,
-    "bytes": 98540,
-    "sha256": "779240e100aaae9d9e25165992957956ddda00d13e7126367969dd352fb95aa8",
+    "duration_seconds": 12.2,
+    "bytes": 98348,
+    "sha256": "6e333e00dac714f1ae749589d6dec1d7ee23ac3c693eb0082debd0bd4ec3de50",
     "source_text_sha256": "5d665e91c1613feab737797fc1e43245f5b00154501779e0887ad59796b4de60",
     "listening_review": "pending"
   },
   "A1-SOUND-006": {
     "duration_seconds": 12.06,
     "bytes": 97196,
-    "sha256": "057df7f5c5c2c3554a0faf091720c059b4260c2767ab47790193c499c480c65e",
+    "sha256": "0f9b3b51f1a4dd28cd64344e873532d1e7484c517908d1a22c9d63879058bb5c",
     "source_text_sha256": "2626f710f8ca84d02a9069c87e22e18446bdaa235287e2a970fe8c3df4a98d79",
     "listening_review": "pending"
   },
   "A1-SOUND-006-MODEL": {
     "duration_seconds": 12.06,
     "bytes": 97196,
-    "sha256": "37283c5c75b97978abe1a715e836bf0ee490115984d9c4721d47f88209d7285d",
+    "sha256": "5fa60b0a2fb9d456004db6246b74ca8e5527eb2f689fa4b86e0fe95a6968354c",
     "source_text_sha256": "917ad157ee4c37f357a99786e9139198584b46cf2f83e68047567b6dfee43c9b",
     "listening_review": "pending"
   },
   "A1-SOUND-008": {
-    "duration_seconds": 12.07,
+    "duration_seconds": 12.05,
     "bytes": 97196,
-    "sha256": "2234df4ba367b1ef5b083aea6790934a5b5330747b20881ff9114abf4096a3c9",
+    "sha256": "afeee350a8ea00488ed935ebb2e63c3e8df801d8c155c8b8098d67171d0dc5b6",
     "source_text_sha256": "f928b3e227a2c6ede1424579003eeb43c75506d431feb0ee78a728dadb5167c2",
     "listening_review": "pending"
   },
   "A1-SOUND-008-MODEL": {
     "duration_seconds": 12.07,
     "bytes": 97196,
-    "sha256": "34d40106b54a1b3d6e511e21d53479d6deda50bb8e14134620018f41cf6257af",
+    "sha256": "d849f087da21f9fc52df4bf3082797feb8a33f9ed86847d30a2cfee2016d4888",
     "source_text_sha256": "f62801dbfdba0609a59f33d5ef631471836ba123b810cbf4aa5e32c1f48d5aa1",
     "listening_review": "pending"
   },
   "A1-SOUND-010": {
-    "duration_seconds": 12.27,
-    "bytes": 98924,
-    "sha256": "dd875467cde44d7cc157eb922124ee1b2362d28f43f27f46ec41b5b1ed791820",
+    "duration_seconds": 12.29,
+    "bytes": 99116,
+    "sha256": "f3adeede8ccc7aac0a191b4981b08ad66d264994c9d4b5e2044f53bd27e216ac",
     "source_text_sha256": "460b11ae1ee4c7be1e49c5c4b6c1b8308148206528da18cad7cd7e40fc22af3f",
     "listening_review": "pending"
   },
   "A1-SOUND-010-MODEL": {
-    "duration_seconds": 12.27,
-    "bytes": 98924,
-    "sha256": "68bed58afb907ddf8eb8d62f000def796146cfce03d0ed1bde05b788e0e0a520",
+    "duration_seconds": 12.29,
+    "bytes": 99116,
+    "sha256": "fae8aa481dffa8a58bae56191f359d74a4c6c6f316c73b26c0f77f19ad086e3c",
     "source_text_sha256": "f1e2cb8e70b3c43c73ff93086d3ccc35cd66ce264f95e14d297d5dd72001751a",
     "listening_review": "pending"
   },
   "A1-SOUND-012": {
     "duration_seconds": 13.41,
     "bytes": 107948,
-    "sha256": "2f26dcae37358ef364a87fe0313c59577b3b898795ff5f3527d4e15af61969d6",
+    "sha256": "499d80e416f753e0ea6e76603af6fd5f2c9a7c0416315d54d297825f5ec66306",
     "source_text_sha256": "aa57dc9d3bd1fdec284b7cb26a99f8ce8c152197223e957b5dd152858839b6e6",
     "listening_review": "pending"
   },
   "A1-SOUND-012-MODEL": {
     "duration_seconds": 13.41,
     "bytes": 107948,
-    "sha256": "9dc2f4e969c09fbf35b6b264e264abf498d46fb1d4e61cf326cd583706507131",
+    "sha256": "5d2563b15dd1d37688c17fad21c2f82b34f6ac16e20c6fff38c92fee6d41e2e9",
     "source_text_sha256": "9b44a9d8f1eff0322ffde58ec1c1615df9d234faa94a3e34324645db3a95add0",
     "listening_review": "pending"
   },
   "A1-SOUND-017": {
-    "duration_seconds": 14.04,
-    "bytes": 112940,
-    "sha256": "8bc9f3f192fdc30a3508008dc89c3f6fb02beccae7100dca97c3eab84509e0eb",
+    "duration_seconds": 14.06,
+    "bytes": 113132,
+    "sha256": "b9afd8cba28257f53033ce327053c1da93e40fdb521c06fef7e5631e0717b1d8",
     "source_text_sha256": "2b1af7a9d7e858d14a3be39a94547f3b323a73757b1fd21f6e9343343f9b8275",
     "listening_review": "pending"
   },
   "A1-SOUND-017-MODEL": {
-    "duration_seconds": 9.23,
-    "bytes": 74540,
-    "sha256": "d3ce2df2fa582bcb39c98722d40701299ca8a4b0e666bfacd69fa78f1d247741",
+    "duration_seconds": 9.25,
+    "bytes": 74732,
+    "sha256": "585447e5103de546736bd14a3307df94ce987a64cea1e3e48dd54709eddcd9f0",
     "source_text_sha256": "53315cfdee262ed19041158e5ec9ee13087c934afcfe7296e3b06fd383285d74",
     "listening_review": "pending"
   },
   "A1-SOUND-019": {
-    "duration_seconds": 9.87,
-    "bytes": 79724,
-    "sha256": "89310805e9fab41483b6dd96e21bb5d8416166c46ad3731c3c63721522565c94",
+    "duration_seconds": 9.85,
+    "bytes": 79532,
+    "sha256": "d0968eee7e828422deaee635954db4b587166968a91054573409af7250376074",
     "source_text_sha256": "c227fc13a2d9a6fc238245452a401391cac7e555002114f31c872bb8c30be106",
     "listening_review": "pending"
   },
   "A1-SOUND-019-MODEL": {
-    "duration_seconds": 9.85,
-    "bytes": 79532,
-    "sha256": "9e43d1b55690b5030c2f2f5071625b0fd7bf92dfb033dab6cbca4416ddb4992d",
+    "duration_seconds": 9.87,
+    "bytes": 79724,
+    "sha256": "215d871e972f7d7faa2abeb9ce036954abc6b3627f319014018e6e9169063a4b",
     "source_text_sha256": "c227fc13a2d9a6fc238245452a401391cac7e555002114f31c872bb8c30be106",
     "listening_review": "pending"
   },
   "A1-SOUND-025": {
-    "duration_seconds": 12.53,
-    "bytes": 100844,
-    "sha256": "761721ee2633e7597c1cd08a69d39e7b727777dea9960a6e546a5c74e12773a7",
+    "duration_seconds": 12.5,
+    "bytes": 100652,
+    "sha256": "7c62d320403930c48c9cdfc97bcab4f18383353925f5386e641a3b4f32ca7a85",
     "source_text_sha256": "5218dff3f8d6ceac0d875d0e9ec413db384c2deee4fa941e5c1bc8e0edab78d1",
     "listening_review": "pending"
   },
   "A1-SOUND-025-MODEL": {
     "duration_seconds": 8.29,
     "bytes": 67052,
-    "sha256": "81355e3e863afef07008dd71a9833dd793c937ab0d3a0466d76dac6d6062baeb",
+    "sha256": "a18304209a43c9f63baa1e832323106697f678ea04658e41bd5986d74412a4d3",
     "source_text_sha256": "51f017c471cb7486536942b0eebdc87229ab6859dc19a8324116772f136294dd",
     "listening_review": "pending"
   },
   "A1-SOUND-029": {
     "duration_seconds": 13.62,
     "bytes": 109676,
-    "sha256": "03d5d7642c95772665b29c91b887c9975f6192c194860fcfee3c05fece615bd4",
+    "sha256": "1f8164d9cfc32a613ae81f655528b3cbb746956e21e21014b25010205181c047",
     "source_text_sha256": "a39675a0c5f4ebaea4b0f2fde9722347e7e9020b1840b05eb939b72a635946a1",
     "listening_review": "pending"
   },
   "A1-SOUND-029-MODEL": {
-    "duration_seconds": 5.9,
+    "duration_seconds": 5.89,
     "bytes": 47852,
-    "sha256": "0c1cbd60f16e95a5f0a5c3575cb342c1b6c5da78989f100d2dcb6d07ea3534ea",
+    "sha256": "d3c05dd411489afb6b743bec8a7730886042766aff9b3305e0b3af60ea5c9a2a",
     "source_text_sha256": "c002dab2422586bc2364fada869d698911a18ac9cd981ace2724c5a32ebef354",
     "listening_review": "pending"
   },
   "A1-V001-1": {
-    "duration_seconds": 19.48,
+    "duration_seconds": 19.47,
     "bytes": 156524,
-    "sha256": "b739da131c616faf15fe572b34a2bb01373f3310de296d3a4ed9def641c7d05a",
+    "sha256": "d3f5b1452859c3fc529dac953cc07aa7204e0fe076a120eda3c65ff46b014c07",
     "source_text_sha256": "650b5fa179b619a18ba84910416191a3e140418691354c3525bddc6db5e9ca47",
     "listening_review": "pending"
   },
   "A1-V001-2": {
     "duration_seconds": 17.7,
     "bytes": 142316,
-    "sha256": "99adbbf63943a44e43705bbaadefe6e6fac12d167ca07624ef644c6f2fa7fdef",
+    "sha256": "f5e0c9f11e4806e6d67507472aa4dbc145561287c77f73cc340bb39c5ca87341",
     "source_text_sha256": "3ef727547e6436e6d6d80ad83992aaf4f213030e80442c33ce330bc05ce7855d",
     "listening_review": "pending"
   },
   "A1-V002-1": {
     "duration_seconds": 16.85,
     "bytes": 135404,
-    "sha256": "9d6573b1f7759edea5fab5fc83a513cea0378232d3f93e255f30685cf2b84443",
+    "sha256": "91bc2bb8fbe9e003aa903926b8250383d4fb8765a9ce891bfc3b17b2d9af84fd",
     "source_text_sha256": "43e00a1209985b5aaf6974ad8e44003814d0e8046374b0f73dcf5870eb6450e6",
     "listening_review": "pending"
   },
   "A1-V003-1": {
-    "duration_seconds": 22.73,
+    "duration_seconds": 22.74,
     "bytes": 182636,
-    "sha256": "2fd1a2a49260d73aefe0b8ae078c141b9a2cded4d6ac66e8a02220e94105f600",
+    "sha256": "9720341d3da6c0f63390f3bb407d4de2c069b3553589dc083285a4a4d3b5dc5c",
     "source_text_sha256": "04771b384d4260160e3822202cdc6bcd146246a3bdd6b600b8f6f6f1124f046c",
     "listening_review": "pending"
   },
   "A1-V003-2": {
-    "duration_seconds": 15.87,
+    "duration_seconds": 15.88,
     "bytes": 127724,
-    "sha256": "dc1b984e18bed0bce3f2f5e7d1fe23b4c6066c3e8020482fe71f990ddd715f58",
+    "sha256": "469b8daa44cea21e24249374f55c3b3ab26c2823b3a3c9cdf7259f637fa10c0e",
     "source_text_sha256": "b1229708d4628bbdcddd2f8799281beb30ae99097a4cba9184907b7179b88ae4",
     "listening_review": "pending"
   },
   "A1-V004-1": {
     "duration_seconds": 19.18,
     "bytes": 154220,
-    "sha256": "640a49dd0775cc03beab284bc8221bc1a7edacc0292da2520f0e54896b2d5599",
+    "sha256": "8b058c2ade18ed1070e6f7f0e843b1ed4650c878f40a73defb86b3cbb08d2366",
     "source_text_sha256": "64aace254051b3db1414323a48e32ac8e7aa32f87c0cf1658c86a97df62142d3",
     "listening_review": "pending"
   },
   "A1-V005-1": {
     "duration_seconds": 13.71,
     "bytes": 110444,
-    "sha256": "7676f249d5a7da1c5393564959fcf49a23b9dc9434198caece2f9b5f2318065f",
+    "sha256": "294182be3cd71eaddb039b72e81908ddbb60344ddcefc71ce56b0ac3c9edc9e1",
     "source_text_sha256": "9bc43688506da65d09c90fd7a0cf25290da36580d9b80620027f0afeded942aa",
     "listening_review": "pending"
   },
   "A1-V006-1": {
     "duration_seconds": 19.1,
     "bytes": 153452,
-    "sha256": "eddd72ab67ba0df42d995eca956f756b1124d2882c2e319f68ac3a827a8eacf4",
+    "sha256": "a57fc64ea0b5abe9b3666aa8b4b5f0c8cbf47d22e5b221952294b80aa6133e7d",
     "source_text_sha256": "0e72e2e8fa1aab2f8fd78cd19c824b011c7480871d4cf672d3c2d39cc7d94a60",
     "listening_review": "pending"
   },
   "A1-V006-2": {
     "duration_seconds": 2.11,
     "bytes": 17708,
-    "sha256": "1e9b75984d7db7cda2f8e62b53739164100ae463d4fd04e00c15018da6e56799",
+    "sha256": "e923b8a8e6047c9ee2698ce4c28e7a430c4e8872410b42af02d1f7e7bb322c20",
     "source_text_sha256": "073f885d2b3a97c10becd7a2b0f2dab105508fa04c68607e5a9baeebce50e09b",
     "listening_review": "pending"
   },
   "A1-V007-1": {
-    "duration_seconds": 14.29,
-    "bytes": 115052,
-    "sha256": "677d7953f817cb991ffcfbeac30dca9783a35f2f495f6f16e535028da28be812",
+    "duration_seconds": 14.37,
+    "bytes": 115628,
+    "sha256": "3bcf049cb476e25fd0849a60ec97a10163899c520edb1270dd883bc5f720a569",
     "source_text_sha256": "e315b10c452c4600a665c031881eb35eea285720e1b2ae91d2d31e4ca30fc6c6",
     "listening_review": "pending"
   },
   "A1-V008-1": {
-    "duration_seconds": 23.6,
+    "duration_seconds": 23.61,
     "bytes": 189548,
-    "sha256": "4b58029d540d7d6e12e8ee715f8ee951c5c106d1573d4ea0476dadb48d4cec77",
+    "sha256": "c9ef74160a7c112284504ef0010d7d8ddb913b5f85277fdd3badff0eaf1a3180",
     "source_text_sha256": "dbaa1d530482da2af100bfa788a44776fa8fbc76de619e3dbd1a534c2a8370fa",
     "listening_review": "pending"
   },
   "A1-V008-2": {
-    "duration_seconds": 3.09,
-    "bytes": 25388,
-    "sha256": "1c8a7b6abbc79a637d01123c256cdce68ce61961d3c249b5e6d30f033b2e3cd6",
+    "duration_seconds": 3.1,
+    "bytes": 25580,
+    "sha256": "7041fd265d1f5030ddb6a9d0dadd19cdda89cb3fd358ab89bcb1460caee4e850",
     "source_text_sha256": "e980afe29372b03567876a4793a8b2e5317f7d43f80c298eabd7833b13578c6a",
     "listening_review": "pending"
   },
   "A1-V009-1": {
-    "duration_seconds": 24.19,
-    "bytes": 194156,
-    "sha256": "6afb5fe9ce4f6bcb81b85fe201d3eb79ee8a78fa96cd5ffab19cee482902302d",
+    "duration_seconds": 24.2,
+    "bytes": 194348,
+    "sha256": "da3e98ba1fb0137bbd99f0fbe5a5bc92f487209fc1bccfed6e46ec82429ce0e7",
     "source_text_sha256": "54eb060056c42217844bf0489e79691545fc4ba30b9736755625fad54f644aed",
     "listening_review": "pending"
   },
   "A1-V009-2": {
-    "duration_seconds": 2.16,
-    "bytes": 17900,
-    "sha256": "22ae955da04bdb16d9b3b080fa40b7a31e8da5ae26929182a3e223bc03bb9f19",
+    "duration_seconds": 2.18,
+    "bytes": 18092,
+    "sha256": "d6a12c9ee3d484df0ffc2ef54f5df15423b191dace483b85bb27c7898106a916",
     "source_text_sha256": "9832ea969e3686ffbbb37da84abbfd9922939bdfed0adbf75d390cc320f05719",
     "listening_review": "pending"
   },
   "A1-V010-1": {
-    "duration_seconds": 22.67,
+    "duration_seconds": 22.66,
     "bytes": 182060,
-    "sha256": "0c6b751cba733ee5e9c647c573befe6feeb5a807e01492087a262c98693b40dc",
+    "sha256": "65ffa217beac7e711c7231f64fd8f62d87bb3356f0e8c044c64f956a52e60abf",
     "source_text_sha256": "07ac6a979c547666dc611b3be6736b5e5386ced0bcf5021b650ed17090547a9b",
     "listening_review": "pending"
   },
   "A1-V010-2": {
     "duration_seconds": 7.5,
     "bytes": 60716,
-    "sha256": "7db534cb39c8855117fa92d5b1152b29f6458608f28e020f971ce723e0b7542f",
+    "sha256": "2696341005529a60125a83a5d84c4236ec2f46dac07343c466069d3c5d585d81",
     "source_text_sha256": "ce3ce2c800af164087063353c8e03ef9d81c73acd6ca0cbb95fb1aad74a450e3",
     "listening_review": "pending"
   },
   "A1-V011-1": {
     "duration_seconds": 22.9,
     "bytes": 183980,
-    "sha256": "7edc7a5113be537e7c1569d25966ac3c27cf8fda2555c76a86ac725b0f6e67f9",
+    "sha256": "4e80d0d1e26f1c9e065718bff7c8ffc7c6ae942b4446795076af3e40967840d1",
     "source_text_sha256": "4cd19fee7dda9d53d720fbffc35b9b428166309b797ad99c2a69beb0021951fd",
     "listening_review": "pending"
   },
   "A1-V011-2": {
     "duration_seconds": 2.23,
     "bytes": 18476,
-    "sha256": "4255956e4becdc222399d83def97419ad4c2eac7320473468abb66db0ffa294a",
+    "sha256": "991a1287e56d14b0c1619f50324371c87b5a5df05929edbc4f88669849fc7f6f",
     "source_text_sha256": "4a3ebd39936b68fceae66dcca276a88b766c5d4bfa4c45bf47e994a24547a695",
     "listening_review": "pending"
   },
   "A1-V012-1": {
     "duration_seconds": 6.01,
     "bytes": 48812,
-    "sha256": "eba06ceeee2c1e0963bf4cbeb393ca655d347aaacfcce5b9d578578dd24fd0f6",
+    "sha256": "89f39519845b6f9898ba354c094c7155c0cbe2e5775ac128b9630025b8c08f80",
     "source_text_sha256": "6e3e52fd704dfee5cc0fe61c8047163f6c9e9ed3843a670888b4349caf3ec3e7",
     "listening_review": "pending"
   },
   "A1-V013-1": {
-    "duration_seconds": 22.89,
-    "bytes": 183788,
-    "sha256": "62ff643491295cf204554f1602b3f6ac5a6380bb362fe6ab21e0c320d2fd165b",
+    "duration_seconds": 22.9,
+    "bytes": 183980,
+    "sha256": "ba6903fdd897783a7c1b07365be31c493e81699caaead0f5d95966b0972951c5",
     "source_text_sha256": "9c1c61e7191a880cae12ccf03cb5022a6572ce00ce7b51b1f78cee75ccd781e9",
     "listening_review": "pending"
   },
   "A1-V013-2": {
     "duration_seconds": 13.23,
     "bytes": 106604,
-    "sha256": "f3baf8bd1a0a049c9f13e66ee7e182f3ca613ef90d966fe3c058557bb39c0c84",
+    "sha256": "b96f9b461c27b0311ffd7aa4399735c2acd983ada6359abd63e5cbc635b5c1d3",
     "source_text_sha256": "59a1e2a00482d8950636169aa1f1a52838225511382826a2a2642a2b25413535",
     "listening_review": "pending"
   },
   "A1-V014-1": {
-    "duration_seconds": 22.71,
-    "bytes": 182444,
-    "sha256": "eeff46b143ad6f5e3056535736d5217d700e41893d9d06383caddfd87624fa31",
+    "duration_seconds": 22.68,
+    "bytes": 182252,
+    "sha256": "ceaab08eb3a6db95deaa7f7fc04cea227ba96af1a834a56f9c457ca70d647274",
     "source_text_sha256": "34c5c61af1d0ba4733a638fea438687c06880635cfdc94e0679053c625b94226",
     "listening_review": "pending"
   },
   "A1-V014-2": {
     "duration_seconds": 12.45,
     "bytes": 100268,
-    "sha256": "0eaebc181f4fdd953f9162c0e6768d9e825fb5a727f642c50fed2090d8fb5716",
+    "sha256": "8529747944c09dbb31e7287d4c37778701b0580cb4fe14cb3ddb7f35e6230934",
     "source_text_sha256": "f27c86d78d9dc06fc1ba1f6e0f14f8c6bf3a1454925c4a979279080d0e90c2d5",
     "listening_review": "pending"
   },
   "A1-V015-1": {
-    "duration_seconds": 23.94,
+    "duration_seconds": 23.93,
     "bytes": 192236,
-    "sha256": "fc8a0aac3e21a8c085e4a8fc137f9c154916c341236e7df27ecebb6e4b75223d",
+    "sha256": "4034b3a0a6e9ece25a864890a5d69c57be061168ced94f00cd3dd1a6179bf3b2",
     "source_text_sha256": "c67ec29384e5ece0100d88f78d70ad8a4f1345d9911c5903d8666c3d596b26ee",
     "listening_review": "pending"
   },
   "A1-V015-2": {
     "duration_seconds": 11.7,
     "bytes": 94316,
-    "sha256": "e348f465d6b051edcd839738efac4f68d8cd94fc002272830b37ef62349d1024",
+    "sha256": "b5758b1f66af89af4949be583bbec0f2df37b4feafdf1b5590a1cace02404a2d",
     "source_text_sha256": "baf7775a15330a82d03b43a2d7a886a75a8eae767e475477f51c599ddf5ff7da",
     "listening_review": "pending"
   },
   "A1-V016-1": {
-    "duration_seconds": 19.89,
+    "duration_seconds": 19.9,
     "bytes": 159788,
-    "sha256": "235b0c118cadfadd5cc706f9c8f302d2778539217c64a7031c795e2de5f4cc82",
+    "sha256": "8629f9be4d72687d65fd7b1394b131a451b5ead6f517f011edc1cb4f6bce04b9",
     "source_text_sha256": "a9f5b252f41995b1ca4a99f919328b056ab1338d926dd95ec8563cf6bcd990ff",
     "listening_review": "pending"
   },
   "A1-V016-2": {
-    "duration_seconds": 23.14,
-    "bytes": 185900,
-    "sha256": "c1fac6e241586361455248452fc3b5e1829f5dd42f86b8d6a0c1ea90fda58de9",
+    "duration_seconds": 23.12,
+    "bytes": 185708,
+    "sha256": "3ff684ef007b26c62143718f3bbdf3cf35d4830d3ab773a9eee68b3651486679",
     "source_text_sha256": "ff4881e9655ceee366c04eb3ec5555afe552c97f0bda98bf79c3b4f2bfc3f66d",
     "listening_review": "pending"
   },
   "A1-V016-3": {
     "duration_seconds": 8.85,
     "bytes": 71468,
-    "sha256": "4052b5f952fdadf4426930534dc0cb7507f633179ab62b80507dd8fd8e807008",
+    "sha256": "81b7cf0b690dcd0b828c42740b43445b41b7fad0fca66004fd29d4ca1c41eebf",
     "source_text_sha256": "66023e1f920588fc4cd59fab25db482e75a1a19e9ba6bd8b492fdf0591e2f665",
     "listening_review": "pending"
   },
   "A1-V017-1": {
-    "duration_seconds": 23.21,
-    "bytes": 186476,
-    "sha256": "449fc072d59ab65626a31972603f7caa7e14144a75b622a966354595b2200dcd",
+    "duration_seconds": 23.2,
+    "bytes": 186284,
+    "sha256": "ee1e6aabc109a87ef5d548f65b92d6d8818cf065e8b5fabd344c4fa768ad43b7",
     "source_text_sha256": "1bda9f73644d054fac76133f2ff7484de98e180ff041bf93eba30e149a22c7f3",
     "listening_review": "pending"
   },
   "A1-V017-2": {
     "duration_seconds": 21.57,
     "bytes": 173228,
-    "sha256": "1f3de32fe22e38a502a93f6166e117d4deb4028e6fec1c2721e1de62684e0d8e",
+    "sha256": "9325d253c52316689607bbe17dc1e816bf67337b792aecc747de6f5c19863d66",
     "source_text_sha256": "7c84531eae21dee640498e278ef6b16733e1bfb0d005112ee388fb832a701cfe",
     "listening_review": "pending"
   },
   "A1-V017-3": {
     "duration_seconds": 2.63,
     "bytes": 21740,
-    "sha256": "fa8088bed74ca9aeb5c98fb1141f101436fa27839f139f7e0817d0a43b842de4",
+    "sha256": "0bb7b0b96cb22754b0fcff08d91905665ba2b6438e19d913635383e6fadd443f",
     "source_text_sha256": "e15afca2c5d38dafc1c6b449ff8e50ea2d04762faf513d5fa4eeb002676150ee",
     "listening_review": "pending"
   },
   "A1-V018-1": {
     "duration_seconds": 25.42,
     "bytes": 204140,
-    "sha256": "80f5d240806ad6c55df3d79bef820077daa1177d610cc9be259b8bcb1bde3684",
+    "sha256": "6d323d1df64176570639fe7fe5251b3ffaf3a451acb1106560468ff652f8534f",
     "source_text_sha256": "db99f70fa959439dff68ec08def8eb3167c4687addd355ddd72818fabdc7dd6f",
     "listening_review": "pending"
   },
   "A1-V018-2": {
     "duration_seconds": 14.65,
     "bytes": 117932,
-    "sha256": "2fdd67c988300ec1b49cad28125db4a94a5944a6f207e64644c29a3103893207",
+    "sha256": "40fa528ed6d2782aa17debb67e7c42625fa33c45a686bd79506730fa08d0f770",
     "source_text_sha256": "eec3686f51a85f3b3832f2784861f94d7d5fee478ac0326dcde7717c544fadff",
     "listening_review": "pending"
   },
   "A1-V019-1": {
     "duration_seconds": 24.77,
     "bytes": 198956,
-    "sha256": "ae7c31e026a661077b3e17d97d0516b6977d42ea71003f56b5586c6787b426da",
+    "sha256": "9f9c0e9406df5837e20aa5cacd11fdc8778f6c461220d9b5c9752514a9c2ba0f",
     "source_text_sha256": "62800ae8cfd94f520a6e2e493bd6d0615976edeeb013efb429324fc4c0f2c7b0",
     "listening_review": "pending"
   },
   "A1-V019-2": {
     "duration_seconds": 14.16,
     "bytes": 113900,
-    "sha256": "9a792c592a9dc33ed9e5c42af773231657a8befca26d8e4107aa5abd006b092a",
+    "sha256": "8962070ac63b3bd0454de3b8a7bdc6c20a99fe1a0ff5c06a9e024856acc79cb6",
     "source_text_sha256": "ffec26170fd154edeff4a8aaa0c7d873862aa411af2f17117e6d77ab2d3b7757",
     "listening_review": "pending"
   },
   "A1-V020-1": {
-    "duration_seconds": 25.0,
+    "duration_seconds": 24.99,
     "bytes": 200684,
-    "sha256": "c581b31eaf9c7d6f63b1a472bdc24adeefd0de7f1ec2256e1687b1cfdeacbbc0",
+    "sha256": "5c4f8bcef850517e6ed49be47c44a5744f2ae6e6e4b01d44ae0be5b4dd967436",
     "source_text_sha256": "2ad299023262fc935c771338cec7368d28fa74b6ca8c6e1f75aaf09f23b3ad41",
     "listening_review": "pending"
   },
   "A1-V020-2": {
-    "duration_seconds": 22.59,
-    "bytes": 181484,
-    "sha256": "f8fa6d0d381e2f277479ba33e21a952f4e9855f33722d395a4087e59599686b2",
+    "duration_seconds": 22.58,
+    "bytes": 181292,
+    "sha256": "34122146dfe9de70d86849de9a574b4568f7f4e9043efbcf0dfb08a790dac48f",
     "source_text_sha256": "70dba5d7b0b20f73b6cd7158c2c1e58beadf5aefec3c9e6a53bae29af12f9e30",
     "listening_review": "pending"
   },
   "A1-V020-3": {
-    "duration_seconds": 21.72,
-    "bytes": 174380,
-    "sha256": "af5a69be04a797c6376c5ee162a3a7adb156920b13a58c09f1e30079d13baeaa",
+    "duration_seconds": 21.75,
+    "bytes": 174764,
+    "sha256": "44c7ab2eda621f7ad64ef9fc8405cf7fee77b68bd380d8a3251ce0dc3c139b86",
     "source_text_sha256": "982393ce726feb2e722be0268c92b9683ec7b18b3d0221a495291b28a31ec055",
     "listening_review": "pending"
   },
   "A1-V020-4": {
     "duration_seconds": 15.21,
     "bytes": 122348,
-    "sha256": "3d35bb69a71dbaad3c444496aaafa9743797716dedbc76d49d4ce5fdd6fbbd32",
+    "sha256": "bb00115862104b8f3b014c8908de97c1d7ed58587c4ce88c66e0baffea3e44b7",
     "source_text_sha256": "f9caefe32143ca9538cf0c143f71a2f52d0f24774cd236f49dc3b259ad2a3b4f",
     "listening_review": "pending"
   },
   "A1-V021-1": {
-    "duration_seconds": 21.42,
-    "bytes": 172076,
-    "sha256": "972180f4a206bfa12f15402bb2b8254fdd31171d0b674f778cca77fdd3430894",
+    "duration_seconds": 21.45,
+    "bytes": 172268,
+    "sha256": "6c03f3dd30937decd0d578bef014be14d09b8c733525821acc20ee4aea867844",
     "source_text_sha256": "b73e4c60cade76ddb4a71341e14056af2994ba279ec55fa1e9b841cc379c5ed4",
     "listening_review": "pending"
   },
   "A1-V021-2": {
-    "duration_seconds": 24.55,
-    "bytes": 197036,
-    "sha256": "56311c5b517c18a94c257ae0e23d5defd238c52d5caa9aa2f85b2da739231ca4",
+    "duration_seconds": 24.56,
+    "bytes": 197228,
+    "sha256": "73ea80cac003c90bc2b2cdd80e5b28ca43e4c8af2452219fa3beb89ae3f87f86",
     "source_text_sha256": "c9d588da8210c89b1a0736c503eece84447cbb15cb5863a75a1c500a9c2beca7",
     "listening_review": "pending"
   },
   "A1-V021-3": {
     "duration_seconds": 22.91,
     "bytes": 183980,
-    "sha256": "2c2271449fad0e5444cc9014bfe8723f608bb725d7a8345286b63e0b9928fc59",
+    "sha256": "3396378124ac306d89a63e6ec96dba4b2ba74afd62f7cf371f0d02ffa7bcdcbe",
     "source_text_sha256": "8377e3feba064a20e452aa2079ccfd8baffa6e4c2fa2a4bc0048265bccc72611",
     "listening_review": "pending"
   },
   "A1-V021-4": {
-    "duration_seconds": 15.6,
+    "duration_seconds": 15.58,
     "bytes": 125420,
-    "sha256": "d1adaa34c48dc7e79ad37a0b3767ae180b668a32aca162e8aa2037f33d4f8ab9",
+    "sha256": "9ab813c7b36343295b37e42f4fc9b37d08590d2b7428ef1c86ce237ac2ca992b",
     "source_text_sha256": "fa4e066dc6519c8cbafaae9ff9ecb2eeffb1763da139270205511a71c7350a6f",
     "listening_review": "pending"
   },
   "A1-V022-1": {
     "duration_seconds": 15.19,
     "bytes": 122156,
-    "sha256": "cbc5b2efbec12ba3d5cc1c72e9142c1fe09cf5445403f37e9d5b8c47cf2f6198",
+    "sha256": "cb2bfcdc4ba75f7133a5123028747a3aa214decb6f61696c694ba57e194ca745",
     "source_text_sha256": "a0e87b1c98d7f947ecef2a3e72528ca6dca7731757d48f40544bef7e87b1db9a",
     "listening_review": "pending"
   },
   "A1-V023-1": {
     "duration_seconds": 20.64,
     "bytes": 165932,
-    "sha256": "75a1483800eea3b522e1cb575e591281ae186dfd87d2b3704541dc025a692368",
+    "sha256": "b9428ff90f253491a96bda1a93126d004a3671a63ed51cf9edb0e7bf4d45b9c1",
     "source_text_sha256": "2a7b0fc9fa945de116edc13c2cab924054afa86e458137072cadd2776e504f54",
     "listening_review": "pending"
   },
   "A1-V024-1": {
-    "duration_seconds": 11.77,
+    "duration_seconds": 11.78,
     "bytes": 94892,
-    "sha256": "97121862a696e26d0dcf17b2f955c16a2d69c7c4a1ba6f10378cf1ddebb9d79b",
+    "sha256": "bda2f7451801d7056d6e18f6aca7b929fe4be522f20dadbed0c281ed8411772a",
     "source_text_sha256": "93adc03c952a39f3dae04424428ee1e78e76efd86a0d860a958c1adb0716922c",
     "listening_review": "pending"
   },
   "A1-V025-1": {
-    "duration_seconds": 20.07,
-    "bytes": 161324,
-    "sha256": "a8ac891531e8f7e77ab28635855592558ed324f680dd92980cd341d7446b761c",
+    "duration_seconds": 20.06,
+    "bytes": 161132,
+    "sha256": "0e30c3a05770f7fa14e36105fc5de4ca01f07fd78c30fa40ce6046e3a59284b3",
     "source_text_sha256": "8c2e56003fd282a7354520161d672ee8665a53112be1d8da83cfafca0d3b5989",
     "listening_review": "pending"
   },
   "A1-V025-2": {
-    "duration_seconds": 18.56,
-    "bytes": 149228,
-    "sha256": "2631232997f9ee54555e83bf8584538020eb2ef27c9c62b5476fdfc61699039f",
+    "duration_seconds": 18.8,
+    "bytes": 151148,
+    "sha256": "3fb77b8354b7eb1e52c585fd586d152d4c58cb21340fca91073a646a2a906008",
     "source_text_sha256": "8ec38c9179be49ab894d634146fbbc248934b6cfc9940d3ab2aeba611ae2e441",
     "listening_review": "pending"
   },
   "A1-V026-1": {
-    "duration_seconds": 21.37,
+    "duration_seconds": 21.38,
     "bytes": 171692,
-    "sha256": "de6aa734da4deafbd4a456a29dadb3719338ef743342b49f7c7dc6a2f1808e5f",
+    "sha256": "c0fb724e7698f636403cf08e0e65facecd5252130ce5c9755cb38cbbe4737850",
     "source_text_sha256": "33f14941dacea06232852b8e139974661fc5cd756e34d89ebb96d38a8d491972",
     "listening_review": "pending"
   },
   "A1-V026-2": {
     "duration_seconds": 15.85,
     "bytes": 127532,
-    "sha256": "d59736310e57c57b0404ecf8b348b30c27f257aadefda84e94f882b8c7f28a8e",
+    "sha256": "71bbba3ad354697618a9dd52dab9fc41f4e07256b0df08cf3e5de47a4ad7cf9d",
     "source_text_sha256": "47fa577089841989161584d67192a7676855276ae3fddccfad23924c64702050",
     "listening_review": "pending"
   },
   "A1-V027-1": {
     "duration_seconds": 13.19,
     "bytes": 106220,
-    "sha256": "db1c93ed6a4cba7799b94f54c6c79d7ff5791f75dfa641d1e30b2fe22f2cb547",
+    "sha256": "eef6ffc9185df88562b733c33ca967e7cd4d9b89c7b24310cbf60d39106a6b7e",
     "source_text_sha256": "ff4fbd547714431e7d7f42ce4295b2411f656d4689f8996b3316ca22063c8fd0",
     "listening_review": "pending"
   },
   "A1-V028-1": {
     "duration_seconds": 8.51,
     "bytes": 68780,
-    "sha256": "268b2afdcf6fedecd0ef2beb5f0a7663396b0a3f04b140061d500e74a3099ff2",
+    "sha256": "b1ba0d5174a151511d5d33e3112a8d01b3edd81870ecfe86df434e3734260214",
     "source_text_sha256": "d5423db2b3abd74bd43874086dee4e928c513f8498a351d959a74694811c5c9a",
     "listening_review": "pending"
   },
   "A1-V029-1": {
     "duration_seconds": 8.53,
     "bytes": 68972,
-    "sha256": "d25eb12543e7799367a575f239142b1438af19236a3d5882197c04118a9b1914",
+    "sha256": "e0ebd3bbdf50180fc7248624bf0c129578335936daac67a2b7914d43b1d2eab5",
     "source_text_sha256": "61a003af371debb4f45bda290b9869f86b8ef3cd39fce693daac54ae01e5b1f5",
     "listening_review": "pending"
   },
   "A1-V030-1": {
-    "duration_seconds": 21.67,
+    "duration_seconds": 21.66,
     "bytes": 173996,
-    "sha256": "2c20a8c230053991d126b17a889eda319472f79db1db72dbce47ab7c6d9955d2",
+    "sha256": "ad13d74eccc649ce2f8f1e19eaf8aa0ec4b390227d44852b635c2047c98b06f9",
     "source_text_sha256": "2e27ac504750c798d3bab8619996639384e6b322661f7ed5673dbf98a0982bcb",
     "listening_review": "pending"
   },
   "A1-V031-1": {
-    "duration_seconds": 23.19,
-    "bytes": 186284,
-    "sha256": "ab27fa08545037156c9e3f4ad4eb22536a978c2f55aea1de0e846169be2f0b87",
+    "duration_seconds": 22.94,
+    "bytes": 184172,
+    "sha256": "619a701981da933c1e3ffb26cc80a3339a702e846a3c2410da1bf2293cf51159",
     "source_text_sha256": "b8d240fe8bd35710403fa6a66a729354a7dff35c7aaf1739313187be36960eb9",
     "listening_review": "pending"
   },
   "A1-V031-2": {
     "duration_seconds": 2.72,
     "bytes": 22508,
-    "sha256": "3b1bcd5240ee2a54ccfc4396923eb4ee5a80ad0859d7c3b7d28da2212040924c",
+    "sha256": "c47ec98a9c52a8fc80647c3720c33084e5e55d51d113db465c8d42b3aca41950",
     "source_text_sha256": "f9feecedc1f393025eb81d49f8608af0366bd546d8d12dae05826d51ddba002f",
     "listening_review": "pending"
   },
   "A1-V032-1": {
-    "duration_seconds": 20.34,
-    "bytes": 163436,
-    "sha256": "c6d8d8fd802ed26b3aa83dcefc05fe26efa7d32aae52a361f5e494c8e5108bde",
+    "duration_seconds": 20.36,
+    "bytes": 163628,
+    "sha256": "c517593bd0034500f06a92cace69b84f2d7d4f79c56fc43ba70886c65821f23b",
     "source_text_sha256": "4daf4b4d3be038e0d9f38d9f22d0747cafd867d746ac44f66e472108d70cb5b2",
     "listening_review": "pending"
   },
   "A1-V033-1": {
     "duration_seconds": 24.99,
     "bytes": 200684,
-    "sha256": "2a32b6519d19ba13f00ce72bc90e144ae0881eadda685a59bdd05d167d8a9b31",
+    "sha256": "57b5692973b5816b9958396f19ba14569d81be946a0291ca352f7db5e823a253",
     "source_text_sha256": "65e2e7b9f8313ef095e24f42ec8a3ed19be21f08b21e8637e322b0e64684ade6",
     "listening_review": "pending"
   },
   "A1-V033-2": {
-    "duration_seconds": 5.65,
+    "duration_seconds": 5.66,
     "bytes": 45932,
-    "sha256": "fa961912a8c30f35f73fb376171197ae0c6d6c27871c87549cf0b0bb4057cc11",
+    "sha256": "05ae801b10964e5ffea721d9d2748d4332306e0ebf174bbdf14b19e5e07b045b",
     "source_text_sha256": "be4885030f561a689cd3943539e02b78e02a230a441d035f0f56bf614f621ea9",
     "listening_review": "pending"
   },
   "Z01-TEST": {
-    "duration_seconds": 8.28,
+    "duration_seconds": 8.27,
     "bytes": 66860,
-    "sha256": "495c5bfe67809fca1e6b9738eaedb808ae8759ab63cad8963e5a4ccc8c9a216c",
+    "sha256": "120220226b2cf3e95fe7a0cd01f0dc355ab6f4039446fd2209069230ad5b0bda",
     "source_text_sha256": "b2332edd2e8be3f99be2108c85eb7f537a231b4e278b8bbf8f44516ed7af2d0d",
     "listening_review": "pending"
   },
   "Z02-MODEL": {
-    "duration_seconds": 39.67,
-    "bytes": 318188,
-    "sha256": "7df665004f01217e47bd704aecf26df1642cdfcee659ef9ed79030faac5885fb",
+    "duration_seconds": 39.65,
+    "bytes": 317996,
+    "sha256": "20a9181f03e19de9b38db3af09bbbdae2946f2f65f733d74739ba64816880370",
     "source_text_sha256": "5eacf31d52070ff7ba81c4fd6ba63045442768717df2cde09394431a7609cab6",
     "listening_review": "pending"
   },
   "Z02-TEST": {
     "duration_seconds": 6.21,
     "bytes": 50348,
-    "sha256": "e67fc7d871045044f746c52b37b830329cce86cc4fc8f7dff0d1fb04254beb28",
+    "sha256": "b6dabc12fc6b813a88ba4d3b7f0234bd1a28d95654bb66fb6aa9e1de10acb6ef",
     "source_text_sha256": "e9f11560f0fc555e9593e64df2a4fac8c9011d9994256b450fc3730ce99dd08e",
     "listening_review": "pending"
   },
   "Z03-PRACTICE": {
     "duration_seconds": 18.0,
     "bytes": 144620,
-    "sha256": "bb1876759a0d50ee6442aa29b39cb1c25cac5bc5c3fe96deccf326d6df63d904",
+    "sha256": "59dc03f4b8d70d423c4068d5152872fb0d1e72fe19f34184f5732dc6356eba78",
     "source_text_sha256": "43af25df5c1c3b9e5c262a7f9d928e0b8a6d72a3ec21e0ba4f82d91290301b4d",
     "listening_review": "pending"
   },
   "Z03-TEST": {
     "duration_seconds": 8.77,
     "bytes": 70892,
-    "sha256": "9be94d4a9c356bb233e93583b1a2a4a74226d85fe5f709e688e5b63ef5f24b35",
+    "sha256": "af397a38db2d2bf4180db079fdc32238f7fc011f43d934a70552dad8ddda760e",
     "source_text_sha256": "5f7cbe8554b847b02fbb80898b64fe630a29e6832d857ead16a97900be9624f1",
     "listening_review": "pending"
   },
   "Z04-TEST": {
     "duration_seconds": 4.04,
     "bytes": 33068,
-    "sha256": "2d922cb9d68743f16b641d1742221e149a5986ef7883f3ce49c358346ac44bf5",
+    "sha256": "bbeda4f6c404cedfad832dd6742c13fb9a33a6d6e21d4b59ee97cb1827064890",
     "source_text_sha256": "7cf3513a5b9700e7c0df82dc4fc69fec4bf4886f4be934116185f24d9e70361e",
     "listening_review": "pending"
   }
