@@ -39,7 +39,7 @@ The town sports centre offers swimming and beginner dance classes. On Saturday, 
 
 ### Говорение
 
-Вы хотите записаться на занятие в субботу после 12:00. Собеседник сообщает: 'The Saturday class is full. We have a Sunday class at eleven or a Saturday class at four for £8.' Уточните место, выберите подходящее время и подтвердите цену. Диктор: 'Room three, pay at the desk.'
+Вы хотите записаться на занятие в субботу после 12:00. Собеседник сообщает: 'The Saturday class at two is full. We have a Sunday class at eleven or a Saturday class at four for £8.' Уточните место, выберите подходящее время и подтвердите цену. Диктор: 'Room three, pay at the desk.'
 
 ### Письмо
 
