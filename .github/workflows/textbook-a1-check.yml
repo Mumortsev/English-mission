@@ -6,6 +6,11 @@ on:
     paths:
       - 'scripts/synchronize-textbook-a1.py'
       - 'docs/textbook/course/A1_SEQUENCE.json'
+      - 'docs/textbook/course/A1.md'
+      - 'docs/textbook/course/A1/**'
+      - 'docs/textbook/START_FROM_ZERO.md'
+      - 'docs/textbook/audio/A1/**'
+      - 'scripts/generate-textbook-a1-audio.py'
       - '.github/workflows/textbook-a1-check.yml'
 permissions:
   contents: write

@@ -1,5 +1,5 @@
 """Synchronize A1 lesson navigation; report technical checks only."""
-import json,re
+import json,re,hashlib,runpy,sys
 from pathlib import Path
 from collections import Counter
 ROOT=Path(__file__).resolve().parents[1]
@@ -42,6 +42,43 @@ for i,item in enumerate(seq):
         target=link.split("#",1)[0].strip()
         if target.endswith((".md",".mp3")) and not (path.parent/target).is_file():
             report["missing_audio_links" if target.endswith(".mp3") else "missing_markdown_links"].append([aid,target])
+# Check all A1 support files, repeat forms and entry pages, not only the linear sequence.
+def check_extra(path):
+    body=path.read_text(encoding="utf-8")
+    if body.count("<details>") != body.count("</details>"):
+        report["unbalanced_details"].append(str(path.relative_to(ROOT)))
+    for link in re.findall(r"\]\(([^)]+)\)",body):
+        if link.startswith(("http:","https:","mailto:","#")): continue
+        target=link.split("#",1)[0].strip()
+        if target.endswith((".md",".mp3")) and not (path.parent/target).is_file():
+            report["missing_audio_links" if target.endswith(".mp3") else "missing_markdown_links"].append([path.stem,target])
+extra=[p for p in (COURSE/"A1").glob("*.md") if p.stem not in ids]
+extra += [COURSE/"A1.md",COURSE/"A1_ASSESSMENT_GUIDE.md",COURSE/"A1_ACCEPTANCE.md",ROOT/"docs/textbook/START_FROM_ZERO.md",ROOT/"docs/textbook/audio/A1/README.md"]
+for path in extra: check_extra(path)
+report["extra_files_checked"]=len(extra)
+# Check planned audio against the same source collection used by generation.
+# The audio generator imports heavy dependencies only inside main().
+audio_dir=ROOT/"docs/textbook/audio/A1"
+expected=runpy.run_path(str(ROOT/"scripts/generate-textbook-a1-audio.py"))["collect"]()
+audio_report=json.loads((audio_dir/"render-report.json").read_text(encoding="utf-8"))
+report["expected_audio"]=len(expected)
+report["published_audio"]=len(list(audio_dir.glob("*.mp3")))
+report["missing_planned_audio"]=[]
+report["stale_or_invalid_audio"]=[]
+report["human_listening_pending"]=[]
+for key,parts in sorted(expected.items()):
+    path=audio_dir/(key+".mp3")
+    rec=audio_report.get(key,{})
+    source_hash=hashlib.sha256(json.dumps(parts,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    if not path.is_file():
+        report["missing_planned_audio"].append(key)
+    elif (rec.get("source_text_sha256") != source_hash or rec.get("sha256") != hashlib.sha256(path.read_bytes()).hexdigest()
+            or rec.get("bytes") != path.stat().st_size or rec.get("duration_seconds",0)<=0):
+        report["stale_or_invalid_audio"].append(key)
+    if rec.get("listening_review") != "approved":
+        report["human_listening_pending"].append(key)
+report["technical_pass"]=not any(report[k] for k in ("missing_markdown_links","unbalanced_details","missing_audio_links","missing_planned_audio","stale_or_invalid_audio"))
+report["release_ready"]=False
 (COURSE/"A1_TECHNICAL_REPORT.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False))
-if report["missing_markdown_links"] or report["unbalanced_details"]: raise SystemExit("Markdown validation failed; inspect report.")
+if not report["technical_pass"]: raise SystemExit("A1 validation failed; inspect report. Missing or stale audio blocks technical acceptance.")

@@ -4,8 +4,6 @@ Run with: python scripts/generate-textbook-a1-audio.py MODEL VOICES
 """
 import argparse, hashlib, json, re, subprocess
 from pathlib import Path
-import numpy as np
-from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "textbook" / "audio" / "A1"
@@ -52,16 +50,32 @@ def collect():
     return entries
 
 def main():
+    import numpy as np
+    from kokoro_onnx import Kokoro
     parser = argparse.ArgumentParser()
     parser.add_argument("model", type=Path)
     parser.add_argument("voices", type=Path)
     args = parser.parse_args()
-    engine = Kokoro(str(args.model), str(args.voices))
+    engine = None
     entries = collect()
+    report_path = OUT / "render-report.json"
+    previous = json.loads(report_path.read_text(encoding="utf-8")) if report_path.exists() else {}
     report = {}
     for key, parts in sorted(entries.items()):
         if not re.fullmatch(r"[A-Za-z0-9-]+", key):
             raise ValueError(key)
+        destination = OUT / (key + ".mp3")
+        source_hash = hashlib.sha256(json.dumps(parts,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        old = previous.get(key, {})
+        if (destination.is_file() and old.get("source_text_sha256") == source_hash
+                and old.get("sha256") == hashlib.sha256(destination.read_bytes()).hexdigest()
+                and old.get("bytes") == destination.stat().st_size
+                and old.get("duration_seconds",0) > 0):
+            report[key] = old
+            print("Reuse", key, flush=True)
+            continue
+        if engine is None:
+            engine = Kokoro(str(args.model), str(args.voices))
         chunks, rate = [], None
         for part in parts:
             text = part["text"].strip()
@@ -80,7 +94,7 @@ def main():
         duration = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",str(destination)],text=True))
         if duration <= 0 or destination.stat().st_size < 500:
             raise ValueError(f"invalid audio: {key}")
-        report[key] = {"duration_seconds":round(duration,2),"bytes":destination.stat().st_size,"sha256":hashlib.sha256(destination.read_bytes()).hexdigest(),"source_text_sha256":hashlib.sha256(json.dumps(parts,sort_keys=True,ensure_ascii=False).encode()).hexdigest(),"listening_review":"pending"}
+        report[key] = {"duration_seconds":round(duration,2),"bytes":destination.stat().st_size,"sha256":hashlib.sha256(destination.read_bytes()).hexdigest(),"source_text_sha256":source_hash,"listening_review":"pending"}
         print(key, duration, flush=True)
     (OUT / "render-report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     print(f"Rendered and technically checked {len(report)} files; human listening review is pending.")
