@@ -1,6 +1,6 @@
 import { recordings } from './audio/catalog.js';
 import { accepts, flightPass } from './engine.js';
-import { esc as e, ticket } from './app.js';
+import { esc as e, ticket, travelTicketCard } from './app.js';
 
 let audio;
 let stream;
@@ -29,10 +29,10 @@ function recording(key, transcript) {
   const clip=recordings[key];
   if(!clip)return '';
   return '<div class="audio-block">'+button('▶ Прослушать','data-audio="'+e(key)+'"')+
-    (transcript?'<details><summary>Текст и перевод</summary><p lang="en">'+e(clip.en)+'</p><details><summary>Показать перевод</summary><p>'+e(clip.ru)+'</p></details></details>':'')+'</div>';
+    (transcript?'<details><summary>Текст и перевод</summary><p lang="en">'+e(clip.en).replaceAll('\n','<br>')+'</p><details><summary>Показать перевод</summary><p>'+e(clip.ru)+'</p></details></details>':'')+'</div>';
 }
 const textInput = () => '<label>Ваш ответ по-английски<textarea id="answer" lang="en" maxlength="500" rows="2" placeholder="Напишите фразу…"></textarea></label>';
-const matchIcons={'book-user':'📕',luggage:'🧳',ticket:'🎫'};
+const matchIcons={'book-user':'📕',luggage:'🧳',ticket:'🎫',tea:'🍵',juice:'🧃',blanket:'🛏️',water:'💧'};
 const moves={straight:'↑ Прямо',left:'← Налево',right:'→ Направо'};
 function routeCanvas(step) {
   return '<div class="airport-grid" aria-label="Схема терминала"><div class="airport-cell gate-cell" data-gate="B12">B12</div><div class="airport-cell"></div><div class="airport-cell gate-cell" data-gate="C8">C8</div><div class="airport-cell" data-corridor="left">Левый коридор</div><div class="airport-cell" data-cafe>Кафе</div><div class="airport-cell" data-corridor="right">Правый коридор</div><div></div><div class="airport-cell active-location" data-start>Вы здесь</div><div></div></div>'+
@@ -43,13 +43,16 @@ function clock(time) {
   return '<div class="clock" role="img" aria-label="Стрелочные часы. Время '+e(time)+'"><span class="twelve">12</span><span class="three">3</span><span class="six">6</span><span class="nine">9</span><i style="--angle:'+((hours%12)*30+minutes/2)+'deg"></i><b style="--angle:'+(minutes*6)+'deg"></b></div>';
 }
 function body(step,state) {
+  const travel=step.travelTicket;
   switch(step.type){
-    case 'scene': return (step.lines?.length?button('▶ Включить весь диалог','id="play-all"','primary'):'')+
+    case 'scene': return (step.pass ? ticket({...state.pass??flightPass,gate:'C8',time:'15:10'}) : '')+
+      (travel ? travelTicketCard(travel) : '')+
+      (step.lines?.length?button('▶ Включить весь диалог','id="play-all"','primary'):'')+
       '<div class="dialogue">'+(step.lines??[]).map(key=>'<article><b>'+e(recordings[key]?.speaker)+'</b>'+recording(key,true)+'</article>').join('')+'</div>';
     case 'vocab': return '<div class="word-grid">'+step.words.map(w=>'<article class="word"><strong lang="en">'+e(w.en)+'</strong><p>'+e(w.ru)+'</p><small lang="en">'+e(w.example)+'</small></article>').join('')+'</div>';
     case 'choice': return '<div class="options">'+step.options.map((x,i)=>button(e(x),'data-choice="'+i+'"')).join('')+'</div>';
     case 'build': return '<div id="built" class="token-box" lang="en" aria-label="Собранная фраза"></div><div class="options">'+step.tokens.map((x,i)=>button(e(x),'data-token="'+i+'" lang="en"')).join('')+'</div>'+button('Очистить','id="clear-tokens"');
-    case 'match': return '<div class="match">'+step.pairs.map((pair,i)=>'<label><span aria-hidden="true">'+(matchIcons[pair.icon]??'▣')+'</span><span class="sr">Предмет '+(i+1)+'</span><select data-match aria-label="Сопоставить предмет '+(i+1)+'"><option value="">Выберите слово</option>'+
+    case 'match': return '<div class="match">'+step.pairs.map((pair,i)=>'<label><span aria-hidden="true">'+(matchIcons[pair.icon]??'▣')+'</span><span class="sr">'+e(pair.ru??('Предмет '+(i+1)))+'</span><select data-match aria-label="Сопоставить предмет '+(i+1)+'"><option value="">Выберите слово</option>'+
       step.pairs.slice().reverse().map(w=>'<option>'+e(w.en)+'</option>').join('')+'</select></label>').join('')+'</div>';
     case 'board': return '<div class="board"><div class="board-header"><span>FLIGHT</span><span>DESTINATION</span><span>TIME</span><span>GATE</span></div>'+step.rows.map(row=>'<button type="button" data-gate-row="'+e(row.gate)+'"><span>'+e(row.flight)+'</span><span>'+e(row.city)+'</span><span>'+e(row.time)+'</span><strong>'+e(row.gate)+'</strong></button>').join('')+'</div>';
     case 'clock': return clock(step.time)+textInput();
@@ -63,13 +66,14 @@ const passive = ['scene','vocab','document'];
 const immediate=['choice','board','route'];
 export function renderStep(step,state) {
   const isPassive=passive.includes(step.type);
-  return '<h1 tabindex="-1">'+e(step.title??'Вспомните ответ')+'</h1><p class="step-prompt">'+e(step.prompt)+'</p>'+
+  return '<h1 tabindex="-1">'+e(step.title??'Вспомните ответ')+'</h1>'+String(step.prompt??'').split('\n\n').map(paragraph=>'<p class="step-prompt">'+e(paragraph)+'</p>').join('')+
     (step.audio?recording(step.audio,false):'')+body(step,state)+
     '<div id="feedback" aria-live="polite"></div><div class="step-actions">'+
-    (step.hint?button('Подсказка','id="hint"'):'')+
-    (step.audio?button('Текст аудио','id="reveal-audio" hidden'):'')+
+    (step.hint&&!step.assessment&&!step.transfer?button('Подсказка','id="hint"'):'')+
+    (step.audio&&!step.assessment&&!step.transfer?button('Текст аудио','id="reveal-audio"'):'')+
     (isPassive?button(step.kind==='issue'?'Взять талон':'Продолжить','id="continue"','primary'):
-      (immediate.includes(step.type)?'':button('Проверить','id="check"','primary'))+button('Продолжить','id="continue" hidden','primary'))+
+      (step.type==='speak'?button('Оставить речь без проверки','id="skip-speech"'):'')+
+      (immediate.includes(step.type)?'':button(step.assessment?'Сохранить ответ':'Проверить','id="check"','primary'))+button('Продолжить','id="continue" hidden','primary'))+
     '</div>';
 }
 export function bindStep(step,state,{next,mistake,cloud}) {
@@ -83,6 +87,9 @@ export function bindStep(step,state,{next,mistake,cloud}) {
   let busy=false;
   let chosen=[];
   let position=0;
+  let submitted=false;
+  let speech='unverified';
+  let transcript='';
   const setFeedback=(html,style)=>{get('feedback').innerHTML='<div class="feedback '+style+'">'+html+'</div>';};
   const showAudio=()=> {
     const clip=recordings[audioKey];
@@ -95,7 +102,18 @@ export function bindStep(step,state,{next,mistake,cloud}) {
   };
   if(get('reveal-audio'))get('reveal-audio').onclick=()=>{hints++;showAudio();};
   function showResult(correct,message,answer) {
+    if (submitted) return;
     attempts++;
+    if(get('skip-speech'))get('skip-speech').hidden=true;
+    if (step.assessment) {
+      success=correct;
+      submitted=true;
+      setFeedback('Ответ сохранён. Разбор будет после контрольной.','tip');
+      get('continue').hidden=false;
+      if(get('check'))get('check').hidden=true;
+      node.querySelectorAll('textarea,select,[data-choice],#record,#recognize').forEach(el=>el.disabled=true);
+      return;
+    }
     if(correct){
       success=true;
       setFeedback('<b>Задание выполнено</b><p>'+message+'</p>','good');
@@ -107,7 +125,7 @@ export function bindStep(step,state,{next,mistake,cloud}) {
     }
     mistake(step,answer);
     setFeedback('<b>Попробуйте ещё раз</b><p>'+message+'</p>'+
-      (attempts>=2?button('Разобрать ответ','id="explain"'):'') ,'try');
+      (attempts>=2||step.transfer?button('Разобрать ответ','id="explain"'):'') ,'try');
     if(get('explain'))get('explain').onclick=()=>{
       hints++;
       const model=step.answers?.[0];
@@ -116,24 +134,34 @@ export function bindStep(step,state,{next,mistake,cloud}) {
       get('guided-next').onclick=()=>{assisted=true;finish();};
     };
   }
-  function finish() { next({correct:success,hints,attempts,independent:success&&attempts===1&&!hints&&!assisted}); }
+  function finish() {
+    const independent=success&&attempts===1&&!hints&&!assisted;
+    const voice = step.type==='speak'
+      ? {speech:speech==='recognized' && get('answer').value!==transcript?'edited-transcript':speech}
+      : {};
+    next({correct:success,hints,attempts,independent,...voice});
+  }
+  if(get('skip-speech'))get('skip-speech').onclick=finish;
   get('continue').onclick=()=>{if(passive.includes(step.type))success=true;finish();};
   async function check(value) {
-    if(busy||success||!String(value??'').trim()) {
+    if(busy||success||submitted||!String(value??'').trim()) {
       if(!busy&&!success)setFeedback('Введите ответ или заполните все поля.','tip');
       return;
     }
     const local=accepts(step.answers,value);
-    const canAsk=['dialogue','challenge','write','speak'].includes(step.type);
+    const open=['dialogue','challenge','write','speak'].includes(step.type);
+    const canAsk=open&&!step.assessment&&!step.transfer;
     busy=true;
     if(get('check'))get('check').disabled=true;
     try {
       const evaluation=canAsk?await cloud({kind:'check',step:step.id,answer:value}):null;
       if(!node.isConnected)return;
       const success=local || evaluation?.communicated===true;
-      const info=e(evaluation?.feedback??(success?(step.explanation??'Ответ подходит к ситуации.'):(step.hint??'Сверьтесь с условиями и проверьте формулировку.')));
-      const details=evaluation?'<br>Коммуникация: '+(success?'цель достигнута':'цель пока не достигнута')+' · Грамматика: '+(evaluation.grammar?'корректно':'требует внимания'):'';
-      const scripted=success?characterReplies[step.id]:'';
+      const info=e(evaluation?.feedback??(success?(step.explanation??'Ответ подходит к ситуации.'):(open?'Фраза не совпала с офлайн-ключом. Попробуйте ещё или откройте образец после второй попытки.':step.hint??'Сверьтесь с условиями и проверьте формулировку.')));
+      const details=evaluation?'<br>Коммуникация: '+(success?'цель достигнута':'цель пока не достигнута')+' · Грамматика: '+(evaluation.grammar?'корректно':'требует внимания'):
+        open&&local&&step.answers?.[0]?'<br>Коммуникация: цель достигнута. Образец формы: <span lang="en">'+e(step.answers[0])+'</span>':'';
+
+      const scripted=success?(step.reply??characterReplies[step.id]):'';
       const replyText=evaluation?.reply||scripted;
       const reply=replyText?'<br><span lang="en">'+e(replyText)+'</span>':'';
       showResult(success,info+details+reply,value);
@@ -215,6 +243,7 @@ export function bindStep(step,state,{next,mistake,cloud}) {
         voiceUrl=URL.createObjectURL(new Blob(parts,{type:recorder.mimeType}));
         const player=document.createElement('audio');
         player.controls=true; player.src=voiceUrl;
+        speech='self-review';
         get('voice-playback').replaceChildren(player);
         status.textContent='Прослушайте свой ответ и запишите его в поле.';
         record.textContent='Записать заново';
@@ -235,7 +264,9 @@ export function bindStep(step,state,{next,mistake,cloud}) {
     recognition=new Speech();
     recognition.lang='en-GB';
     recognition.onresult=ev=>{
-      get('answer').value=ev.results[0][0].transcript;
+      transcript=ev.results[0][0].transcript;
+      speech='recognized';
+      get('answer').value=transcript;
       status.textContent='Сверьте распознанный текст с тем, что вы сказали.';
     };
     recognition.onerror=()=>{status.textContent='Речь не удалось распознать. Можно ввести ответ вручную.';};

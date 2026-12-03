@@ -1,3 +1,6 @@
+import { welcomeMissions } from './lessons/welcome.js';
+export { firstMissionReviews, welcomeCheckpoints } from './lessons/welcome.js';
+
 // The first answer is a model response. Other entries are equivalent replies
 // in this situation and may also be used for offline checking.
 const passportReplies = [
@@ -295,6 +298,7 @@ export const missions = [
       ]},
     ],
   },
+  ...welcomeMissions,
 ];
 
 export const chapters = [

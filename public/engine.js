@@ -20,7 +20,7 @@ export function schedule(previous, success, now = Date.now()) {
   return {level, due: now + intervals[level] * 86400000};
 }
 export function emptyProgress() {
-  return {version:1, missions:{}, results:{}, review:{}, mistakes:[], pass:null, diagnostic:null, settings:{ test:false, mode:'auto', rate:1, offline:false }};
+  return {version:1, missions:{}, results:{}, review:{}, evidence:{}, travelTicket:null, mistakes:[], pass:null, diagnostic:null, settings:{ test:false, mode:'auto', rate:1, offline:false }};
 }
 export function readProgress(storage) {
   const defaults = emptyProgress();
@@ -29,4 +29,19 @@ export function readProgress(storage) {
     if (saved?.version === 1) return {...defaults, ...saved, settings:{...defaults.settings, ...saved.settings}};
   } catch { /* Start with an empty profile if persistence is unavailable. */ }
   return defaults;
+}
+
+export function assessSteps(steps, results, threshold, required) {
+  const checked = steps.filter(step => step.answers?.length && step.type !== 'speak');
+  const correct = checked.filter(step => results[step.id]?.independent).length;
+  const needed = threshold < 1 ? Math.ceil(checked.length * threshold) : threshold;
+  const target = required.every(id => results[id]?.independent);
+  return {correct, total:checked.length, needed, target, passed:correct >= needed && target};
+}
+
+const dayMs=86400000;
+export function addEvidence(previous, now, transfer = false) {
+  const day=Math.floor(now/dayMs);
+  const first=previous?.first ?? day;
+  return {first, settled:!!previous?.settled || day-first>=7, transferred:!!previous?.transferred || transfer};
 }

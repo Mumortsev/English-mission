@@ -1,3 +1,5 @@
+import { welcomeRecordings } from './welcome.js';
+
 // Display text uses airport notation. The recordings pronounce flight IDs digit by digit.
 const lines = [
   ["mayaPassport", "Maya", "Good morning. May I see your passport, please?", "Доброе утро. Покажите, пожалуйста, ваш паспорт."],
@@ -20,6 +22,9 @@ const lines = [
   ["gateDictation", "Leo", "Turn left at the café.", "Поверните налево у кафе."]
 ];
 
-export const recordings = Object.fromEntries(lines.map(([key, speaker, en, ru]) =>
-  [key, { file: `./audio/${key}.mp3`, en, ru, speaker }]
-));
+export const recordings = {
+  ...Object.fromEntries(lines.map(([key, speaker, en, ru]) =>
+    [key, { file: `./audio/${key}.mp3`, en, ru, speaker }]
+  )),
+  ...welcomeRecordings,
+};

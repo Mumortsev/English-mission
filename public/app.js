@@ -1,5 +1,5 @@
-import { missions, chapters } from './content.js';
-import { stepsOf, flightPass, schedule, readProgress, emptyProgress } from './engine.js';
+import { missions, chapters, firstMissionReviews, welcomeCheckpoints } from './content.js';
+import { stepsOf, flightPass, schedule, readProgress, emptyProgress, assessSteps, addEvidence } from './engine.js';
 import { renderStep, bindStep, resetMedia } from './player.js';
 
 const root = document.querySelector('#app');
@@ -9,9 +9,14 @@ const pages = [
   ['ai','✧','Mission AI'], ['settings','⚙','Настройки']
 ];
 const assets = ['./art/check-in.webp','./art/gate.webp'];
+const course = missions.flatMap(mission=>[mission,...welcomeCheckpoints.filter(check=>check.after===mission.id)]);
 const stepLists = Object.fromEntries(missions.map(m => [m.id,stepsOf(m)]));
-const allSteps = Object.values(stepLists).flat();
-const terms = allSteps.flatMap(s => s.words ?? []);
+const reviewLists = Object.fromEntries(missions.map(m=>[m.id,m.review??firstMissionReviews[m.id]??[]]));
+const reviewSteps = Object.values(reviewLists).flat();
+const allSteps = [...Object.values(stepLists).flat(),...reviewSteps];
+const terms = [...new Map(allSteps.flatMap(s => s.words ?? []).map(word=>[word.en,word])).values()];
+const materialFor = m => m.variants?.[(state.missions[m.id]?.variant??0)%m.variants.length] ?? m;
+const stepsFor = m => stepLists[m.id] ?? stepsOf(materialFor(m));
 let state = readProgress(localStorage);
 let query = '';
 let reviewItem;
@@ -34,7 +39,16 @@ function save() {
   catch { storageError = true; }
 }
 const done = m => !!state.missions[m.id]?.done;
-const locked = m => m.id === 'gate' && !state.pass && !state.settings.test;
+const predecessor = m => course[course.indexOf(m)-1];
+const locked = m => !state.settings.test && predecessor(m) && !done(predecessor(m));
+const isOpenAnswer = step => ['write','challenge','dialogue','speak'].includes(step.type);
+function skillLabel(step) {
+  const modality=step.type==='speak'?'письменная форма устной реплики':
+    step.audio&&!isOpenAnswer(step)?'аудирование':
+    ['gap','build'].includes(step.type)?'языковая форма':
+    isOpenAnswer(step)?'письменная коммуникация':'чтение';
+  return step.skill+' · '+modality;
+}
 const due = () => Object.entries(state.review).filter(([, value]) => value.due <= Date.now()).map(([key]) => key);
 const countDone = () => missions.filter(done).length;
 const missionHref = m => 'lesson/'+m.id;
@@ -43,38 +57,50 @@ function top(label,title,body='') {
 }
 function missionCard(m,i) {
   const started = state.missions[m.id]?.index > 0;
-  return '<article class="mission-card"><div class="mission-image mission-image-'+i+'" style="--art:url('+assets[i]+')"><span class="badge">МИССИЯ 0'+(i+1)+'</span></div><div class="mission-copy"><div class="card-meta"><span>◷ 20–25 мин</span><span>'+ (done(m)?'✓ Завершено':locked(m)?'После Check-in':'Доступно') +'</span></div><h3 lang="en">'+m.title+'</h3><p>'+m.ru+'</p>'+
-    (locked(m)?href(missionHref(missions[0]),'Сначала Check-in','button subtle'):href(missionHref(m),done(m)?'Посмотреть результаты':started?'Продолжить':'Начать миссию','button '+(i===0?'primary':'subtle')))+ '</div></article>';
+  const previous = predecessor(m);
+  const art = assets[i===0?0:1];
+  return '<article class="mission-card"><div class="mission-image mission-image-'+i+'" style="--art:url('+art+')"><span class="badge">МИССИЯ 0'+(i+1)+'</span></div><div class="mission-copy"><div class="card-meta"><span>◷ '+(m.time??'20–25')+' мин</span><span>'+ (done(m)?'✓ Завершено':locked(m)?'После предыдущего этапа':'Доступно') +'</span></div><h3 lang="en">'+m.title+'</h3><p>'+m.ru+'</p>'+
+    (locked(m)?href(missionHref(previous),'Предыдущий этап','button subtle'):href(missionHref(m),done(m)?'Посмотреть результаты':started?'Продолжить':'Начать миссию','button '+(i===0?'primary':'subtle')))+ '</div></article>';
 }
 function home() {
-  const active = missions.find(m => !done(m));
+  const active = course.find(m => !done(m));
   return '<section class="hero"><div class="hero-content"><div class="eyebrow"><span class="live-dot"></span> '+chapterLabel+'</div><h1>Ваш английский.<br><em>Ваше путешествие.</em></h1><p>Первый рейс, новый город и разговоры, которые действительно нужны в дороге.</p>'+
     href(active?missionHref(active):'passport',active?(state.missions[active.id]?.index?'Продолжить миссию':'Начать путешествие'):'Открыть English Passport','button primary')+
     '</div><div class="hero-tag"><span>✈</span> ТЕРМИНАЛ ВЫЛЕТА <b>EM204</b></div></section>'+
-    '<section class="journey-heading"><div><div class="eyebrow">'+chapterLabel+'</div><h2>Первые миссии</h2></div>'+href('map','Вся карта','text-link')+'</section><div class="mission-grid">'+missions.map(missionCard).join('')+'</div>'+
+    '<section class="journey-heading"><div><div class="eyebrow">'+chapterLabel+'</div><h2>Миссии Welcome</h2></div>'+href('map','Вся карта','text-link')+'</section><div class="mission-grid">'+missions.map(missionCard).join('')+'</div>'+
     '<section class="lower-card"><div><h3>С чего начать?</h3><p>Короткая диагностика подскажет, какие фразы стоит потренировать.</p></div>'+href('diagnostic','Пройти диагностику','button subtle')+'</section>';
 }
 function mapPage() {
-  return top('МАРШРУТ','Карта путешествия','6 глав · 48 миссий · '+countDone()+' из 2 доступных завершено')+
-    '<div class="chapter-track">'+chapters.map(([name,ru,names],i)=>'<details class="chapter" '+(i===0?'open':'')+'><summary><span class="pin">'+String(i+1).padStart(2,'0')+'</span><span><b>'+name+'</b><small>'+ru+'</small></span><span class="future">'+(i===0?countDone()+' / 8':'В планах')+'</span></summary><ol>'+names.map((title,j)=>'<li>'+(i===0&&j<2&&!locked(missions[j])?href(missionHref(missions[j]),title,'text-link'):e(title)+' <small>'+(i===0&&j===1?'После Check-in':'В планах')+'</small>')+'</li>').join('')+'</ol></details>').join('')+'</div>';
+  const entry = item => '<li>'+(locked(item)?e(item.title)+' <small>После предыдущего этапа</small>':href(missionHref(item),e(item.title),'text-link')+(done(item)?' <small>✓</small>':''))+'</li>';
+  return top('МАРШРУТ','Карта путешествия','6 глав · 48 миссий · '+countDone()+' из 8 миссий Welcome завершено')+
+    '<div class="chapter-track">'+chapters.map(([name,ru,names],i)=>'<details class="chapter" '+(i===0?'open':'')+'><summary><span class="pin">'+String(i+1).padStart(2,'0')+'</span><span><b>'+name+'</b><small>'+ru+'</small></span><span class="future">'+(i===0?countDone()+' / 8':'В планах')+'</span></summary><ol>'+(i===0?course.map(entry).join(''):names.map(title=>'<li>'+e(title)+' <small>В планах</small></li>').join(''))+'</ol></details>').join('')+'</div>';
 }
 export function ticket(pass) {
   return '<div class="ticket"><div class="ticket-top"><span>✈ ENGLISH MISSION</span><span>BOARDING PASS</span></div><strong>'+e(pass.city)+'</strong><div class="ticket-grid">'+[['Flight',pass.flight],['Gate',pass.gate],['Boarding time',pass.time],['Seat',pass.seat]].map(([label,value])=>'<div><small>'+label+'</small><b>'+e(value)+'</b></div>').join('')+'</div></div>';
+}
+export function travelTicketCard(travel) {
+  return '<div class="ticket"><div class="ticket-top">TRAVEL TICKET</div><strong>'+e(travel.vehicle)+' · '+e(travel.destination)+'</strong><p style="color:inherit">£'+e(travel.price)+' · '+e(travel.time)+' · Platform '+e(travel.platform)+'</p></div>';
 }
 function passport() {
   const levels = {};
   for (const step of allSteps) {
     const result = state.results[step.id];
-    if (!result) continue;
-    const rank = result.independent && step.stage===5 ? 3 : result.correct && !result.hints ? 2 : 1;
-    levels[step.skill] = Math.max(levels[step.skill] ?? 0, rank);
+    const label=skillLabel(step);
+    const evidence = state.evidence[label];
+    if (!result&&!evidence) continue;
+    const rank = evidence?.transferred || (step.stage===5&&result?.independent) ? 4 : evidence?.settled ? 3 : evidence || result?.independent ? 2 : 1;
+    levels[label] = Math.max(levels[label] ?? 0, rank);
   }
+  const speechResults=allSteps.filter(s=>s.type==='speak').map(s=>state.results[s.id]).filter(Boolean);
   return top('ВАШ ПРОФИЛЬ','English Passport','Паспорт навыков, которые вы практиковали в миссиях.')+
     (state.pass?ticket(state.pass):'<p class="panel">Посадочный талон появится после прохождения Check-in.</p>')+
-    '<div class="panel"><h2>Освоенные навыки</h2>'+ (Object.keys(levels).length?Object.entries(levels).map(([skill,rank])=>'<div class="line"><strong>'+e(skill)+'</strong><span>'+['','Изучен','Закреплён','Применён в новой ситуации'][rank]+'</span></div>').join(''):'<p>Пройдите первую миссию, чтобы увидеть навыки.</p>')+'</div>';
+    (state.missions.gate?.done?'<p>Изменение посадки EM204: выход C8, 15:10.</p>':'')+
+    (state.travelTicket?travelTicketCard(state.travelTicket):'')+
+    '<div class="panel"><h2>Освоенные навыки</h2>'+ (Object.keys(levels).length?Object.entries(levels).map(([skill,rank])=>'<div class="line"><strong>'+e(skill)+'</strong><span>'+['','Знаком','В практике','Закреплён','Перенос подтверждён'][rank]+'</span></div>').join(''):'<p>Пройдите первую миссию, чтобы увидеть навыки.</p>')+'</div>'+
+    (speechResults.length?'<div class="panel"><h2>Устная практика</h2><p>Запись для самосверки: '+speechResults.filter(r=>r.speech==='self-review').length+'. Распознано браузером: '+speechResults.filter(r=>['recognized','edited-transcript'].includes(r.speech)).length+'. Устный ответ не проверен: '+speechResults.filter(r=>!r.speech||r.speech==='unverified').length+'.</p></div>':'');
 }
 function words() {
-  return top('СЛОВАРЬ','Дорожные выражения','Переводы и примеры из обеих миссий.')+
+  return top('СЛОВАРЬ','Дорожные выражения','Переводы и примеры из первой главы.')+
     '<label class="filter">Поиск по словарю <input id="word-filter" type="search" placeholder="Например, boarding" value="'+e(query)+'"></label><div id="word-results" class="word-grid">'+wordResults()+'</div>';
 }
 function wordResults() {
@@ -85,13 +111,24 @@ function errors() {
   return top('ПРАКТИКА','Мои ошибки','Вернитесь к своим ответам и попробуйте ещё раз.')+
     (state.mistakes.length?state.mistakes.slice().reverse().map(x=>'<article class="panel"><h3>'+e(x.title)+'</h3><p>Ваш ответ: <strong>'+e(x.answer)+'</strong></p><p>'+e(x.explanation)+'</p>'+href('review/'+x.id,'Потренировать','button subtle')+'</article>').join(''):'<p class="panel">Здесь будут ответы, которые стоит повторить.</p>');
 }
+function reviewTask(id) {
+  const original=allSteps.find(step=>step.id===id);
+  if(original) {
+    const mission=missions.find(m=>stepLists[m.id].some(step=>step.id===id));
+    const level=state.review[id]?.level??0;
+    const variants=mission?.review?.filter(v=>skillLabel(v)===skillLabel(original))??[];
+    if(level>0&&variants.length) return {...variants[(level-1)%variants.length],id,skill:original.skill};
+    return original;
+  }
+  const term=terms.find(t=>'word:'+t.en===id);
+  if(term)return {id,type:'write',title:'Вспомните выражение',prompt:term.ru,answers:[term.en],explanation:term.example,skill:'Лексика аэропорта'};
+}
 function review(id) {
   reviewItem = id || due()[0];
-  const step = allSteps.find(s=>s.id===reviewItem);
-  const term = terms.find(t=>'word:'+t.en===reviewItem);
+  const step = reviewTask(reviewItem);
   const next = Object.entries(state.review).sort((a,b)=>a[1].due-b[1].due)[0];
   return top('ИНТЕРВАЛЬНОЕ ПОВТОРЕНИЕ','Повторение',due().length+' карточек к повторению сегодня')+
-    (step||term?'<section class="panel">'+renderStep(step ?? {id:reviewItem,type:'write',title:'Вспомните выражение',prompt:term.ru,answers:[term.en],explanation:term.example},state)+'</section>':
+    (step?'<section class="panel">'+renderStep(step,state)+'</section>':
       '<div class="panel"><p>'+(next?'Ближайшая тренировка '+new Date(next[1].due).toLocaleDateString('ru')+'.':'Карточки появятся после первых заданий.')+'</p>'+
        (next?href('review/'+encodeURIComponent(next[0]),'Потренироваться сейчас','button subtle'):href('map','К карте','button subtle'))+'</div>');
 }
@@ -134,27 +171,53 @@ function diagnosticPage() {
     (task?'<section class="panel"><div class="eyebrow">ВОПРОС '+(diagnosticIndex+1)+' / 4</div><h2>'+e(task[0])+'</h2><div class="options">'+task[1].map((x,i)=>'<button class="button subtle" data-diag="'+i+'">'+e(x)+'</button>').join('')+'</div></section>':
     '<section class="panel"><h2>'+score+' из 4</h2><p>'+(score<3?'Начните с Check-in и воспользуйтесь подсказками на репетиции.':'Начните с Check-in и попробуйте самостоятельные задания без подсказок.')+'</p>'+href(missionHref(missions[0]),'К первой миссии','button primary')+' <button id="redo-diagnostic" class="button subtle">Пройти снова</button></section>');
 }
+function lessonResult(m,list) {
+  const final=m.variants?list:list.filter(step=>step.stage===5);
+  const status=m.threshold?assessSteps(final,state.results,m.threshold,materialFor(m).key):null;
+  const next=course[course.indexOf(m)+1];
+  const passed=status?.passed??true;
+  const previousPass=done(m);
+  const after=next?href(missionHref(next),e(next.title),'button primary'):href('passport','Открыть English Passport','button primary');
+  const speech=final.filter(step=>step.type==='speak').map(step=>state.results[step.id]?.speech);
+  const corrections=final.filter(step=>step.answers?.length&&step.type!=='speak'&&!state.results[step.id]?.independent);
+  const remedy=(m.variants?missions.slice(m.after==='on-the-plane'?0:4,m.after==='on-the-plane'?4:8):[m])
+    .flatMap(mission=>reviewLists[mission.id].slice(0,2));
+  return top(chapterLabel,e(m.title),passed||previousPass?'Этап завершён':'Нужна ещё одна попытка')+
+    '<section class="panel"><h2>'+ (m.id==='check-in'?'Вы зарегистрированы':m.id==='gate'?'Вы нашли новый выход':m.variants?'Итоги контрольной':'Итоги переноса')+'</h2>'+
+    '<p>Самостоятельно: '+(status?status.correct+' из '+status.total+' · порог '+status.needed+' · ключевая цель '+(status.target?'достигнута':'пока не достигнута'):final.filter(step=>state.results[step.id]?.independent).length+' из '+final.length)+'.</p>'+
+    (state.missions[m.id]?.seconds?'<p>Активное время на заданиях: '+Math.max(1,Math.round(state.missions[m.id].seconds/60))+' мин.</p>':'')+
+    (speech.length?'<p>Устная практика отдельно: '+speech.filter(x=>x==='self-review').length+' записано для самосверки, '+speech.filter(x=>['recognized','edited-transcript'].includes(x)).length+' распознано, '+speech.filter(x=>!x||x==='unverified').length+' без проверки речи.</p>':'')+
+    (m.id==='check-in'&&state.pass?ticket(state.pass):'')+
+    (corrections.length&&status?'<details><summary>Разбор заданий</summary>'+corrections.map(step=>'<p><strong>'+e(step.title)+'</strong><br>'+e(step.explanation)+'</p>').join('')+'</details>':'')+
+    (!passed&&remedy.length?'<h3>Перед новой попыткой</h3><div class="options">'+remedy.map(step=>href('review/'+step.id,e(step.title),'button subtle')).join('')+'</div>':'')+
+    '<div class="options">'+(passed||previousPass?after:'')+href('review','К повторению','button subtle')+
+    (m.variants&&passed?'':'<button id="restart" class="button subtle">'+(m.variants?'Начать другой вариант':passed?'Пройти ещё раз':'Повторить перенос')+'</button>')+'</div></section>';
+}
 function lesson(m, rawIndex) {
-  if (!m || locked(m)) return top(chapterLabel,'Сначала Check-in','Чтобы начать вторую миссию, получите посадочный талон.')+href(missionHref(missions[0]),'К регистрации','button primary');
-  const list = stepLists[m.id];
-  const index = state.settings.test && rawIndex !== undefined && /^\d+$/.test(rawIndex) ? Math.min(+rawIndex,list.length-1) : state.missions[m.id]?.index ?? 0;
-  if (index >= list.length) {
-    const final = list.filter(s=>s.stage===5);
-    const independent = final.filter(s=>state.results[s.id]?.independent).length;
-    return top(chapterLabel,m.title,'Миссия завершена')+'<section class="panel"><h2>'+ (m.id==='check-in'?'Вы зарегистрированы':'Вы нашли новый выход')+'</h2><p>Самостоятельно с первой попытки: '+independent+' из '+final.length+' финальных заданий.</p>'+
-      (m.id==='check-in'&&state.pass?ticket(state.pass):'')+'<div class="options">'+href(m.id==='check-in'?missionHref(missions[1]):'passport',m.id==='check-in'?'Find Your Gate':'Открыть English Passport','button primary')+
-      href('review','К повторению','button subtle')+'<button id="restart" class="button subtle">Пройти ещё раз</button></div></section>';
+  if (!m) return top(chapterLabel,'Миссия недоступна')+href('map','К карте','button primary');
+  if (locked(m)) {
+    const previous=predecessor(m);
+    return top(chapterLabel,e(m.title),'Сначала завершите предыдущий этап.')+href(missionHref(previous),e(previous.title),'button primary');
   }
+  const list = stepsFor(m);
+  const index = state.settings.test && rawIndex !== undefined && /^\d+$/.test(rawIndex) ? Math.min(+rawIndex,list.length-1) : state.missions[m.id]?.index ?? 0;
+  if (index >= list.length) return lessonResult(m,list);
   const step = list[index];
+  const timings=m.time?[3,4,5,6,4,4,1]:stageMinutes;
   return '<div class="lesson-top">'+href('map','‹ К карте','text-link')+'<span>'+e(m.title)+'</span><span>'+ (index+1)+' / '+list.length+'</span></div>'+
-    '<progress aria-label="Прогресс миссии" max="'+list.length+'" value="'+index+'"></progress><div class="stage-nav">'+m.stages.map((s,i)=>'<span class="'+(i===step.stage?'current':i<step.stage?'past':'')+'" title="'+e(s.title)+'">'+ (state.settings.test?href(missionHref(m)+'/'+list.findIndex(x=>x.stage===i),String(i+1),'stage-link'):i+1)+'</span>').join('')+'</div>'+
-    '<section class="panel lesson-panel"><div class="eyebrow">ЭТАП '+(step.stage+1)+' / '+e(m.stages[step.stage].title)+' · '+stageMinutes[step.stage]+' мин</div>'+(step.type==='dialogue'?'<div class="speaker-strip"><img src="'+assets[m.id==='check-in'?0:1]+'" alt=""><span><strong>'+(m.id==='check-in'?'Майя':'Лео')+'</strong><small>'+e(modeName())+'</small></span></div>':'')+renderStep(step,state)+'</section>';
+    '<progress aria-label="Прогресс миссии" max="'+list.length+'" value="'+index+'"></progress><div class="stage-nav">'+materialFor(m).stages.map((s,i)=>'<span class="'+(i===step.stage?'current':i<step.stage?'past':'')+'" title="'+e(s.title)+'">'+ (state.settings.test?href(missionHref(m)+'/'+list.findIndex(x=>x.stage===i),String(i+1),'stage-link'):i+1)+'</span>').join('')+'</div>'+
+    '<section class="panel lesson-panel"><div class="eyebrow">'+(m.variants?'ВАРИАНТ '+((state.missions[m.id]?.variant??0)%m.variants.length+1)+' · 75% И КЛЮЧЕВАЯ ЦЕЛЬ':'ЭТАП '+(step.stage+1)+' / '+e(m.stages[step.stage].title)+' · '+timings[step.stage]+' мин')+'</div>'+
+    (step.type==='dialogue'&&['check-in','gate'].includes(m.id)?'<div class="speaker-strip"><img src="'+assets[m.id==='check-in'?0:1]+'" alt=""><span><strong>'+(m.id==='check-in'?'Майя':'Лео')+'</strong><small>'+e(modeName())+'</small></span></div>':'')+renderStep(step,state)+'</section>';
 }
 function storeStep(step, result, reviewMode) {
-  const canReview=reviewMode||step.answers||['match','route','board'].includes(step.type);
+  const canReview=!step.assessment&&(reviewMode||step.answers||['match','route','board'].includes(step.type));
   if (canReview && (!result.correct || result.hints)) {
     state.review[step.id] = schedule(state.review[step.id], false);
   } else if (canReview && (reviewMode || !state.review[step.id])) state.review[step.id] = schedule(state.review[step.id], true);
+  if(result.independent&&!step.assessment&&step.skill) {
+    const label=skillLabel(step);
+    state.evidence[label]=addEvidence(state.evidence[label],Date.now(),!reviewMode&&(step.transfer||step.stage===5));
+  }
   if (!reviewMode) {
     state.results[step.id] = result;
     for (const word of step.words ?? []) {
@@ -167,7 +230,7 @@ function storeStep(step, result, reviewMode) {
 function render() {
   const route = location.hash.slice(1) || 'home';
   const [page,id,raw] = route.split('/');
-  const m = missions.find(x=>x.id===id);
+  const m = course.find(x=>x.id===id);
   if (route!==lastRoute) { resetMedia(); root.classList.remove('menu-open'); lastRoute=route; }
   const pagesHtml = {home,map:mapPage,words,review:()=>review(id?decodeURIComponent(id):undefined),errors,passport,ai,settings,diagnostic:diagnosticPage,lesson:()=>lesson(m,raw)};
   const content = (pagesHtml[page] ?? home)();
@@ -181,10 +244,9 @@ function render() {
   };
   if(page==='lesson' && m && !locked(m)) bindLesson(m,raw);
   if(page==='review' && reviewItem) {
-    const step = allSteps.find(s=>s.id===reviewItem);
-    const term = terms.find(t=>'word:'+t.en===reviewItem);
-    if(step||term) bindStep(step ?? {id:reviewItem,type:'write',answers:[term.en],explanation:term.example},state,{
-      mistake, next:result=>{storeStep(step??{id:reviewItem},result,true); if (id) location.hash='review'; else render();}, cloud
+    const step = reviewTask(reviewItem);
+    if(step) bindStep(step,state,{
+      mistake, next:result=>{resetMedia();storeStep(step,result,true); if (id) location.hash='review'; else render();}, cloud
     });
   }
   if(page==='words') document.querySelector('#word-filter').oninput = ev => {
@@ -201,13 +263,20 @@ function mistake(step,answer) {
   save();
 }
 function bindLesson(m,rawIndex) {
-  const list=stepLists[m.id];
+  const list=stepsFor(m);
   const testJump=state.settings.test && rawIndex!==undefined && /^\d+$/.test(rawIndex);
-  const index=testJump ? Math.min(+rawIndex,list.length-1) : state.missions[m.id]?.index??0;
+  const current=state.missions[m.id]??{index:0};
+  const index=testJump ? Math.min(+rawIndex,list.length-1) : current.index;
   const restart=document.querySelector('#restart');
-  if(restart) restart.onclick=()=>{state.missions[m.id]={...state.missions[m.id],index:0}; save(); render();};
+  if(restart) restart.onclick=()=>{
+    const failed=m.threshold&&!done(m);
+    const start=failed&&!m.variants?list.findIndex(step=>step.stage===5):0;
+    state.missions[m.id]={...current,index:start,variant:(current.variant??0)+(m.variants?1:0)};
+    save(); render();
+  };
   if(!list[index]) return;
   const step=list[index];
+  const startTime=performance.now();
   bindStep(step,state,{
     cloud,mistake:testJump?()=>{}:mistake,
     next:result=>{
@@ -215,7 +284,12 @@ function bindLesson(m,rawIndex) {
       if(testJump) { location.hash=index+1<list.length?missionHref(m)+'/'+(index+1):'map'; return; }
       storeStep(step,result,false);
       if(step.kind==='issue') state.pass={...flightPass};
-      state.missions[m.id]={index:index+1,done:done(m)||index+1===list.length};
+      if(step.travelTicket) state.travelTicket=step.travelTicket;
+      const final=m.variants?list:list.filter(item=>item.stage===5);
+      const passed=index+1===list.length&&(!m.threshold||assessSteps(final,state.results,m.threshold,materialFor(m).key).passed);
+      if(passed) for(const card of reviewLists[m.id]??[]) state.review[card.id]??=schedule(null,true);
+      state.missions[m.id]={...current,index:index+1,done:done(m)||passed,
+        seconds:(current.seconds??0)+Math.min(300,Math.round((performance.now()-startTime)/1000))};
       save(); render(); document.querySelector('.lesson-panel h1, .page-title h1')?.focus(); window.scrollTo(0,0);
     }
   });
