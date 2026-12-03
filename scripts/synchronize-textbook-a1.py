@@ -23,7 +23,7 @@ for i,item in enumerate(seq):
     nxt=f"[Следующее: {ids[i+1]}]({ids[i+1]}.md)" if i+1<len(ids) else "[Завершение уровня](../A1.md)"
     nav=prev+" · [Оглавление A1](../A1.md) · "+nxt
     rest=body[heading.end():].strip()
-    rest=re.sub(r"^.*\[Оглавление A1\]\(\.\./A1\.md\).*\[Следующее.*$","",rest,flags=re.M)
+    rest=re.sub(r"^.*\[Оглавление A1\]\(\.\./A1\.md\).*\[(?:Следующее:|Завершение уровня\]).*$","",rest,flags=re.M)
     rest=re.sub(r"^\[Оглавление A1\]\(\.\./A1\.md\)\s*·.*$","",rest,flags=re.M)
     rest=re.sub(r"^Занятие \d+ из \d+\.\s*","",rest,flags=re.M)
     rest=re.sub(r"\n{3,}","\n\n",rest).strip()
@@ -34,6 +34,7 @@ for i,item in enumerate(seq):
             note+=f" [Звуковая модель](../../audio/A1/{aid}-MODEL.mp3)."
         rest=note+"\n\n"+rest
     new=f"# {heading.group(1)}\n\n{nav}\n\nЗанятие {i+1} из {len(ids)}.\n\n{rest}\n\n{nav}\n"
+    assert new.splitlines().count(nav)==2, f"duplicate navigation: {item['id']}"
     if new!=body: path.write_text(new,encoding="utf-8")
     report["navigation_checked"]+=1
     if new.count("<details>")!=new.count("</details>"): report["unbalanced_details"].append(aid)
