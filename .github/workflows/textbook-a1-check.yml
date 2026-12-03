@@ -1,0 +1,37 @@
+name: Validate and synchronize A1 textbook
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/synchronize-textbook-a1.py'
+      - 'docs/textbook/course/A1_SEQUENCE.json'
+      - '.github/workflows/textbook-a1-check.yml'
+permissions:
+  contents: write
+concurrency:
+  group: textbook-a1-navigation
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Synchronize and validate all A1 navigation
+        run: python scripts/synchronize-textbook-a1.py
+      - name: Save A1 navigation and technical report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/textbook/course/A1/ docs/textbook/course/A1_TECHNICAL_REPORT.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Synchronize and validate all A1 lesson navigation"
+          git pull --rebase origin main
+          git push origin HEAD:main

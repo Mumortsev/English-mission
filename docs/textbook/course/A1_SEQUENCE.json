@@ -84,6 +84,10 @@
     "path": "A1/A1-DIALOG-003.md"
   },
   {
+    "id": "A1-WRITE-003",
+    "path": "A1/A1-WRITE-003.md"
+  },
+  {
     "id": "A1-V003-2",
     "path": "A1/A1-V003-2.md"
   },
@@ -200,6 +204,10 @@
     "path": "A1/A1-DIALOG-007.md"
   },
   {
+    "id": "A1-WRITE-007",
+    "path": "A1/A1-WRITE-007.md"
+  },
+  {
     "id": "A1-V008-1",
     "path": "A1/A1-V008-1.md"
   },
@@ -302,6 +310,10 @@
   {
     "id": "A1-DIALOG-011",
     "path": "A1/A1-DIALOG-011.md"
+  },
+  {
+    "id": "A1-WRITE-011",
+    "path": "A1/A1-WRITE-011.md"
   },
   {
     "id": "A1-V011-2",
@@ -424,6 +436,10 @@
     "path": "A1/A1-DIALOG-014.md"
   },
   {
+    "id": "A1-WRITE-014",
+    "path": "A1/A1-WRITE-014.md"
+  },
+  {
     "id": "A1-V014-2",
     "path": "A1/A1-V014-2.md"
   },
@@ -462,6 +478,10 @@
   {
     "id": "A1-R02",
     "path": "A1/A1-R02.md"
+  },
+  {
+    "id": "A1-REVIEW-015",
+    "path": "A1/A1-REVIEW-015.md"
   },
   {
     "id": "A1-C01",
@@ -636,6 +656,10 @@
     "path": "A1/A1-DIALOG-019.md"
   },
   {
+    "id": "A1-WRITE-019",
+    "path": "A1/A1-WRITE-019.md"
+  },
+  {
     "id": "A1-V019-2",
     "path": "A1/A1-V019-2.md"
   },
@@ -650,6 +674,10 @@
   {
     "id": "A1-SP02",
     "path": "A1/A1-SP02.md"
+  },
+  {
+    "id": "A1-REVIEW-019",
+    "path": "A1/A1-REVIEW-019.md"
   },
   {
     "id": "A1-C02",
@@ -804,6 +832,10 @@
     "path": "A1/A1-DIALOG-024.md"
   },
   {
+    "id": "A1-WRITE-024",
+    "path": "A1/A1-WRITE-024.md"
+  },
+  {
     "id": "A1-R08",
     "path": "A1/A1-R08.md"
   },
@@ -866,6 +898,10 @@
   {
     "id": "A1-RD02-2",
     "path": "A1/A1-RD02-2.md"
+  },
+  {
+    "id": "A1-REVIEW-026",
+    "path": "A1/A1-REVIEW-026.md"
   },
   {
     "id": "A1-C03",
@@ -950,6 +986,10 @@
   {
     "id": "A1-DIALOG-029",
     "path": "A1/A1-DIALOG-029.md"
+  },
+  {
+    "id": "A1-WRITE-029",
+    "path": "A1/A1-WRITE-029.md"
   },
   {
     "id": "A1-R10",
@@ -1044,6 +1084,10 @@
     "path": "A1/A1-DIALOG-032.md"
   },
   {
+    "id": "A1-WRITE-032",
+    "path": "A1/A1-WRITE-032.md"
+  },
+  {
     "id": "A1-R11",
     "path": "A1/A1-R11.md"
   },
@@ -1082,6 +1126,10 @@
   {
     "id": "A1-R12",
     "path": "A1/A1-R12.md"
+  },
+  {
+    "id": "A1-REVIEW-033",
+    "path": "A1/A1-REVIEW-033.md"
   },
   {
     "id": "A1-C04",
