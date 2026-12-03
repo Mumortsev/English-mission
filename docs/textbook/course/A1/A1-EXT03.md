@@ -2,7 +2,11 @@
 
 [Предыдущее: A1-R10](A1-R10.md) · [Оглавление A1](../A1.md) · [Следующее: A1-P1](A1-P1.md)
 
-Занятие 115 из 134. Направление: комплексная практика.
+Занятие 250 из 286.
+
+[Аудиозапись к занятию](../../audio/A1/A1-EXT03.mp3) — используйте после проверки звучания.
+
+Направление: комплексная практика.
 
 Сначала определите цель и прочитайте вопросы. Слушайте дважды: общий смысл, затем детали. Скрипт открывайте после ответа. Без проверенного звука аудирование не выполнено.
 
@@ -23,8 +27,6 @@ Mia lives in a small flat on the second floor. There are two bedrooms and a kitc
 
 </details>
 
-
-
 ### Говорение и письмо
 
 Опишите свою квартиру или вымышленную квартиру. Пригласите гостя и спросите, что он хочет есть.
@@ -37,8 +39,6 @@ Mia lives in a small flat on the second floor. There are two bedrooms and a kitc
 Слух: 1. At the front door. 2. Twelve and twenty. 3. Bread and apples. 4. No.
 
 </details>
-
-
 
 Исходный материал: [EXTENSIVE_SKILLS_PRACTICE_01](../../EXTENSIVE_SKILLS_PRACTICE_01.md).
 

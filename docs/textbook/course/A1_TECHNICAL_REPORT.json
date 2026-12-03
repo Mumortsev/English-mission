@@ -1,0 +1,225 @@
+{
+  "lessons": 286,
+  "types": {
+    "лексика": 132,
+    "языковая форма": 33,
+    "грамматическая практика": 33,
+    "произношение": 16,
+    "интеграция навыков": 24,
+    "говорение": 17,
+    "письмо": 10,
+    "углубление формы": 2,
+    "чтение": 3,
+    "аудирование": 2,
+    "повторение": 4,
+    "контроль": 4,
+    "комплексная практика": 4,
+    "итоговый контроль": 2
+  },
+  "navigation_checked": 286,
+  "missing_markdown_links": [],
+  "missing_audio_links": [
+    [
+      "A1-001-PLUS-1",
+      "../../audio/A1/A1-001-PLUS-1.mp3"
+    ],
+    [
+      "A1-001-PLUS-2",
+      "../../audio/A1/A1-001-PLUS-2.mp3"
+    ],
+    [
+      "A1-SOUND-001",
+      "../../audio/A1/A1-SOUND-001-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-001",
+      "../../audio/A1/A1-SOUND-001.mp3"
+    ],
+    [
+      "A1-003-PLUS-5",
+      "../../audio/A1/A1-003-PLUS-5.mp3"
+    ],
+    [
+      "A1-003-PLUS-6",
+      "../../audio/A1/A1-003-PLUS-6.mp3"
+    ],
+    [
+      "A1-004-PLUS-1",
+      "../../audio/A1/A1-004-PLUS-1.mp3"
+    ],
+    [
+      "A1-SOUND-004",
+      "../../audio/A1/A1-SOUND-004-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-004",
+      "../../audio/A1/A1-SOUND-004.mp3"
+    ],
+    [
+      "A1-005-PLUS-1",
+      "../../audio/A1/A1-005-PLUS-1.mp3"
+    ],
+    [
+      "A1-006-PLUS-1",
+      "../../audio/A1/A1-006-PLUS-1.mp3"
+    ],
+    [
+      "A1-SOUND-006",
+      "../../audio/A1/A1-SOUND-006-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-006",
+      "../../audio/A1/A1-SOUND-006.mp3"
+    ],
+    [
+      "A1-SOUND-008",
+      "../../audio/A1/A1-SOUND-008-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-008",
+      "../../audio/A1/A1-SOUND-008.mp3"
+    ],
+    [
+      "A1-010-PLUS-1",
+      "../../audio/A1/A1-010-PLUS-1.mp3"
+    ],
+    [
+      "A1-SOUND-010",
+      "../../audio/A1/A1-SOUND-010-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-010",
+      "../../audio/A1/A1-SOUND-010.mp3"
+    ],
+    [
+      "A1-011-PLUS-5",
+      "../../audio/A1/A1-011-PLUS-5.mp3"
+    ],
+    [
+      "A1-011-PLUS-6",
+      "../../audio/A1/A1-011-PLUS-6.mp3"
+    ],
+    [
+      "A1-012-PLUS-1",
+      "../../audio/A1/A1-012-PLUS-1.mp3"
+    ],
+    [
+      "A1-SOUND-012",
+      "../../audio/A1/A1-SOUND-012-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-012",
+      "../../audio/A1/A1-SOUND-012.mp3"
+    ],
+    [
+      "A1-013-PLUS-1",
+      "../../audio/A1/A1-013-PLUS-1.mp3"
+    ],
+    [
+      "A1-014-PLUS-7",
+      "../../audio/A1/A1-014-PLUS-7.mp3"
+    ],
+    [
+      "A1-014-PLUS-8",
+      "../../audio/A1/A1-014-PLUS-8.mp3"
+    ],
+    [
+      "A1-016-PLUS-1",
+      "../../audio/A1/A1-016-PLUS-1.mp3"
+    ],
+    [
+      "A1-016-PLUS-2",
+      "../../audio/A1/A1-016-PLUS-2.mp3"
+    ],
+    [
+      "A1-017-PLUS-5",
+      "../../audio/A1/A1-017-PLUS-5.mp3"
+    ],
+    [
+      "A1-017-PLUS-6",
+      "../../audio/A1/A1-017-PLUS-6.mp3"
+    ],
+    [
+      "A1-SOUND-017",
+      "../../audio/A1/A1-SOUND-017-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-017",
+      "../../audio/A1/A1-SOUND-017.mp3"
+    ],
+    [
+      "A1-018-PLUS-1",
+      "../../audio/A1/A1-018-PLUS-1.mp3"
+    ],
+    [
+      "A1-018-PLUS-2",
+      "../../audio/A1/A1-018-PLUS-2.mp3"
+    ],
+    [
+      "A1-019-PLUS-5",
+      "../../audio/A1/A1-019-PLUS-5.mp3"
+    ],
+    [
+      "A1-019-PLUS-6",
+      "../../audio/A1/A1-019-PLUS-6.mp3"
+    ],
+    [
+      "A1-SOUND-019",
+      "../../audio/A1/A1-SOUND-019-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-019",
+      "../../audio/A1/A1-SOUND-019.mp3"
+    ],
+    [
+      "A1-020-PLUS-1",
+      "../../audio/A1/A1-020-PLUS-1.mp3"
+    ],
+    [
+      "A1-020-PLUS-2",
+      "../../audio/A1/A1-020-PLUS-2.mp3"
+    ],
+    [
+      "A1-021-PLUS-5",
+      "../../audio/A1/A1-021-PLUS-5.mp3"
+    ],
+    [
+      "A1-025-PLUS-1",
+      "../../audio/A1/A1-025-PLUS-1.mp3"
+    ],
+    [
+      "A1-SOUND-025",
+      "../../audio/A1/A1-SOUND-025-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-025",
+      "../../audio/A1/A1-SOUND-025.mp3"
+    ],
+    [
+      "A1-029-PLUS-7",
+      "../../audio/A1/A1-029-PLUS-7.mp3"
+    ],
+    [
+      "A1-029-PLUS-8",
+      "../../audio/A1/A1-029-PLUS-8.mp3"
+    ],
+    [
+      "A1-SOUND-029",
+      "../../audio/A1/A1-SOUND-029-MODEL.mp3"
+    ],
+    [
+      "A1-SOUND-029",
+      "../../audio/A1/A1-SOUND-029.mp3"
+    ],
+    [
+      "A1-032-PLUS-6",
+      "../../audio/A1/A1-032-PLUS-6.mp3"
+    ],
+    [
+      "A1-032-PLUS-7",
+      "../../audio/A1/A1-032-PLUS-7.mp3"
+    ]
+  ],
+  "unbalanced_details": [],
+  "status": "technical checks only; independent language and audio review pending"
+}
