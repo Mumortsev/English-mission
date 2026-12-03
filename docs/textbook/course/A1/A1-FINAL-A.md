@@ -189,7 +189,7 @@ Hi, this is Emma. I'm at the sports centre. The swimming class is full today. We
 
 ### Возможный письменный ответ
 Alex Reed; Spain; 12 Green Street; 0700 123 456.
-Hi Jo! I'm at the library. I'm free at twelve. Let's meet at the café next to the library. Can you come? Please tell me. See you soon!
+Hi Jo! I'm at the library now. I'm free at twelve. Let's meet at the small café next to the library. Can you come at twelve? Please text me today. See you soon!
 
 Допустимы иные естественные ответы, если задача выполнена. Для пунктов с двумя фактами начислите по 0,5. Не штрафуйте дважды за одну ошибку, если она не мешает другому независимому заданию.
 
