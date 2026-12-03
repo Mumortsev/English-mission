@@ -833,10 +833,10 @@
     "listening_review": "pending"
   },
   "A1-LISTEN-R03": {
-    "duration_seconds": 25.42,
-    "bytes": 204140,
-    "sha256": "013018aa64f2d148e9c436818386386fc732c98d8f4d18223c0634cf9897537f",
-    "source_text_sha256": "88acaefaeae760e930f2e8ae6943278aa4efd372963abe131cb490ceaded15b3",
+    "duration_seconds": 25.11,
+    "bytes": 201644,
+    "sha256": "e1cdf3d1444286269bf4c09f568be3cdcd33d9326a4670dfc31cc53271c7c4c8",
+    "source_text_sha256": "5c1d36d440fae86c2e39869a49876c9284ff697325889af20c7a228ce25ef330",
     "listening_review": "pending"
   },
   "A1-LISTEN-R04": {
@@ -858,6 +858,48 @@
     "bytes": 229676,
     "sha256": "8fce8d3a5e75f6513a6c99fe15893a1f14ed65197c26e7ec310186269a115813",
     "source_text_sha256": "2331762bad57dab8011e3db789963e853eacb4e105e31aaa7cc9942007652320",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R07": {
+    "duration_seconds": 36.43,
+    "bytes": 292268,
+    "sha256": "974c886ac69be546090b5ff7b0e87043582bbe2e71a16dc02c5305490f695770",
+    "source_text_sha256": "af983db8f44a940ac32947027d91e1486558db33f4de3cba7899dd1750d3d98c",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R08": {
+    "duration_seconds": 28.32,
+    "bytes": 227180,
+    "sha256": "f8e0f4405ebf97685b58988c3def88fd10a0c2de780d5d2d6ef56a2b8e7b8394",
+    "source_text_sha256": "ac447d11b9ec46e6df8804c7cd8238d100c19a79ac7a75108fd208c60965937d",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R09": {
+    "duration_seconds": 29.65,
+    "bytes": 237932,
+    "sha256": "401487e72a66ff2457bac735f9249fd29b276f98af0f8057829af9111d9046d0",
+    "source_text_sha256": "d1396de8bdcf7f9cefb6ec4965b2aa4db9420697066285c2d176153e87694e82",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R10": {
+    "duration_seconds": 30.61,
+    "bytes": 245612,
+    "sha256": "d370233802524f86a4ca6e6ca06c5296c2ef4d901574085b48a6beae48679c27",
+    "source_text_sha256": "25131540874b896cf385ab308bd529c7e6791e61341695aad2cb8386d0ff68a0",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R11": {
+    "duration_seconds": 32.33,
+    "bytes": 259436,
+    "sha256": "4afd6409b68feeca05500e638c121a3519f4a454b2d39153194394736fb7fe97",
+    "source_text_sha256": "86b4fe2219b8f2316c5d09768192ece3680967858111437934aa101694b5217e",
+    "listening_review": "pending"
+  },
+  "A1-LISTEN-R12": {
+    "duration_seconds": 32.93,
+    "bytes": 264236,
+    "sha256": "51184efd62c7b966ffdf5efcc467b90c1822c5862d54faa36d88276d64b4935e",
+    "source_text_sha256": "7224ed2232063c99b274189ec11e7072361a17a3a303a75d8e8e60d5701bff55",
     "listening_review": "pending"
   },
   "A1-PH-ED": {
@@ -931,17 +973,17 @@
     "listening_review": "pending"
   },
   "A1-PH04": {
-    "duration_seconds": 12.96,
-    "bytes": 104300,
-    "sha256": "7010fcd6d5f3814283c8ea119c3527d32a404b7340fcbffb5e147c8947af6d4a",
-    "source_text_sha256": "ca1e20ac2ab60c55ec37bbae76702a08938cc66dc3a161a5e7da34f99ba732df",
+    "duration_seconds": 13.29,
+    "bytes": 106988,
+    "sha256": "742b9e48929157e4890250c7aae5407c1b99614ce478cc715da015a44aa1fcf0",
+    "source_text_sha256": "fed5643bbf21b3657e769a7b437f896d42831bc4b534689ccc382186a846d21a",
     "listening_review": "pending"
   },
   "A1-PH04-MODEL": {
-    "duration_seconds": 16.28,
-    "bytes": 130988,
-    "sha256": "d5588ff0019cddd25ce0e30d2f1e188df84c0081d0ec1aeba8fa7f905158b90e",
-    "source_text_sha256": "475ef1cc62a2b991ef3b177eddf5a50a334b4407796223380c06c607dca13f35",
+    "duration_seconds": 31.29,
+    "bytes": 250988,
+    "sha256": "fc2c059014a9992e56606f13d68553e5b24fd22292eae64c400b84dfef044506",
+    "source_text_sha256": "f34d6911091f2f7a9130f6643f4f18aa78935de343e026bf3a32edf47c4044aa",
     "listening_review": "pending"
   },
   "A1-R01": {
@@ -1127,10 +1169,10 @@
     "listening_review": "pending"
   },
   "A1-SOUND-019": {
-    "duration_seconds": 9.85,
-    "bytes": 79532,
-    "sha256": "d0968eee7e828422deaee635954db4b587166968a91054573409af7250376074",
-    "source_text_sha256": "c227fc13a2d9a6fc238245452a401391cac7e555002114f31c872bb8c30be106",
+    "duration_seconds": 11.25,
+    "bytes": 90668,
+    "sha256": "c21ea12c194e83056ad26f048f111840c8539b9c0a2c6f8b126ea9e2edb6a403",
+    "source_text_sha256": "561739f2f9da4243964ac40bba4e7af73b63c337cf60f543111bdfb19a79e548",
     "listening_review": "pending"
   },
   "A1-SOUND-019-MODEL": {
@@ -1155,10 +1197,10 @@
     "listening_review": "pending"
   },
   "A1-SOUND-029": {
-    "duration_seconds": 13.62,
-    "bytes": 109676,
-    "sha256": "1f8164d9cfc32a613ae81f655528b3cbb746956e21e21014b25010205181c047",
-    "source_text_sha256": "a39675a0c5f4ebaea4b0f2fde9722347e7e9020b1840b05eb939b72a635946a1",
+    "duration_seconds": 15.61,
+    "bytes": 125612,
+    "sha256": "6de347b843e0be03985ca2ce8b6ef08c8a3a85307f798b35384648d3f690f4f5",
+    "source_text_sha256": "3ce2326f0c42c5e3f4c68c5c5f5e20cb17af28a451cbf93488050cb6f75005c1",
     "listening_review": "pending"
   },
   "A1-SOUND-029-MODEL": {
