@@ -771,29 +771,29 @@
   ],
   "A1-SOUND-019": [
     {
-      "text": "left, not right",
+      "text": "Right, not left.",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
     },
     {
-      "text": "bank, not café",
+      "text": "Library, not the bank.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "Sixteen, not sixty.",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
     },
     {
-      "text": "fourteen, not forty",
-      "voice": "bf_emma",
-      "lang": "en-gb",
-      "speed": 0.88,
-      "pause": 0.9
-    },
-    {
-      "text": "Friday, not Monday",
-      "voice": "bf_emma",
+      "text": "Saturday, not Sunday.",
+      "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
@@ -905,43 +905,43 @@
   ],
   "A1-SOUND-029": [
     {
-      "text": "Let's meet at six",
+      "text": "Thank you.",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
     },
     {
-      "text": "Can you come",
+      "text": "How about eight?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "Sorry, I'm busy.",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
     },
     {
-      "text": "Sorry, I can't",
+      "text": "Did you say eight?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.9
+    },
+    {
+      "text": "Are you free on Sunday?",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9
     },
     {
-      "text": "Did you say six",
-      "voice": "bf_emma",
-      "lang": "en-gb",
-      "speed": 0.88,
-      "pause": 0.9
-    },
-    {
-      "text": "Yes, at six",
-      "voice": "bf_emma",
-      "lang": "en-gb",
-      "speed": 0.88,
-      "pause": 0.9
-    },
-    {
-      "text": "Thank you",
-      "voice": "bf_emma",
+      "text": "Yes, on Sunday.",
+      "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.9

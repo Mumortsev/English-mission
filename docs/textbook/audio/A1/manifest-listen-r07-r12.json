@@ -22,7 +22,7 @@
       "pause": 0.75
     },
     {
-      "text": "Yes, room six has two beds. It's fifty pounds, and breakfast is seven pounds.",
+      "text": "Yes, room six is large and has two beds. It's fifty pounds, and breakfast is seven pounds.",
       "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
@@ -60,56 +60,56 @@
   "A1-LISTEN-R08": [
     {
       "text": "Hi, Mia. Did you go to the park yesterday?",
-      "voice": "bf_emma",
+      "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
       "text": "No. I went to the beach with my brother. We took the bus at ten.",
-      "voice": "bm_george",
+      "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
       "text": "Was the weather good?",
-      "voice": "bf_emma",
+      "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
       "text": "It was cold in the morning. We had lunch in a small café.",
-      "voice": "bm_george",
+      "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
       "text": "Did you swim?",
-      "voice": "bf_emma",
+      "voice": "bm_george",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
       "text": "No, we didn't. We played a game and took some photos.",
-      "voice": "bm_george",
-      "lang": "en-gb",
-      "speed": 0.88,
-      "pause": 0.75
-    },
-    {
-      "text": "What time did you get home?",
       "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
     },
     {
-      "text": "At six. We were tired, but happy.",
+      "text": "What time did you get home?",
       "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.75
+    },
+    {
+      "text": "At six. We were tired, but happy.",
+      "voice": "bf_emma",
       "lang": "en-gb",
       "speed": 0.88,
       "pause": 0.75
