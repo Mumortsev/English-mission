@@ -35,3 +35,7 @@ npm start
 - [Исследование GitHub](docs/GITHUB_RESEARCH.md)
 - [Проверка](docs/TESTING.md)
 - [Происхождение аудио и иллюстраций](docs/ASSETS.md)
+
+## GitHub Pages
+
+Workflow `.github/workflows/pages.yml` проверяет и публикует статическую сборку при обновлении `main`. Источник в настройках Pages — GitHub Actions. Приложение доступно по адресу [GitHub Pages](https://mumortsev.github.io/English-mission/). На статическом хостинге Mission AI использует сценарный режим.

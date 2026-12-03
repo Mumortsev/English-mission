@@ -21,5 +21,5 @@ const lines = [
 ];
 
 export const recordings = Object.fromEntries(lines.map(([key, speaker, en, ru]) =>
-  [key, { file: `/audio/${key}.mp3`, en, ru, speaker }]
+  [key, { file: `./audio/${key}.mp3`, en, ru, speaker }]
 ));

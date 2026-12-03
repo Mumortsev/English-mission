@@ -22,7 +22,7 @@ test('mission graph contains 48 places and two connected, playable missions',asy
       if(step.rows)assert.equal(step.rows.find(r=>r.flight===flightPass.flight)?.gate,step.target);
       for(const key of step.lines??(step.audio?[step.audio]:[])){
         assert.ok(recordings[key],key);
-        assert.ok((await stat(new URL('../public'+recordings[key].file,import.meta.url))).size>1000);
+        assert.ok((await stat(new URL(recordings[key].file,new URL('../public/',import.meta.url)))).size>1000);
       }
     }
   }

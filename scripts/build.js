@@ -9,13 +9,13 @@ const files = (await readdir(fileURLToPath(source), { recursive: true, withFileT
   .filter(entry => entry.isFile() && !entry.name.startsWith('.'))
   .map(entry => relative(fileURLToPath(source), join(entry.parentPath, entry.name)))
   .sort();
-const hash = createHash('sha256');
+const code = await readFile(new URL('./service-worker.js.txt', import.meta.url), 'utf8');
+const hash = createHash('sha256').update(code);
 for (const file of files) hash.update(file).update(await readFile(new URL(file, source)));
 await rm(dist, { recursive: true, force: true });
 await mkdir(dist);
 await cp(source, dist, { recursive: true });
-const code = await readFile(new URL('./service-worker.js.txt', import.meta.url), 'utf8');
 await writeFile(new URL('sw.js', dist), code
   .replace('__VERSION__', hash.digest('hex').slice(0, 16))
-  .replace('__ASSETS__', JSON.stringify(['/', ...files.map(file => '/' + file)])));
+  .replace('__ASSETS__', JSON.stringify(['./', ...files])));
 console.log(`Built ${files.length} offline assets`);

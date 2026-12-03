@@ -8,7 +8,7 @@ const pages = [
   ['review','↻','Повторение'], ['errors','◌','Мои ошибки'], ['passport','▣','English Passport'],
   ['ai','✧','Mission AI'], ['settings','⚙','Настройки']
 ];
-const assets = ['/art/check-in.webp','/art/gate.webp'];
+const assets = ['./art/check-in.webp','./art/gate.webp'];
 const stepLists = Object.fromEntries(missions.map(m => [m.id,stepsOf(m)]));
 const allSteps = Object.values(stepLists).flat();
 const terms = allSteps.flatMap(s => s.words ?? []);
@@ -223,7 +223,7 @@ function bindLesson(m,rawIndex) {
 async function cloud(payload) {
   if(modeName().startsWith('DeepSeek')) {
     try {
-      const response=await fetch('/api/ai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(18000)});
+      const response=await fetch('./api/ai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:AbortSignal.timeout(18000)});
       if(response.ok) return await response.json();
     } catch { /* Offline deterministic assessment remains available. */ }
   }
@@ -270,7 +270,7 @@ function bindDiagnostic(){
   if(retry)retry.onclick=()=>{diagnosticIndex=0;diagnosticScore=0;render();};
 }
 async function refreshStatus(){
-  try {const response=await fetch('/api/status',{cache:'no-store',signal:AbortSignal.timeout(3500)}); if(response.ok&&response.headers.get('content-type')?.includes('application/json'))aiStatus=await response.json();}
+  try {const response=await fetch('./api/status',{cache:'no-store',signal:AbortSignal.timeout(3500)}); if(response.ok&&response.headers.get('content-type')?.includes('application/json'))aiStatus=await response.json();}
   catch { aiStatus=null; }
   if(['#settings','#ai'].includes(location.hash))render();
 }
@@ -278,7 +278,7 @@ addEventListener('hashchange',()=>{render();window.scrollTo(0,0);if(location.has
 render();
 void refreshStatus();
 if('serviceWorker' in navigator){
-  navigator.serviceWorker.register('/sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
+  navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
     pwaReady=true;
     const status=document.querySelector('.sidebar-bottom');
     if(status) status.innerHTML='<span class="live-dot"></span> Готово к офлайн';

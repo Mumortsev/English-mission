@@ -1,23 +1,25 @@
-const CACHE = 'english-mission-__VERSION__';
-const ASSETS = __ASSETS__;
+const scope = new URL(self.registration.scope);
+const cachePrefix = 'english-mission:' + scope.pathname + ':';
+const CACHE = cachePrefix + '__VERSION__';
+const ASSETS = __ASSETS__.map(path => new URL(path, scope).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key.startsWith('english-mission-') && key !== CACHE).map(key => caches.delete(key)));
+    await Promise.all(keys.filter(key => key !== CACHE && (key.startsWith(cachePrefix) || (scope.pathname === '/' && key.startsWith('english-mission-')))).map(key => caches.delete(key)));
     await self.clients.claim();
   })());
 });
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
-  if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/api/')) return;
+  if (request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(scope.pathname) || url.pathname.startsWith(scope.pathname + 'api/')) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    if (request.mode === 'navigate') return (await cache.match('/')) || fetch(request);
-    const cached = await cache.match(url.pathname);
+    if (request.mode === 'navigate') return (await cache.match(scope.href)) || fetch(request);
+    const cached = await cache.match(url.origin + url.pathname);
     if (!cached) return fetch(request);
     const range = request.headers.get('range');
     if (!range) return cached;

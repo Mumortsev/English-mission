@@ -84,9 +84,9 @@ with sync_playwright() as pw:
             context.set_offline(True)
             page.reload()
             response = page.evaluate("""async () => {
-                const audio = new Audio('/audio/gateAnnouncement.mp3');
+                const audio = new Audio('./audio/gateAnnouncement.mp3');
                 await audio.play(); audio.pause();
-                const bytes = await fetch('/audio/gateAnnouncement.mp3', {headers:{Range:'bytes=0-63'}});
+                const bytes = await fetch('./audio/gateAnnouncement.mp3', {headers:{Range:'bytes=0-63'}});
                 return [audio.readyState,bytes.status,(await bytes.arrayBuffer()).byteLength];
             }""")
             assert response[0] >= 2 and response[1:] == [206, 64], response
