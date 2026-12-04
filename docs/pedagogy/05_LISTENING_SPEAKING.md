@@ -148,3 +148,8 @@ A07 и A08 закрыты в рамках авторской проектной 
 - Lyster & Saito (2010), Oral Feedback in Classroom SLA: A Meta-Analysis, [Cambridge](https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/abs/oral-feedback-in-classroom-sla/4999EE1C8379B2BF026B148EAF373CA1). Перенос обратной связи в автономную игру требует проверки.
 - The effectiveness of automatic speech recognition in ESL/EFL pronunciation: A meta-analysis, [ReCALL](https://www.cambridge.org/core/journals/recall/article/effectiveness-of-automatic-speech-recognition-in-eslefl-pronunciation-a-metaanalysis/A915444CF252B61D14961D2FE733822D). ASR полезен как тренажёр; ограничения оценки просодии и коммуникативной компетентности требуют отдельной валидации.
 Ни один источник не устанавливает наши конкретные L/S ступени, длины реплик, число повторов или параметры ASR. Это авторская спецификация для разработки и последующей проверки.
+
+
+## Межэтапное согласование с 06 v1.1 (05.12.2026)
+
+Эталонные варианты этого этапа сохраняются. При независимом оценивании применять актуальный [контракт 06](06_ADAPTIVE_CONTRACT.json) вместе с A09: A204/EXIT-CITY — arrival как наблюдаемое действие симулятора, I-oral только direction/repair; A207 — I-oral:price. Пары A202 I-oral:solution, A209 I-oral:confirmation, B101 L:agreement и I-oral:agreement являются обязательными новыми наблюдениями для банка 07, а не наличными доказательствами A/B. Полное покрытие программы и этих требований проверять в 07. [Повторная приёмка](06_REAUDIT.md).
