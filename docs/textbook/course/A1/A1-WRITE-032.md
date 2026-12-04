@@ -8,7 +8,7 @@
 
 ### 1. Образец
 
-Hello. I'm in room twelve. There isn't a towel in my room. The window won't close. Could you help, please? Thank you.
+Hello. I'm in room twelve. There isn't a towel in my room. The window doesn't close. Could you help, please? Thank you.
 
 Отметьте, какие факты переданы, найдите начало каждой фразы и её глагол. Объясните смысл образца по-русски; не переводите каждое слово отдельно.
 
@@ -16,9 +16,16 @@ Hello. I'm in room twelve. There isn't a towel in my room. The window won't clos
 
 Room 12 no towel window not close help
 
-Назовите номер, две проблемы и просьбу; there isn't для отсутствующего предмета; window won't close — готовая формула; could you + начальная форма.
+Назовите номер, две проблемы и просьбу; there isn't для отсутствующего предмета; the window doesn't close — окно не закрывается; could you + начальная форма.
 
-Перепишите исправленный вариант, затем сравните с образцом.
+Перепишите исправленный вариант. Затем откройте ключ и сравните именно исправленный текст, а не предыдущий образец.
+
+<details>
+<summary>Исправленный вариант</summary>
+
+I'm in room twelve. There isn't a towel. The window doesn't close. Could you help me, please?
+
+</details>
 
 ### 3. Подготовка
 1. There ___ a towel. (отрицание)
@@ -30,6 +37,8 @@ Room 12 no towel window not close help
 Номер 8, нет мыла, лампа не работает. Попросите помочь.
 
 Напишите черновик без образца. Затем проверьте: все нужные факты; понятность; прописные буквы; порядок слов; форма глагола и знаки препинания. Не добавляйте сложные формы только ради балла.
+
+**Критерии именно этой задачи:** Номер 8, отсутствие мыла, неисправная лампа и просьба о помощи. Soap — мыло; lamp — лампа. Допустимо The lamp doesn't work / isn't working.
 
 <details>
 <summary>Ключи и возможная модель после выполнения</summary>
@@ -47,5 +56,14 @@ Hello. I'm in room eight. There isn't any soap. The lamp isn't working. Could yo
 
 ### 5. Отсроченное задание
 Номер 14, нет полотенца, душ не работает. Через 1–3 дня напишите новое сообщение без модели. Через неделю проверьте слабые места. Оцените работу по пяти критериям [рубрики A1](../A1_ASSESSMENT_GUIDE.md). Самопроверка не является независимой оценкой письма.
+
+<details>
+<summary>Модель отсроченного задания — только после новой попытки</summary>
+
+Hello. I'm in room fourteen. There isn't a towel in my room. The shower doesn't work. Could you help me, please? Thank you.
+
+Сравните смысл и факты. Запишите одну повторившуюся ошибку и её исправление; используйте другой пример на следующий день.
+
+</details>
 
 [Предыдущее: A1-DIALOG-032](A1-DIALOG-032.md) · [Оглавление A1](../A1.md) · [Следующее: A1-R11](A1-R11.md)
