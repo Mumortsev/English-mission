@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "sourceCommit": "21ae0f987ff728bd0697c90a20124c5f2c40eb59",
   "source": "04_COMMUNICATIVE_MAP.json",
-  "status": "legacy_catalog_under_revision",
+  "status": "compatibility_index_for_v2_reference_specification",
   "scope": {
     "targetPriceRub": 1990,
     "chapterRange": [
@@ -5968,5 +5968,8 @@
     ]
   },
   "gatePolicy": "Перед самостоятельным зачётом конкретной задачи проверить точные значения, формы и зависимости всех реплик. Пулы не исчерпывающие и не обязательны одновременно. Неизвестный материал только с поддержкой. При необходимости дополнить карты 02/03 со стабильными ID. See 04_COMPONENT_CONTRACT_V2.json for individualized target components. Legacy pools are not normative prerequisites.",
-  "componentContract": "04_COMPONENT_CONTRACT_V2.json"
+  "componentContract": "04_COMPONENT_CONTRACT_V2.json",
+  "currentSpec": "04_FINAL_SPECIFICATION.md",
+  "evidenceMatrix": "04_EVIDENCE_MATRIX_V2.json",
+  "currentValidation": "04_FINAL_VALIDATION.json"
 }
