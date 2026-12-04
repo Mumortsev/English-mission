@@ -5970,8 +5970,8 @@
       {
         "context": "Разговор на встрече",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "7 a.m.",
-        "stimulus": "7 a.m.",
+        "answer": "7 AM",
+        "stimulus": "7 AM",
         "meaningKey": "07:00",
         "options": [
           "07:00",
@@ -5982,8 +5982,8 @@
       {
         "context": "Бытовая сцена",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "4 p.m.",
-        "stimulus": "4 p.m.",
+        "answer": "4 PM",
+        "stimulus": "4 PM",
         "meaningKey": "16:00",
         "options": [
           "16:00",
@@ -5994,8 +5994,8 @@
       {
         "context": "Новая поездка",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "9 a.m.",
-        "stimulus": "9 a.m.",
+        "answer": "9 AM",
+        "stimulus": "9 AM",
         "meaningKey": "09:00",
         "options": [
           "09:00",
@@ -6006,8 +6006,8 @@
       {
         "context": "Письменная карточка",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "2 p.m.",
-        "stimulus": "2 p.m.",
+        "answer": "2 PM",
+        "stimulus": "2 PM",
         "meaningKey": "14:00",
         "options": [
           "14:00",
@@ -6018,8 +6018,8 @@
       {
         "context": "Записка",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "11 a.m.",
-        "stimulus": "11 a.m.",
+        "answer": "11 AM",
+        "stimulus": "11 AM",
         "meaningKey": "11:00",
         "options": [
           "11:00",
@@ -6030,8 +6030,8 @@
       {
         "context": "Сообщение",
         "role": "Выбери соответствующее время в 24-часовом формате.",
-        "answer": "8 p.m.",
-        "stimulus": "8 p.m.",
+        "answer": "8 PM",
+        "stimulus": "8 PM",
         "meaningKey": "20:00",
         "options": [
           "20:00",
