@@ -11,3 +11,5 @@
 #review-app{max-width:680px;margin:0 auto}#review-form{display:grid;gap:12px}#review-form input{font-size:18px}#review-next{margin-top:12px}
 
 .quiz-passage{white-space:normal;background:#132725;border:1px solid #45655a;border-radius:12px;padding:15px;line-height:1.75;margin:16px 0}.quiz-item{margin:18px 0;padding-bottom:14px;border-bottom:1px solid var(--line)}.quiz-item label{font-size:16px;color:var(--text);line-height:1.5}.quiz-item input,.quiz-item select{font-size:17px}.quiz-item .feedback{margin:8px 0}.quiz-item input:disabled,.quiz-item select:disabled{opacity:.9}#quiz-retry{margin:8px 0}
+
+#quiz-form button:disabled{opacity:.5;cursor:not-allowed}#quiz-skip{margin-bottom:10px}

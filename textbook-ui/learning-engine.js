@@ -43,7 +43,9 @@ function render(focus=false){
   html+='<form id="quiz-form">'+s.items.map((item,k)=>{
    const v=r.values?.[k]||'',checked=r.checked===true,ok=checked&&item.answers.some(a=>norm(a)===norm(v));
    return '<div class="quiz-item"><label for="quiz-'+k+'">'+(k+1)+'. '+esc(item.prompt)+'</label>'+(item.options?'<select id="quiz-'+k+'" name="q'+k+'" '+(checked?'disabled':'')+'><option value="">Выберите ответ</option>'+item.options.map(opt=>'<option value="'+esc(opt)+'" '+(opt===v?'selected':'')+'>'+esc(opt)+'</option>').join('')+'</select>':'<input id="quiz-'+k+'" name="q'+k+'" autocomplete="off" value="'+esc(v)+'" '+(checked?'disabled':'')+'>')+(checked?'<p class="feedback '+(ok?'good':'neutral')+'">'+(ok?'Совпало с ключом':'Ключ: '+esc(item.answers[0])+'. Другой ответ может быть допустим — проверьте смысл.')+'</p>':'')+'</div>';
-  }).join('')+'<button type="submit" class="btn primary" '+(r.checked?'disabled':'')+'>Проверить все ответы</button></form>';
+  }).join('')+'<button type="submit" class="btn primary" '+(r.checked||r.skipped||s.audio&&!r.played?'disabled':'')+'>Проверить все ответы</button></form>';
+  if(s.audio&&!r.checked&&!r.skipped)html+='<p class="muted" id="quiz-play-status">'+(r.played?'Запись прослушана.':'Прослушайте запись до конца, чтобы проверить ответы.')+'</p><button id="quiz-skip" class="btn secondary" type="button">Звук недоступен — пропустить проверку</button>';
+  if(r.skipped)html+='<p class="feedback neutral" role="status">Слух не проверен.</p>';
   if(r.checked)html+='<p class="feedback good" role="status">Совпали с ключом: '+r.count+' / '+s.items.length+'.</p><button class="btn secondary" id="quiz-retry" type="button">Повторить задание</button>';
  }else if(auto){
   html+='<div class="question-box"><div class="question-text">'+esc(s.prompt||s.meaning)+'</div><p>'+(s.kind==='recall'?'Напишите английскую единицу из этого занятия.':'Напишите ответ на английском.')+'</p></div><form id="engine-answer"><label for="engine-value">Ваш ответ</label><input id="engine-value" autocomplete="off" spellcheck="false" lang="en" value="'+esc(r.value||'')+'" '+(r.solved||r.revealed?'disabled':'')+'><button type="submit" class="btn primary" '+(r.solved||r.revealed?'disabled':'')+'>Проверить</button></form>';
@@ -55,7 +57,7 @@ function render(focus=false){
   if(response)html+='<div class="engine-work"><label for="engine-draft">'+(lesson.template==='speaking'||lesson.template==='pronunciation'?'Запишите, что произнесли, или отметьте результат устной репетиции.':'Запишите ответы до открытия ключей.')+'</label><textarea id="engine-draft" rows="4" placeholder="Ответы или заметки…">'+esc(r.value||'')+'</textarea><label for="engine-self">Самопроверка блока</label><select id="engine-self"><option value="">Не отмечено</option><option value="done">Выполнено самостоятельно</option><option value="help">С подсказкой</option><option value="repeat">Нужно повторить</option><option value="unchecked">Не проверено</option></select><p class="muted">Сравнивайте с исходным ключом, если он предусмотрен. Это личная оценка.</p></div>';
  }
  html+='</section>';
- const unlocked=quiz?r.checked:(!auto||r.solved||r.revealed);
+ const unlocked=quiz?(r.checked||r.skipped):(!auto||r.solved||r.revealed);
  html+='<div class="pilot-nav"><button id="engine-back" type="button" class="btn secondary" '+(i===0?'disabled':'')+'>← Назад</button>'+ (finished?'<a class="btn primary" href="'+esc(root.dataset.next)+'">Следующее занятие →</a>':'<button id="engine-next" type="button" class="btn primary" '+(!unlocked?'disabled':'')+'>'+(i===steps.length-1?'Итоги':'Продолжить →')+'</button>')+'</div>';
  if(!saved)html+='<p class="muted" role="status">Не удалось сохранить данные на устройстве.</p>';
  root.innerHTML=html;root.hidden=false;document.querySelector('#engine-original').hidden=true;
@@ -66,8 +68,10 @@ function render(focus=false){
   const form=root.querySelector('#quiz-form'),fields=[...form.querySelectorAll('input,select')];
   const values=()=>fields.map(f=>f.value);
   for(const field of fields)field.addEventListener('input',()=>{record(i,{values:values(),value:values().join(' | ')});draft();});
-  form.onsubmit=event=>{event.preventDefault();const v=values();if(v.some(x=>!x.trim())){const empty=fields.find(x=>!x.value.trim());empty?.focus();return;}const count=s.items.filter((item,k)=>item.answers.some(a=>norm(a)===norm(v[k]))).length;record(i,{values:v,value:v.join(' | '),checked:true,count,firstCount:r.firstCount??count});draft();render();};
-  const retry=root.querySelector('#quiz-retry');if(retry)retry.onclick=()=>{record(i,{values:[],value:'',checked:false});render();};
+  const audio=root.querySelector('#quiz-audio');if(audio)audio.addEventListener('ended',()=>{record(i,{played:true});if(!state.records[i]?.checked&&!state.records[i]?.skipped)form.querySelector('button').disabled=false;const msg=root.querySelector('#quiz-play-status');if(msg)msg.textContent='Запись прослушана.';});
+  const skip=root.querySelector('#quiz-skip');if(skip)skip.onclick=()=>{record(i,{skipped:true});render();};
+  form.onsubmit=event=>{event.preventDefault();if(s.audio&&!state.records[i]?.played||state.records[i]?.skipped)return;const v=values();if(v.some(x=>!x.trim())){const empty=fields.find(x=>!x.value.trim());empty?.focus();return;}const count=s.items.filter((item,k)=>item.answers.some(a=>norm(a)===norm(v[k]))).length;record(i,{values:v,value:v.join(' | '),checked:true,count,firstCount:r.firstCount??count});draft();render();};
+  const retry=root.querySelector('#quiz-retry');if(retry)retry.onclick=()=>{record(i,{values:[],value:'',checked:false,played:false,skipped:false});render();};
  }
  if(auto){
   const form=root.querySelector('#engine-answer');form.onsubmit=e=>{e.preventDefault();const value=form.querySelector('input').value;if(!value.trim()||r.solved||r.revealed)return;const ok=s.answers.some(a=>norm(a)===norm(value));record(i,{value,tries:(r.tries||0)+1,first:!r.tries&&ok,solved:ok});draft();render();};

@@ -48,7 +48,7 @@ try:
             assert x["template"]==template,(id,x["template"])
             assert x["steps"],id
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"),id
-            while page.locator("#engine-next").count() and not page.locator("#engine-answer").count():
+            while page.locator("#engine-next").count() and not page.locator("#engine-answer").count() and not page.locator("#quiz-form").count():
                 if page.locator("#engine-draft").count():
                     page.locator("#engine-draft").fill("Test response")
                     page.reload()
@@ -62,10 +62,23 @@ try:
         assert page.locator("#quiz-form select").count()==8
         for n,value in enumerate(["cat","cup","hut","bag","cut","cap","hat","bug"]):
             page.locator("#quiz-"+str(n)).select_option(value)
+        expect(page.locator("#quiz-form button")).to_be_disabled()
+        page.locator("#quiz-audio").evaluate("a => { a.playbackRate = 4; return a.play(); }")
+        expect(page.locator("#quiz-form button")).to_be_enabled(timeout=20000)
         page.locator("#quiz-form button").click()
         expect(page.locator(".feedback[role=status]")).to_contain_text("8 / 8")
         page.reload()
         expect(page.locator(".feedback[role=status]")).to_contain_text("8 / 8")
+        page.goto(base+"/review.html")
+        page.evaluate("""() => localStorage.setItem('english-mission:textbook:review-items:v1',JSON.stringify({'A1-V001-1:0':{lessonId:'A1-V001-1',index:0,prompt:'ручка',answers:['pen'],why:'a pen',stage:0,due:Date.now()-1000}}))""")
+        page.reload()
+        expect(page.locator("#review-value")).to_be_visible()
+        page.locator("#review-value").fill("pen")
+        page.locator("#review-form button").click()
+        expect(page.locator(".feedback.good")).to_be_visible()
+        page.locator("#review-next").click()
+        expect(page.locator("#review-app")).to_contain_text("Сегодня нет заданий")
+        assert page.evaluate("""() => JSON.parse(localStorage.getItem('english-mission:textbook:review-items:v1'))['A1-V001-1:0'].stage""")==1
         assert not errors,errors
         browser.close()
         print("Shared engine tested across vocabulary, grammar, practice, dialogue, writing, phonetics, integrated work, reading, listening, review and assessment")
