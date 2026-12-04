@@ -17,7 +17,7 @@ export function makeModel(spec){
  const knownState=(s,now)=>s&&["independent","retained"].includes(s.status)&&s.dueAt>now;
  const state=(p,id,ch,form="")=>p[key(id,ch,form)];
  const validModality=(id,ch)=>spec.modalities.includes(ch)&&((M.get(id)?.channels??L.get(id)?.channels??[]).includes(ch));
- const makeProfile=()=>({version:spec.version,events:[],story:[],skills:{},outcomeRuns:{},diagnostic:{},diagnosticSession:null,issues:[]});
+ const makeProfile=()=>({version:spec.version,events:[],story:[],skills:{},outcomeRuns:{},diagnostic:{},diagnosticSession:null,diagnosticSessions:[],issues:[]});
  function profileAt(events,now){
   // deterministic replay: duplicate delivery ignored; conflicting same event ID quarantined.
   const sorted=[...events].filter(e=>Number.isFinite(e.at)&&e.at<=now&&typeof e.id==="string"&&e.id.length).sort((a,b)=>a.at-b.at||a.id.localeCompare(b.id));
@@ -27,7 +27,7 @@ export function makeModel(spec){
   for(const e of byId.values()){
    if(conflict.has(e.id))continue;
    if(!validVersion(e)){p.issues.push({id:e.id,reason:"unsupported_schema_version"});continue;}
-   if(e.type==="diagnostic_start"){if(typeof e.sessionId==="string"&&e.sessionId&&e.sessionId!==p.diagnosticSession){p.diagnostic={};p.diagnosticSession=e.sessionId;}continue;}
+   if(e.type==="diagnostic_start"){if(typeof e.sessionId==="string"&&e.sessionId&&!p.diagnosticSessions.includes(e.sessionId)){p.diagnostic={};p.diagnosticSession=e.sessionId;p.diagnosticSessions.push(e.sessionId);}continue;}
    if(e.type==="story"){if(typeof e.sceneId==="string"&&!p.story.includes(e.sceneId))p.story.push(e.sceneId);continue;}
    if(e.type==="diagnostic"){if(!spec.diagnostics.some(x=>x.id===e.axis)||!["correct","incorrect","unverified","skipped"].includes(e.result)||typeof e.attemptId!=="string")continue;if((e.sessionId??null)!==p.diagnosticSession||e.axis==="D08"&&!baselineReady(p.diagnostic))continue;const a=p.diagnostic[e.axis]??=[];if(!closedAxis(a)&&Object.values(p.diagnostic).flat().length<T.maxDiagnosticTasks&&!Object.values(p.diagnostic).flat().some(x=>x.attemptId===e.attemptId))a.push(e);continue;}
    if(e.type!=="evidence"||!validModality(e.targetId,e.modality))continue;
@@ -36,8 +36,8 @@ export function makeModel(spec){
    const k=key(e.targetId,e.modality,form),ak=e.attemptId+"|"+k;if(seenAttempts.has(ak))continue;seenAttempts.add(ak);
    let s=p.skills[k]??={status:"unseen",samples:[],exposures:[],lastAt:null,dueAt:null,interval:0,independentAt:null,unverified:0,practice:0,failures:0};
    const result=classify(e);
-   const novel=freshFor(s.exposures,e);
-   if(!["technical","invalid"].includes(result)&&e.itemId&&e.factKey&&novel)s.exposures.push(exposure(e));
+   const novel=freshFor(s.exposures,e),newContext=!s.exposures.some(x=>x.contextKey===e.contextKey);
+   if(!["technical","invalid"].includes(result)&&e.itemId&&e.factKey)s.exposures.push(exposure(e));
    if(result==="technical"){s.unverified++;if(s.status==="unseen")s.status="unverified";continue;}
    if(result==="invalid")continue;
    if(result==="introduced"){if(["unseen","unverified"].includes(s.status))s.status="introduced";continue;}
@@ -53,7 +53,7 @@ export function makeModel(spec){
    if(!alreadyIndependent){
     if(s.samples.length>=T.initialIndependentSamples&&distinctContexts>=T.minDistinctContexts&&distinctFacts>=T.minDistinctFacts&&s.samples.some(x=>!x.diagnostic)){s.status="independent";s.independentAt=e.at;s.interval=0;s.dueAt=e.at+T.reviewIntervalsDays[0]*DAY;}
     else s.status="provisional";
-   }else if(e.at>=s.dueAt&&e.at-s.independentAt>=T.retentionMinDays*DAY&&!e.diagnostic&&(!s.samples.slice(0,-1).some(x=>x.contextKey===e.contextKey))){
+   }else if(e.at>=s.dueAt&&e.at-s.independentAt>=T.retentionMinDays*DAY&&!e.diagnostic&&newContext){
     s.status="retained";s.interval=Math.min(s.interval+1,T.reviewIntervalsDays.length-1);s.dueAt=e.at+T.reviewIntervalsDays[s.interval]*DAY;
    }
   }
@@ -105,6 +105,7 @@ export function makeModel(spec){
     if(!target||!validModality(id,modality)||node?.supportOnly||!task.channels.includes(modality)||bands.indexOf(target.band)>bands.indexOf(task.band)||target.band==="B1"&&!capabilities.optionalB1||lx&&!lx.forms.includes(form))return false;
     if(node){const ready=id=>task.dependencies.some(d=>d.id===id&&dependencyReady(d,profile,now));if(!node.requiresAll.every(ready)||node.requiresAny.length&&!node.requiresAny.some(route=>route.every(ready)))return false;}
     const s=state(profile.skills,id,modality,form);if(s&&!freshFor(s.exposures??s.samples,{itemId:task.id,factKey:task.factKey}))return false;
+    if(task.phase==="review"&&s?.independentAt!=null&&(s.exposures??s.samples).some(x=>x.contextKey===task.contextKey))return false;
    }
    if(spec.mandatoryOverlayPaths.includes(task.pathId)&&!knownOverlay(task.pathId,task.overlayCaseId,task.overlayVersion))return false;
    if(task.pathId==="S-TKT-01"&&task.copyPhase)return false;
@@ -148,7 +149,7 @@ export function makeModel(spec){
  function outcomeStatus(id,runs,now){
   const o=O.get(id);if(!o)return "unseen";if(o.credit!=="independent")return "baseline_only";
   const sorted=uniqueAttempts(runs.filter(r=>r.outcomeId===id&&r.at<=now),r=>r.outcomeId).sort((a,b)=>a.at-b.at||String(a.itemId).localeCompare(String(b.itemId)));
-  let accepted=[],failed=false;const history=[];for(const r of sorted){const g=gradeRun(r);if(g.status==="not_eligible"||!freshFor(history,r))continue;history.push(exposure(r));if(g.status==="failed"){accepted=[];failed=true;continue;}if(g.status==="complete"){accepted.push(r);failed=false;}}
+  let accepted=[],failed=false;const history=[];for(const r of sorted){const g=gradeRun(r);if(g.status==="not_eligible")continue;const novel=freshFor(history,r);history.push(exposure(r));if(!novel)continue;if(g.status==="failed"){accepted=[];failed=true;continue;}if(g.status==="complete"){accepted.push(r);failed=false;}}
   if(!accepted.length)return failed?"needs_repair":"unverified";
   const delayed=accepted.some((r,i)=>accepted.slice(0,i).some(first=>r.at-first.at>=T.exitRetentionMinDays*DAY&&r.contextKey!==first.contextKey&&r.factKey!==first.factKey));
   if(accepted.length<T.exitFreshCompleteRuns||!delayed)return "provisional";
@@ -165,7 +166,7 @@ export function makeModel(spec){
    if(!contract||!contract.requiredModalities?.length||!contract.requiredModalities.every(x=>spec.modalities.includes(x))){components[c.slot]="unverified";continue;}
    const channels=contract.requiredModalities.map(ch=>{
     const candidates=uniqueAttempts(observations.filter(x=>x.componentSlot===c.slot&&x.modality===ch&&x.at<=now&&c.evidencePaths.some(r=>r.pathId===x.pathId&&r.slot===x.sourceSlot)&&(!spec.mandatoryOverlayPaths.includes(x.pathId)||knownOverlay(x.pathId,x.overlayCaseId,x.overlayVersion))),x=>x.componentSlot+"|"+x.modality).sort((a,b)=>a.at-b.at||String(a.attemptId).localeCompare(String(b.attemptId)));
-    let valid=[],failed=false;const history=[];for(const x of candidates){const r=classify({...x,targetId:""});if(["invalid","technical"].includes(r)||!x.itemId||!x.factKey||!freshFor(history,x))continue;history.push(exposure(x));if(r==="incorrect"){valid=[];failed=true;}if(r==="correct"){valid.push(x);failed=false;}}
+    let valid=[],failed=false;const history=[];for(const x of candidates){const r=classify({...x,targetId:""});if(["invalid","technical"].includes(r)||!x.itemId||!x.factKey)continue;const novel=freshFor(history,x);history.push(exposure(x));if(!novel)continue;if(r==="incorrect"){valid=[];failed=true;}if(r==="correct"){valid.push(x);failed=false;}}
     if(!valid.length)return failed?"needs_repair":"unverified";
     const delayed=valid.some((r,i)=>valid.slice(0,i).some(z=>r.at-z.at>=DAY*T.retentionMinDays&&r.contextKey!==z.contextKey));
     return delayed?(now-valid.at(-1).at>=T.reviewIntervalsDays[4]*DAY?"review_due":"retained"):"provisional";
