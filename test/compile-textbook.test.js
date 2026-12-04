@@ -15,3 +15,11 @@ test('strict numbered grammar pairs require aligned explicit keys',()=>{
  assert.equal(closedGrammar(s).length,2);assert.deepEqual(closedGrammar(s.replace('2. They are here.','3. They are here.')),[]);
  assert.equal(templateFor('итоговый контроль'),'assessment');
 });
+
+test('integrated audio is attached to listening questions, not a detached player',()=>{
+ const source='# A1-R01. Meeting\n\n[Аудиозапись к занятию](a.mp3) — используйте после проверки звучания.\n\n### Чтение\nRead this.\n\n### Аудирование\n1. Where?\n\n<details>\n<summary>Ключ</summary>\nHere.\n</details>';
+ const x=compileLesson({id:'A1-R01',category:'интеграция навыков',source,resolve:x=>x});
+ assert.equal(x.steps[0].kind,'intro');
+ const audioSteps=x.steps.filter(s=>s.html?.includes('<audio controls'));
+ assert.equal(audioSteps.length,1);assert.equal(audioSteps[0].title,'Аудирование');assert.match(audioSteps[0].html,/Where/);
+});

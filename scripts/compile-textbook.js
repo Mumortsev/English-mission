@@ -82,10 +82,22 @@ function cleanLearnerText(body){
  .replace(/Восстановите единицу по значению/g,'Вспомните английское слово по его переводу')
  .replace(/английская единица/g,'английское слово')
  .replace(/Для служебных слов используйте их только в целевой конструкции\./g,'Служебные слова повторяйте в изученных сочетаниях.')
- .replace(/Источник упражнений: [^\n]+/g,'');
+ .replace(/Источник упражнений: [^\n]+/g,'')
+ .replace(/— используется только после появления файла и проверки записи\./g,'')
+ .replace(/— после публикации и проверки записи\./g,'')
+ .replace(/Пока файл недоступен, навык не засчитывается\./g,'Если звук не работает, отметьте, что слуховое задание не проверено.');
 }
 export function compileLesson({id,category,source,resolve}){
  const template=templateFor(category),sections=splitSource(source),steps=[];
+ // Put a main recording next to the questions it answers, not on a detached opening screen.
+ if(['integrated','assessment'].includes(template)){
+  const pre=sections.find(x=>x.title==='Перед началом');
+  const task=sections.find(x=>/^Аудирование(?:\s|$)/i.test(x.title));
+  if(pre&&task&&!/\.mp3\)/.test(task.body)){
+   const link=pre.body.split('\n').find(l=>/^\[Аудиозапись к занятию\]\([^)]+\.mp3\)/.test(l));
+   if(link){pre.body=pre.body.split('\n').filter(l=>l!==link).join('\n').trim();task.body='Сначала прочитайте вопросы. Затем включите запись.\n\n'+task.body.replace(/(<details>)/,'[Слушать запись]('+link.match(/\]\(([^)]+)\)/)[1]+')\n\n$1');if(!/\.mp3\)/.test(task.body))task.body+='\n\n[Слушать запись]('+link.match(/\]\(([^)]+)\)/)[1]+')';}
+  }
+ }
  const [headline,lead]=guides[template]||guides.study;
  const topic=(source.match(/^# (.+)$/m)?.[1]||id).replace(/^A1-[A-Z0-9-]+\.\s*/,'');
  const goal=sections.find(s=>/^(Цель|Результат)$/.test(s.title))?.body;
@@ -94,8 +106,12 @@ export function compileLesson({id,category,source,resolve}){
  if(template==='vocabulary'){
   rows=lexicalRows(source);
   if(!rows.length)throw Error('Missing lexical table '+id);
-  const preparation=sections.filter(s=>/^Слова и формулы$/.test(s.title)).map(s=>s.body.split('\n').filter(l=>!l.trim().startsWith('|')).join('\n').trim()).filter(Boolean).join('\n\n');
+  let preparation=sections.filter(s=>/^Слова и формулы$/.test(s.title)).map(s=>s.body.split('\n').filter(l=>!l.trim().startsWith('|')).join('\n').trim()).filter(Boolean).join('\n\n');
   if(id==='A1-V001-1')steps[0]={...steps[0],title:'Первые слова: я, ты, он, она',headline:'8 слов для знакомства',lead:'Вы научитесь узнавать и вспоминать восемь английских слов. Не нужно знать грамматику: сейчас достаточно понимать слова и готовые короткие фразы.',html:'<p>Если английские буквы пока незнакомы, начните с <a href="../../START_FROM_ZERO.html">подготовки с нуля</a>. Если можете читать латиницу, продолжайте.</p>'};
+  if(id==='A1-V001-1'){
+   preparation='Сейчас вы учите отдельные слова, а не правила грамматики.\n\n- **I am here.** — Я здесь. Слово here означает «здесь».\n- **She is a student.** — Она студентка. Пока запомните фразу целиком.\n- **It is cold.** — Холодно. В английском в такой фразе нужно it.\n\nAm, is и are — разные формы слова be («быть»). Вы разберётесь в них на следующем занятии.\n\nДля заданий: from Spain — из Испании; ready — готов(а); Ben и Anna — имена.';
+   rows=rows.map(r=>r.word==='it'?{...r,meaning:'оно, это; также в выражениях о погоде'}:r);
+  }
   if(preparation)steps.push({kind:'study',title:'Как читать примеры',html:renderMarkdown(cleanLearnerText(preparation),resolve)});
   for(const row of rows)steps.push({kind:'word',title:'Изучите слово',...row,translation:id==='A1-V001-1'?firstExamples[row.word]:undefined});
   const links=[...source.matchAll(/\[[^\]\n]+\]\(([^)]+\.mp3)\)/g)].map(m=>resolve(m[1])).filter(Boolean);
@@ -112,6 +128,7 @@ export function compileLesson({id,category,source,resolve}){
   if(template==='vocabulary'){
    if(/^Слова и формулы$/.test(section.title))continue;
    body=body.split('\n').filter(l=>!l.trim().startsWith('|')&&!/\.mp3\)/.test(l)).join('\n').trim();
+   if(id==='A1-V001-1')body=body.replace(/формальное подлежащее/g,'слово, необходимое в выражении о погоде');
   }
   if(template==='listening'&&section.title==='Перед началом')body=body.split('\n').filter(l=>!/\.mp3\)/.test(l)).join('\n').trim();
   if(!body)continue;
