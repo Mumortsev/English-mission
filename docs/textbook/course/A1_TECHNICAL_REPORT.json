@@ -21,9 +21,11 @@
   "missing_audio_links": [],
   "unbalanced_details": [],
   "status": "technical checks only; independent language and audio review pending",
-  "extra_files_checked": 9,
+  "extra_files_checked": 10,
   "expected_audio": 238,
   "published_audio": 238,
+  "unexpected_audio": [],
+  "unexpected_audio_report_entries": [],
   "missing_planned_audio": [],
   "stale_or_invalid_audio": [],
   "human_listening_pending": [
