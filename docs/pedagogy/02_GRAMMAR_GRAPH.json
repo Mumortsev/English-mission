@@ -1,0 +1,2131 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0",
+  "foundation": "01_PEDAGOGICAL_ARCHITECTURE.md",
+  "foundationCommit": "5dc4fe7689e06c4a71f2aef234a16a83f0737687",
+  "status": "design_draft_structural_checks_passed",
+  "bands": {
+    "R": "восстановление школьных знаний",
+    "A1": "проектный базовый диапазон",
+    "A2": "целевое бытовое расширение",
+    "B1": "необязательное расширение; не полное покрытие B1"
+  },
+  "nodes": [
+    {
+      "id": "F01",
+      "band": "R",
+      "requires": [],
+      "title": "Приветствие и прощание как готовые формулы",
+      "example": "Hello. Hi. Bye. Thank you.",
+      "lexicalPrerequisites": [
+        "hello",
+        "hi",
+        "bye",
+        "thank you"
+      ],
+      "goal": "Начать и закончить встречу",
+      "transferCheck": "Выбрать приветствие при новой встрече; сказать его самостоятельно",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F02",
+      "band": "R",
+      "requires": [],
+      "title": "Да, нет, вежливое слово и переспрос как формулы",
+      "example": "Yes. No. Please. Sorry?",
+      "lexicalPrerequisites": [
+        "yes",
+        "no",
+        "please",
+        "sorry"
+      ],
+      "goal": "Реагировать и попросить повторить",
+      "transferCheck": "Ответить на понятный вопрос; переспросить при неясности",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F03",
+      "band": "R",
+      "requires": [],
+      "title": "Ярлыки интерфейса и выбор без построения фразы",
+      "example": "Name. City. Ticket. Date.",
+      "lexicalPrerequisites": [
+        "name",
+        "city",
+        "ticket",
+        "date"
+      ],
+      "goal": "Найти поля сайта покупки билета",
+      "transferCheck": "Соотнести четыре поля с русскими значениями, затем найти их в новом макете",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F04",
+      "band": "R",
+      "requires": [
+        "F03"
+      ],
+      "title": "One way / return как готовые обозначения",
+      "example": "One way. Return.",
+      "lexicalPrerequisites": [
+        "one way",
+        "return ticket"
+      ],
+      "goal": "Купить билет в один конец с опорой",
+      "transferCheck": "Выбрать нужный тип поездки по изменённому условию",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F05",
+      "band": "R",
+      "requires": [],
+      "title": "Числа 0–20 и цифры",
+      "example": "Seven. Twelve. Twenty.",
+      "lexicalPrerequisites": [
+        "numbers 0–20"
+      ],
+      "goal": "Узнать номер и количество",
+      "transferCheck": "Услышать и выбрать новые номера без текста",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F06",
+      "band": "R",
+      "requires": [
+        "F05"
+      ],
+      "title": "Числа 21–100 и десятки",
+      "example": "Twenty-one. Forty. Ninety.",
+      "lexicalPrerequisites": [
+        "numbers 21–100"
+      ],
+      "goal": "Понять цену и номер",
+      "transferCheck": "Различить thirteen/thirty и другие пары по звуку",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "F07",
+      "band": "R",
+      "requires": [
+        "F06"
+      ],
+      "title": "Числа 101–1000+, телефон; написание имени по буквам",
+      "example": "One hundred. Two hundred and five.",
+      "lexicalPrerequisites": [
+        "hundred",
+        "thousand",
+        "letter names",
+        "digits"
+      ],
+      "goal": "Назвать телефон и прочитать цену",
+      "transferCheck": "Записать произнесённые цифры и цену; продиктовать вымышленное имя",
+      "kind": "fixed_or_receptive"
+    },
+    {
+      "id": "G01",
+      "band": "R",
+      "requires": [],
+      "title": "I, you как подлежащие; порядок кто + действие как знакомство",
+      "example": "I. You.",
+      "lexicalPrerequisites": [
+        "I",
+        "you"
+      ],
+      "goal": "Различить себя и собеседника",
+      "transferCheck": "Выбрать I/you в двух новых ситуациях",
+      "kind": "construction"
+    },
+    {
+      "id": "G02",
+      "band": "R",
+      "requires": [
+        "G01"
+      ],
+      "title": "My/your + название предмета",
+      "example": "My phone. Your bag.",
+      "lexicalPrerequisites": [
+        "my",
+        "your",
+        "phone",
+        "bag",
+        "passport"
+      ],
+      "goal": "Опознать свои вещи",
+      "transferCheck": "Выбрать владельца и составить новое сочетание",
+      "kind": "construction"
+    },
+    {
+      "id": "G03",
+      "band": "A1",
+      "requires": [
+        "G01"
+      ],
+      "title": "Be: I am, you are, полные и частые сокращённые формы",
+      "example": "I'm Alex. You're Sam.",
+      "lexicalPrerequisites": [
+        "personal names"
+      ],
+      "goal": "Назвать себя и узнать собеседника",
+      "transferCheck": "Представиться под новым именем; отличить I am и you are",
+      "kind": "construction"
+    },
+    {
+      "id": "G04",
+      "band": "A1",
+      "requires": [
+        "G03"
+      ],
+      "title": "He/she/it + is: идентификация и состояние",
+      "example": "She's Anna. He's Ben. It's cold.",
+      "lexicalPrerequisites": [
+        "he",
+        "she",
+        "it",
+        "cold",
+        "personal names"
+      ],
+      "goal": "Указать человека, распознать погоду как готовый контекст",
+      "transferCheck": "Выбрать is и местоимение для нового человека; понять It is cold",
+      "kind": "construction"
+    },
+    {
+      "id": "G05",
+      "band": "A1",
+      "requires": [
+        "G04"
+      ],
+      "title": "We/they + are; все формы be в утверждении",
+      "example": "We're here. They're here.",
+      "lexicalPrerequisites": [
+        "we",
+        "they",
+        "here"
+      ],
+      "goal": "Описать местонахождение группы",
+      "transferCheck": "Сказать, что другая группа здесь; выбрать am/is/are",
+      "kind": "construction"
+    },
+    {
+      "id": "G06",
+      "band": "A1",
+      "requires": [
+        "G02",
+        "G04"
+      ],
+      "title": "This/that + is, my/your + существительное",
+      "example": "This is my bag. That's your phone.",
+      "lexicalPrerequisites": [
+        "this",
+        "that",
+        "bag",
+        "phone"
+      ],
+      "goal": "Опознать ближний/дальний предмет",
+      "transferCheck": "Указать на новые объекты и назвать владельца",
+      "kind": "construction"
+    },
+    {
+      "id": "G07",
+      "band": "A1",
+      "requires": [
+        "G02"
+      ],
+      "title": "A/an + исчисляемое существительное в единственном числе",
+      "example": "A bag. An apple.",
+      "lexicalPrerequisites": [
+        "bag",
+        "apple",
+        "umbrella",
+        "ticket"
+      ],
+      "goal": "Назвать один предмет",
+      "transferCheck": "Выбрать a/an по звуку начального слова, в том числе an hour после объяснения",
+      "kind": "construction"
+    },
+    {
+      "id": "G08",
+      "band": "A1",
+      "requires": [
+        "G01",
+        "G02"
+      ],
+      "title": "I/you + need/have/want + именная группа без расширения на все глаголы",
+      "example": "I need my phone. I have my passport.",
+      "lexicalPrerequisites": [
+        "need",
+        "have",
+        "want",
+        "phone",
+        "passport"
+      ],
+      "goal": "Собрать вещи, сообщить о потребности",
+      "transferCheck": "Заменить предмет в знакомой конструкции без подсказки",
+      "kind": "construction"
+    },
+    {
+      "id": "G09",
+      "band": "A1",
+      "requires": [
+        "G07",
+        "G08"
+      ],
+      "title": "I need/want/have a/an + предмет",
+      "example": "I need a taxi. I want an apple.",
+      "lexicalPrerequisites": [
+        "taxi",
+        "apple",
+        "ticket"
+      ],
+      "goal": "Запросить предмет или услугу",
+      "transferCheck": "Попросить новый предмет; различить нуждаюсь/имею",
+      "kind": "construction"
+    },
+    {
+      "id": "G10",
+      "band": "A1",
+      "requires": [
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "title": "Отрицание be; not и сокращения",
+      "example": "I'm not ready. She isn't here. They aren't ready.",
+      "lexicalPrerequisites": [
+        "ready",
+        "here"
+      ],
+      "goal": "Сообщить отсутствие или состояние",
+      "transferCheck": "Исправить утверждение по новой картинке",
+      "kind": "construction"
+    },
+    {
+      "id": "G11",
+      "band": "A1",
+      "requires": [
+        "G03",
+        "G04",
+        "G05"
+      ],
+      "title": "Общий вопрос be и короткий ответ yes",
+      "example": "Are you ready? Yes, I am.",
+      "lexicalPrerequisites": [
+        "ready",
+        "yes"
+      ],
+      "goal": "Уточнить состояние",
+      "transferCheck": "Задать вопрос и ответить с новым подлежащим",
+      "kind": "construction"
+    },
+    {
+      "id": "G12",
+      "band": "A1",
+      "requires": [
+        "G10",
+        "G11"
+      ],
+      "title": "Краткие отрицательные ответы be",
+      "example": "Is she here? No, she isn't.",
+      "lexicalPrerequisites": [
+        "here",
+        "no"
+      ],
+      "goal": "Подтвердить отсутствие",
+      "transferCheck": "Ответить на незнакомые вопросы по заданной ситуации",
+      "kind": "construction"
+    },
+    {
+      "id": "G13",
+      "band": "A1",
+      "requires": [
+        "G02",
+        "G04",
+        "G11"
+      ],
+      "title": "What is / What's + именная группа; My name is",
+      "example": "What's your name? My name is Alex.",
+      "lexicalPrerequisites": [
+        "what",
+        "name"
+      ],
+      "goal": "Уточнить имя",
+      "transferCheck": "Спросить имя и назвать другое имя",
+      "kind": "construction"
+    },
+    {
+      "id": "G14",
+      "band": "A1",
+      "requires": [
+        "G04",
+        "G11",
+        "G06"
+      ],
+      "title": "Where + be + подлежащее",
+      "example": "Where is my bag?",
+      "lexicalPrerequisites": [
+        "where",
+        "bag",
+        "phone"
+      ],
+      "goal": "Спросить, где вещь",
+      "transferCheck": "Задать вопрос о новом предмете",
+      "kind": "construction"
+    },
+    {
+      "id": "G15",
+      "band": "A1",
+      "requires": [
+        "G04",
+        "G14",
+        "G02"
+      ],
+      "title": "In/on/at/under + my/your + существительное",
+      "example": "My phone is in my bag.",
+      "lexicalPrerequisites": [
+        "in",
+        "on",
+        "at",
+        "under",
+        "bag",
+        "phone",
+        "home"
+      ],
+      "goal": "Указать местонахождение",
+      "transferCheck": "Описать новую раскладку предметов",
+      "kind": "construction"
+    },
+    {
+      "id": "G16",
+      "band": "A1",
+      "requires": [
+        "G07",
+        "F05"
+      ],
+      "title": "Множественное число -s/-es; частые исключения отдельно",
+      "example": "Two bags. Three boxes. Two children.",
+      "lexicalPrerequisites": [
+        "bag",
+        "box",
+        "child",
+        "number words"
+      ],
+      "goal": "Посчитать предметы",
+      "transferCheck": "Назвать количество на новой картинке; проверить окончание на слух",
+      "kind": "construction"
+    },
+    {
+      "id": "G17",
+      "band": "A1",
+      "requires": [
+        "G16",
+        "G05",
+        "G06",
+        "G02"
+      ],
+      "title": "These/those + are + plural",
+      "example": "These are my keys.",
+      "lexicalPrerequisites": [
+        "these",
+        "those",
+        "keys"
+      ],
+      "goal": "Опознать несколько предметов",
+      "transferCheck": "Различить близкие/дальние группы",
+      "kind": "construction"
+    },
+    {
+      "id": "G18",
+      "band": "A1",
+      "requires": [
+        "G07",
+        "G06"
+      ],
+      "title": "The для конкретного уже понятного предмета",
+      "example": "This is the ticket.",
+      "lexicalPrerequisites": [
+        "ticket",
+        "the"
+      ],
+      "goal": "Уточнить конкретную вещь",
+      "transferCheck": "Различить первый запрос a ticket и известный the ticket после совместного объяснения",
+      "kind": "construction"
+    },
+    {
+      "id": "G19",
+      "band": "A1",
+      "requires": [
+        "G02",
+        "G04",
+        "G05"
+      ],
+      "title": "His/her/its/our/their + noun",
+      "example": "Her bag. Their room.",
+      "lexicalPrerequisites": [
+        "his",
+        "her",
+        "its",
+        "our",
+        "their",
+        "room"
+      ],
+      "goal": "Уточнить принадлежность",
+      "transferCheck": "Определить владельца новых предметов",
+      "kind": "construction"
+    },
+    {
+      "id": "G20",
+      "band": "A1",
+      "requires": [
+        "G19",
+        "G07"
+      ],
+      "title": "Притяжательное 's у одного владельца",
+      "example": "Anna's bag.",
+      "lexicalPrerequisites": [
+        "names",
+        "bag"
+      ],
+      "goal": "Назвать владельца",
+      "transferCheck": "Составить новое сочетание по карточке владельца",
+      "kind": "construction"
+    },
+    {
+      "id": "G21",
+      "band": "A1",
+      "requires": [
+        "G04",
+        "G05",
+        "G07",
+        "G18"
+      ],
+      "title": "Be + прилагательное; прилагательное перед существительным",
+      "example": "The bag is big. A small bag.",
+      "lexicalPrerequisites": [
+        "big",
+        "small",
+        "bag",
+        "the"
+      ],
+      "goal": "Описать вещь",
+      "transferCheck": "Описать новую вещь двумя способами: прилагательное после be и перед существительным",
+      "kind": "construction"
+    },
+    {
+      "id": "G22",
+      "band": "A1",
+      "requires": [
+        "G01",
+        "G08",
+        "G05"
+      ],
+      "title": "Present Simple: I/you/we/they + обычный глагол",
+      "example": "I live here. We work here.",
+      "lexicalPrerequisites": [
+        "live",
+        "work",
+        "here"
+      ],
+      "goal": "Рассказать базовый факт",
+      "transferCheck": "Назвать свой/вымышленный распорядок знакомым глаголом",
+      "kind": "construction"
+    },
+    {
+      "id": "G23",
+      "band": "A1",
+      "requires": [
+        "G22",
+        "G04",
+        "G16",
+        "G09"
+      ],
+      "title": "Present Simple: he/she/it + -s/-es; has, goes, does",
+      "example": "She works here. He has a ticket.",
+      "lexicalPrerequisites": [
+        "work",
+        "have",
+        "ticket",
+        "go",
+        "do"
+      ],
+      "goal": "Рассказать о другом человеке",
+      "transferCheck": "Изменить I на she и форму глагола",
+      "kind": "construction"
+    },
+    {
+      "id": "G24",
+      "band": "A1",
+      "requires": [
+        "G22",
+        "G09"
+      ],
+      "title": "Don't + base verb с I/you/we/they",
+      "example": "I don't need a taxi.",
+      "lexicalPrerequisites": [
+        "need",
+        "taxi"
+      ],
+      "goal": "Отказаться от ненужного",
+      "transferCheck": "Сообщить об отсутствии потребности по новой карточке; a после G07",
+      "kind": "construction"
+    },
+    {
+      "id": "G25",
+      "band": "A1",
+      "requires": [
+        "G23",
+        "G24"
+      ],
+      "title": "Doesn't + base verb с he/she/it",
+      "example": "She doesn't work here.",
+      "lexicalPrerequisites": [
+        "work",
+        "here"
+      ],
+      "goal": "Отрицать факт о другом",
+      "transferCheck": "Исправить лишнее -s после doesn't",
+      "kind": "construction"
+    },
+    {
+      "id": "G26",
+      "band": "A1",
+      "requires": [
+        "G22",
+        "G24",
+        "G09"
+      ],
+      "title": "Do + I/you/we/they + base verb и короткие ответы",
+      "example": "Do you need a taxi? Yes, I do.",
+      "lexicalPrerequisites": [
+        "need",
+        "taxi",
+        "yes",
+        "no"
+      ],
+      "goal": "Уточнить потребность",
+      "transferCheck": "Спросить о новом предмете и ответить по роли",
+      "kind": "construction"
+    },
+    {
+      "id": "G27",
+      "band": "A1",
+      "requires": [
+        "G23",
+        "G25",
+        "G26"
+      ],
+      "title": "Does + he/she/it + base verb и короткие ответы",
+      "example": "Does she work here? No, she doesn't.",
+      "lexicalPrerequisites": [
+        "work",
+        "here"
+      ],
+      "goal": "Узнать факт о другом",
+      "transferCheck": "Задать вопрос и отрицательный ответ по новым данным",
+      "kind": "construction"
+    },
+    {
+      "id": "G28",
+      "band": "A1",
+      "requires": [
+        "G26",
+        "G13",
+        "G14"
+      ],
+      "title": "What/where + do + subject + base verb",
+      "example": "Where do you live?",
+      "lexicalPrerequisites": [
+        "where",
+        "live",
+        "what",
+        "need"
+      ],
+      "goal": "Узнать место и потребность",
+      "transferCheck": "Задать два вопроса с новым контекстом",
+      "kind": "construction"
+    },
+    {
+      "id": "G29",
+      "band": "A1",
+      "requires": [
+        "G27",
+        "G28"
+      ],
+      "title": "Wh + does; вопросы о третьем лице",
+      "example": "Where does she work?",
+      "lexicalPrerequisites": [
+        "where",
+        "work"
+      ],
+      "goal": "Узнать сведения о третьем лице",
+      "transferCheck": "Сформулировать вопрос о новом персонаже",
+      "kind": "construction"
+    },
+    {
+      "id": "G30",
+      "band": "A1",
+      "requires": [
+        "G01",
+        "G22"
+      ],
+      "title": "Can/can't + base verb: способность/простая возможность",
+      "example": "I can help. I can't go.",
+      "lexicalPrerequisites": [
+        "can",
+        "help",
+        "go"
+      ],
+      "goal": "Сообщить возможность",
+      "transferCheck": "По двум условиям сказать, что можно сделать",
+      "kind": "construction"
+    },
+    {
+      "id": "G31",
+      "band": "A1",
+      "requires": [
+        "G30",
+        "G07",
+        "F02"
+      ],
+      "title": "Can I have / Can you + base verb: просьба, разрешение",
+      "example": "Can I have a ticket? Can you help?",
+      "lexicalPrerequisites": [
+        "have",
+        "ticket",
+        "help"
+      ],
+      "goal": "Попросить предмет или помощь",
+      "transferCheck": "Попросить новый предмет, ответить на просьбу после модели",
+      "kind": "construction"
+    },
+    {
+      "id": "G32",
+      "band": "A1",
+      "requires": [
+        "G07",
+        "G08",
+        "F02"
+      ],
+      "title": "I'd like + noun как продуктивная формула с заменяемым предметом",
+      "example": "I'd like a tea, please.",
+      "lexicalPrerequisites": [
+        "I'd like",
+        "tea",
+        "please"
+      ],
+      "goal": "Сделать заказ",
+      "transferCheck": "Выбрать новое блюдо и заказать без подсказки",
+      "kind": "construction"
+    },
+    {
+      "id": "G33",
+      "band": "A1",
+      "requires": [
+        "G01",
+        "G04",
+        "G05"
+      ],
+      "title": "Объектные me/you/him/her/it/us/them",
+      "example": "Help me. I know her.",
+      "lexicalPrerequisites": [
+        "help",
+        "know",
+        "me",
+        "him",
+        "her",
+        "us",
+        "them"
+      ],
+      "goal": "Уточнить адресата действия",
+      "transferCheck": "Выбрать подходящее местоимение после глагола",
+      "kind": "construction"
+    },
+    {
+      "id": "G34",
+      "band": "A1",
+      "requires": [
+        "G22",
+        "G02",
+        "G33",
+        "G24"
+      ],
+      "title": "Повелительные предложения; don't + глагол",
+      "example": "Open your bag. Don't open it.",
+      "lexicalPrerequisites": [
+        "open",
+        "close",
+        "bag"
+      ],
+      "goal": "Понять простое указание",
+      "transferCheck": "Выполнить новое указание; it как объект после G33",
+      "kind": "construction"
+    },
+    {
+      "id": "G35",
+      "band": "A1",
+      "requires": [
+        "G16",
+        "G18",
+        "G21",
+        "G07",
+        "F05"
+      ],
+      "title": "There is/are в утверждении",
+      "example": "There is a bed. There are two chairs.",
+      "lexicalPrerequisites": [
+        "bed",
+        "chair",
+        "there is",
+        "there are"
+      ],
+      "goal": "Описать наличие предметов",
+      "transferCheck": "Описать новый номер с единственным/множественным числом",
+      "kind": "construction"
+    },
+    {
+      "id": "G36",
+      "band": "A1",
+      "requires": [
+        "G35",
+        "G10",
+        "G11"
+      ],
+      "title": "There isn't/aren't; Is/Are there?",
+      "example": "Is there a lift? There isn't a lift.",
+      "lexicalPrerequisites": [
+        "lift"
+      ],
+      "goal": "Узнать наличие услуги",
+      "transferCheck": "Спросить и ответить о новом объекте",
+      "kind": "construction"
+    },
+    {
+      "id": "G37",
+      "band": "A1",
+      "requires": [
+        "G07",
+        "G16",
+        "F05"
+      ],
+      "title": "Исчисляемое/неисчисляемое в бытовых значениях",
+      "example": "An apple. Water. Two cups.",
+      "lexicalPrerequisites": [
+        "apple",
+        "water",
+        "cup"
+      ],
+      "goal": "Различать предметы и вещества",
+      "transferCheck": "Выбрать допустимое количество или единицу измерения",
+      "kind": "construction"
+    },
+    {
+      "id": "G38",
+      "band": "A1",
+      "requires": [
+        "G37",
+        "G24",
+        "G26",
+        "G08"
+      ],
+      "title": "Some/any в основных утверждениях, отрицаниях, вопросах",
+      "example": "I have some water. I don't have any water. Do you have any water?",
+      "lexicalPrerequisites": [
+        "water",
+        "some",
+        "any"
+      ],
+      "goal": "Проверить наличие еды/воды",
+      "transferCheck": "Задать вопрос и сказать об отсутствии по новой корзине",
+      "kind": "construction"
+    },
+    {
+      "id": "G39",
+      "band": "A1",
+      "requires": [
+        "G37",
+        "G38",
+        "G31"
+      ],
+      "title": "Some в просьбе; единицы измерения of",
+      "example": "Can I have some water? A glass of water.",
+      "lexicalPrerequisites": [
+        "glass",
+        "of",
+        "water"
+      ],
+      "goal": "Заказать количество",
+      "transferCheck": "Попросить новый напиток и порцию",
+      "kind": "construction"
+    },
+    {
+      "id": "G40",
+      "band": "A1",
+      "requires": [
+        "G16",
+        "G37",
+        "G38",
+        "G13"
+      ],
+      "title": "How many/how much для количества",
+      "example": "How many bags? How much water?",
+      "lexicalPrerequisites": [
+        "how many",
+        "how much",
+        "bags",
+        "water"
+      ],
+      "goal": "Узнать количество",
+      "transferCheck": "Спросить о количестве новых предметов/вещества",
+      "kind": "construction"
+    },
+    {
+      "id": "G41",
+      "band": "A1",
+      "requires": [
+        "G11",
+        "G18",
+        "F06",
+        "G16"
+      ],
+      "title": "How much is/are для цены",
+      "example": "How much is the ticket? How much are the apples?",
+      "lexicalPrerequisites": [
+        "how much",
+        "ticket",
+        "apple",
+        "currency amounts"
+      ],
+      "goal": "Узнать цену",
+      "transferCheck": "Спросить цену одного/нескольких предметов; числа на слух",
+      "kind": "construction"
+    },
+    {
+      "id": "G42",
+      "band": "A1",
+      "requires": [
+        "F06",
+        "G13",
+        "G11",
+        "G04"
+      ],
+      "title": "Время: What time is it? It's ...; at + время",
+      "example": "What time is it? It's ten thirty. At ten.",
+      "lexicalPrerequisites": [
+        "time",
+        "clock",
+        "half past",
+        "quarter"
+      ],
+      "goal": "Прочитать время и поставить будильник",
+      "transferCheck": "Понять время на слух, выбрать его на новых часах",
+      "kind": "construction"
+    },
+    {
+      "id": "G43",
+      "band": "A1",
+      "requires": [
+        "F06",
+        "G42"
+      ],
+      "title": "Дни, месяцы, даты, at/on/in времени",
+      "example": "On Monday. In May. At six.",
+      "lexicalPrerequisites": [
+        "days",
+        "months",
+        "ordinal dates"
+      ],
+      "goal": "Понять дату и время билета",
+      "transferCheck": "Различить день и время в новом расписании",
+      "kind": "construction"
+    },
+    {
+      "id": "G44",
+      "band": "A1",
+      "requires": [
+        "G22",
+        "G23",
+        "G42",
+        "G05"
+      ],
+      "title": "Наречия частоты и их позиция с be и обычным глаголом",
+      "example": "I usually walk. She is always here.",
+      "lexicalPrerequisites": [
+        "usually",
+        "always",
+        "never",
+        "walk"
+      ],
+      "goal": "Рассказать о привычках",
+      "transferCheck": "Выбрать естественный порядок слов и описать новый график",
+      "kind": "construction"
+    },
+    {
+      "id": "G45",
+      "band": "A1",
+      "requires": [
+        "G14",
+        "G15",
+        "G18",
+        "G34"
+      ],
+      "title": "Предлоги места и указания пути",
+      "example": "The bank is next to the hotel. Turn left.",
+      "lexicalPrerequisites": [
+        "bank",
+        "hotel",
+        "next to",
+        "left",
+        "right",
+        "straight",
+        "opposite",
+        "between"
+      ],
+      "goal": "Спросить и понять дорогу",
+      "transferCheck": "Найти новый маршрут по короткой инструкции; вопрос Where is ...?",
+      "kind": "construction"
+    },
+    {
+      "id": "G46",
+      "band": "A1",
+      "requires": [
+        "G03",
+        "G04",
+        "G05",
+        "G22"
+      ],
+      "title": "Present Continuous: be + -ing в утверждении",
+      "example": "I'm waiting. They're working.",
+      "lexicalPrerequisites": [
+        "wait",
+        "work",
+        "now"
+      ],
+      "goal": "Сообщить, что происходит сейчас",
+      "transferCheck": "Описать действие на новой картинке",
+      "kind": "construction"
+    },
+    {
+      "id": "G47",
+      "band": "A1",
+      "requires": [
+        "G46",
+        "G10",
+        "G11"
+      ],
+      "title": "Present Continuous: вопросы, отрицания, короткие ответы",
+      "example": "Are you waiting? I'm not waiting.",
+      "lexicalPrerequisites": [
+        "wait",
+        "now"
+      ],
+      "goal": "Уточнить текущее действие",
+      "transferCheck": "Спросить и ответить по двум новым ситуациям",
+      "kind": "construction"
+    },
+    {
+      "id": "G48",
+      "band": "A1",
+      "requires": [
+        "G44",
+        "G46",
+        "G47"
+      ],
+      "title": "Present Simple vs Continuous: привычка/сейчас",
+      "example": "I usually walk. I'm waiting now.",
+      "lexicalPrerequisites": [
+        "usually",
+        "walk",
+        "wait",
+        "now"
+      ],
+      "goal": "Различить привычку и текущий момент",
+      "transferCheck": "Выбрать форму по новой временной ситуации",
+      "kind": "construction"
+    },
+    {
+      "id": "G49",
+      "band": "A1",
+      "requires": [
+        "G21",
+        "G18",
+        "G06"
+      ],
+      "title": "Базовое сравнение -er/more ... than, better",
+      "example": "This bag is smaller than that bag.",
+      "lexicalPrerequisites": [
+        "small",
+        "big",
+        "cheap",
+        "expensive",
+        "better",
+        "than"
+      ],
+      "goal": "Сравнить две вещи",
+      "transferCheck": "Сравнить новые товары; правильную форму better учить отдельно",
+      "kind": "construction"
+    },
+    {
+      "id": "G50",
+      "band": "A2",
+      "requires": [
+        "G49",
+        "G18"
+      ],
+      "title": "Превосходная степень the -est / most; best",
+      "example": "This is the cheapest ticket.",
+      "lexicalPrerequisites": [
+        "cheap",
+        "expensive",
+        "best",
+        "ticket"
+      ],
+      "goal": "Выбрать вариант из трёх",
+      "transferCheck": "Выбрать и назвать наиболее дешёвый вариант по новым ценам",
+      "kind": "construction"
+    },
+    {
+      "id": "G51",
+      "band": "A2",
+      "requires": [
+        "G21",
+        "G49"
+      ],
+      "title": "Too + adjective; adjective + enough",
+      "example": "The room is too cold. It's warm enough.",
+      "lexicalPrerequisites": [
+        "too",
+        "enough",
+        "cold",
+        "warm",
+        "room"
+      ],
+      "goal": "Описать проблему с условиями",
+      "transferCheck": "Сообщить, почему новый вариант не подходит",
+      "kind": "construction"
+    },
+    {
+      "id": "G52",
+      "band": "A2",
+      "requires": [
+        "G03",
+        "G04",
+        "G05",
+        "G43",
+        "G15"
+      ],
+      "title": "Past be: was/were, утверждение",
+      "example": "I was at home. They were here yesterday.",
+      "lexicalPrerequisites": [
+        "yesterday",
+        "home",
+        "here"
+      ],
+      "goal": "Сказать, где был",
+      "transferCheck": "Описать новое вчерашнее событие",
+      "kind": "construction"
+    },
+    {
+      "id": "G53",
+      "band": "A2",
+      "requires": [
+        "G52",
+        "G10",
+        "G11"
+      ],
+      "title": "Past be: отрицание, вопрос, короткий ответ",
+      "example": "Were you here? No, I wasn't.",
+      "lexicalPrerequisites": [
+        "here",
+        "yesterday"
+      ],
+      "goal": "Уточнить прошлое обстоятельство",
+      "transferCheck": "Задать вопрос и ответить по новой карточке",
+      "kind": "construction"
+    },
+    {
+      "id": "G54",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G23",
+        "G43",
+        "G09",
+        "G18"
+      ],
+      "title": "Past Simple: правильные глаголы -ed",
+      "example": "I booked a room yesterday.",
+      "lexicalPrerequisites": [
+        "book",
+        "room",
+        "yesterday"
+      ],
+      "goal": "Сообщить завершённое действие",
+      "transferCheck": "Изменить временной контекст; произношение -ed отдельно",
+      "kind": "construction"
+    },
+    {
+      "id": "G55",
+      "band": "A2",
+      "requires": [
+        "G54",
+        "G02"
+      ],
+      "title": "Past Simple: частые неправильные формы",
+      "example": "I lost my key. I went home.",
+      "lexicalPrerequisites": [
+        "lose",
+        "lost",
+        "go",
+        "went",
+        "have",
+        "had",
+        "buy",
+        "bought"
+      ],
+      "goal": "get",
+      "transferCheck": "Объяснить, что произошло",
+      "kind": "construction"
+    },
+    {
+      "id": "G56",
+      "band": "A2",
+      "requires": [
+        "G54",
+        "G55",
+        "G24",
+        "G26"
+      ],
+      "title": "Didn't/did + base; вопросы и ответы в прошлом",
+      "example": "Did you book a room? I didn't book a room.",
+      "lexicalPrerequisites": [
+        "book",
+        "room"
+      ],
+      "goal": "Уточнить действие в прошлом",
+      "transferCheck": "Задать вопрос о новом событии и отрицать его",
+      "kind": "construction"
+    },
+    {
+      "id": "G57",
+      "band": "A2",
+      "requires": [
+        "G56",
+        "G28"
+      ],
+      "title": "Wh + did в прошлом",
+      "example": "Where did you go?",
+      "lexicalPrerequisites": [
+        "where",
+        "go"
+      ],
+      "goal": "Выяснить обстоятельства",
+      "transferCheck": "Задать уточняющий вопрос о новой поездке",
+      "kind": "construction"
+    },
+    {
+      "id": "G58",
+      "band": "A2",
+      "requires": [
+        "G03",
+        "G04",
+        "G05",
+        "G22"
+      ],
+      "title": "Be going to + base для плана",
+      "example": "I'm going to call.",
+      "lexicalPrerequisites": [
+        "call",
+        "tomorrow"
+      ],
+      "goal": "Сообщить о плане",
+      "transferCheck": "Назвать новый план по карточке",
+      "kind": "construction"
+    },
+    {
+      "id": "G59",
+      "band": "A2",
+      "requires": [
+        "G58",
+        "G10",
+        "G11"
+      ],
+      "title": "Going to: вопросы и отрицания",
+      "example": "Are you going to call? I'm not going to call.",
+      "lexicalPrerequisites": [
+        "call"
+      ],
+      "goal": "Согласовать план",
+      "transferCheck": "Уточнить и изменить план",
+      "kind": "construction"
+    },
+    {
+      "id": "G60",
+      "band": "A2",
+      "requires": [
+        "G30",
+        "G31"
+      ],
+      "title": "Will/won't: решение, обещание, простое будущее",
+      "example": "I'll help. I won't go.",
+      "lexicalPrerequisites": [
+        "will",
+        "help",
+        "go"
+      ],
+      "goal": "Сообщить решение/обещание",
+      "transferCheck": "Ответить на новую проблему простым обещанием",
+      "kind": "construction"
+    },
+    {
+      "id": "G61",
+      "band": "A2",
+      "requires": [
+        "G30",
+        "G31",
+        "G33"
+      ],
+      "title": "Could you / Could I как вежливая просьба, не прошлое can",
+      "example": "Could you help me?",
+      "lexicalPrerequisites": [
+        "could",
+        "help",
+        "me"
+      ],
+      "goal": "Попросить помощь вежливо",
+      "transferCheck": "Сформулировать просьбу в новом месте; me после G33",
+      "kind": "construction"
+    },
+    {
+      "id": "G62",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G30",
+        "G24"
+      ],
+      "title": "Have to/don't have to: необходимость и отсутствие необходимости",
+      "example": "I have to wait. I don't have to wait.",
+      "lexicalPrerequisites": [
+        "have to",
+        "wait"
+      ],
+      "goal": "Понять необходимость действия",
+      "transferCheck": "Различить обязательное и необязательное действие",
+      "kind": "construction"
+    },
+    {
+      "id": "G63",
+      "band": "A2",
+      "requires": [
+        "G30",
+        "G34"
+      ],
+      "title": "Must/mustn't: правила и запреты",
+      "example": "You must stop. You mustn't smoke.",
+      "lexicalPrerequisites": [
+        "must",
+        "stop",
+        "smoke"
+      ],
+      "goal": "Понять правило",
+      "transferCheck": "Выбрать разрешённое действие по новым знакам",
+      "kind": "construction"
+    },
+    {
+      "id": "G64",
+      "band": "A2",
+      "requires": [
+        "G30",
+        "G08"
+      ],
+      "title": "Should/shouldn't: простой совет",
+      "example": "You should rest.",
+      "lexicalPrerequisites": [
+        "should",
+        "rest"
+      ],
+      "goal": "Понять бытовой совет",
+      "transferCheck": "Отличить совет от запрета после G63",
+      "kind": "construction"
+    },
+    {
+      "id": "G65",
+      "band": "A2",
+      "requires": [
+        "G08",
+        "G22",
+        "G09"
+      ],
+      "title": "Want/need to + base verb",
+      "example": "I need to call. I want to go.",
+      "lexicalPrerequisites": [
+        "call",
+        "go"
+      ],
+      "goal": "Объяснить необходимое действие",
+      "transferCheck": "Назвать новую цель без заученной реплики",
+      "kind": "construction"
+    },
+    {
+      "id": "G66",
+      "band": "A2",
+      "requires": [
+        "G32",
+        "G65",
+        "G09"
+      ],
+      "title": "Would like to + base verb",
+      "example": "I'd like to book a room.",
+      "lexicalPrerequisites": [
+        "book",
+        "room"
+      ],
+      "goal": "Вежливо сообщить намерение",
+      "transferCheck": "Запросить новую услугу",
+      "kind": "construction"
+    },
+    {
+      "id": "G67",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G08",
+        "G46"
+      ],
+      "title": "Like/love + noun или -ing; enjoy + noun/-ing",
+      "example": "I like walking. I enjoy reading.",
+      "lexicalPrerequisites": [
+        "like",
+        "love",
+        "enjoy",
+        "walk",
+        "read"
+      ],
+      "goal": "Рассказать об интересах",
+      "transferCheck": "Назвать новое увлечение; не смешивать like с enjoy + to",
+      "kind": "construction"
+    },
+    {
+      "id": "G68",
+      "band": "A2",
+      "requires": [
+        "G19",
+        "G20",
+        "G21",
+        "G06"
+      ],
+      "title": "Possessive pronouns mine/yours/his/hers/ours/theirs",
+      "example": "This bag is mine.",
+      "lexicalPrerequisites": [
+        "mine",
+        "yours",
+        "his",
+        "hers",
+        "ours",
+        "theirs",
+        "bag"
+      ],
+      "goal": "Опознать владельца",
+      "transferCheck": "Заменить существительное притяжательным местоимением",
+      "kind": "construction"
+    },
+    {
+      "id": "G69",
+      "band": "A2",
+      "requires": [
+        "G18",
+        "G16",
+        "G21"
+      ],
+      "title": "One/ones для замены исчисляемого существительного",
+      "example": "The red one. The blue ones.",
+      "lexicalPrerequisites": [
+        "red",
+        "blue",
+        "one",
+        "ones"
+      ],
+      "goal": "Выбрать альтернативный товар",
+      "transferCheck": "Выбрать нужный вариант без повторения существительного",
+      "kind": "construction"
+    },
+    {
+      "id": "G70",
+      "band": "A2",
+      "requires": [
+        "G37",
+        "G38",
+        "G40"
+      ],
+      "title": "A lot of, a few, a little; too much/many",
+      "example": "A few apples. A little water. Too many bags.",
+      "lexicalPrerequisites": [
+        "a few",
+        "a little",
+        "a lot of",
+        "too much",
+        "too many"
+      ],
+      "goal": "Уточнить достаточность и количество",
+      "transferCheck": "Подобрать к новому существительному правильный квантификатор",
+      "kind": "construction"
+    },
+    {
+      "id": "G71",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G21",
+        "G09"
+      ],
+      "title": "And/but/or в простых фразах",
+      "example": "I need a bag and a ticket.",
+      "lexicalPrerequisites": [
+        "and",
+        "but",
+        "or"
+      ],
+      "goal": "Объединить сведения и альтернативы",
+      "transferCheck": "Соединить два новых факта; a после G07",
+      "kind": "construction"
+    },
+    {
+      "id": "G72",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G71",
+        "G03",
+        "G09"
+      ],
+      "title": "Because/so: причина и следствие",
+      "example": "I need a taxi because I'm late.",
+      "lexicalPrerequisites": [
+        "because",
+        "so",
+        "late",
+        "taxi"
+      ],
+      "goal": "Объяснить причину",
+      "transferCheck": "Связать два известных факта; be и a предварительно",
+      "kind": "construction"
+    },
+    {
+      "id": "G73",
+      "band": "A2",
+      "requires": [
+        "G54",
+        "G55",
+        "G71"
+      ],
+      "title": "First/then/after that/finally в последовательности",
+      "example": "First I booked a room. Then I called.",
+      "lexicalPrerequisites": [
+        "first",
+        "then",
+        "after that",
+        "finally"
+      ],
+      "goal": "Рассказать порядок действий",
+      "transferCheck": "Восстановить и пересказать новую последовательность",
+      "kind": "construction"
+    },
+    {
+      "id": "G74",
+      "band": "A2",
+      "requires": [
+        "G52",
+        "G53",
+        "G46"
+      ],
+      "title": "Past Continuous: was/were + -ing",
+      "example": "I was waiting.",
+      "lexicalPrerequisites": [
+        "wait"
+      ],
+      "goal": "Описать фон события",
+      "transferCheck": "Назвать действие, происходившее в заданный момент прошлого",
+      "kind": "construction"
+    },
+    {
+      "id": "G75",
+      "band": "A2",
+      "requires": [
+        "G74",
+        "G54",
+        "G55",
+        "G71"
+      ],
+      "title": "Past Continuous и Past Simple с when",
+      "example": "I was waiting when she called.",
+      "lexicalPrerequisites": [
+        "when",
+        "wait",
+        "call"
+      ],
+      "goal": "Объяснить прерванное событие",
+      "transferCheck": "Связать фоновое действие и новое событие",
+      "kind": "construction"
+    },
+    {
+      "id": "G76",
+      "band": "A2",
+      "requires": [
+        "G54",
+        "G55",
+        "G08",
+        "G23",
+        "G02"
+      ],
+      "title": "Present Perfect: have/has + причастие; результат сейчас",
+      "example": "I've lost my key.",
+      "lexicalPrerequisites": [
+        "lose/lost/lost",
+        "key",
+        "past participles: explicit subset"
+      ],
+      "goal": "Сообщить о проблеме сейчас",
+      "transferCheck": "Сформулировать результат по новой ситуации",
+      "kind": "construction"
+    },
+    {
+      "id": "G77",
+      "band": "A2",
+      "requires": [
+        "G76",
+        "G54",
+        "G55",
+        "G56",
+        "G14",
+        "G11"
+      ],
+      "title": "Present Perfect: вопросы, отрицания; ever/never, just/already/yet; контраст Past Simple",
+      "example": "Have you ever been here? I booked yesterday.",
+      "lexicalPrerequisites": [
+        "ever",
+        "never",
+        "just",
+        "already",
+        "yet",
+        "been"
+      ],
+      "goal": "Уточнить опыт или результат",
+      "transferCheck": "Отличить опыт/результат от завершённого времени по контексту",
+      "kind": "construction"
+    },
+    {
+      "id": "G78",
+      "band": "A2",
+      "requires": [
+        "G22",
+        "G60",
+        "G71",
+        "G04"
+      ],
+      "title": "If + Present Simple, will + base: вероятное условие",
+      "example": "If it rains, I'll stay home.",
+      "lexicalPrerequisites": [
+        "if",
+        "rain",
+        "stay"
+      ],
+      "goal": "Согласовать план при условии",
+      "transferCheck": "Выбрать план по новому условию",
+      "kind": "construction"
+    },
+    {
+      "id": "G79",
+      "band": "A2",
+      "requires": [
+        "G21",
+        "G22",
+        "G28",
+        "G23",
+        "G18"
+      ],
+      "title": "Who/which/that: определительное придаточное без усложнений",
+      "example": "The shop that sells food.",
+      "lexicalPrerequisites": [
+        "shop",
+        "sell",
+        "food",
+        "that",
+        "which",
+        "who"
+      ],
+      "goal": "Уточнить нужный предмет/место",
+      "transferCheck": "Опознать место по новому описанию",
+      "kind": "construction"
+    },
+    {
+      "id": "G80",
+      "band": "A2",
+      "requires": [
+        "G34",
+        "G45",
+        "G62",
+        "G42"
+      ],
+      "title": "Until/before/after + время или именная группа",
+      "example": "Wait until six. After lunch.",
+      "lexicalPrerequisites": [
+        "until",
+        "before",
+        "after",
+        "lunch"
+      ],
+      "goal": "Понять сроки и инструкции",
+      "transferCheck": "Выполнить задачу по новым временным условиям",
+      "kind": "construction"
+    },
+    {
+      "id": "G81",
+      "band": "A2",
+      "requires": [
+        "G31",
+        "G61",
+        "G28",
+        "G14",
+        "G18"
+      ],
+      "title": "Could you tell me ... + прямой порядок слов в косвенном вопросе",
+      "example": "Could you tell me where the hotel is?",
+      "lexicalPrerequisites": [
+        "tell",
+        "hotel",
+        "where"
+      ],
+      "goal": "Вежливо запросить информацию",
+      "transferCheck": "Спросить о новом месте без инверсии внутри",
+      "kind": "construction"
+    },
+    {
+      "id": "G82",
+      "band": "B1",
+      "requires": [
+        "G76",
+        "G77",
+        "G43"
+      ],
+      "title": "For/since с Present Perfect: продолжающееся состояние",
+      "example": "I've lived here for two months.",
+      "lexicalPrerequisites": [
+        "live",
+        "for",
+        "since",
+        "months"
+      ],
+      "goal": "Рассказать, как долго живёт в городе",
+      "transferCheck": "Различить срок и начальный момент",
+      "kind": "construction"
+    },
+    {
+      "id": "G83",
+      "band": "B1",
+      "requires": [
+        "G58",
+        "G60",
+        "G47"
+      ],
+      "title": "Будущее: план, договорённость, решение",
+      "example": "I'm meeting Anna tomorrow.",
+      "lexicalPrerequisites": [
+        "meet",
+        "tomorrow"
+      ],
+      "goal": "Согласовать разные типы планов",
+      "transferCheck": "Выбрать форму по новому контексту",
+      "kind": "construction"
+    },
+    {
+      "id": "G84",
+      "band": "B1",
+      "requires": [
+        "G72",
+        "G73",
+        "G75",
+        "G52"
+      ],
+      "title": "Although/while; связное объяснение и контраст",
+      "example": "Although it was cold, I went out.",
+      "lexicalPrerequisites": [
+        "although",
+        "while",
+        "go out"
+      ],
+      "goal": "Объяснить обстоятельства",
+      "transferCheck": "Связать два факта с контрастом",
+      "kind": "construction"
+    },
+    {
+      "id": "G85",
+      "band": "B1",
+      "requires": [
+        "G78",
+        "G52",
+        "G60",
+        "G55"
+      ],
+      "title": "Second Conditional: if + past, would + base",
+      "example": "If I had more time, I'd walk.",
+      "lexicalPrerequisites": [
+        "if",
+        "would",
+        "time",
+        "walk"
+      ],
+      "goal": "Обсудить гипотетическую альтернативу",
+      "transferCheck": "Предложить решение по воображаемому условию",
+      "kind": "construction"
+    },
+    {
+      "id": "G86",
+      "band": "B1",
+      "requires": [
+        "G35",
+        "G54",
+        "G55",
+        "G76",
+        "G52",
+        "G18"
+      ],
+      "title": "Простой пассив be + past participle (настоящее/прошедшее)",
+      "example": "The room was cleaned.",
+      "lexicalPrerequisites": [
+        "clean",
+        "past participles"
+      ],
+      "goal": "Понять статус услуги",
+      "transferCheck": "Сообщить, что было сделано, без указания исполнителя",
+      "kind": "construction"
+    },
+    {
+      "id": "G87",
+      "band": "B1",
+      "requires": [
+        "G54",
+        "G55",
+        "G72",
+        "G52"
+      ],
+      "title": "Reported speech: простое сообщение о сказанном",
+      "example": "She said she was tired.",
+      "lexicalPrerequisites": [
+        "say/said",
+        "tired"
+      ],
+      "goal": "Передать сообщение другого",
+      "transferCheck": "Передать короткое сообщение по новым данным",
+      "kind": "construction"
+    },
+    {
+      "id": "G88",
+      "band": "B1",
+      "requires": [
+        "G30",
+        "G60",
+        "G64",
+        "G04",
+        "G22"
+      ],
+      "title": "May/might/could: возможность и неопределённость",
+      "example": "It might rain.",
+      "lexicalPrerequisites": [
+        "might",
+        "may",
+        "could",
+        "rain"
+      ],
+      "goal": "Обсудить возможное изменение условий",
+      "transferCheck": "Различить возможность и уверенность",
+      "kind": "construction"
+    },
+    {
+      "id": "G89",
+      "band": "B1",
+      "requires": [
+        "G54",
+        "G55",
+        "G56"
+      ],
+      "title": "Used to + base: прежняя привычка",
+      "example": "I used to walk to work.",
+      "lexicalPrerequisites": [
+        "used to",
+        "walk",
+        "work"
+      ],
+      "goal": "Сравнить прежнюю и нынешнюю жизнь",
+      "transferCheck": "Рассказать о новой паре привычек",
+      "kind": "construction"
+    },
+    {
+      "id": "G90",
+      "band": "B1",
+      "requires": [
+        "G65",
+        "G67",
+        "G54"
+      ],
+      "title": "Частые глагольные модели infinitive/gerund",
+      "example": "I decided to stay. I finished packing.",
+      "lexicalPrerequisites": [
+        "decide",
+        "stay",
+        "finish",
+        "pack"
+      ],
+      "goal": "Объяснить выбор и завершение действия",
+      "transferCheck": "Выбрать изученную модель после конкретного глагола",
+      "kind": "construction"
+    }
+  ],
+  "topologicalOrder": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12",
+    "G13",
+    "G14",
+    "G15",
+    "G16",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G21",
+    "G22",
+    "G23",
+    "G24",
+    "G25",
+    "G26",
+    "G27",
+    "G28",
+    "G29",
+    "G30",
+    "G31",
+    "G32",
+    "G33",
+    "G34",
+    "G35",
+    "G36",
+    "G37",
+    "G38",
+    "G39",
+    "G40",
+    "G41",
+    "G42",
+    "G43",
+    "G44",
+    "G45",
+    "G46",
+    "G47",
+    "G48",
+    "G49",
+    "G50",
+    "G51",
+    "G52",
+    "G53",
+    "G54",
+    "G55",
+    "G56",
+    "G57",
+    "G58",
+    "G59",
+    "G60",
+    "G61",
+    "G62",
+    "G63",
+    "G64",
+    "G65",
+    "G66",
+    "G67",
+    "G68",
+    "G69",
+    "G70",
+    "G71",
+    "G72",
+    "G73",
+    "G74",
+    "G75",
+    "G76",
+    "G77",
+    "G78",
+    "G79",
+    "G80",
+    "G81",
+    "G82",
+    "G83",
+    "G84",
+    "G85",
+    "G86",
+    "G87",
+    "G88",
+    "G89",
+    "G90"
+  ],
+  "milestones": [
+    {
+      "id": "M0-TICKET",
+      "goal": "Купить билет в один конец с поддержкой",
+      "requires": [
+        "F03",
+        "F04"
+      ],
+      "support": "Переведены все остальные поля; цифры, имена и выбор могут быть предзаполнены/объяснены. Не проверять будущие формы."
+    },
+    {
+      "id": "M0-PACK",
+      "goal": "Собрать вещи и сообщить, что нужно",
+      "requires": [
+        "G02",
+        "G08"
+      ],
+      "support": "Отдельно обучить словам из инвентаря. Не требовать артиклей или do-questions раньше их узлов."
+    },
+    {
+      "id": "M0-TIME",
+      "goal": "Понять время и дату вылета",
+      "requires": [
+        "F05",
+        "F06",
+        "G42",
+        "G43"
+      ],
+      "support": "Если узлы ещё не освоены, использовать объяснённые часы/календарь; независимый контроль отложить."
+    },
+    {
+      "id": "M1-AIRPORT",
+      "goal": "Назвать имя, показать документы, понять номер выхода",
+      "requires": [
+        "F02",
+        "F07",
+        "G13",
+        "G14",
+        "G09",
+        "G31"
+      ],
+      "support": "Новые названия служб и команды сначала с переводом."
+    },
+    {
+      "id": "M2-TAXI-BASIC",
+      "goal": "Попросить такси, назвать адрес, понять цену",
+      "requires": [
+        "G09",
+        "G31",
+        "G41",
+        "F07"
+      ],
+      "support": "To the airport, please — отдельная готовая формула; адрес и цены варьируются."
+    },
+    {
+      "id": "M3-HOTEL-BASIC",
+      "goal": "Сообщить о бронировании, спросить, где номер",
+      "requires": [
+        "G09",
+        "G13",
+        "G14",
+        "G31",
+        "G35",
+        "G36",
+        "F07"
+      ],
+      "support": "I have a reservation: отдельное значение reservation, не требовать сложной формы."
+    },
+    {
+      "id": "M4-FOOD-BASIC",
+      "goal": "Заказать блюдо, напиток, попросить счёт",
+      "requires": [
+        "G31",
+        "G32",
+        "G37",
+        "G39",
+        "G40",
+        "G41"
+      ],
+      "support": "Список блюд и единиц измерения обучается заранее."
+    },
+    {
+      "id": "M5-DIRECTIONS",
+      "goal": "Спросить и понять простой маршрут",
+      "requires": [
+        "G14",
+        "G18",
+        "G34",
+        "G45"
+      ],
+      "support": "Карта, короткая инструкция, затем новый маршрут."
+    },
+    {
+      "id": "M6-PHARMACY-BASIC",
+      "goal": "Сообщить простой симптом, попросить средство, понять инструкцию",
+      "requires": [
+        "G09",
+        "G21",
+        "G31",
+        "G34",
+        "G39",
+        "G41",
+        "G42"
+      ],
+      "support": "I have a headache — обучить значение целиком; не диагностировать, не советовать реальный препарат. Сложные инструкции с переводом/обращением к фармацевту."
+    },
+    {
+      "id": "M-A2-SERVICE",
+      "goal": "Самостоятельно решить изменившуюся бытовую задачу",
+      "requires": [
+        "G51",
+        "G56",
+        "G57",
+        "G61",
+        "G62",
+        "G63",
+        "G65",
+        "G66",
+        "G72",
+        "G76",
+        "G80",
+        "G81"
+      ],
+      "support": "Новые факты в такси, отеле, ресторане, на улице и в аптеке; разные собеседники, уточнения."
+    }
+  ],
+  "validation": {
+    "nodes": 97,
+    "edges": 282,
+    "bands": {
+      "R": 9,
+      "A1": 47,
+      "A2": 32,
+      "B1": 9
+    },
+    "missionGates": 10,
+    "checks": {
+      "uniqueIds": true,
+      "allPrerequisitesExist": true,
+      "noCycles": true,
+      "noFutureBandDependencies": true,
+      "allNodesReachable": true,
+      "allMilestoneReferencesExist": true,
+      "requiredFieldsPresent": true
+    },
+    "limitations": [
+      "Semantic and lexical coverage still requires independent methodological review.",
+      "Lexical prerequisites are human-readable draft labels; formal IDs are stage 03.",
+      "EGP item-level crosswalk and learner validation pending."
+    ]
+  }
+}

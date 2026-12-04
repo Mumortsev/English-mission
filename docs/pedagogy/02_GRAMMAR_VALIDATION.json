@@ -1,0 +1,25 @@
+{
+  "nodes": 97,
+  "edges": 282,
+  "bands": {
+    "R": 9,
+    "A1": 47,
+    "A2": 32,
+    "B1": 9
+  },
+  "missionGates": 10,
+  "checks": {
+    "uniqueIds": true,
+    "allPrerequisitesExist": true,
+    "noCycles": true,
+    "noFutureBandDependencies": true,
+    "allNodesReachable": true,
+    "allMilestoneReferencesExist": true,
+    "requiredFieldsPresent": true
+  },
+  "limitations": [
+    "Semantic and lexical coverage still requires independent methodological review.",
+    "Lexical prerequisites are human-readable draft labels; formal IDs are stage 03.",
+    "EGP item-level crosswalk and learner validation pending."
+  ]
+}
