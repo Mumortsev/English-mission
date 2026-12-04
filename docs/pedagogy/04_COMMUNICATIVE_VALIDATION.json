@@ -1,0 +1,31 @@
+{
+  "skills": 53,
+  "bands": {
+    "R": 7,
+    "A1": 33,
+    "A2": 11,
+    "B1": 2
+  },
+  "grammarNodesDirectlyReferenced": 97,
+  "grammarNodesTotal": 97,
+  "unmappedGrammarNodes": [],
+  "lexicalIdsDirectlyReferenced": 368,
+  "lexicalEntriesTotal": 785,
+  "missionGates": 10,
+  "mandatoryExitScenarios": 5,
+  "skillDependencyEdges": 88,
+  "checks": {
+    "uniqueSkillIds": true,
+    "allReferencesExist": true,
+    "noForwardBandReferences": true,
+    "acyclicSkillDependencies": true,
+    "allTenMilestonesLinked": true,
+    "allFiveCustomerDomainsCovered": true
+  },
+  "limitations": [
+    "Model sentences, NPC prompts and complete scenario vocabulary are illustrative; exact token/sense/form dependencies need scene-level audit.",
+    "Grammar and lexical references are candidate microgoal pools, not a simultaneous required list. Some vocabulary is recognition-only; production requires separate preparation.",
+    "Lexical map and grammar map have not undergone full external ELT expert or learner validation. Audio, ASR and scoring not implemented."
+  ],
+  "releaseReady": false
+}

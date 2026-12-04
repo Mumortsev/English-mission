@@ -1,0 +1,2692 @@
+{
+  "version": "1.0",
+  "status": "design_draft_structural_checks_passed",
+  "foundation": "01_PEDAGOGICAL_ARCHITECTURE.md",
+  "grammar": "02_GRAMMAR_GRAPH.json",
+  "lexicon": "03_LEXICAL_MAP.json",
+  "sourceCommit": "00ee1e9e0208936ad97a0523a191e34a1e8640b2",
+  "modalityCodes": {
+    "R": "чтение",
+    "L": "аудирование",
+    "W": "письмо",
+    "S": "устная продукция",
+    "I": "взаимодействие"
+  },
+  "skills": [
+    {
+      "id": "C001",
+      "band": "R",
+      "domain": "core",
+      "priorSkills": [],
+      "grammarIds": [
+        "F01"
+      ],
+      "lexicalIds": [
+        "L-P08-001",
+        "L-P08-002",
+        "L-P08-003",
+        "L-P08-004"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Поздороваться и завершить встречу",
+      "model": "Hello. Thank you. Bye.",
+      "training": "Персонаж начинает/заканчивает короткую встречу.",
+      "transfer": "Новая встреча с другим персонажем и другой формой приветствия.",
+      "success": "Уместная реакция в начале и конце, не обязательная дословность.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C002",
+      "band": "R",
+      "domain": "core",
+      "priorSkills": [
+        "C001"
+      ],
+      "grammarIds": [
+        "F02"
+      ],
+      "lexicalIds": [
+        "L-P08-005",
+        "L-P08-006",
+        "L-P09-001",
+        "L-P09-002"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Ответить да/нет и попросить повторить",
+      "model": "Yes. No. Sorry?",
+      "training": "Персонаж задаёт уже понятный вопрос с выбором да/нет или говорит неразборчиво.",
+      "transfer": "Меняются вопрос и ответ по карточке героя; одна реплика требует переспроса.",
+      "success": "Ответ соответствует факту; при непонимании инициирован переспрос.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C003",
+      "band": "R",
+      "domain": "ticket",
+      "priorSkills": [],
+      "grammarIds": [
+        "F03"
+      ],
+      "lexicalIds": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004"
+      ],
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "title": "Найти поля сайта покупки билета",
+      "model": "Name. City. Ticket. Date.",
+      "training": "Макет вымышленного сервиса; русские объяснения при первом знакомстве.",
+      "transfer": "Поля перемешаны на другом макете, имя и город вымышленные.",
+      "success": "Поля сопоставлены по назначению; данные введены в правильные поля.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C004",
+      "band": "R",
+      "domain": "ticket",
+      "priorSkills": [
+        "C003"
+      ],
+      "grammarIds": [
+        "F04"
+      ],
+      "lexicalIds": [
+        "L-P02-001",
+        "L-P02-002",
+        "L-P02-003",
+        "L-P03-009",
+        "L-P03-011"
+      ],
+      "modalities": [
+        "R"
+      ],
+      "title": "Выбрать нужный тип поездки",
+      "model": "One way. Return ticket.",
+      "training": "Сначала герой покупает билет в один конец; остальные поля с помощью.",
+      "transfer": "Другой билет в один конец и контрольное условие туда-обратно, без подсказки для типа.",
+      "success": "Тип поездки соответствует цели, действие только игровое; остальные поля не оцениваются без подготовки.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C005",
+      "band": "R",
+      "domain": "packing",
+      "priorSkills": [],
+      "grammarIds": [
+        "G01",
+        "G02"
+      ],
+      "lexicalIds": [
+        "L-P04-001",
+        "L-P04-002",
+        "L-P04-003",
+        "L-P04-004",
+        "L-P05-001",
+        "L-P06-003",
+        "L-P06-004"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "title": "Узнать предметы и определить принадлежность",
+      "model": "My phone. Your bag.",
+      "training": "Интерактивная комната, выбор предметов по названию и владельцу.",
+      "transfer": "Другие позиции предметов, два владельца, отдельная слуховая и устная попытки.",
+      "success": "Предмет и владелец определены правильно без опоры.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C006",
+      "band": "A1",
+      "domain": "packing",
+      "priorSkills": [
+        "C005"
+      ],
+      "grammarIds": [
+        "G08"
+      ],
+      "lexicalIds": [
+        "L-P07-001",
+        "L-P07-002",
+        "L-P04-003",
+        "L-P05-003"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Сообщить, что нужно и что уже есть",
+      "model": "I need my passport. I have my phone.",
+      "training": "Чемодан, предметы изучены заранее; need/have по одному.",
+      "transfer": "Две новые карточки вещей: одну надо найти, другая уже есть.",
+      "success": "Переданы правильный предмет и наличие/потребность; форма оценивается отдельно.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C007",
+      "band": "R",
+      "domain": "numbers",
+      "priorSkills": [],
+      "grammarIds": [
+        "F05"
+      ],
+      "lexicalIds": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "title": "Узнать и назвать числа 0–20",
+      "model": "Seven. Twelve. Twenty.",
+      "training": "Номер вещи, количество, простые цифры.",
+      "transfer": "Другие числа в речи и в печати, без совпадающего порядка вариантов.",
+      "success": "Числовое значение правильно отдельно в каждом режиме.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C008",
+      "band": "R",
+      "domain": "numbers",
+      "priorSkills": [
+        "C007"
+      ],
+      "grammarIds": [
+        "F06",
+        "F07"
+      ],
+      "lexicalIds": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "title": "Понять и продиктовать номер, цену, код",
+      "model": "Forty. Fourteen. Two hundred.",
+      "training": "Игровой номер телефона или стоимость, буквы и составные числа обучены отдельно.",
+      "transfer": "Новые коды, пары 13/30 и 14/40, имена по буквам.",
+      "success": "Все значащие цифры или буквы совпадают; повтор по запросу допустим и фиксируется.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C009",
+      "band": "A1",
+      "domain": "time",
+      "priorSkills": [
+        "C007"
+      ],
+      "grammarIds": [
+        "G42",
+        "G43"
+      ],
+      "lexicalIds": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "title": "Понять дату и время и сообщить время встречи",
+      "model": "What time is it? At ten.",
+      "training": "Электронный билет и будильник, полная форма только после обучения.",
+      "transfer": "Новые даты и часы, отдельные задания чтения и слуха.",
+      "success": "Выбрана точная дата/время; AM/PM только после объяснения.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C010",
+      "band": "A1",
+      "domain": "identity",
+      "priorSkills": [
+        "C001"
+      ],
+      "grammarIds": [
+        "G03",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-P06-001",
+        "L-P06-004",
+        "L-A03-009"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Представиться и узнать имя",
+      "model": "I'm Alex. What's your name?",
+      "training": "Первая встреча в аэропорту или городе.",
+      "transfer": "Другие вымышленные имена, поменять роли.",
+      "success": "Имя сообщено и получено; реагирует на имя партнёра.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C011",
+      "band": "A1",
+      "domain": "identity",
+      "priorSkills": [
+        "C010"
+      ],
+      "grammarIds": [
+        "G04",
+        "G05",
+        "G19",
+        "G20"
+      ],
+      "lexicalIds": [
+        "L-A01-001",
+        "L-A01-002",
+        "L-A01-005",
+        "L-A01-006",
+        "L-A06-006",
+        "L-A06-007",
+        "L-A06-008",
+        "L-A06-009",
+        "L-A06-010",
+        "L-K04-005"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Представить другого человека и его вещь",
+      "model": "She's Anna. Anna's bag.",
+      "training": "Два персонажа и подписанные вещи.",
+      "transfer": "Новые владельцы и группа людей.",
+      "success": "Не перепутаны человек, владелец и предмет.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C012",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C005"
+      ],
+      "grammarIds": [
+        "G06",
+        "G07",
+        "G16",
+        "G17",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-P04-002",
+        "L-P04-004",
+        "L-Z02-001",
+        "L-Z02-002",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Указать и назвать один или несколько предметов",
+      "model": "This is my bag. These are my keys.",
+      "training": "Вещи в комнате или на выдаче багажа.",
+      "transfer": "Другая группа вещей и расстояние до них.",
+      "success": "Предметы и число совпадают; this/these и артикль оцениваются отдельно.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C013",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C010"
+      ],
+      "grammarIds": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "lexicalIds": [
+        "L-K08-020",
+        "L-A01-008",
+        "L-A02-008",
+        "L-P08-005",
+        "L-P08-006"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Уточнить состояние и ответить",
+      "model": "Are you ready? No, I'm not.",
+      "training": "Собеседник уточняет готовность к поездке.",
+      "transfer": "Новая карточка готовности и другого человека.",
+      "success": "Полярность ответа соответствует факту, вопрос понятен.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C014",
+      "band": "A1",
+      "domain": "airport",
+      "priorSkills": [
+        "C003"
+      ],
+      "grammarIds": [
+        "F03"
+      ],
+      "lexicalIds": [
+        "L-A05-001",
+        "L-A05-002",
+        "L-A05-003",
+        "L-A05-004",
+        "L-A05-005",
+        "L-A05-006",
+        "L-A04-009"
+      ],
+      "modalities": [
+        "R"
+      ],
+      "title": "Ориентироваться по надписям аэропорта",
+      "model": "Check-in. Baggage claim. Exit.",
+      "training": "Надписи с пояснениями при обучении; самостоятельное чтение только знакомых ярлыков.",
+      "transfer": "Другая схема аэропорта, указана цель на русском.",
+      "success": "Выбрана зона для нужной операции; не требует устного произношения ярлыка.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C015",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C005",
+        "C010"
+      ],
+      "grammarIds": [
+        "G14",
+        "G15"
+      ],
+      "lexicalIds": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A06-001",
+        "L-A06-002",
+        "L-A06-003",
+        "L-A06-004",
+        "L-C04-004"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Спросить и сообщить, где предмет",
+      "model": "Where is my phone? My phone is in my bag.",
+      "training": "Вещь потерялась в комнате.",
+      "transfer": "Новый предмет и положение; смена ролей.",
+      "success": "Получено верное местонахождение; указана правильная вещь и отношение.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C016",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C002",
+        "C006"
+      ],
+      "grammarIds": [
+        "G07",
+        "G09",
+        "G30",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Попросить предмет или помощь",
+      "model": "Can I have a ticket? Can you help?",
+      "training": "Услуга с обученным предметом.",
+      "transfer": "Новый предмет, другой собеседник; ответ возможен без вариантов.",
+      "success": "Запрошена нужная услуга; допустима простая естественная формула.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C017",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C002"
+      ],
+      "grammarIds": [
+        "F02"
+      ],
+      "lexicalIds": [
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Восстановить непонятый разговор",
+      "model": "I don't understand. Please repeat. More slowly, please.",
+      "training": "Фразы обучаются целиком; не считать их подтверждением do-грамматики.",
+      "transfer": "Неясная реплика затем повтор с новой информацией.",
+      "success": "Переспрос уместен; после повтора правильно понято ключевое содержание.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C018",
+      "band": "A1",
+      "domain": "airport",
+      "priorSkills": [
+        "C008",
+        "C010",
+        "C016"
+      ],
+      "grammarIds": [
+        "G31",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-P04-003",
+        "L-A04-004",
+        "L-A04-005",
+        "L-A04-006",
+        "L-A04-007",
+        "L-A08-007"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Показать документы и выбрать место",
+      "model": "Here you are. Can I have a window seat?",
+      "training": "Регистрация с подготовленными репликами.",
+      "transfer": "Иные паспортные данные и выбор aisle/window.",
+      "success": "Документ предъявлен; нужное место запрошено; ответ сотрудника понят.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C019",
+      "band": "A1",
+      "domain": "airport",
+      "priorSkills": [
+        "C008",
+        "C014",
+        "C015"
+      ],
+      "grammarIds": [
+        "G14",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-A04-003",
+        "L-A04-008",
+        "L-A04-002"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "title": "Уточнить выход и номер рейса",
+      "model": "Where is the gate?",
+      "training": "Табло и короткое сообщение.",
+      "transfer": "Новые номер рейса и выход, отвлекающие соседние записи.",
+      "success": "Выбран выход для своего рейса; изменение понято.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C020",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C006",
+        "C013"
+      ],
+      "grammarIds": [
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29"
+      ],
+      "lexicalIds": [
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "title": "Сообщить факт и выяснить потребности другого",
+      "model": "I don't need a taxi. Do you need a taxi? Where do you live?",
+      "training": "Каждый тип вопроса и отрицания отдельная микроцель.",
+      "transfer": "Смена ролей, потребностей, адресов и персонажа.",
+      "success": "Смысл утверждения/отрицания верен; вопрос получен/задан в нужной функции.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C021",
+      "band": "A1",
+      "domain": "taxi",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "grammarIds": [
+        "G09",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-T01-014",
+        "L-T01-001",
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Заказать такси и назвать пункт назначения",
+      "model": "I need a taxi. To the airport, please.",
+      "training": "Вымышленный сервис или водитель; To the airport — обученная формула.",
+      "transfer": "Новый известный пункт назначения и смена роли.",
+      "success": "Заказана поездка в требуемое место; естественный короткий ответ допустим.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C022",
+      "band": "A1",
+      "domain": "taxi",
+      "priorSkills": [
+        "C008",
+        "C021"
+      ],
+      "grammarIds": [
+        "F07",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-T01-005"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "title": "Назвать и подтвердить адрес",
+      "model": "Пример: 24 King Street (вымышленный адрес).",
+      "training": "Сначала учим/показываем название улицы, форму номера и порядок адреса.",
+      "transfer": "Два похожих адреса, водитель повторяет один неверно.",
+      "success": "Названы нужные улица и номер; ошибка собеседника исправлена или уточнена.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C023",
+      "band": "A1",
+      "domain": "taxi",
+      "priorSkills": [
+        "C008",
+        "C016"
+      ],
+      "grammarIds": [
+        "G41"
+      ],
+      "lexicalIds": [
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Узнать и понять цену поездки",
+      "model": "How much is it?",
+      "training": "Цена в условной игровой валюте, числа подготовлены.",
+      "transfer": "Две новые суммы; в одной есть похожие десятки.",
+      "success": "Вопрос уместен и понята точная сумма; цена не угадывается по интерфейсу.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C024",
+      "band": "A1",
+      "domain": "taxi",
+      "priorSkills": [
+        "C021",
+        "C023"
+      ],
+      "grammarIds": [
+        "G31",
+        "G34"
+      ],
+      "lexicalIds": [
+        "L-T01-015",
+        "L-T01-016",
+        "L-T01-017",
+        "L-T01-013"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Попросить остановиться и выбрать оплату",
+      "model": "Stop here, please. By card, please.",
+      "training": "Поездка заканчивается; обученные формулы.",
+      "transfer": "Новая точка остановки и изменённый способ оплаты.",
+      "success": "Запрошено правильное место и способ оплаты.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C025",
+      "band": "A1",
+      "domain": "hotel",
+      "priorSkills": [
+        "C010",
+        "C016",
+        "C008"
+      ],
+      "grammarIds": [
+        "G09",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-H01-001",
+        "L-H01-017",
+        "L-H01-003",
+        "L-H01-005",
+        "L-H01-006"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Заселиться и сообщить о бронировании",
+      "model": "I have a reservation.",
+      "training": "Администратор запрашивает имя, подтверждает номер.",
+      "transfer": "Другой отель, имя и номер комнаты; отдельный вопрос без вариантов.",
+      "success": "Переданы имя и факт брони; правильно поняты номер и ключ.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C026",
+      "band": "A1",
+      "domain": "hotel",
+      "priorSkills": [
+        "C015",
+        "C025"
+      ],
+      "grammarIds": [
+        "G35",
+        "G36"
+      ],
+      "lexicalIds": [
+        "L-K04-010",
+        "L-K04-009",
+        "L-A08-005",
+        "L-A08-006",
+        "L-K04-016",
+        "L-H01-007",
+        "L-H01-008"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "title": "Выяснить наличие удобства",
+      "model": "Is there a lift?",
+      "training": "Схема отеля, один объект и его отсутствие.",
+      "transfer": "Новые объекты с разными ответами администратора.",
+      "success": "Задан вопрос о нужном удобстве и понят ответ да/нет.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C027",
+      "band": "A1",
+      "domain": "hotel",
+      "priorSkills": [
+        "C016",
+        "C025"
+      ],
+      "grammarIds": [
+        "G21",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-H01-010",
+        "L-H01-011",
+        "L-H01-012",
+        "L-H01-008"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Описать простую проблему и попросить предмет",
+      "model": "The room is cold. Can I have a towel?",
+      "training": "Предметы и признаки номера предварительно разобраны.",
+      "transfer": "Новый недостаток и нужный предмет.",
+      "success": "Переданы состояние/проблема и нужный предмет; смысл отдельно от артикля.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C028",
+      "band": "A1",
+      "domain": "hotel",
+      "priorSkills": [
+        "C009",
+        "C025"
+      ],
+      "grammarIds": [
+        "G42",
+        "G43"
+      ],
+      "lexicalIds": [
+        "L-H01-020",
+        "L-H01-019"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Уточнить время выезда",
+      "model": "What time is check-out?",
+      "training": "Правила отеля, обученная формула.",
+      "transfer": "Иная дата и время, администратор называет одно ограничение.",
+      "success": "Вопрос задан, точное время понято.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C029",
+      "band": "A1",
+      "domain": "food",
+      "priorSkills": [
+        "C016"
+      ],
+      "grammarIds": [
+        "G32",
+        "G37"
+      ],
+      "lexicalIds": [
+        "L-A08-004",
+        "L-R01-014",
+        "L-R01-015",
+        "L-R01-006",
+        "L-K05-015",
+        "L-K05-001",
+        "L-K05-024"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "title": "Прочитать простое меню и заказать блюдо",
+      "model": "I'd like a tea, please.",
+      "training": "Меню с понятными названиями и ценами.",
+      "transfer": "Новый набор знакомых блюд и другая цена.",
+      "success": "Выбрано и заказано нужное блюдо/напиток, а не просто прочитан готовый ответ.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C030",
+      "band": "A1",
+      "domain": "food",
+      "priorSkills": [
+        "C029"
+      ],
+      "grammarIds": [
+        "G38",
+        "G39",
+        "G40"
+      ],
+      "lexicalIds": [
+        "L-K05-001",
+        "L-R02-001",
+        "L-R02-003",
+        "L-R02-004",
+        "L-K05-025",
+        "L-R02-005",
+        "L-R02-002",
+        "L-R02-006",
+        "L-R02-007",
+        "L-P04-002",
+        "L-R01-007",
+        "L-R02-010"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Заказать количество и уточнить наличие",
+      "model": "Can I have some water?",
+      "training": "Порции и наличие в меню; каждое значение some/any объяснено.",
+      "transfer": "В наличии другое количество; собеседник уточняет выбор.",
+      "success": "Запрошены правильный продукт и количество; понят ответ о наличии.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C031",
+      "band": "A1",
+      "domain": "food",
+      "priorSkills": [
+        "C029",
+        "C023"
+      ],
+      "grammarIds": [
+        "G41",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-R02-009",
+        "L-R02-011",
+        "L-R02-012",
+        "L-R02-013"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Завершить заказ и попросить счёт",
+      "model": "The bill, please. To go, please.",
+      "training": "Кафе уточняет здесь/с собой и сообщает сумму.",
+      "transfer": "Новый заказ и другой формат обслуживания.",
+      "success": "Верный способ обслуживания, запрошен счёт, понята сумма.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C032",
+      "band": "A1",
+      "domain": "city",
+      "priorSkills": [
+        "C015",
+        "C016"
+      ],
+      "grammarIds": [
+        "G14",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A02-007",
+        "L-D02-001",
+        "L-D02-006"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Спросить дорогу к нужному месту",
+      "model": "Where is the hotel?",
+      "training": "Знакомые места на карте, место меняется.",
+      "transfer": "Новая карта и новый изученный пункт назначения.",
+      "success": "Вопрос относится к нужному месту, получен осмысленный ответ.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C033",
+      "band": "A1",
+      "domain": "city",
+      "priorSkills": [
+        "C032"
+      ],
+      "grammarIds": [
+        "G34",
+        "G45"
+      ],
+      "lexicalIds": [
+        "L-K07-011",
+        "L-K07-014",
+        "L-K07-022",
+        "L-K07-019",
+        "L-Z02-009",
+        "L-K07-020",
+        "L-K07-023",
+        "L-K07-024",
+        "L-D01-005",
+        "L-D01-006"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "title": "Понять и дать простые указания пути",
+      "model": "Turn left. The bank is next to the hotel.",
+      "training": "Один поворот и ориентир, далее несколько известных действий.",
+      "transfer": "Новый маршрут с изменённым ориентиром и направлением.",
+      "success": "Игрок приходит к правильной точке; при смене роли даёт верные указания.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C034",
+      "band": "A1",
+      "domain": "city",
+      "priorSkills": [
+        "C033",
+        "C008"
+      ],
+      "grammarIds": [
+        "G34",
+        "G45"
+      ],
+      "lexicalIds": [
+        "L-D01-008",
+        "L-D01-009",
+        "L-D02-004",
+        "L-T01-005"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "title": "Понять остановку и транспортное указание",
+      "model": "Get off. Out of service.",
+      "training": "Вымышленное расписание, короткое объявление.",
+      "transfer": "Другая остановка и недоступный маршрут.",
+      "success": "Выбран подходящий маршрут, понято ограничение; новых слов без поддержки нет.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C035",
+      "band": "A1",
+      "domain": "shopping",
+      "priorSkills": [
+        "C016",
+        "C023"
+      ],
+      "grammarIds": [
+        "G21",
+        "G49"
+      ],
+      "lexicalIds": [
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "title": "Описать товар, размер и сравнить варианты",
+      "model": "This bag is smaller than that bag.",
+      "training": "Товары с размером и ценой; размеры как изученные данные.",
+      "transfer": "Новые два товара; другая характеристика.",
+      "success": "Выбран нужный товар по условию и объяснено сравнение.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C036",
+      "band": "A1",
+      "domain": "shopping",
+      "priorSkills": [
+        "C035",
+        "C023"
+      ],
+      "grammarIds": [
+        "G31",
+        "G41"
+      ],
+      "lexicalIds": [
+        "L-S01-016",
+        "L-S01-017",
+        "L-T01-016",
+        "L-T01-017"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Примерить товар и оплатить",
+      "model": "Can I try on ...? By card, please.",
+      "training": "Слот товара заполнен изученным существительным; формула try on подготовлена.",
+      "transfer": "Другой товар, цена и способ оплаты.",
+      "success": "Попросил примерку, понял цену, выбрал способ оплаты.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C037",
+      "band": "A1",
+      "domain": "pharmacy",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "grammarIds": [
+        "G09",
+        "G21",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-M01-001",
+        "L-M01-003",
+        "L-M01-004",
+        "L-M01-006",
+        "L-M01-009",
+        "L-M01-016"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Сообщить простой симптом и обратиться к фармацевту",
+      "model": "I have a headache. Can you help?",
+      "training": "Фиктивная роль, без выбора препарата или дозы по симптому.",
+      "transfer": "Другой вымышленный симптом; фармацевт уточняет один известный факт.",
+      "success": "Точно сообщён заданный симптом и инициирована просьба о помощи.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C038",
+      "band": "A1",
+      "domain": "pharmacy",
+      "priorSkills": [
+        "C037",
+        "C023",
+        "C009"
+      ],
+      "grammarIds": [
+        "G34",
+        "G39",
+        "G42"
+      ],
+      "lexicalIds": [
+        "L-M02-001",
+        "L-M02-002",
+        "L-M02-003",
+        "L-M01-010",
+        "L-M01-009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "title": "Понять простую безопасную надпись и цену",
+      "model": "Ask a pharmacist. Read the label.",
+      "training": "Фиктивная этикетка, обученные фразы; незнакомое объясняется.",
+      "transfer": "Другая этикетка, цена и правило; при неизвестном — переспрос.",
+      "success": "Понято правило и цена; не оценивается медицинское решение.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C039",
+      "band": "A1",
+      "domain": "social",
+      "priorSkills": [
+        "C010",
+        "C020"
+      ],
+      "grammarIds": [
+        "G44",
+        "G46",
+        "G47",
+        "G48"
+      ],
+      "lexicalIds": [
+        "L-K06-015",
+        "L-K06-014",
+        "L-Z02-008",
+        "L-K09-011",
+        "L-K02-021",
+        "L-K09-001",
+        "L-K10-009"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Обменяться сведениями о привычках и текущем действии",
+      "model": "I usually walk. I'm waiting now.",
+      "training": "Знакомые повседневные занятия; формы разделены.",
+      "transfer": "Два новых расписания, собеседник меняет вопрос.",
+      "success": "Различены обычное и текущее действие; задан уместный вопрос.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C040",
+      "band": "A1",
+      "domain": "core",
+      "priorSkills": [
+        "C016",
+        "C020"
+      ],
+      "grammarIds": [
+        "G33",
+        "G34"
+      ],
+      "lexicalIds": [
+        "L-K02-020",
+        "L-K02-008",
+        "L-A07-001",
+        "L-A07-003",
+        "L-A07-004",
+        "L-A07-006",
+        "L-A07-007",
+        "L-A07-002",
+        "L-A07-005",
+        "L-K02-024",
+        "L-K02-025",
+        "L-P04-002"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Дать и понять простую инструкцию и адресата",
+      "model": "Help me. Open your bag.",
+      "training": "Расположение предметов и адресаты меняются.",
+      "transfer": "Другая инструкция с новым объектом и лицом.",
+      "success": "Правильно определены действие и адресат; не перепутана отрицательная команда.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C041",
+      "band": "A2",
+      "domain": "service",
+      "priorSkills": [
+        "C027",
+        "C035"
+      ],
+      "grammarIds": [
+        "G50",
+        "G51"
+      ],
+      "lexicalIds": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Объяснить, почему вариант не подходит, и выбрать другой",
+      "model": "The room is too cold. This is the cheapest ticket.",
+      "training": "Несколько вариантов услуги с известными характеристиками.",
+      "transfer": "Новый набор предложений, ограничения цены или качества.",
+      "success": "Названа причина несоответствия и подходящий вариант.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C042",
+      "band": "A2",
+      "domain": "service",
+      "priorSkills": [
+        "C025",
+        "C020"
+      ],
+      "grammarIds": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57"
+      ],
+      "lexicalIds": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Объяснить, что произошло, и уточнить обстоятельства",
+      "model": "I lost my key. Did you book a room?",
+      "training": "Глагольные формы вводятся отдельно; сценарий потери/брони.",
+      "transfer": "Иное событие, время, место и уточняющий вопрос.",
+      "success": "Прошлое событие и ключевые факты переданы/получены.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C043",
+      "band": "A2",
+      "domain": "plans",
+      "priorSkills": [
+        "C039"
+      ],
+      "grammarIds": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalIds": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "title": "Договориться о плане и отреагировать на изменение",
+      "model": "I'm going to call. I'll help.",
+      "training": "Встреча или поездка, план меняется.",
+      "transfer": "Другие время и действие, собеседник сообщает препятствие.",
+      "success": "Согласован новый план, решение или обещание понятно.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C044",
+      "band": "A2",
+      "domain": "core",
+      "priorSkills": [
+        "C017",
+        "C016"
+      ],
+      "grammarIds": [
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalIds": [
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Вежливо попросить, уточнить и объяснить намерение",
+      "model": "Could you help me? I'd like to book a room.",
+      "training": "Знакомая услуга, вежливые конструкции по одной.",
+      "transfer": "Другая просьба и необходимость переспроса.",
+      "success": "Передано намерение; реакция на уточнение, не требовать конкретной вежливой конструкции для смысла.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C045",
+      "band": "A2",
+      "domain": "pharmacy",
+      "priorSkills": [
+        "C037",
+        "C038"
+      ],
+      "grammarIds": [
+        "G62",
+        "G63",
+        "G64",
+        "G80"
+      ],
+      "lexicalIds": [
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "title": "Различить указание, запрет и совет; уточнить непонятное",
+      "model": "You must stop. You should rest.",
+      "training": "Только учебные примеры правил; лекарственные инструкции вымышлены и оцениваются как понимание текста.",
+      "transfer": "Новое правило/ограничение с ясным контекстом, непонятное уточняется у персонажа.",
+      "success": "Не перепутаны обязательность, запрет и совет; неизвестное не угадывается.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C046",
+      "band": "A2",
+      "domain": "social",
+      "priorSkills": [
+        "C039"
+      ],
+      "grammarIds": [
+        "G67"
+      ],
+      "lexicalIds": [
+        "L-K02-010",
+        "L-E08-001",
+        "L-E08-002",
+        "L-K09-011",
+        "L-K09-008"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "title": "Рассказать об интересах и поддержать короткую беседу",
+      "model": "I like walking. I enjoy reading.",
+      "training": "Друг или сосед, знакомые виды занятий.",
+      "transfer": "Другая пара увлечений и дополнительный вопрос.",
+      "success": "Названы реальные для роли интересы, получен ответ собеседника.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C047",
+      "band": "A2",
+      "domain": "shopping",
+      "priorSkills": [
+        "C035",
+        "C036"
+      ],
+      "grammarIds": [
+        "G68",
+        "G69",
+        "G70"
+      ],
+      "lexicalIds": [
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-S01-001",
+        "L-S01-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Уточнить владельца, заменить товар и количество",
+      "model": "This bag is mine. The red one. A little water.",
+      "training": "Магазин и потерянные вещи, отдельные микроцели.",
+      "transfer": "Иная комбинация принадлежности, цвета и количества.",
+      "success": "Правильный владелец, вариант и количество.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C048",
+      "band": "A2",
+      "domain": "food",
+      "priorSkills": [
+        "C030",
+        "C031"
+      ],
+      "grammarIds": [
+        "G71",
+        "G72"
+      ],
+      "lexicalIds": [
+        "L-K10-001",
+        "L-K10-002",
+        "L-K10-005",
+        "L-K10-003",
+        "L-K10-004",
+        "L-K06-013",
+        "L-K07-004",
+        "L-E03-001",
+        "L-E03-002",
+        "L-E03-003",
+        "L-E03-011"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Объяснить пищевое ограничение и уточнить состав",
+      "model": "I don't eat nuts.",
+      "training": "Вымышленная роль с пищевым ограничением; форма и нужные слова заранее подготовлены.",
+      "transfer": "Другое ограничение, меню и вопрос о составе; при неясности уточнить.",
+      "success": "Ограничение передано точно; состав подтверждён персонажем, не делается вывод о реальной безопасности еды.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C049",
+      "band": "A2",
+      "domain": "service",
+      "priorSkills": [
+        "C042",
+        "C044"
+      ],
+      "grammarIds": [
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalIds": [
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-K02-027",
+        "L-P04-004",
+        "L-K02-002",
+        "L-K02-028",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "title": "Связно объяснить проблему и её результат сейчас",
+      "model": "I've lost my key. First I booked a room. Then I called.",
+      "training": "История с двумя-тремя фактами, каждое время отдельно тренируется.",
+      "transfer": "Другая последовательность и текущее состояние; ответить на уточнение.",
+      "success": "События и результат переданы без смыслового противоречия; альтернативные естественные времена допустимы.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C050",
+      "band": "A2",
+      "domain": "city",
+      "priorSkills": [
+        "C033",
+        "C043",
+        "C044"
+      ],
+      "grammarIds": [
+        "G78",
+        "G79",
+        "G81"
+      ],
+      "lexicalIds": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Уточнить маршрут или план при изменении условий",
+      "model": "Could you tell me where the hotel is?",
+      "training": "Новая карта, непредсказуемое изменение транспорта, отдельные формы.",
+      "transfer": "Другой адрес, закрытая точка, условный альтернативный маршрут.",
+      "success": "Получена точная информация, выбран рабочий альтернативный путь.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C051",
+      "band": "A2",
+      "domain": "housing",
+      "priorSkills": [
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "grammarIds": [
+        "G51",
+        "G62",
+        "G65",
+        "G72",
+        "G76"
+      ],
+      "lexicalIds": [
+        "L-E07-001",
+        "L-E07-003",
+        "L-E07-004",
+        "L-E07-005",
+        "L-E07-006",
+        "L-E07-008"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S",
+        "W"
+      ],
+      "title": "Объяснить жилищную проблему и согласовать действие",
+      "model": "The room is too cold. I need to call.",
+      "training": "Вымышленная аренда и ремонт; договор только языковая практика.",
+      "transfer": "Иной недостаток, условие и срок.",
+      "success": "Проблема, запрошенное действие и срок понятны обоим.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C052",
+      "band": "B1",
+      "domain": "extension",
+      "priorSkills": [
+        "C043",
+        "C049"
+      ],
+      "grammarIds": [
+        "G82",
+        "G83",
+        "G84",
+        "G89"
+      ],
+      "lexicalIds": [
+        "L-Z02-006",
+        "L-B01-001",
+        "L-B01-002",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-K01-008",
+        "L-K06-002",
+        "L-B01-003",
+        "L-B01-004",
+        "L-B01-010",
+        "L-B01-009",
+        "L-K09-011",
+        "L-K09-001"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "title": "Рассказать о жизни, изменениях и договорённостях",
+      "model": "I've lived here for two months.",
+      "training": "Беседа о прежней и нынешней жизни с временными связками.",
+      "transfer": "Новый персонаж, изменённый срок и планы.",
+      "success": "Время, контраст и намерение переданы связно.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    },
+    {
+      "id": "C053",
+      "band": "B1",
+      "domain": "extension",
+      "priorSkills": [
+        "C050",
+        "C051"
+      ],
+      "grammarIds": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalIds": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "title": "Обсудить альтернативное решение и передать чужое сообщение",
+      "model": "If I had more time, I'd walk. She said she was tired.",
+      "training": "Новая бытовая проблема, гипотеза и сообщение от третьего лица; формы раздельно.",
+      "transfer": "Другие обстоятельства, выбрать и объяснить решение.",
+      "success": "Переданы чужое сообщение, степень уверенности и обоснованная альтернатива.",
+      "assessment": {
+        "meaning": "required",
+        "targetForm": "separate",
+        "supportRecorded": true,
+        "independentTransferRequired": true,
+        "spokenEvidence": "only_if_audio_captured_and_validated",
+        "fallback": "supported_story_or_text_with_unverified_modalities",
+        "modelStatus": "illustrative_not_executable",
+        "newFactsRequired": true
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M0-TICKET",
+      "skills": [
+        "C003",
+        "C004"
+      ],
+      "grammarGate": [
+        "F03",
+        "F04"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M0-PACK",
+      "skills": [
+        "C005",
+        "C006"
+      ],
+      "grammarGate": [
+        "G02",
+        "G08"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M0-TIME",
+      "skills": [
+        "C007",
+        "C008",
+        "C009"
+      ],
+      "grammarGate": [
+        "F05",
+        "F06",
+        "G42",
+        "G43"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M1-AIRPORT",
+      "skills": [
+        "C010",
+        "C014",
+        "C018",
+        "C019"
+      ],
+      "grammarGate": [
+        "F02",
+        "F07",
+        "G13",
+        "G14",
+        "G09",
+        "G31"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M2-TAXI-BASIC",
+      "skills": [
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C017"
+      ],
+      "grammarGate": [
+        "G09",
+        "G31",
+        "G41",
+        "F07"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M3-HOTEL-BASIC",
+      "skills": [
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C017"
+      ],
+      "grammarGate": [
+        "G09",
+        "G13",
+        "G14",
+        "G31",
+        "G35",
+        "G36",
+        "F07"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M4-FOOD-BASIC",
+      "skills": [
+        "C029",
+        "C030",
+        "C031",
+        "C017"
+      ],
+      "grammarGate": [
+        "G31",
+        "G32",
+        "G37",
+        "G39",
+        "G40",
+        "G41"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M5-DIRECTIONS",
+      "skills": [
+        "C032",
+        "C033",
+        "C017"
+      ],
+      "grammarGate": [
+        "G14",
+        "G18",
+        "G34",
+        "G45"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M6-PHARMACY-BASIC",
+      "skills": [
+        "C037",
+        "C038",
+        "C017"
+      ],
+      "grammarGate": [
+        "G09",
+        "G21",
+        "G31",
+        "G34",
+        "G39",
+        "G41",
+        "G42"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    },
+    {
+      "id": "M-A2-SERVICE",
+      "skills": [
+        "C041",
+        "C042",
+        "C043",
+        "C044",
+        "C045",
+        "C048",
+        "C049",
+        "C050",
+        "C051"
+      ],
+      "grammarGate": [
+        "G51",
+        "G56",
+        "G57",
+        "G61",
+        "G62",
+        "G63",
+        "G65",
+        "G66",
+        "G72",
+        "G76",
+        "G80",
+        "G81"
+      ],
+      "policy": "Унаследованные грамматические ворота остаются отдельным ограничением для независимого зачёта; ранняя сюжетная версия доступна с опорой. Нужные лексические формы/реплики конкретного задания проверяются отдельно."
+    }
+  ],
+  "mandatoryExitScenarios": [
+    {
+      "id": "EXIT-TAXI",
+      "domain": "taxi",
+      "skills": [
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C017",
+        "C044"
+      ],
+      "scenario": "Заказать поездку к неизвестному ранее адресу из карточки, понять цену, исправить ошибочный номер, выбрать оплату.",
+      "critical": [
+        "destination",
+        "address",
+        "price",
+        "repair"
+      ],
+      "variation": "новый адрес, сумма, голос, порядок уточнений"
+    },
+    {
+      "id": "EXIT-HOTEL",
+      "domain": "hotel",
+      "skills": [
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "scenario": "Заселиться по вымышленному имени, уточнить время выезда, описать неисправность и договориться о решении.",
+      "critical": [
+        "reservation",
+        "identity",
+        "room",
+        "checkout",
+        "problem",
+        "solution"
+      ],
+      "variation": "новый номер комнаты, неисправность, предложенная альтернатива"
+    },
+    {
+      "id": "EXIT-FOOD",
+      "domain": "food",
+      "skills": [
+        "C029",
+        "C030",
+        "C031",
+        "C048",
+        "C017"
+      ],
+      "scenario": "Заказать нужное блюдо и количество, уточнить заданное пищевое ограничение, понять ответ, попросить счёт.",
+      "critical": [
+        "dish",
+        "quantity",
+        "restriction",
+        "confirmation",
+        "bill"
+      ],
+      "variation": "другое меню, другая порция и ограничение"
+    },
+    {
+      "id": "EXIT-CITY",
+      "domain": "city",
+      "skills": [
+        "C032",
+        "C033",
+        "C034",
+        "C050",
+        "C017"
+      ],
+      "scenario": "Спросить дорогу, прослушать маршрут, уточнить непонятное и найти место после изменения маршрута.",
+      "critical": [
+        "destination",
+        "direction",
+        "landmark",
+        "repair",
+        "arrival"
+      ],
+      "variation": "новая карта, ориентир, закрытый путь"
+    },
+    {
+      "id": "EXIT-PHARMACY",
+      "domain": "pharmacy",
+      "skills": [
+        "C037",
+        "C038",
+        "C045",
+        "C017",
+        "C044"
+      ],
+      "scenario": "В вымышленной аптеке сообщить заданный симптом, попросить помощи, понять простую инструкцию и уточнить неизвестное; без реального выбора лечения.",
+      "critical": [
+        "symptom",
+        "request",
+        "instruction",
+        "clarification"
+      ],
+      "variation": "другой симптом и условная надпись, не реальные назначения"
+    }
+  ],
+  "validation": {
+    "skills": 53,
+    "bands": {
+      "R": 7,
+      "A1": 33,
+      "A2": 11,
+      "B1": 2
+    },
+    "grammarNodesDirectlyReferenced": 97,
+    "grammarNodesTotal": 97,
+    "unmappedGrammarNodes": [],
+    "lexicalIdsDirectlyReferenced": 368,
+    "lexicalEntriesTotal": 785,
+    "missionGates": 10,
+    "mandatoryExitScenarios": 5,
+    "skillDependencyEdges": 88,
+    "checks": {
+      "uniqueSkillIds": true,
+      "allReferencesExist": true,
+      "noForwardBandReferences": true,
+      "acyclicSkillDependencies": true,
+      "allTenMilestonesLinked": true,
+      "allFiveCustomerDomainsCovered": true
+    },
+    "limitations": [
+      "Model sentences, NPC prompts and complete scenario vocabulary are illustrative; exact token/sense/form dependencies need scene-level audit.",
+      "Grammar and lexical references are candidate microgoal pools, not a simultaneous required list. Some vocabulary is recognition-only; production requires separate preparation.",
+      "Lexical map and grammar map have not undergone full external ELT expert or learner validation. Audio, ASR and scoring not implemented."
+    ],
+    "releaseReady": false
+  }
+}
