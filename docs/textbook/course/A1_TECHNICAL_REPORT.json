@@ -23,19 +23,10 @@
   "status": "technical checks only; independent language and audio review pending",
   "extra_files_checked": 10,
   "expected_audio": 303,
-  "published_audio": 295,
+  "published_audio": 303,
   "unexpected_audio": [],
   "unexpected_audio_report_entries": [],
-  "missing_planned_audio": [
-    "A1-001-EX-1",
-    "A1-001-EX-2",
-    "A1-001-EX-3",
-    "A1-001-EX-4",
-    "A1-001-EX-5",
-    "A1-001-EX-6",
-    "A1-001-EX-7",
-    "A1-001-EX-8"
-  ],
+  "missing_planned_audio": [],
   "stale_or_invalid_audio": [],
   "human_listening_pending": [
     "A1-001-EX-1",
@@ -349,6 +340,6 @@
   "dialogue_audio_script_mismatches": [],
   "transfer_models_checked": 53,
   "missing_transfer_models": [],
-  "technical_pass": false,
+  "technical_pass": true,
   "release_ready": false
 }
