@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "source": "https://github.com/cmusphinx/cmudict",
   "sourceBlob": "2c0411740cce3e2026a80b90b650d5f6a7258164",
   "licensePath": "03_CMU_DICT_LICENSE.txt",
@@ -315,7 +315,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-P03-003",
@@ -2646,7 +2649,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Слабая /ə/ и сильная /eɪ/; в обычном потоке слабая, отдельно можно озвучить сильную."
+      }
     },
     {
       "id": "L-A02-006",
@@ -2710,7 +2716,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Обычно /ðə/ перед согласным звуком, /ði/ перед гласным; сильная форма при выделении. Не объявлять каждое отклонение ошибкой."
+      }
     },
     {
       "id": "L-A02-008",
@@ -4092,7 +4101,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-A08-003",
@@ -4121,7 +4133,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-A08-004",
@@ -7852,14 +7867,6 @@
           "word": "discount",
           "variants": [
             {
-              "arpabet": "D IH0 S K AW1 N T",
-              "ipaSegmental": "dɪskaʊnt",
-              "primaryStressSyllables": [
-                2
-              ],
-              "secondaryStressSyllables": []
-            },
-            {
               "arpabet": "D IH1 S K AW0 N T",
               "ipaSegmental": "dɪskaʊnt",
               "primaryStressSyllables": [
@@ -7868,7 +7875,8 @@
               "secondaryStressSyllables": []
             }
           ],
-          "source": "CMUdict"
+          "source": "CMUdict",
+          "selectionNote": "Selected teaching pronunciation for noun sense; other accents may differ."
         }
       ],
       "status": "dictionary_or_author_candidate",
@@ -10454,14 +10462,6 @@
           "word": "refund",
           "variants": [
             {
-              "arpabet": "R IH0 F AH1 N D",
-              "ipaSegmental": "ɹɪfʌnd",
-              "primaryStressSyllables": [
-                2
-              ],
-              "secondaryStressSyllables": []
-            },
-            {
               "arpabet": "R IY1 F AH2 N D",
               "ipaSegmental": "ɹifʌnd",
               "primaryStressSyllables": [
@@ -10472,7 +10472,8 @@
               ]
             }
           ],
-          "source": "CMUdict"
+          "source": "CMUdict",
+          "selectionNote": "Selected teaching pronunciation for noun sense; other accents may differ."
         }
       ],
       "status": "dictionary_or_author_candidate",
@@ -10635,7 +10636,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-E02-002",
@@ -10707,7 +10711,11 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "stage05_context_recording_review",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "ipa": "/ˈhæf tə/",
+        "note": "Авторская распространённая связная модель необходимости; has to /hæstə/; естественные варианты допустимы. Проверить запись на 05."
+      }
     },
     {
       "id": "L-E02-004",
@@ -12533,17 +12541,10 @@
               "secondaryStressSyllables": [
                 2
               ]
-            },
-            {
-              "arpabet": "K AH0 N T R AE1 K T",
-              "ipaSegmental": "kəntɹækt",
-              "primaryStressSyllables": [
-                2
-              ],
-              "secondaryStressSyllables": []
             }
           ],
-          "source": "CMUdict"
+          "source": "CMUdict",
+          "selectionNote": "Selected teaching pronunciation for noun sense; other accents may differ."
         }
       ],
       "status": "dictionary_or_author_candidate",
@@ -13863,7 +13864,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-B01-002",
@@ -14083,7 +14087,11 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "stage05_context_recording_review",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "ipa": "/ˈjuːstə/",
+        "note": "Авторская распространённая фразовая модель привычки; не переносить из used как формы use. Требуется проверка записи на этапе 05."
+      }
     },
     {
       "id": "L-B01-010",
@@ -25309,7 +25317,8 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "inflectionNote": "Lives (plural life) /laɪvz/, а lives (verb live) /lɪvz/."
     },
     {
       "id": "L-U03-054",
@@ -27230,7 +27239,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-U06-002",
@@ -27288,7 +27300,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-U06-004",
@@ -27323,7 +27338,10 @@
       ],
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "word_stress_from_candidate",
-      "senseNote": null
+      "senseNote": null,
+      "contextPronunciation": {
+        "note": "Полная и редуцированная формы зависят от ударения; тренировать на короткой фразе, не выбирать случайную словарную форму."
+      }
     },
     {
       "id": "L-U06-005",
@@ -28252,5 +28270,6 @@
       "phraseStressStatus": "word_stress_from_candidate",
       "senseNote": "вспомогательный be в пассиве"
     }
-  ]
+  ],
+  "qualityPolicy": "Sense-sensitive heteronyms explicitly filtered for known traps. Other CMU alternants are candidates, not errors or accepted final keys. Word stress data distinct from phrase prominence. Native/audio review required before release."
 }
