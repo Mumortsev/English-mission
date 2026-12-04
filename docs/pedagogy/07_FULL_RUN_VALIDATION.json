@@ -62,12 +62,20 @@
       "passed": true
     },
     {
+      "id": "checkout_request_semantically_targeted",
+      "passed": true
+    },
+    {
+      "id": "B101_hidden_problem_matches_solution",
+      "passed": true
+    },
+    {
       "id": "no_automatic_credit",
       "passed": true
     }
   ],
-  "passed": 16,
-  "total": 16,
+  "passed": 18,
+  "total": 18,
   "runs": 24,
   "outcomes": [
     {

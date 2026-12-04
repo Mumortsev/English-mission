@@ -162,7 +162,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -834,7 +836,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -1514,7 +1518,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -2194,7 +2200,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -2866,7 +2874,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -3528,7 +3538,9 @@
               }
             ]
           },
-          "expectedSlots": {},
+          "expectedSlots": {
+            "intent": "ask_checkout"
+          },
           "onCorrect": "checkout-audio",
           "onIncorrect": "remediate",
           "alternatives": []
@@ -8835,7 +8847,7 @@
       "contextId": "travel-agent-budget",
       "factId": "full:{\"problem\":\"too expensive\",\"alternative\":\"cheaper\",\"agreement\":{\"flightNumber\":52}}",
       "componentId": "07-B101-travel-agent-budget-52",
-      "initialRoleCardRu": "У турагента. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — снизить цену. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "У турагента. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too expensive",
@@ -8965,10 +8977,11 @@
             "text": "Can I have a cheaper flight?",
             "grammarIds": [
               "G31.have",
-              "G01.subject",
+              "G49.er",
               "G07.a",
-              "G21.attr",
-              "G49.er"
+              "G01.subject",
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -9262,7 +9275,6 @@
           "G07.a",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
@@ -9369,13 +9381,13 @@
       "band": "B1",
       "chapter": 17,
       "contextId": "travel-agent-budget",
-      "factId": "full:{\"problem\":\"too late\",\"alternative\":\"cheaper\",\"agreement\":{\"flightNumber\":43}}",
+      "factId": "full:{\"problem\":\"too late\",\"alternative\":\"earlier\",\"agreement\":{\"flightNumber\":43}}",
       "componentId": "07-B101-travel-agent-budget-43",
-      "initialRoleCardRu": "У турагента. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — снизить цену. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "У турагента. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too late",
-          "alternative": "cheaper",
+          "alternative": "earlier",
           "agreement": {
             "flightNumber": 43
           }
@@ -9433,7 +9445,7 @@
           "id": "explain",
           "kind": "learner_speech",
           "model": {
-            "text": "If I had more money, I'd book the flight.",
+            "text": "If I had more time, I'd book the flight.",
             "grammarIds": [
               "G85.hyp",
               "G18.the",
@@ -9466,8 +9478,8 @@
                 "lexicalId": "L-K11-006"
               },
               {
-                "surface": "money",
-                "lexicalId": "L-T01-011"
+                "surface": "time",
+                "lexicalId": "L-K06-017"
               },
               {
                 "surface": "i'd",
@@ -9488,7 +9500,7 @@
             ]
           },
           "expectedSlots": {
-            "constraint": "cheaper"
+            "constraint": "earlier"
           },
           "onCorrect": "propose",
           "onIncorrect": "remediate",
@@ -9498,13 +9510,16 @@
           "id": "propose",
           "kind": "learner_speech",
           "model": {
-            "text": "Can I have a cheaper flight?",
+            "text": "Can I have an earlier flight?",
             "grammarIds": [
               "G31.have",
+              "G49.ier",
+              "G07.an",
               "G01.subject",
               "G07.a",
-              "G21.attr",
-              "G49.er"
+              "G49.er",
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -9520,12 +9535,12 @@
                 "lexicalId": "L-P07-002"
               },
               {
-                "surface": "a",
-                "lexicalId": "L-A02-005"
+                "surface": "an",
+                "lexicalId": "L-A02-006"
               },
               {
-                "surface": "cheaper",
-                "lexicalId": "L-K08-010"
+                "surface": "earlier",
+                "lexicalId": "L-U06-019"
               },
               {
                 "surface": "flight",
@@ -9534,7 +9549,7 @@
             ]
           },
           "expectedSlots": {
-            "alternative": "cheaper"
+            "alternative": "earlier"
           },
           "onCorrect": "agreement",
           "onIncorrect": "remediate",
@@ -9726,7 +9741,7 @@
             "propose"
           ],
           "expected": {
-            "alternative": "cheaper"
+            "alternative": "earlier"
           }
         },
         {
@@ -9751,7 +9766,7 @@
             "ack"
           ],
           "expected": {
-            "alternative": "cheaper",
+            "alternative": "earlier",
             "flightNumber": 43
           },
           "rubric": "Actual proposal matching the role constraint, unseen agreement, oral acceptance of that flight and conditional final confirmation."
@@ -9796,14 +9811,15 @@
           "G02.my",
           "G04.she",
           "G07.a",
+          "G07.an",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
           "G31.have",
           "G49.er",
+          "G49.ier",
           "G51.too",
           "G55.have",
           "G60.will",
@@ -9816,8 +9832,8 @@
             "lexicalId": "L-A01-007"
           },
           {
-            "surface": "a",
-            "lexicalId": "L-A02-005"
+            "surface": "an",
+            "lexicalId": "L-A02-006"
           },
           {
             "surface": "the",
@@ -9848,8 +9864,8 @@
             "lexicalId": "L-K06-013"
           },
           {
-            "surface": "cheaper",
-            "lexicalId": "L-K08-010"
+            "surface": "time",
+            "lexicalId": "L-K06-017"
           },
           {
             "surface": "more",
@@ -9888,12 +9904,12 @@
             "lexicalId": "L-P12-002"
           },
           {
-            "surface": "money",
-            "lexicalId": "L-T01-011"
-          },
-          {
             "surface": "i'd",
             "lexicalId": "L-U05-023"
+          },
+          {
+            "surface": "earlier",
+            "lexicalId": "L-U06-019"
           }
         ],
         "generators": []
@@ -9905,13 +9921,13 @@
       "band": "B1",
       "chapter": 17,
       "contextId": "airport-disruption-desk",
-      "factId": "full:{\"problem\":\"too expensive\",\"alternative\":\"earlier\",\"agreement\":{\"flightNumber\":61}}",
+      "factId": "full:{\"problem\":\"too expensive\",\"alternative\":\"cheaper\",\"agreement\":{\"flightNumber\":61}}",
       "componentId": "07-B101-airport-disruption-desk-61",
-      "initialRoleCardRu": "У стойки авиакомпании. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — вылететь раньше. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "У стойки авиакомпании. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too expensive",
-          "alternative": "earlier",
+          "alternative": "cheaper",
           "agreement": {
             "flightNumber": 61
           }
@@ -9969,7 +9985,7 @@
           "id": "explain",
           "kind": "learner_speech",
           "model": {
-            "text": "If I had more time, I'd book the flight.",
+            "text": "If I had more money, I'd book the flight.",
             "grammarIds": [
               "G85.hyp",
               "G18.the",
@@ -10002,8 +10018,8 @@
                 "lexicalId": "L-K11-006"
               },
               {
-                "surface": "time",
-                "lexicalId": "L-K06-017"
+                "surface": "money",
+                "lexicalId": "L-T01-011"
               },
               {
                 "surface": "i'd",
@@ -10024,7 +10040,7 @@
             ]
           },
           "expectedSlots": {
-            "constraint": "earlier"
+            "constraint": "cheaper"
           },
           "onCorrect": "propose",
           "onIncorrect": "remediate",
@@ -10034,13 +10050,14 @@
           "id": "propose",
           "kind": "learner_speech",
           "model": {
-            "text": "Can I have an earlier flight?",
+            "text": "Can I have a cheaper flight?",
             "grammarIds": [
               "G31.have",
+              "G49.er",
+              "G07.a",
               "G01.subject",
-              "G07.an",
-              "G21.attr",
-              "G49.ier"
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -10056,12 +10073,12 @@
                 "lexicalId": "L-P07-002"
               },
               {
-                "surface": "an",
-                "lexicalId": "L-A02-006"
+                "surface": "a",
+                "lexicalId": "L-A02-005"
               },
               {
-                "surface": "earlier",
-                "lexicalId": "L-U06-019"
+                "surface": "cheaper",
+                "lexicalId": "L-K08-010"
               },
               {
                 "surface": "flight",
@@ -10070,7 +10087,7 @@
             ]
           },
           "expectedSlots": {
-            "alternative": "earlier"
+            "alternative": "cheaper"
           },
           "onCorrect": "agreement",
           "onIncorrect": "remediate",
@@ -10262,7 +10279,7 @@
             "propose"
           ],
           "expected": {
-            "alternative": "earlier"
+            "alternative": "cheaper"
           }
         },
         {
@@ -10287,7 +10304,7 @@
             "ack"
           ],
           "expected": {
-            "alternative": "earlier",
+            "alternative": "cheaper",
             "flightNumber": 61
           },
           "rubric": "Actual proposal matching the role constraint, unseen agreement, oral acceptance of that flight and conditional final confirmation."
@@ -10332,15 +10349,13 @@
           "G02.my",
           "G04.she",
           "G07.a",
-          "G07.an",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
           "G31.have",
-          "G49.ier",
+          "G49.er",
           "G51.too",
           "G55.have",
           "G60.will",
@@ -10353,8 +10368,8 @@
             "lexicalId": "L-A01-007"
           },
           {
-            "surface": "an",
-            "lexicalId": "L-A02-006"
+            "surface": "a",
+            "lexicalId": "L-A02-005"
           },
           {
             "surface": "the",
@@ -10381,8 +10396,8 @@
             "lexicalId": "L-E09-005"
           },
           {
-            "surface": "time",
-            "lexicalId": "L-K06-017"
+            "surface": "cheaper",
+            "lexicalId": "L-K08-010"
           },
           {
             "surface": "expensive",
@@ -10425,12 +10440,12 @@
             "lexicalId": "L-P12-004"
           },
           {
-            "surface": "i'd",
-            "lexicalId": "L-U05-023"
+            "surface": "money",
+            "lexicalId": "L-T01-011"
           },
           {
-            "surface": "earlier",
-            "lexicalId": "L-U06-019"
+            "surface": "i'd",
+            "lexicalId": "L-U05-023"
           }
         ],
         "generators": []
@@ -10444,7 +10459,7 @@
       "contextId": "airport-disruption-desk",
       "factId": "full:{\"problem\":\"too late\",\"alternative\":\"earlier\",\"agreement\":{\"flightNumber\":32}}",
       "componentId": "07-B101-airport-disruption-desk-32",
-      "initialRoleCardRu": "У стойки авиакомпании. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — вылететь раньше. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "У стойки авиакомпании. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too late",
@@ -10574,10 +10589,13 @@
             "text": "Can I have an earlier flight?",
             "grammarIds": [
               "G31.have",
-              "G01.subject",
+              "G49.ier",
               "G07.an",
-              "G21.attr",
-              "G49.ier"
+              "G01.subject",
+              "G07.a",
+              "G49.er",
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -10872,11 +10890,11 @@
           "G07.an",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
           "G31.have",
+          "G49.er",
           "G49.ier",
           "G51.too",
           "G55.have",
@@ -10981,7 +10999,7 @@
       "contextId": "telephone-rebooking",
       "factId": "full:{\"problem\":\"too expensive\",\"alternative\":\"cheaper\",\"agreement\":{\"flightNumber\":27}}",
       "componentId": "07-B101-telephone-rebooking-27",
-      "initialRoleCardRu": "При звонке в службу перебронирования. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — снизить цену. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "При звонке в службу перебронирования. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too expensive",
@@ -11111,10 +11129,11 @@
             "text": "Can I have a cheaper flight?",
             "grammarIds": [
               "G31.have",
-              "G01.subject",
+              "G49.er",
               "G07.a",
-              "G21.attr",
-              "G49.er"
+              "G01.subject",
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -11408,7 +11427,6 @@
           "G07.a",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
@@ -11515,13 +11533,13 @@
       "band": "B1",
       "chapter": 17,
       "contextId": "telephone-rebooking",
-      "factId": "full:{\"problem\":\"too late\",\"alternative\":\"cheaper\",\"agreement\":{\"flightNumber\":49}}",
+      "factId": "full:{\"problem\":\"too late\",\"alternative\":\"earlier\",\"agreement\":{\"flightNumber\":49}}",
       "componentId": "07-B101-telephone-rebooking-49",
-      "initialRoleCardRu": "При звонке в службу перебронирования. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. При поиске другого рейса твой приоритет — снизить цену. Затем согласуй конкретный рейс.",
+      "initialRoleCardRu": "При звонке в службу перебронирования. У тебя ограниченный бюджет и время. Сначала определи, какая проблема с рейсом. Объясни, почему исходный вариант не подходит, попроси подходящую альтернативу и согласуй конкретный рейс.",
       "authorPrivate": {
         "truth": {
           "problem": "too late",
-          "alternative": "cheaper",
+          "alternative": "earlier",
           "agreement": {
             "flightNumber": 49
           }
@@ -11579,7 +11597,7 @@
           "id": "explain",
           "kind": "learner_speech",
           "model": {
-            "text": "If I had more money, I'd book the flight.",
+            "text": "If I had more time, I'd book the flight.",
             "grammarIds": [
               "G85.hyp",
               "G18.the",
@@ -11612,8 +11630,8 @@
                 "lexicalId": "L-K11-006"
               },
               {
-                "surface": "money",
-                "lexicalId": "L-T01-011"
+                "surface": "time",
+                "lexicalId": "L-K06-017"
               },
               {
                 "surface": "i'd",
@@ -11634,7 +11652,7 @@
             ]
           },
           "expectedSlots": {
-            "constraint": "cheaper"
+            "constraint": "earlier"
           },
           "onCorrect": "propose",
           "onIncorrect": "remediate",
@@ -11644,13 +11662,16 @@
           "id": "propose",
           "kind": "learner_speech",
           "model": {
-            "text": "Can I have a cheaper flight?",
+            "text": "Can I have an earlier flight?",
             "grammarIds": [
               "G31.have",
+              "G49.ier",
+              "G07.an",
               "G01.subject",
               "G07.a",
-              "G21.attr",
-              "G49.er"
+              "G49.er",
+              "G21.pred",
+              "G18.the"
             ],
             "lexical": [
               {
@@ -11666,12 +11687,12 @@
                 "lexicalId": "L-P07-002"
               },
               {
-                "surface": "a",
-                "lexicalId": "L-A02-005"
+                "surface": "an",
+                "lexicalId": "L-A02-006"
               },
               {
-                "surface": "cheaper",
-                "lexicalId": "L-K08-010"
+                "surface": "earlier",
+                "lexicalId": "L-U06-019"
               },
               {
                 "surface": "flight",
@@ -11680,7 +11701,7 @@
             ]
           },
           "expectedSlots": {
-            "alternative": "cheaper"
+            "alternative": "earlier"
           },
           "onCorrect": "agreement",
           "onIncorrect": "remediate",
@@ -11872,7 +11893,7 @@
             "propose"
           ],
           "expected": {
-            "alternative": "cheaper"
+            "alternative": "earlier"
           }
         },
         {
@@ -11897,7 +11918,7 @@
             "ack"
           ],
           "expected": {
-            "alternative": "cheaper",
+            "alternative": "earlier",
             "flightNumber": 49
           },
           "rubric": "Actual proposal matching the role constraint, unseen agreement, oral acceptance of that flight and conditional final confirmation."
@@ -11942,14 +11963,15 @@
           "G02.my",
           "G04.she",
           "G07.a",
+          "G07.an",
           "G08.have",
           "G18.the",
-          "G21.attr",
           "G21.pred",
           "G22.base",
           "G23.s",
           "G31.have",
           "G49.er",
+          "G49.ier",
           "G51.too",
           "G55.have",
           "G60.will",
@@ -11962,8 +11984,8 @@
             "lexicalId": "L-A01-007"
           },
           {
-            "surface": "a",
-            "lexicalId": "L-A02-005"
+            "surface": "an",
+            "lexicalId": "L-A02-006"
           },
           {
             "surface": "the",
@@ -11994,8 +12016,8 @@
             "lexicalId": "L-K06-013"
           },
           {
-            "surface": "cheaper",
-            "lexicalId": "L-K08-010"
+            "surface": "time",
+            "lexicalId": "L-K06-017"
           },
           {
             "surface": "more",
@@ -12034,12 +12056,12 @@
             "lexicalId": "L-P12-002"
           },
           {
-            "surface": "money",
-            "lexicalId": "L-T01-011"
-          },
-          {
             "surface": "i'd",
             "lexicalId": "L-U05-023"
+          },
+          {
+            "surface": "earlier",
+            "lexicalId": "L-U06-019"
           }
         ],
         "generators": []

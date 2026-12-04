@@ -318,8 +318,19 @@
               "left",
               "straight"
             ],
-            "landmark": "library"
+            "landmark": "library",
+            "worldByNode": {
+              "L2": {
+                "destination": "museum",
+                "landmark": "library"
+              },
+              "R2": {
+                "destination": null,
+                "landmark": "bank"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "museum",
             "node": "L2",
@@ -840,8 +851,19 @@
               "right",
               "straight"
             ],
-            "landmark": "bank"
+            "landmark": "bank",
+            "worldByNode": {
+              "R2": {
+                "destination": "museum",
+                "landmark": "bank"
+              },
+              "L2": {
+                "destination": null,
+                "landmark": "library"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "museum",
             "node": "R2",
@@ -1362,8 +1384,19 @@
               "left",
               "straight"
             ],
-            "landmark": "shop"
+            "landmark": "shop",
+            "worldByNode": {
+              "L2": {
+                "destination": "library",
+                "landmark": "shop"
+              },
+              "R2": {
+                "destination": null,
+                "landmark": "park"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "library",
             "node": "L2",
@@ -1884,8 +1917,19 @@
               "right",
               "straight"
             ],
-            "landmark": "park"
+            "landmark": "park",
+            "worldByNode": {
+              "R2": {
+                "destination": "library",
+                "landmark": "park"
+              },
+              "L2": {
+                "destination": null,
+                "landmark": "shop"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "library",
             "node": "R2",
@@ -2406,8 +2450,19 @@
               "left",
               "straight"
             ],
-            "landmark": "hotel"
+            "landmark": "hotel",
+            "worldByNode": {
+              "L2": {
+                "destination": "pharmacy",
+                "landmark": "hotel"
+              },
+              "R2": {
+                "destination": null,
+                "landmark": "station"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "pharmacy",
             "node": "L2",
@@ -2928,8 +2983,19 @@
               "right",
               "straight"
             ],
-            "landmark": "station"
+            "landmark": "station",
+            "worldByNode": {
+              "R2": {
+                "destination": "pharmacy",
+                "landmark": "station"
+              },
+              "L2": {
+                "destination": null,
+                "landmark": "hotel"
+              }
+            }
           },
+          "revealPolicy": "On reaching an endpoint, reveal its actual local landmark and destination from trusted world state; do not send either endpoint's contents before arrival. Verify observed node and landmark, not a learner-supplied success flag.",
           "expected": {
             "arrival": "pharmacy",
             "node": "R2",

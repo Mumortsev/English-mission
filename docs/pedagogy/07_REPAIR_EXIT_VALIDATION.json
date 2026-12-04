@@ -62,6 +62,10 @@
       "passed": true
     },
     {
+      "id": "world_landmark_observable_only_after_navigation",
+      "passed": true
+    },
+    {
       "id": "arrival_not_speech",
       "passed": true
     },
@@ -74,8 +78,8 @@
       "passed": true
     }
   ],
-  "passed": 18,
-  "total": 18,
+  "passed": 19,
+  "total": 19,
   "cases": 12,
   "outcomes": [
     {
