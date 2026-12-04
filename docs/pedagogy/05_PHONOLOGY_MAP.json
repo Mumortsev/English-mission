@@ -1,0 +1,742 @@
+{
+  "version": "2.0",
+  "referenceLocale": "en-US",
+  "referenceLocaleStatus": "authoring_reference_pending_owner_decision_and_audio_review",
+  "sources": [
+    {
+      "id": "CEFR",
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/phonological-competence",
+      "use": "Разборчивость, артикуляция и просодия."
+    },
+    {
+      "id": "CMUdict",
+      "file": "03_PRONUNCIATION_CANDIDATES.json",
+      "use": "Кандидаты сегментов и словесного ударения для en-US. Ударение фразы проверяется отдельно."
+    },
+    {
+      "id": "verbForms",
+      "file": "03_VERB_FORM_PRONUNCIATION.json",
+      "use": "Словарные кандидаты форм глаголов."
+    }
+  ],
+  "targets": [
+    {
+      "id": "P-W-V",
+      "band": "A1",
+      "focusRu": "Начальные /w/ и /v/",
+      "examples": [
+        {
+          "lexicalId": "L-K05-001",
+          "form": "water",
+          "cue": "/w/"
+        },
+        {
+          "lexicalId": "L-K11-005",
+          "form": "very",
+          "cue": "/v/"
+        },
+        {
+          "lexicalId": "L-K02-021",
+          "form": "wait",
+          "cue": "/w/"
+        }
+      ],
+      "minimalPairs": [],
+      "practiceRu": "На знакомых словах услышь первый звук, затем запиши water и very. Для /w/ округли губы. Для /v/ слегка коснись верхними зубами нижней губы.",
+      "transferRu": "Выдели начальный звук wait в реплике сотрудника, затем произнеси знакомое слово по смысловой карточке.",
+      "anchors": [
+        {
+          "pathId": "S-AIR-06",
+          "turn": 1,
+          "variants": [
+            "A"
+          ]
+        },
+        {
+          "pathId": "S-CAF-03",
+          "turn": 0,
+          "variants": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-TH-UNVOICED",
+      "band": "A1",
+      "focusRu": "Начальный /θ/ и его отличие от /t/ и /f/",
+      "examples": [
+        {
+          "lexicalId": "L-P10-004",
+          "form": "three",
+          "cue": "/θ/"
+        },
+        {
+          "lexicalId": "L-K12-025",
+          "form": "tree",
+          "cue": "/t/"
+        },
+        {
+          "lexicalId": "L-H01-013",
+          "form": "free",
+          "cue": "/f/"
+        }
+      ],
+      "minimalPairs": [
+        [
+          "three",
+          "tree"
+        ],
+        [
+          "three",
+          "free"
+        ]
+      ],
+      "practiceRu": "Соотнеси услышанное с числом, деревом или свободным местом. На /θ/ направь воздух мимо языка у зубов, затем сравни запись.",
+      "transferRu": "Произнеси количество три в знакомой просьбе. Слушатель отмечает услышанное количество.",
+      "anchors": [
+        {
+          "pathId": "A105",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-TH-VOICED",
+      "band": "A1",
+      "focusRu": "Звонкий /ð/ и его отличие от /d/",
+      "examples": [
+        {
+          "lexicalId": "L-A01-006",
+          "form": "they",
+          "cue": "/ð/"
+        },
+        {
+          "lexicalId": "L-C03-027",
+          "form": "day",
+          "cue": "/d/"
+        },
+        {
+          "lexicalId": "L-A02-001",
+          "form": "this",
+          "cue": "/ð/"
+        }
+      ],
+      "minimalPairs": [
+        [
+          "they",
+          "day"
+        ]
+      ],
+      "practiceRu": "Различи знакомые they и day по звуку. Добавь голос к артикуляции /θ/ и произнеси указательное this.",
+      "transferRu": "Укажи новый знакомый предмет со словом this. Проверь, что слушатель понимает указание.",
+      "anchors": [
+        {
+          "pathId": "S-HOM-01",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-I-VOWELS",
+      "band": "A1",
+      "focusRu": "Различение /ɪ/ и /i/ по качеству гласного",
+      "examples": [
+        {
+          "lexicalId": "L-Z02-006",
+          "form": "live",
+          "cue": "/lɪv/"
+        },
+        {
+          "lexicalId": "L-K09-021",
+          "form": "leave",
+          "cue": "/liv/"
+        },
+        {
+          "lexicalId": "L-U01-001",
+          "form": "sit",
+          "cue": "/sɪt/"
+        },
+        {
+          "lexicalId": "L-A04-005",
+          "form": "seat",
+          "cue": "/sit/"
+        },
+        {
+          "lexicalId": "L-A04-006",
+          "form": "window seat",
+          "cue": "слово seat с /i/"
+        },
+        {
+          "lexicalId": "L-A04-007",
+          "form": "aisle seat",
+          "cue": "слово seat с /i/"
+        }
+      ],
+      "minimalPairs": [
+        [
+          "live",
+          "leave"
+        ],
+        [
+          "sit",
+          "seat"
+        ]
+      ],
+      "practiceRu": "На слух выбери изученное значение в каждой паре. Сравни положение языка и звучание гласного при записи.",
+      "transferRu": "Различи просьбу о месте и указание сесть. В отдельной попытке назови, где живёт герой.",
+      "anchors": [
+        {
+          "pathId": "S-AIR-03",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "pathId": "S-AIR-06",
+          "turn": 1,
+          "variants": [
+            "B"
+          ]
+        },
+        {
+          "pathId": "S-SOC-04",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-AE-E",
+      "band": "A1",
+      "focusRu": "Различение /æ/ и /ɛ/",
+      "examples": [
+        {
+          "lexicalId": "L-K08-019",
+          "form": "bad",
+          "cue": "/bæd/"
+        },
+        {
+          "lexicalId": "L-K04-010",
+          "form": "bed",
+          "cue": "/bɛd/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bag",
+          "cue": "/bæɡ/"
+        }
+      ],
+      "minimalPairs": [
+        [
+          "bad",
+          "bed"
+        ]
+      ],
+      "practiceRu": "Выбери значение bad или bed на слух. Сравни степень раскрытия рта. Затем произнеси bed и bag по карточкам.",
+      "transferRu": "Назови предмет в изменившейся комнате или багаже. Слушатель выбирает услышанный предмет.",
+      "anchors": [
+        {
+          "pathId": "S-HOM-01",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        },
+        {
+          "pathId": "S-AIR-08",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-FINAL-VOICING",
+      "band": "A1",
+      "focusRu": "Смысловое различие конечных /k/ и /ɡ/",
+      "examples": [
+        {
+          "lexicalId": "L-Z01-003",
+          "form": "back",
+          "cue": "/bæk/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bag",
+          "cue": "/bæɡ/"
+        }
+      ],
+      "minimalPairs": [
+        [
+          "back",
+          "bag"
+        ]
+      ],
+      "practiceRu": "Различи спину и сумку по звуку. Сравни длительность гласного и конечный согласный в моделях. Сохраняй различимость даже при слабом выпуске согласного.",
+      "transferRu": "Произнеси название сумки в знакомом контексте. Независимый слушатель записывает услышанное слово.",
+      "anchors": [
+        {
+          "pathId": "S-PKG-06",
+          "turn": 1,
+          "variants": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-CLUSTERS",
+      "band": "A1",
+      "focusRu": "Группы согласных в начале и конце слова",
+      "examples": [
+        {
+          "lexicalId": "L-K07-007",
+          "form": "street",
+          "cue": "/str/"
+        },
+        {
+          "lexicalId": "L-K07-020",
+          "form": "straight",
+          "cue": "/str/"
+        },
+        {
+          "lexicalId": "L-K07-019",
+          "form": "left",
+          "cue": "/ft/"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G45.straight",
+        "G45.directions"
+      ],
+      "practiceRu": "Найди street и left в знакомых репликах. Собери согласные вместе без добавочного слога, затем произнеси целую команду.",
+      "transferRu": "Произнеси поворот или адрес на новой карте. Слушатель отмечает маршрут или улицу.",
+      "anchors": [
+        {
+          "pathId": "S-CTY-02",
+          "turn": 0,
+          "variants": [
+            "A"
+          ]
+        },
+        {
+          "pathId": "S-TAX-02",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "pathId": "A204",
+          "turn": 4,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-TEEN-TENS",
+      "band": "R",
+      "focusRu": "Различимость чисел на -teen и -ty",
+      "examples": [
+        {
+          "lexicalId": "L-P11-003",
+          "form": "thirteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-001",
+          "form": "thirty",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-P11-004",
+          "form": "fourteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-002",
+          "form": "forty",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-P11-005",
+          "form": "fifteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-003",
+          "form": "fifty",
+          "cue": "первый слог"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "F05.teens",
+        "F06.tens"
+      ],
+      "practiceRu": "Сопоставь 13/30, 14/40 и 15/50 в отдельных репликах. Слушай окончание и место ударения. При озвучке фраз учти возможный сдвиг ударения.",
+      "transferRu": "Набери услышанный номер на новом табло, затем назови другое число по цифровой карточке в отдельной попытке.",
+      "anchors": [
+        {
+          "pathId": "S-TIM-02",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "pathId": "A103",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-PLURAL",
+      "band": "A1",
+      "focusRu": "Число предметов и окончания /s/, /z/, /ɪz/",
+      "examples": [
+        {
+          "lexicalId": "L-P01-003",
+          "form": "tickets",
+          "cue": "/s/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bags",
+          "cue": "/z/"
+        },
+        {
+          "lexicalId": "L-K05-018",
+          "form": "sandwiches",
+          "cue": "/ɪz/"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G16.s",
+        "G16.es"
+      ],
+      "practiceRu": "Сначала различи один предмет и несколько по форме слова. Сгруппируй известные формы по звучанию окончания, затем произнеси их в просьбе.",
+      "transferRu": "В новом заказе передай количество и предмет. Слушатель должен восстановить оба факта.",
+      "anchors": [
+        {
+          "pathId": "S-PKG-05",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        },
+        {
+          "pathId": "A105",
+          "turn": 0,
+          "variants": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-WORD-STRESS",
+      "band": "A1",
+      "focusRu": "Ударный слог в знакомых названиях и формулах",
+      "examples": [
+        {
+          "lexicalId": "L-P01-003",
+          "form": "ticket",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-K07-014",
+          "form": "hotel",
+          "cue": "второй слог"
+        },
+        {
+          "lexicalId": "L-H01-001",
+          "form": "reservation",
+          "cue": "слог с /veɪ/"
+        },
+        {
+          "lexicalId": "L-H01-017",
+          "form": "I have a reservation",
+          "cue": "в reservation ударный слог с /veɪ/"
+        }
+      ],
+      "minimalPairs": [],
+      "practiceRu": "Определи ударный слог в записи каждого слова, затем произнеси слово с контрастом ударного и безударных слогов.",
+      "transferRu": "В новой вежливой просьбе слушатель определяет, какой предмет нужен. Отдельно по контексту распознаёт название места.",
+      "anchors": [
+        {
+          "pathId": "A110",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        },
+        {
+          "pathId": "S-CTY-01",
+          "turn": 0,
+          "variants": [
+            "A"
+          ]
+        },
+        {
+          "pathId": "S-HOT-01",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-WEAK-FORMS",
+      "band": "A1",
+      "focusRu": "Распознать слабые формы и выделить нужный предмет",
+      "examples": [
+        {
+          "lexicalId": "L-A08-003",
+          "form": "can",
+          "cue": "в нейтральной просьбе возможна слабая /kən/"
+        },
+        {
+          "lexicalId": "L-A02-005",
+          "form": "a",
+          "cue": "в нейтральной просьбе /ə/"
+        },
+        {
+          "lexicalId": "L-P04-004",
+          "form": "key",
+          "cue": "вершина фразы при запросе ключа"
+        },
+        {
+          "lexicalId": "L-P01-003",
+          "form": "ticket",
+          "cue": "вершина фразы при запросе билета"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G31.have"
+      ],
+      "practiceRu": "Сопоставь ясный образец и естественный темп одной просьбы. Извлеки предмет, затем произнеси фразу с удобным для тебя ритмом.",
+      "transferRu": "По новой карточке произнеси известную просьбу. Слушатель записывает услышанный предмет без показанного ключа.",
+      "anchors": [
+        {
+          "pathId": "A110",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-FACT-PROMINENCE",
+      "band": "A1",
+      "focusRu": "Смысловое ударение при уточнении адреса",
+      "examples": [
+        {
+          "lexicalId": "L-P11-010",
+          "form": "twenty",
+          "cue": "часть исправленного числа"
+        },
+        {
+          "lexicalId": "L-P12-001",
+          "form": "thirty",
+          "cue": "часть исправленного числа"
+        },
+        {
+          "lexicalId": "L-K07-007",
+          "form": "street",
+          "cue": "контекст адреса"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "F06.compound"
+      ],
+      "practiceRu": "Различи услышанное и исправленное число, сохраняя улицу. В произнесённом исправлении выдели изменившуюся часть адреса.",
+      "transferRu": "Продиктуй адрес из новой карточки. Слушатель без эталона записывает число и название улицы.",
+      "anchors": [
+        {
+          "pathId": "S-TAX-03",
+          "turn": 2,
+          "variants": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "pathId": "A217",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-NEGATION",
+      "band": "A1",
+      "focusRu": "Слышимость отрицания в can/can’t",
+      "examples": [
+        {
+          "lexicalId": "L-A08-003",
+          "form": "can",
+          "cue": "варианты с сильной и слабой формой"
+        },
+        {
+          "lexicalId": "L-A08-002",
+          "form": "can't",
+          "cue": "слово с отрицанием, выпуск /t/ зависит от контекста"
+        },
+        {
+          "lexicalId": "L-K02-031",
+          "form": "call",
+          "cue": "известное действие"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G30.cant"
+      ],
+      "practiceRu": "Сопоставь разрешённое и невозможное действие при одном глаголе. Проверь место ударения, звучание гласного и границу слов.",
+      "transferRu": "Сообщи об изменившейся возможности позвонить. Слушатель фиксирует полярность и действие.",
+      "anchors": [
+        {
+          "pathId": "C049",
+          "turn": 0,
+          "variants": [
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-PHRASING",
+      "band": "A1",
+      "focusRu": "Группировка слов и пауза между действиями",
+      "examples": [
+        {
+          "lexicalId": "L-D01-005",
+          "form": "turn",
+          "cue": "начало команды"
+        },
+        {
+          "lexicalId": "L-K07-019",
+          "form": "left",
+          "cue": "существенное направление"
+        },
+        {
+          "lexicalId": "L-K07-020",
+          "form": "straight",
+          "cue": "существенное направление"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G45.directions",
+        "G45.straight"
+      ],
+      "practiceRu": "Отметь границы двух знакомых указаний. Произнеси каждое как смысловую группу, затем дай оба указания подряд.",
+      "transferRu": "Дай две команды на новой карте. Слушатель выполняет их в услышанном порядке.",
+      "anchors": [
+        {
+          "pathId": "A204",
+          "turn": 4,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P-PAST-ED",
+      "band": "A2",
+      "focusRu": "Окончания прошедшего времени /t/, /d/, /ɪd/",
+      "examples": [
+        {
+          "lexicalId": "L-E01-001",
+          "form": "booked",
+          "cue": "/t/"
+        },
+        {
+          "lexicalId": "L-K02-031",
+          "form": "called",
+          "cue": "/d/"
+        },
+        {
+          "lexicalId": "L-K02-021",
+          "form": "waited",
+          "cue": "/ɪd/"
+        }
+      ],
+      "minimalPairs": [],
+      "microIds": [
+        "G54.ed"
+      ],
+      "practiceRu": "Сравни три изученные формы отдельно и в рассказе. В waited сохрани дополнительный слог, в booked и called произнеси группу согласных.",
+      "transferRu": "Сообщи о завершённом действии с новыми фактами. Слушатель фиксирует событие, оценка формы хранится отдельно.",
+      "anchors": [
+        {
+          "pathId": "A215",
+          "turn": 0,
+          "variants": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    }
+  ],
+  "regionalVariants": [
+    {
+      "concept": "лифт",
+      "enUS": "L-U06-010",
+      "enGB": "L-K04-016"
+    },
+    {
+      "concept": "квартира",
+      "enUS": "L-U06-011",
+      "enGB": "L-K12-037"
+    },
+    {
+      "concept": "счёт в ресторане",
+      "enUS": "L-U06-016",
+      "enGB": "L-K05-023"
+    },
+    {
+      "concept": "очередь",
+      "enUS": "L-U03-026",
+      "enGB": "L-U03-027"
+    }
+  ]
+}
