@@ -7,7 +7,7 @@ TKT-06|12~18;AB17~CD28|R@F07.letters,F07.phone@2@Flight number: AB17.~Flight num
 TKT-07|too expensive~too late;cheaper ticket~earlier flight|S@G51.too,G21.pred@1@The ticket is too expensive.~The flight is too late.^S@G31.have,G49.er@2@Can I have a cheaper ticket?~Can I have an earlier flight?^L@F02.yesno@2@Yes.~Yes.
 TKT-08|5 May~3 June;3 June~5 May|R@G43.ordinal@1@Date: 5 May.~Date: 3 June.^S@G21.pred,G43.ordinal@1,2@The date is wrong. The third of June, please.~The date is wrong. The fifth of May, please.^L@G43.ordinal@2@The third of June.~The fifth of May.^A@@2@3 June~5 May
 PKG-01|phone and passport~key and bag|L@@1@Phone. Passport.~Key. Bag.^A@@1@phone; passport~key; bag
-PKG-02|bag~passport;mine~yours|L@G02.my,G02.your@1,2@My bag.~Your passport.^A@@1,2@bag; speaker~passport; listener
+PKG-02|bag~passport;speaker~listener|L@G02.my~G02.your@1,2@My bag.~Your passport.^A@@1,2@bag; speaker~passport; listener
 PKG-03|need~need;passport~phone|S@G08.need@1,2@I need my passport.~I need my phone.
 PKG-04|have~have;phone~passport|S@G08.have@1,2@I have my phone.~I have my passport.
 PKG-05|keys~bags;2~3|L@F05.say,G16.s@1,2@Two keys.~Three bags.^A@@1,2@2 keys~3 bags
