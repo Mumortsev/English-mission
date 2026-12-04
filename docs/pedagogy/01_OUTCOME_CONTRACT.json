@@ -1,0 +1,1043 @@
+{
+  "version": "2.0",
+  "date": "2026-12-04",
+  "source": {
+    "title": "Council of Europe, CEFR Companion Volume (2020)",
+    "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
+    "pageConvention": "печатная страница; PDF index = page - 1",
+    "anchors": {
+      "ORAL": {
+        "scale": "Overall oral comprehension",
+        "page": 48,
+        "levels": [
+          "Pre-A1",
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "INTERACT": {
+        "scale": "Overall oral interaction",
+        "page": 72,
+        "levels": [
+          "Pre-A1",
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "GOODS": {
+        "scale": "Obtaining goods and services",
+        "page": 78,
+        "levels": [
+          "Pre-A1",
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "EXCHANGE": {
+        "scale": "Information exchange",
+        "page": 79,
+        "levels": [
+          "Pre-A1",
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "FORMS": {
+        "scale": "Notes, messages and forms",
+        "page": 84,
+        "levels": [
+          "Pre-A1",
+          "A1",
+          "A2"
+        ]
+      },
+      "REPAIR": {
+        "scale": "Asking for clarification",
+        "page": 89,
+        "levels": [
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "PHONO": {
+        "scale": "Phonological control",
+        "page": 135,
+        "levels": [
+          "A1",
+          "A2"
+        ]
+      },
+      "READ": {
+        "scale": "Appendix 2: Reading comprehension",
+        "page": 177,
+        "levels": [
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "SPEAK": {
+        "scale": "Appendix 2: Oral production",
+        "page": 178,
+        "levels": [
+          "A1",
+          "A2",
+          "B1"
+        ]
+      },
+      "WRITE": {
+        "scale": "Appendix 2: Written production",
+        "page": 178,
+        "levels": [
+          "A1",
+          "A2",
+          "B1"
+        ]
+      }
+    }
+  },
+  "policy": {
+    "productTarget": "Бытовой функциональный A2 по выбранным задачам, не полный CEFR и не сертификат; R→A1→A2 основной путь; B1 расширение.",
+    "requiredExitIds": [
+      "EXIT-TAXI",
+      "EXIT-HOTEL",
+      "EXIT-FOOD",
+      "EXIT-CITY",
+      "EXIT-PHARMACY"
+    ],
+    "modalities": [
+      "R",
+      "L",
+      "W",
+      "S",
+      "I-oral",
+      "I-text",
+      "P"
+    ],
+    "support": {
+      "H0": "контекст без ключа",
+      "H1": "естественный переспрос/повтор, условия фиксируются; не зачёт первого прослушивания",
+      "H2": "направляющая подсказка",
+      "H3": "частичная модель/ключевые слова",
+      "H4": "образец/перевод/транскрипт"
+    },
+    "evidence": {
+      "independentEligible": [
+        "H0",
+        "H1_allowed"
+      ],
+      "exclude": [
+        "H2",
+        "H3",
+        "H4",
+        "imitation",
+        "answerLeak",
+        "technicalFailure",
+        "unverifiedSpeech",
+        "ambiguous",
+        "sameTrainingAnswer"
+      ],
+      "required": "Смысл и все criticalSlots конкретной задачи подтверждены; продукция по новому факту без ключа; для каждого обязательного результата подтверждён перенос; отложенная проверка необходима для статуса retained. Точные пороги, сроки и расчёт уверенности — 06.",
+      "fallback": "Сюжет доступен; отсутствующая модальность unverified; не переносить баллы между модальностями."
+    },
+    "deferred": {
+      "stage02": "микроцели грамматики, правила зависимостей, EGP",
+      "stage03": "лексические значения, формы и EVP",
+      "stage04": "точная карта C/S/EXIT и привязка всех O-ID",
+      "stage05": "фонетика, L/S и индивидуальные устные цели",
+      "stage06": "алгоритм, пороги, интервалы, события и тесты",
+      "stage07": "матрица миссий, объём, повторы, баланс времени",
+      "stage08": "полный сценарий главы 0",
+      "stage09": "техническое решение, приватность, офлайн",
+      "stage10": "экспертная проверка, пилот, калибровка и критерии релиза"
+    },
+    "status": "stage01_author_specification_complete_external_validation_pending"
+  },
+  "outcomes": [
+    {
+      "id": "R01",
+      "band": "R",
+      "cefrReferenceLevel": "Pre-A1",
+      "domain": "core",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "anchors": [
+        "FORMS"
+      ],
+      "goal": "Распознать поля и переписать вымышленное имя латиницей",
+      "assessmentTask": "Авиасайт: другая карточка героя; подписи полей изучены, копирование разрешено",
+      "criticalSlots": [
+        "name"
+      ],
+      "success": "Имя помещено в нужное поле без потери букв; это копирование, не свободное письмо",
+      "scope": "training_only",
+      "evidencePolicy": "not_independent_course_credit"
+    },
+    {
+      "id": "R02",
+      "band": "R",
+      "cefrReferenceLevel": "Pre-A1",
+      "domain": "core",
+      "modalities": [
+        "L"
+      ],
+      "anchors": [
+        "ORAL"
+      ],
+      "goal": "Распознать знакомый предмет и число",
+      "assessmentTask": "Чёткое слово или число, набор предметов без подписи; новый порядок",
+      "criticalSlots": [
+        "object",
+        "number"
+      ],
+      "success": "Выбран соответствующий объект/число; не зачёт свободной речи",
+      "scope": "guided_baseline",
+      "evidencePolicy": "not_independent_course_credit"
+    },
+    {
+      "id": "R03",
+      "band": "R",
+      "cefrReferenceLevel": "Pre-A1",
+      "domain": "core",
+      "modalities": [
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "INTERACT",
+        "EXCHANGE"
+      ],
+      "goal": "Назвать имя и обменяться базовым приветствием",
+      "assessmentTask": "Новый NPC; карточка героя, без готовой строки на итоговой пробе",
+      "criticalSlots": [
+        "name",
+        "greeting"
+      ],
+      "success": "Уместный обмен; подсказанная формула отмечается отдельно",
+      "scope": "foundation",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "R04",
+      "band": "R",
+      "cefrReferenceLevel": "Pre-A1",
+      "domain": "travel",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "anchors": [
+        "FORMS"
+      ],
+      "goal": "Сориентироваться в простом интерфейсе",
+      "assessmentTask": "Выбрать тип билета по изученным ярлыкам, заполнить простые поля",
+      "criticalSlots": [
+        "trip_type",
+        "name"
+      ],
+      "success": "Тип поездки и данные совпадают; нет вывода о навыке бронирования вслух",
+      "scope": "foundation",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A101",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "L",
+        "I-oral"
+      ],
+      "anchors": [
+        "ORAL",
+        "INTERACT"
+      ],
+      "goal": "Понять короткий вопрос о знакомом факте и ответить",
+      "assessmentTask": "Новый собеседник, медленная чёткая реплика, возможен переспрос",
+      "criticalSlots": [
+        "requested_fact"
+      ],
+      "success": "Ответ соответствует новому факту; отдельно фиксируется слух и ответ",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A102",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "S"
+      ],
+      "anchors": [
+        "SPEAK"
+      ],
+      "goal": "Представить себя, человека и принадлежащую ему вещь",
+      "assessmentTask": "Карточка вымышленного профиля и предмет; без английского шаблона",
+      "criticalSlots": [
+        "identity",
+        "ownership"
+      ],
+      "success": "Понятно, кто человек и чей предмет; не требуется дословность",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A103",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "L",
+        "S"
+      ],
+      "anchors": [
+        "EXCHANGE"
+      ],
+      "goal": "Понять и назвать базовые числа, время и стоимость",
+      "assessmentTask": "Другие цены, время и количество; не отображать услышанный факт до ответа",
+      "criticalSlots": [
+        "number",
+        "time",
+        "price"
+      ],
+      "success": "Точные факты по каждой отдельной пробе; чтение не заменяет слух",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A104",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "travel",
+      "modalities": [
+        "R"
+      ],
+      "anchors": [
+        "READ"
+      ],
+      "goal": "Извлечь сведения из билета, вывески или меню",
+      "assessmentTask": "Новый простой документ; разрешено перечитывать",
+      "criticalSlots": [
+        "place",
+        "time",
+        "item"
+      ],
+      "success": "Найдены запрошенные данные; визуальный декор не раскрывает ответ",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A105",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "I-oral",
+        "S"
+      ],
+      "anchors": [
+        "GOODS"
+      ],
+      "goal": "Попросить предмет, еду или напиток",
+      "assessmentTask": "Новый знакомый ассортимент; NPC уточняет один факт",
+      "criticalSlots": [
+        "item",
+        "quantity"
+      ],
+      "success": "Просьба понятна; нужный предмет и количество подтверждены",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A106",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "city",
+      "modalities": [
+        "L"
+      ],
+      "anchors": [
+        "EXCHANGE"
+      ],
+      "goal": "Выполнить короткую бытовую инструкцию",
+      "assessmentTask": "Один-два знакомых шага; медленная речь; новая расстановка",
+      "criticalSlots": [
+        "action",
+        "object"
+      ],
+      "success": "Действие соответствует сказанному, а не визуальной подсветке",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A107",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "I-oral"
+      ],
+      "anchors": [
+        "REPAIR"
+      ],
+      "goal": "Сообщить, что не понял собеседника",
+      "assessmentTask": "NPC даёт понятную по форме, но специально неясную по факту реплику",
+      "criticalSlots": [
+        "repair"
+      ],
+      "success": "Ученик инициирует переспрос вместо угадывания",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A108",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "hotel",
+      "modalities": [
+        "W"
+      ],
+      "anchors": [
+        "FORMS"
+      ],
+      "goal": "Заполнить стандартную форму",
+      "assessmentTask": "Вымышленный профиль и новая форма без автозаполнения",
+      "criticalSlots": [
+        "name",
+        "date",
+        "address"
+      ],
+      "success": "Правильно сопоставлены поля и значения; орфография имени точная",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A109",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "social",
+      "modalities": [
+        "W"
+      ],
+      "anchors": [
+        "WRITE",
+        "FORMS"
+      ],
+      "goal": "Оставить простую записку о месте и времени",
+      "assessmentTask": "Новая карточка ситуации, без готового английского текста",
+      "criticalSlots": [
+        "place",
+        "time"
+      ],
+      "success": "Адресат может понять где и когда; ошибки формы отмечены отдельно",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A110",
+      "band": "A1",
+      "cefrReferenceLevel": "A1",
+      "domain": "core",
+      "modalities": [
+        "P"
+      ],
+      "anchors": [
+        "PHONO"
+      ],
+      "goal": "Произнести изученную формулу достаточно понятно",
+      "assessmentTask": "Несколько знакомых выражений; слушатель не видит ожидаемый текст",
+      "criticalSlots": [
+        "intelligibility"
+      ],
+      "success": "Смысл различим с допустимым усилием; ASR-транскрипция не заменяет оценку произношения",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A201",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "taxi",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "EXCHANGE"
+      ],
+      "goal": "Заказать такси и подтвердить поездку",
+      "assessmentTask": "Новый адрес, водитель, цена и допустимый переспрос",
+      "criticalSlots": [
+        "destination",
+        "address",
+        "price",
+        "repair",
+        "payment"
+      ],
+      "success": "Место, номер адреса, цена и способ оплаты подтверждены; несоответствие исправлено",
+      "scope": "core",
+      "exit": "EXIT-TAXI",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A202",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "hotel",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS"
+      ],
+      "goal": "Заселиться и сообщить о простой неисправности",
+      "assessmentTask": "Другая бронь, номер, время выезда и знакомая бытовая проблема",
+      "criticalSlots": [
+        "reservation",
+        "identity",
+        "room",
+        "checkout",
+        "problem",
+        "solution"
+      ],
+      "success": "Бронь и время проверены; проблема понятна, согласовано простое решение",
+      "scope": "core",
+      "exit": "EXIT-HOTEL",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A203",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "food",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS"
+      ],
+      "goal": "Сделать заказ и проверить заданное ограничение",
+      "assessmentTask": "Новое меню, порция, вымышленное пищевое ограничение, подтверждение NPC",
+      "criticalSlots": [
+        "dish",
+        "quantity",
+        "restriction",
+        "confirmation",
+        "bill"
+      ],
+      "success": "Указано ограничение, получено явное подтверждение; заказ и счёт согласованы",
+      "scope": "core",
+      "exit": "EXIT-FOOD",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A204",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "city",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "EXCHANGE",
+        "GOODS"
+      ],
+      "goal": "Спросить дорогу и добраться до места",
+      "assessmentTask": "Новая карта и простой изменённый участок маршрута; известные формы",
+      "criticalSlots": [
+        "destination",
+        "direction",
+        "landmark",
+        "repair",
+        "arrival"
+      ],
+      "success": "Получены указания, уточнён непонятный шаг, достигнута нужная точка",
+      "scope": "core",
+      "exit": "EXIT-CITY",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A205",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "pharmacy",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "REPAIR"
+      ],
+      "goal": "Сообщить вымышленный симптом и попросить объяснение",
+      "assessmentTask": "Учебная аптека: карточка вымышленного героя, нейтральная инструкция, без выбора лечения",
+      "criticalSlots": [
+        "symptom",
+        "request",
+        "instruction",
+        "clarification"
+      ],
+      "success": "Симптом и смысл инструкции переданы, неясность уточнена; нет реальной медицинской рекомендации",
+      "scope": "core",
+      "exit": "EXIT-PHARMACY",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A206",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "travel",
+      "modalities": [
+        "R",
+        "L",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "READ"
+      ],
+      "goal": "Выбрать поездку и проверить её реквизиты",
+      "assessmentTask": "Новое расписание, билет, чёткое устное уточнение",
+      "criticalSlots": [
+        "destination",
+        "date",
+        "time",
+        "price"
+      ],
+      "success": "Выбор удовлетворяет заданным условиям, устное изменение учтено",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A207",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "shopping",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "EXCHANGE"
+      ],
+      "goal": "Уточнить наличие, размер, количество и цену",
+      "assessmentTask": "Новые товары и цены, простой альтернативный вариант",
+      "criticalSlots": [
+        "item",
+        "size",
+        "quantity",
+        "price"
+      ],
+      "success": "Выбран подходящий товар; существенные условия подтверждены",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A208",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "social",
+      "modalities": [
+        "S",
+        "L",
+        "I-oral"
+      ],
+      "anchors": [
+        "EXCHANGE",
+        "INTERACT",
+        "SPEAK"
+      ],
+      "goal": "Обменяться сведениями о семье, интересах и распорядке",
+      "assessmentTask": "Новый знакомый, вымышленная биография; короткий обмен вопросами",
+      "criticalSlots": [
+        "personal_fact",
+        "interest",
+        "routine"
+      ],
+      "success": "Переданы запрошенные факты, задан уместный встречный вопрос",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A209",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "work",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "EXCHANGE"
+      ],
+      "goal": "Понять простую рабочую задачу и согласовать время",
+      "assessmentTask": "Вымышленная смена, известные действия и два условия",
+      "criticalSlots": [
+        "task",
+        "time",
+        "confirmation"
+      ],
+      "success": "Действие и срок подтверждены; нет специализированного профессионального экзамена",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A210",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "housing",
+      "modalities": [
+        "S",
+        "W",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "FORMS"
+      ],
+      "goal": "Сообщить бытовую проблему и договориться о визите",
+      "assessmentTask": "Новая простая проблема, доступные интервалы визита",
+      "criticalSlots": [
+        "problem",
+        "address",
+        "time"
+      ],
+      "success": "Проблема и время понятны; письменная и устная пробы отдельно",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A211",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "plans",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "EXCHANGE"
+      ],
+      "goal": "Договориться о встрече или изменить простой план",
+      "assessmentTask": "Новый календарь, одно изменение обстоятельств",
+      "criticalSlots": [
+        "activity",
+        "place",
+        "time"
+      ],
+      "success": "Обе стороны согласовали одно и то же действие, место и время",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A212",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "L"
+      ],
+      "anchors": [
+        "ORAL"
+      ],
+      "goal": "Извлечь смысл и нужные детали короткого сообщения",
+      "assessmentTask": "Два незнакомых варианта объявления на известных темах; чёткая речь",
+      "criticalSlots": [
+        "gist",
+        "detail"
+      ],
+      "success": "Основная мысль и необходимые детали правильны; транскрипта до ответа нет",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A213",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "R"
+      ],
+      "anchors": [
+        "READ"
+      ],
+      "goal": "Найти конкретные сведения в бытовом тексте",
+      "assessmentTask": "Новый короткий текст, расписание, объявление или сообщение",
+      "criticalSlots": [
+        "purpose",
+        "detail"
+      ],
+      "success": "Правильно определены цель и запрошенные детали",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A214",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "W",
+        "I-text"
+      ],
+      "anchors": [
+        "FORMS",
+        "WRITE"
+      ],
+      "goal": "Написать короткое сообщение о просьбе или изменении",
+      "assessmentTask": "Новый адресат и факты; без английского образца",
+      "criticalSlots": [
+        "purpose",
+        "detail",
+        "request"
+      ],
+      "success": "Содержание ясно, существенный факт не потерян; текстовый ответ NPC не подтверждает говорение",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A215",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "S"
+      ],
+      "anchors": [
+        "SPEAK"
+      ],
+      "goal": "Кратко описать свою жизнь или прошедшее бытовое событие",
+      "assessmentTask": "Новая карточка с несколькими фактами; без готового текста",
+      "criticalSlots": [
+        "topic",
+        "sequence",
+        "fact"
+      ],
+      "success": "Понятный ряд связанных фраз; целевые формы проверяются отдельно",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A216",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "I-oral",
+        "L"
+      ],
+      "anchors": [
+        "REPAIR",
+        "INTERACT"
+      ],
+      "goal": "Переспросить, уточнить и проверить понимание",
+      "assessmentTask": "Новый критический факт в коротком бытовом диалоге",
+      "criticalSlots": [
+        "repair",
+        "confirmation"
+      ],
+      "success": "Самостоятельно инициировано уточнение и устранено несоответствие",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "A217",
+      "band": "A2",
+      "cefrReferenceLevel": "A2",
+      "domain": "core",
+      "modalities": [
+        "P"
+      ],
+      "anchors": [
+        "PHONO"
+      ],
+      "goal": "Передать знакомые слова и короткую реплику разборчиво",
+      "assessmentTask": "Несколько новых сочетаний знакомого языка, независимый слушатель",
+      "criticalSlots": [
+        "intelligibility",
+        "critical_fact"
+      ],
+      "success": "Смысл и критический факт распознаны; допускается естественный переспрос, акцент не штрафуется",
+      "scope": "core",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "B101",
+      "band": "B1",
+      "cefrReferenceLevel": "B1",
+      "domain": "travel",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "anchors": [
+        "GOODS",
+        "INTERACT"
+      ],
+      "goal": "Обсудить менее типичную проблему поездки и альтернативу",
+      "assessmentTask": "Новая проблема с бронированием и знакомый набор альтернатив",
+      "criticalSlots": [
+        "problem",
+        "alternative",
+        "agreement"
+      ],
+      "success": "Проблема объяснена, решение согласовано",
+      "scope": "optional",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "B102",
+      "band": "B1",
+      "cefrReferenceLevel": "B1",
+      "domain": "social",
+      "modalities": [
+        "S",
+        "L"
+      ],
+      "anchors": [
+        "SPEAK",
+        "ORAL"
+      ],
+      "goal": "Связно рассказать о переменах и планах",
+      "assessmentTask": "Новые факты и краткое уточнение причины",
+      "criticalSlots": [
+        "sequence",
+        "reason",
+        "plan"
+      ],
+      "success": "Факты и причина переданы понятной связной речью",
+      "scope": "optional",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    },
+    {
+      "id": "B103",
+      "band": "B1",
+      "cefrReferenceLevel": "B1",
+      "domain": "core",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "anchors": [
+        "READ",
+        "WRITE"
+      ],
+      "goal": "Передать основное содержание знакомого сообщения",
+      "assessmentTask": "Новый короткий текст о бытовой ситуации",
+      "criticalSlots": [
+        "gist",
+        "fact"
+      ],
+      "success": "Главная мысль и нужный факт переданы без искажения",
+      "scope": "optional",
+      "evidencePolicy": "new_variant_by_modality_H0_or_permitted_H1"
+    }
+  ],
+  "diagnostics": [
+    {
+      "id": "D01",
+      "axis": "R/W alphabet",
+      "probe": "Распознать 6 изучаемых латинских букв в разных регистрах; переписать вымышленное имя; отдельно назвать знакомые буквы при наличии звука.",
+      "routing": "Ошибки или «не знаю» → обучение буквам, сопоставление регистров, чтение/ввод имени; новый пример. Чтение и письмо разделять.",
+      "target": [
+        "R01",
+        "R04"
+      ]
+    },
+    {
+      "id": "D02",
+      "axis": "R lexical",
+      "probe": "Опознать несколько предметов и полей без перевода; изменить порядок.",
+      "routing": "Нет знания → ввод значения и формы; успешное узнавание не повышает продукцию.",
+      "target": [
+        "R02",
+        "A104"
+      ]
+    },
+    {
+      "id": "D03",
+      "axis": "L lexical",
+      "probe": "Услышать отдельное слово/число, выбрать предмет без надписи ответа.",
+      "routing": "Ошибки → слуховой контраст и повтор; без звука unverified.",
+      "target": [
+        "R02",
+        "A103"
+      ]
+    },
+    {
+      "id": "D04",
+      "axis": "W grammar",
+      "probe": "Выразить принадлежность или потребность по карточке; сначала простая форма, затем новое сочетание.",
+      "routing": "Нет ответа → обучение местоимениям/форме; корректность формы и смысла раздельно.",
+      "target": [
+        "A102",
+        "A109"
+      ]
+    },
+    {
+      "id": "D05",
+      "axis": "S",
+      "probe": "Представиться и сообщить потребность без английской строки; если запись недоступна, пропустить.",
+      "routing": "Уверенная проверка → предварительное свидетельство; неоднозначность ASR → новая попытка/не проверено, не ошибка.",
+      "target": [
+        "R03",
+        "A102",
+        "A105"
+      ]
+    },
+    {
+      "id": "D06",
+      "axis": "I-oral",
+      "probe": "Ответить на знакомый короткий вопрос и при необходимости переспросить.",
+      "routing": "Нет понимания → короткое обучение и новый вопрос; не переносить результат текстового диалога в устный.",
+      "target": [
+        "A101",
+        "A107"
+      ]
+    },
+    {
+      "id": "D07",
+      "axis": "R/W functional",
+      "probe": "Извлечь реквизит из простого билета и внести вымышленные данные в форму.",
+      "routing": "Маршрут по ошибочным полям, не общий возврат к началу.",
+      "target": [
+        "A104",
+        "A108"
+      ]
+    },
+    {
+      "id": "D08",
+      "axis": "A2 sampling",
+      "probe": "Если базовые пробы успешны, один незнакомый короткий бытовой обмен, отдельное чтение/сообщение.",
+      "routing": "Только предварительная карта сильных навыков; освобождение от практики по точным зависимостям и повторной пробе, не объявлять весь A2.",
+      "target": [
+        "A201",
+        "A213",
+        "A214",
+        "A216"
+      ]
+    }
+  ]
+}
