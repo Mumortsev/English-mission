@@ -1,0 +1,179 @@
+{
+  "version": "0.15",
+  "status": "candidate_inventory_complete_not_accepted",
+  "counts": {
+    "lexicalKeys": 997,
+    "lexicalContextCues": 2991,
+    "headwordChannels": 3886,
+    "grammarRows": 2193,
+    "grammarLaterRows": 151,
+    "grammarRepeatedSurfaceRows": 110,
+    "lexicalFormChannelPositions": 7364,
+    "lexicalScopeUnresolved": 2947,
+    "skillComponents": 113,
+    "componentCases": 339,
+    "componentLaterCases": 129,
+    "outcomeFamilies": 32,
+    "outcomeCandidateRuns": 129,
+    "newOutcomeEvents": 204,
+    "newOutcomeRequiredPairs": 240,
+    "outcomeCasesWithReferenceRepeats": 22,
+    "approvedIndependentContracts": 0,
+    "diagnosticAxes": 8,
+    "phonologyTargets": 15
+  },
+  "checks": [
+    {
+      "id": "outcome_families_exact",
+      "passed": true
+    },
+    {
+      "id": "three_new_contexts_per_family",
+      "passed": true
+    },
+    {
+      "id": "unique_outcome_ids",
+      "passed": true
+    },
+    {
+      "id": "outcome_required_pairs",
+      "passed": true
+    },
+    {
+      "id": "ordered_events_and_response_links",
+      "passed": true
+    },
+    {
+      "id": "event_modalities",
+      "passed": true
+    },
+    {
+      "id": "no_productive_model_in_visible_fields",
+      "passed": true
+    },
+    {
+      "id": "masked_input_and_phonology",
+      "passed": true
+    },
+    {
+      "id": "outcome_candidate_dependencies_exist",
+      "passed": true
+    },
+    {
+      "id": "outcome_no_false_approval",
+      "passed": true
+    },
+    {
+      "id": "component_inventory",
+      "passed": true
+    },
+    {
+      "id": "component_samples",
+      "passed": true
+    },
+    {
+      "id": "component_identity",
+      "passed": true
+    },
+    {
+      "id": "component_channel_separation",
+      "passed": true
+    },
+    {
+      "id": "component_candidate_dependencies_exist",
+      "passed": true
+    },
+    {
+      "id": "component_no_false_approval",
+      "passed": true
+    },
+    {
+      "id": "lexical_headword_coverage",
+      "passed": true
+    },
+    {
+      "id": "lexical_channel_inventory",
+      "passed": true
+    },
+    {
+      "id": "grammar_inventory",
+      "passed": true
+    },
+    {
+      "id": "historical_gate_not_replaced",
+      "passed": true
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B07-01",
+      "status": "open",
+      "reason": "Exact surface dependencies, fresh facts, semantic alternatives, and 151 later grammar candidates require review."
+    },
+    {
+      "id": "B07-02",
+      "status": "open",
+      "reason": "2991 headword cues are not executable independent tasks; 2947 form-channel scope decisions remain unresolved."
+    },
+    {
+      "id": "B07-03",
+      "status": "open",
+      "reason": "339 component candidates require semantic review, exact modality selection and 129 later-candidate dispositions."
+    },
+    {
+      "id": "B07-04",
+      "status": "open",
+      "reason": "All 32 independent outcome families have candidates; exact dependencies, fresh facts, alternatives and actual behavior remain unapproved."
+    },
+    {
+      "id": "B07-05",
+      "status": "open",
+      "reason": "Diagnostic and phonology probes require route-specific authoring and review."
+    },
+    {
+      "id": "B07-06",
+      "status": "open",
+      "reason": "No new case registry activation or actual adaptive replay acceptance."
+    },
+    {
+      "id": "B07-07",
+      "status": "open",
+      "reason": "Structural checks do not substitute for final independent semantic and pedagogical acceptance."
+    }
+  ],
+  "stageAccepted": false,
+  "negativeChecks": [
+    {
+      "id": "missing_outcome",
+      "rejectedBy": "three_new_contexts_per_family"
+    },
+    {
+      "id": "incorrect_slot",
+      "rejectedBy": "outcome_required_pairs"
+    },
+    {
+      "id": "leaked_answer",
+      "rejectedBy": "no_productive_model_in_visible_fields"
+    },
+    {
+      "id": "missing_component",
+      "rejectedBy": "component_inventory"
+    },
+    {
+      "id": "wrong_component_mode",
+      "rejectedBy": "component_samples"
+    },
+    {
+      "id": "early_retention",
+      "rejectedBy": "component_samples"
+    },
+    {
+      "id": "false_approval",
+      "rejectedBy": "outcome_no_false_approval"
+    },
+    {
+      "id": "missing_lexical_key",
+      "rejectedBy": "lexical_headword_coverage"
+    }
+  ]
+}
