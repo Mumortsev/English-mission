@@ -28141,6 +28141,116 @@
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "stage05_context_recording_review",
       "senseNote": "Компоненты из того же словаря; фразовое ударение проверяется отдельно."
+    },
+    {
+      "id": "L-U06-030",
+      "expression": "it",
+      "components": [
+        {
+          "word": "it",
+          "variants": [
+            {
+              "arpabet": "IH1 T",
+              "ipaSegmental": "ɪt",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "IH0 T",
+              "ipaSegmental": "ɪt",
+              "primaryStressSyllables": [],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "word_stress_from_candidate",
+      "senseNote": "формальное подлежащее в обозначении времени"
+    },
+    {
+      "id": "L-U06-031",
+      "expression": "have",
+      "components": [
+        {
+          "word": "have",
+          "variants": [
+            {
+              "arpabet": "HH AE1 V",
+              "ipaSegmental": "hæv",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "word_stress_from_candidate",
+      "senseNote": "вспомогательный have в Present Perfect"
+    },
+    {
+      "id": "L-U06-032",
+      "expression": "be",
+      "components": [
+        {
+          "word": "be",
+          "variants": [
+            {
+              "arpabet": "B IY1",
+              "ipaSegmental": "bi",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "B IY0",
+              "ipaSegmental": "bi",
+              "primaryStressSyllables": [],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "word_stress_from_candidate",
+      "senseNote": "вспомогательный be в Continuous"
+    },
+    {
+      "id": "L-U06-033",
+      "expression": "be",
+      "components": [
+        {
+          "word": "be",
+          "variants": [
+            {
+              "arpabet": "B IY1",
+              "ipaSegmental": "bi",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "B IY0",
+              "ipaSegmental": "bi",
+              "primaryStressSyllables": [],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "word_stress_from_candidate",
+      "senseNote": "вспомогательный be в пассиве"
     }
   ]
 }
