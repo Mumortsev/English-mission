@@ -1,0 +1,23 @@
+{
+  "skills": 53,
+  "situations": 128,
+  "exits": 5,
+  "uniqueSkills": 53,
+  "uniqueSituations": 128,
+  "missingSkillReferences": [],
+  "missingExitSkillReferences": [],
+  "duplicateFamilyAssignments": [],
+  "skillModeCounts": {
+    "listening": 36,
+    "speaking": 46,
+    "interaction": 46
+  },
+  "situationModeCounts": {
+    "listening": 101,
+    "speaking": 120,
+    "interaction": 114
+  },
+  "validationScope": "ID mapping and inherited modalities only; no authored audio, language-level or learner outcome validation",
+  "status": "structural_checks_passed",
+  "date": "2026-12-04"
+}

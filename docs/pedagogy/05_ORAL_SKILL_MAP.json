@@ -1,0 +1,4443 @@
+{
+  "version": "1.0",
+  "status": "planning_structural_checks_only",
+  "sourceCommit": "6d03a829cc39c27a7688a82c66e0b8da0af045f5",
+  "source": [
+    "04_COMMUNICATIVE_MAP.json",
+    "04_SITUATION_PORTFOLIO.json"
+  ],
+  "policy": {
+    "noUntrainedProduction": true,
+    "exactDependenciesRequired": true,
+    "sourceModalitiesPreserved": true,
+    "spokenCreditRequiresVerifiedAudio": true,
+    "unsupportedSpeechNeverCredited": true,
+    "accessibilityFallback": true,
+    "stage06Pending": true
+  },
+  "skills": [
+    {
+      "id": "C001",
+      "band": "R",
+      "family": "greeting",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S0",
+        "focus": "Представиться, ответить и задать встречный вопрос без готовой строки"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой собеседник, имя, повод встречи",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "F01"
+      ],
+      "lexicalIds": [
+        "L-P08-001",
+        "L-P08-002",
+        "L-P08-003",
+        "L-P08-004"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C002",
+      "band": "R",
+      "family": "repair",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L0",
+        "focus": "Выявить непонятный фрагмент, различить просьбу, запрет и совет"
+      },
+      "speak": {
+        "target": "S0",
+        "focus": "Переспросить, уточнить конкретный факт, подтвердить смысл"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой непонятный факт и перефразирование",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "F02"
+      ],
+      "lexicalIds": [
+        "L-P08-005",
+        "L-P08-006",
+        "L-P09-001",
+        "L-P09-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C003",
+      "band": "R",
+      "family": "nonoral",
+      "sourceModalities": [
+        "R",
+        "W"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "grammarIds": [
+        "F03"
+      ],
+      "lexicalIds": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C004",
+      "band": "R",
+      "family": "nonoral",
+      "sourceModalities": [
+        "R"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "grammarIds": [
+        "F04"
+      ],
+      "lexicalIds": [
+        "L-P02-001",
+        "L-P02-002",
+        "L-P02-003",
+        "L-P03-009",
+        "L-P03-011"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C005",
+      "band": "R",
+      "family": "objects",
+      "sourceModalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L0",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S0",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": null,
+      "grammarIds": [
+        "G01",
+        "G02"
+      ],
+      "lexicalIds": [
+        "L-P04-001",
+        "L-P04-002",
+        "L-P04-003",
+        "L-P04-004",
+        "L-P05-001",
+        "L-P06-003",
+        "L-P06-004"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C006",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G08"
+      ],
+      "lexicalIds": [
+        "L-P07-001",
+        "L-P07-002",
+        "L-P04-003",
+        "L-P05-003"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C007",
+      "band": "R",
+      "family": "numbers",
+      "sourceModalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L0",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": {
+        "target": "S0",
+        "focus": "Сообщить и подтвердить точный реквизит в соответствующей модальности"
+      },
+      "interaction": null,
+      "grammarIds": [
+        "F05"
+      ],
+      "lexicalIds": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C008",
+      "band": "R",
+      "family": "numbers",
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": {
+        "target": "L0",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": {
+        "target": "S0",
+        "focus": "Сообщить и подтвердить точный реквизит в соответствующей модальности"
+      },
+      "interaction": null,
+      "grammarIds": [
+        "F06",
+        "F07"
+      ],
+      "lexicalIds": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C009",
+      "band": "A1",
+      "family": "numbers",
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сообщить и подтвердить точный реквизит в соответствующей модальности"
+      },
+      "interaction": null,
+      "grammarIds": [
+        "G42",
+        "G43"
+      ],
+      "lexicalIds": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C010",
+      "band": "A1",
+      "family": "greeting",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Представиться, ответить и задать встречный вопрос без готовой строки"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой собеседник, имя, повод встречи",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G03",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-P06-001",
+        "L-P06-004",
+        "L-A03-009"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C011",
+      "band": "A1",
+      "family": "greeting",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Представиться, ответить и задать встречный вопрос без готовой строки"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой собеседник, имя, повод встречи",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G04",
+        "G05",
+        "G19",
+        "G20"
+      ],
+      "lexicalIds": [
+        "L-A01-001",
+        "L-A01-002",
+        "L-A01-005",
+        "L-A01-006",
+        "L-A06-006",
+        "L-A06-007",
+        "L-A06-008",
+        "L-A06-009",
+        "L-A06-010",
+        "L-K04-005"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C012",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G06",
+        "G07",
+        "G16",
+        "G17",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-P04-002",
+        "L-P04-004",
+        "L-Z02-001",
+        "L-Z02-002",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C013",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "lexicalIds": [
+        "L-K08-020",
+        "L-A01-008",
+        "L-A02-008",
+        "L-P08-005",
+        "L-P08-006"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C014",
+      "band": "A1",
+      "family": "nonoral",
+      "sourceModalities": [
+        "R"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "grammarIds": [
+        "F03"
+      ],
+      "lexicalIds": [
+        "L-A05-001",
+        "L-A05-002",
+        "L-A05-003",
+        "L-A05-004",
+        "L-A05-005",
+        "L-A05-006",
+        "L-A04-009"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C015",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G14",
+        "G15"
+      ],
+      "lexicalIds": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A06-001",
+        "L-A06-002",
+        "L-A06-003",
+        "L-A06-004",
+        "L-C04-004"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C016",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G07",
+        "G09",
+        "G30",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C017",
+      "band": "A1",
+      "family": "repair",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Выявить непонятный фрагмент, различить просьбу, запрет и совет"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Переспросить, уточнить конкретный факт, подтвердить смысл"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой непонятный факт и перефразирование",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "F02"
+      ],
+      "lexicalIds": [
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C018",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G31",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-P04-003",
+        "L-A04-004",
+        "L-A04-005",
+        "L-A04-006",
+        "L-A04-007",
+        "L-A08-007"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C019",
+      "band": "A1",
+      "family": "numbers",
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": null,
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Близкие числа, иной формат и новый голос",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G14",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-A04-003",
+        "L-A04-008",
+        "L-A04-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C020",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29"
+      ],
+      "lexicalIds": [
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C021",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G09",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-T01-014",
+        "L-T01-001",
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C022",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "F07",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-T01-005"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C023",
+      "band": "A1",
+      "family": "numbers",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сообщить и подтвердить точный реквизит в соответствующей модальности"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Близкие числа, иной формат и новый голос",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G41"
+      ],
+      "lexicalIds": [
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C024",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G31",
+        "G34"
+      ],
+      "lexicalIds": [
+        "L-T01-015",
+        "L-T01-016",
+        "L-T01-017",
+        "L-T01-013"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C025",
+      "band": "A1",
+      "family": "hotel",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять сведения о брони, услуге, помещении и предлагаемом решении"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить услугу, объяснить неудобство и подтвердить решение"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый номер, услуга, проблема",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G09",
+        "G13"
+      ],
+      "lexicalIds": [
+        "L-H01-001",
+        "L-H01-017",
+        "L-H01-003",
+        "L-H01-005",
+        "L-H01-006"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C026",
+      "band": "A1",
+      "family": "hotel",
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять сведения о брони, услуге, помещении и предлагаемом решении"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить услугу, объяснить неудобство и подтвердить решение"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый номер, услуга, проблема",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G35",
+        "G36"
+      ],
+      "lexicalIds": [
+        "L-K04-010",
+        "L-K04-009",
+        "L-A08-005",
+        "L-A08-006",
+        "L-K04-016",
+        "L-H01-007",
+        "L-H01-008"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C027",
+      "band": "A1",
+      "family": "hotel",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить услугу, объяснить неудобство и подтвердить решение"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый номер, услуга, проблема",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G21",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-H01-010",
+        "L-H01-011",
+        "L-H01-012",
+        "L-H01-008"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C028",
+      "band": "A1",
+      "family": "numbers",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Извлечь число, время, цену, код или изменившийся реквизит"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сообщить и подтвердить точный реквизит в соответствующей модальности"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Близкие числа, иной формат и новый голос",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G42",
+        "G43"
+      ],
+      "lexicalIds": [
+        "L-H01-020",
+        "L-H01-019"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C029",
+      "band": "A1",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G32",
+        "G37"
+      ],
+      "lexicalIds": [
+        "L-A08-004",
+        "L-R01-014",
+        "L-R01-015",
+        "L-R01-006",
+        "L-K05-015",
+        "L-K05-001",
+        "L-K05-024"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C030",
+      "band": "A1",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Распознать товар, количество, наличие, вариант и существенное ограничение"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G38",
+        "G39",
+        "G40"
+      ],
+      "lexicalIds": [
+        "L-K05-001",
+        "L-R02-001",
+        "L-R02-003",
+        "L-R02-004",
+        "L-K05-025",
+        "L-R02-005",
+        "L-R02-002",
+        "L-R02-006",
+        "L-R02-007",
+        "L-P04-002",
+        "L-R01-007",
+        "L-R02-010"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C031",
+      "band": "A1",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Распознать товар, количество, наличие, вариант и существенное ограничение"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G41",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-R02-009",
+        "L-R02-011",
+        "L-R02-012",
+        "L-R02-013"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C032",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G14",
+        "G18"
+      ],
+      "lexicalIds": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A02-007",
+        "L-D02-001",
+        "L-D02-006"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C033",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G34",
+        "G45"
+      ],
+      "lexicalIds": [
+        "L-K07-011",
+        "L-K07-014",
+        "L-K07-022",
+        "L-K07-019",
+        "L-Z02-009",
+        "L-K07-020",
+        "L-K07-023",
+        "L-K07-024",
+        "L-D01-005",
+        "L-D01-006"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C034",
+      "band": "A1",
+      "family": "travel",
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": null,
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G34",
+        "G45"
+      ],
+      "lexicalIds": [
+        "L-D01-008",
+        "L-D01-009",
+        "L-D02-004",
+        "L-T01-005"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C035",
+      "band": "A1",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G21",
+        "G49"
+      ],
+      "lexicalIds": [
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C036",
+      "band": "A1",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Распознать товар, количество, наличие, вариант и существенное ограничение"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G31",
+        "G41"
+      ],
+      "lexicalIds": [
+        "L-S01-016",
+        "L-S01-017",
+        "L-T01-016",
+        "L-T01-017"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C037",
+      "band": "A1",
+      "family": "pharmacy",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять учебное уточнение или условную маркировку, не медицинское назначение"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Сообщить вымышленный симптом и запросить разъяснение"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый условный симптом, вымышленная упаковка",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G09",
+        "G21",
+        "G31"
+      ],
+      "lexicalIds": [
+        "L-M01-001",
+        "L-M01-003",
+        "L-M01-004",
+        "L-M01-006",
+        "L-M01-009",
+        "L-M01-016"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C038",
+      "band": "A1",
+      "family": "pharmacy",
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Понять учебное уточнение или условную маркировку, не медицинское назначение"
+      },
+      "speak": null,
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый условный симптом, вымышленная упаковка",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G34",
+        "G39",
+        "G42"
+      ],
+      "lexicalIds": [
+        "L-M02-001",
+        "L-M02-002",
+        "L-M02-003",
+        "L-M01-010",
+        "L-M01-009"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C039",
+      "band": "A1",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G44",
+        "G46",
+        "G47",
+        "G48"
+      ],
+      "lexicalIds": [
+        "L-K06-015",
+        "L-K06-014",
+        "L-Z02-008",
+        "L-K09-011",
+        "L-K02-021",
+        "L-K09-001",
+        "L-K10-009"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C040",
+      "band": "A1",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L1–L2",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S1–S3",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G33",
+        "G34"
+      ],
+      "lexicalIds": [
+        "L-K02-020",
+        "L-K02-008",
+        "L-A07-001",
+        "L-A07-003",
+        "L-A07-004",
+        "L-A07-006",
+        "L-A07-007",
+        "L-A07-002",
+        "L-A07-005",
+        "L-K02-024",
+        "L-K02-025",
+        "L-P04-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C041",
+      "band": "A2",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G50",
+        "G51"
+      ],
+      "lexicalIds": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C042",
+      "band": "A2",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57"
+      ],
+      "lexicalIds": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C043",
+      "band": "A2",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalIds": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C044",
+      "band": "A2",
+      "family": "repair",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Переспросить, уточнить конкретный факт, подтвердить смысл"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой непонятный факт и перефразирование",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalIds": [
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C045",
+      "band": "A2",
+      "family": "repair",
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Выявить непонятный фрагмент, различить просьбу, запрет и совет"
+      },
+      "speak": null,
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой непонятный факт и перефразирование",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G62",
+        "G63",
+        "G64",
+        "G80"
+      ],
+      "lexicalIds": [
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C046",
+      "band": "A2",
+      "family": "greeting",
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Представиться, ответить и задать встречный вопрос без готовой строки"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Другой собеседник, имя, повод встречи",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G67"
+      ],
+      "lexicalIds": [
+        "L-K02-010",
+        "L-E08-001",
+        "L-E08-002",
+        "L-K09-011",
+        "L-K09-008"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C047",
+      "band": "A2",
+      "family": "objects",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Опознать объект, владельца, состояние или действие"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Назвать предмет/потребность, запросить уточнение, исправить ошибку"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый предмет, положение, владелец, действие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G68",
+        "G69",
+        "G70"
+      ],
+      "lexicalIds": [
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-S01-001",
+        "L-S01-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C048",
+      "band": "A2",
+      "family": "purchase",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Распознать товар, количество, наличие, вариант и существенное ограничение"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Сделать заказ, запросить замену/состав, проверить счёт"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новое меню, размер, количество, ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G71",
+        "G72"
+      ],
+      "lexicalIds": [
+        "L-K10-001",
+        "L-K10-002",
+        "L-K10-005",
+        "L-K10-003",
+        "L-K10-004",
+        "L-K06-013",
+        "L-K07-004",
+        "L-E03-001",
+        "L-E03-002",
+        "L-E03-003",
+        "L-E03-011"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C049",
+      "band": "A2",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalIds": [
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-K02-027",
+        "L-P04-004",
+        "L-K02-002",
+        "L-K02-028",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C050",
+      "band": "A2",
+      "family": "travel",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L3–L4",
+        "focus": "Понять пункт назначения, адрес, транспорт, ориентир или изменение пути"
+      },
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Запросить путь, уточнить адрес, согласовать действие"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новая карта, адрес, препятствие",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G78",
+        "G79",
+        "G81"
+      ],
+      "lexicalIds": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C051",
+      "band": "A2",
+      "family": "hotel",
+      "sourceModalities": [
+        "I",
+        "R",
+        "S",
+        "W"
+      ],
+      "listen": null,
+      "speak": {
+        "target": "S3–S4",
+        "focus": "Запросить услугу, объяснить неудобство и подтвердить решение"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый номер, услуга, проблема",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G51",
+        "G62",
+        "G65",
+        "G72",
+        "G76"
+      ],
+      "lexicalIds": [
+        "L-E07-001",
+        "L-E07-003",
+        "L-E07-004",
+        "L-E07-005",
+        "L-E07-006",
+        "L-E07-008"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C052",
+      "band": "B1",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": {
+        "target": "L5",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S5",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G82",
+        "G83",
+        "G84",
+        "G89"
+      ],
+      "lexicalIds": [
+        "L-Z02-006",
+        "L-B01-001",
+        "L-B01-002",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-K01-008",
+        "L-K06-002",
+        "L-B01-003",
+        "L-B01-004",
+        "L-B01-010",
+        "L-B01-009",
+        "L-K09-011",
+        "L-K09-001"
+      ],
+      "sourceStatus": "planning_not_authored"
+    },
+    {
+      "id": "C053",
+      "band": "B1",
+      "family": "extended",
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": {
+        "target": "L5",
+        "focus": "Выделить причину, временную связь, факт и альтернативу"
+      },
+      "speak": {
+        "target": "S5",
+        "focus": "Объяснить обстоятельства, предложить план, подтвердить договорённость"
+      },
+      "interaction": {
+        "practice": "spoken_dialogue_if_exact_dependencies_and_audio_verified",
+        "transfer": "Новый порядок событий или ограничение",
+        "requiresMeaningfulTurn": true
+      },
+      "grammarIds": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalIds": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "sourceStatus": "planning_not_authored"
+    }
+  ],
+  "situations": [
+    {
+      "id": "S-TKT-01",
+      "skillIds": [
+        "C003"
+      ],
+      "sourceModalities": [
+        "R",
+        "W"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "transfer": "Другой макет и вымышленные данные",
+      "success": "Имя, город и дата в верных полях",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-02",
+      "skillIds": [
+        "C003",
+        "C004"
+      ],
+      "sourceModalities": [
+        "R",
+        "W"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "transfer": "Новое направление, вариант туда-обратно как отвлекающий выбор",
+      "success": "Правильный тип билета, прочие поля с опорой",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-03",
+      "skillIds": [
+        "C003",
+        "C004"
+      ],
+      "sourceModalities": [
+        "R",
+        "W"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "transfer": "Иной дизайн подтверждения",
+      "success": "Распознаны статус и нужное поле",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-04",
+      "skillIds": [
+        "C008",
+        "C009"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другой рейс и время",
+      "success": "Точные реквизиты",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-05",
+      "skillIds": [
+        "C009",
+        "C023"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Более дешёвый, но более поздний вариант",
+      "success": "Выбран вариант по двум условиям",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-06",
+      "skillIds": [
+        "C016",
+        "C019"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой номер рейса и выхода",
+      "success": "Найден правильный выход",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-07",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иное ограничение по цене или времени",
+      "success": "Причина и требуемый вариант ясны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TKT-08",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая ошибочная дата или имя",
+      "success": "Исходные и исправленные данные переданы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-01",
+      "skillIds": [
+        "C005"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Новая раскладка вещей",
+      "success": "Выбраны нужные предметы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-02",
+      "skillIds": [
+        "C005"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Вещи двух новых владельцев",
+      "success": "Верны предмет и владелец",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-03",
+      "skillIds": [
+        "C006"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой перечень изученных предметов",
+      "success": "Верная потребность и предмет",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-04",
+      "skillIds": [
+        "C006"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Часть вещей в другом кармане",
+      "success": "Наличие передано правильно",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-05",
+      "skillIds": [
+        "C012"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Разное число знакомых вещей",
+      "success": "Верны число и предметы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-06",
+      "skillIds": [
+        "C015"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая вещь и положение",
+      "success": "Получено точное местоположение",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-07",
+      "skillIds": [
+        "C040"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой предмет и адресат",
+      "success": "Выполнено нужное действие",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-PKG-08",
+      "skillIds": [
+        "C047"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Похожие вещи разных владельцев",
+      "success": "Владелец и сумка определены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-01",
+      "skillIds": [
+        "C014"
+      ],
+      "sourceModalities": [
+        "R"
+      ],
+      "listen": null,
+      "speak": null,
+      "interaction": null,
+      "transfer": "Новая схема аэропорта",
+      "success": "Нужная зона найдена",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-02",
+      "skillIds": [
+        "C010",
+        "C018"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие вымышленные данные пассажира",
+      "success": "Имя и документы совпадают",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-03",
+      "skillIds": [
+        "C018"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Первый вариант недоступен",
+      "success": "Подтверждён нужный тип места",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-04",
+      "skillIds": [
+        "C019"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": null,
+      "interaction": "turn_based_exchange",
+      "transfer": "Два похожих номера на табло",
+      "success": "Выбран выход своего рейса",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-05",
+      "skillIds": [
+        "C017",
+        "C019"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "R"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новый голос и близкие номера",
+      "success": "Понято изменение",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-06",
+      "skillIds": [
+        "C016",
+        "C040"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой предмет и место",
+      "success": "Просьба и действие верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-07",
+      "skillIds": [
+        "C014",
+        "C012"
+      ],
+      "sourceModalities": [
+        "R",
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новые признаки сумки",
+      "success": "Правильная зона и багаж",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-AIR-08",
+      "skillIds": [
+        "C042",
+        "C044",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой предмет и место последнего появления",
+      "success": "Предмет, обстоятельства и запрос ясны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-01",
+      "skillIds": [
+        "C021"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой пункт назначения",
+      "success": "Заказ и место верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-02",
+      "skillIds": [
+        "C022"
+      ],
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая улица и похожие цифры",
+      "success": "Обе части адреса точны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-03",
+      "skillIds": [
+        "C022",
+        "C017"
+      ],
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Ошибка в улице вместо номера",
+      "success": "Подтверждён верный адрес",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-04",
+      "skillIds": [
+        "C023"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая сумма и похожие числительные",
+      "success": "Понята точная цена",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-05",
+      "skillIds": [
+        "C024"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая точка, наличные вместо карты",
+      "success": "Место и способ оплаты верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-06",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иное ограничение бюджета",
+      "success": "Причина и новый запрос понятны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-07",
+      "skillIds": [
+        "C043",
+        "C050"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Прежнее место стало недоступным",
+      "success": "Согласован новый пункт",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TAX-08",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой предмет и поездка",
+      "success": "Предмет, поездка и действие установлены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-01",
+      "skillIds": [
+        "C025"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новый гость и номер",
+      "success": "Бронь и номер подтверждены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-02",
+      "skillIds": [
+        "C025",
+        "C015"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая планировка",
+      "success": "Найден верный номер",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-03",
+      "skillIds": [
+        "C026"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой знакомый объект",
+      "success": "Наличие услуги понято",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-04",
+      "skillIds": [
+        "C027"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой изученный предмет",
+      "success": "Получен нужный предмет",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-05",
+      "skillIds": [
+        "C028"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие дата и время",
+      "success": "Точная информация",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-06",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Шум вместо холода",
+      "success": "Названа проблема и выбран вариант",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-07",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие обстоятельства",
+      "success": "Причина и действие согласованы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOT-08",
+      "skillIds": [
+        "C041",
+        "C043",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новый срок и ограничение цены",
+      "success": "Сроки и вариант подтверждены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-01",
+      "skillIds": [
+        "C029"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой список напитков",
+      "success": "Верный напиток",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-02",
+      "skillIds": [
+        "C029",
+        "C030"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иные блюдо и число порций",
+      "success": "Верны блюдо и количество",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-03",
+      "skillIds": [
+        "C030"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Продукта нет, есть изученная замена",
+      "success": "Ответ о наличии понят",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-04",
+      "skillIds": [
+        "C031"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иное условие заказа",
+      "success": "Правильный формат",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-05",
+      "skillIds": [
+        "C031",
+        "C023"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие цены и позиции",
+      "success": "Сумма и запрос верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-06",
+      "skillIds": [
+        "C048"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой ингредиент и блюдо",
+      "success": "Ограничение и ответ поняты; реальную безопасность не оцениваем",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-07",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое блюдо или размер порции",
+      "success": "Ошибка и замена переданы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CAF-08",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая лишняя позиция",
+      "success": "Указана ошибочная позиция и подтверждено исправление",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-01",
+      "skillIds": [
+        "C032"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой знакомый объект",
+      "success": "Получены нужные сведения",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-02",
+      "skillIds": [
+        "C033"
+      ],
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая карта и направление",
+      "success": "Выбран правильный поворот",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-03",
+      "skillIds": [
+        "C033",
+        "C017"
+      ],
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой ориентир",
+      "success": "Найдена нужная точка",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-04",
+      "skillIds": [
+        "C033"
+      ],
+      "sourceModalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая точка старта",
+      "success": "Собеседнику дан верный маршрут",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-05",
+      "skillIds": [
+        "C034"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": null,
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая линия и остановка",
+      "success": "Верный транспорт и выход",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-06",
+      "skillIds": [
+        "C034",
+        "C009"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие времена отправления",
+      "success": "Найден подходящий рейс",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-07",
+      "skillIds": [
+        "C050"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая закрытая улица",
+      "success": "Подтверждён доступный путь",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-CTY-08",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая точка встречи",
+      "success": "Место и время согласованы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-01",
+      "skillIds": [
+        "C035"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие размеры и предмет",
+      "success": "Верный товар",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-02",
+      "skillIds": [
+        "C035"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая пара цветов и цен",
+      "success": "Выбор отвечает условию",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-03",
+      "skillIds": [
+        "C036"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой изученный товар",
+      "success": "Получена возможность примерки",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-04",
+      "skillIds": [
+        "C036",
+        "C023"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новые цена и способ",
+      "success": "Цена и оплата верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-05",
+      "skillIds": [
+        "C047"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Изменённый ассортимент",
+      "success": "Верно передана замена",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-06",
+      "skillIds": [
+        "C047",
+        "C030"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой список",
+      "success": "Продукты и количество совпадают",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-07",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая причина",
+      "success": "Причина и нужный вариант переданы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SHP-08",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие чек и товар",
+      "success": "Покупка и проблема определены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-01",
+      "skillIds": [
+        "C037"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой изученный симптом",
+      "success": "Передан точный факт",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-02",
+      "skillIds": [
+        "C037",
+        "C017"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой знакомый вопрос о заданном состоянии",
+      "success": "Уточнение понято или переспросено",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-03",
+      "skillIds": [
+        "C038"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": null,
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая обученная надпись",
+      "success": "Верно понято требование",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-04",
+      "skillIds": [
+        "C038",
+        "C023"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая сумма",
+      "success": "Цена точна",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-05",
+      "skillIds": [
+        "C038",
+        "C017"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая формулировка знакомого правила",
+      "success": "Получено пояснение вместо угадывания",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-06",
+      "skillIds": [
+        "C045"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": null,
+      "interaction": "turn_based_exchange",
+      "transfer": "Иная полярность бытового правила",
+      "success": "Обязательность, запрет и совет не перепутаны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-07",
+      "skillIds": [
+        "C044",
+        "C045"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая маркировка",
+      "success": "Получено пояснение, без расчёта дозы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-MED-08",
+      "skillIds": [
+        "C037",
+        "C042",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой симптом и события",
+      "success": "Факты и просьба переданы, диагноз не ставится",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-01",
+      "skillIds": [
+        "C001",
+        "C010"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие персонаж и имя",
+      "success": "Обмен именами и уместное завершение",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-02",
+      "skillIds": [
+        "C011"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая группа людей",
+      "success": "Лица и принадлежность верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-03",
+      "skillIds": [
+        "C013"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой человек и состояние",
+      "success": "Ответ верной полярности",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-04",
+      "skillIds": [
+        "C020"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой вымышленный профиль",
+      "success": "Факты роли переданы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-05",
+      "skillIds": [
+        "C039"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие действия и время",
+      "success": "Привычки и текущие действия различены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-06",
+      "skillIds": [
+        "C046"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая пара увлечений",
+      "success": "Состоялся обмен сведениями",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-07",
+      "skillIds": [
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие день и время",
+      "success": "План согласован",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-SOC-08",
+      "skillIds": [
+        "C043",
+        "C044",
+        "C046"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Препятствие и другой свободный слот",
+      "success": "Новая договорённость подтверждена",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-01",
+      "skillIds": [
+        "C015",
+        "C012"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая планировка",
+      "success": "Предметы и положения верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-02",
+      "skillIds": [
+        "C026"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое знакомое удобство",
+      "success": "Наличие понято",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-03",
+      "skillIds": [
+        "C027"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая проблема",
+      "success": "Состояние и просьба верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-04",
+      "skillIds": [
+        "C035",
+        "C047"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой набор предметов",
+      "success": "Выбор соответствует условию",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-05",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой бюджет или свойство",
+      "success": "Подходящий вариант и причина",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-06",
+      "skillIds": [
+        "C051"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S",
+        "W"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие плата, залог и срок",
+      "success": "Факты поняты, не юридическая консультация",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-07",
+      "skillIds": [
+        "C051",
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "R",
+        "S",
+        "W",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие время и неисправность",
+      "success": "Проблема и срок подтверждены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-HOM-08",
+      "skillIds": [
+        "C049",
+        "C051"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W",
+        "R"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие обстоятельства и адресат",
+      "success": "Факты и ожидаемое действие понятны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-01",
+      "skillIds": [
+        "C010",
+        "C020"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие персонаж и профессия",
+      "success": "Факты сообщены",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-02",
+      "skillIds": [
+        "C009",
+        "C020"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S",
+        "I"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой график",
+      "success": "Верное время",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-03",
+      "skillIds": [
+        "C040"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие действие и предмет",
+      "success": "Действие выполнено",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-04",
+      "skillIds": [
+        "C016",
+        "C017"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой знакомый предмет или действие",
+      "success": "Просьба и ответ поняты",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-05",
+      "skillIds": [
+        "C039"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая задача",
+      "success": "Текущее действие верно",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-06",
+      "skillIds": [
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой временной слот",
+      "success": "График согласован",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-07",
+      "skillIds": [
+        "C044",
+        "C045"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое правило или запрет",
+      "success": "Правило понято",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-WRK-08",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая причина",
+      "success": "Событие, причина и результат понятны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-01",
+      "skillIds": [
+        "C003",
+        "C008"
+      ],
+      "sourceModalities": [
+        "R",
+        "W",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другая форма",
+      "success": "Данные в правильных полях",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-02",
+      "skillIds": [
+        "C008"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другой номер с повторяющимися цифрами",
+      "success": "Все цифры совпадают",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-03",
+      "skillIds": [
+        "C009"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другое уведомление",
+      "success": "Верные дата и время",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-04",
+      "skillIds": [
+        "C016",
+        "C017"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой голос и изученный предмет",
+      "success": "Просьба и ответ поняты",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-05",
+      "skillIds": [
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой план",
+      "success": "Получатель понимает действие и время",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-06",
+      "skillIds": [
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая знакомая услуга",
+      "success": "Получены нужные сведения",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-07",
+      "skillIds": [
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой заказ",
+      "success": "Ключевые факты переданы письменно",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-DIG-08",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой слот",
+      "success": "Подтверждена новая запись",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-01",
+      "skillIds": [
+        "C007"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другие числа до двадцати",
+      "success": "Числа точны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-02",
+      "skillIds": [
+        "C008"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другие голос и пары чисел",
+      "success": "Нет подмены десятков",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-03",
+      "skillIds": [
+        "C009"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другое время с изученным AM/PM",
+      "success": "Точное время",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-04",
+      "skillIds": [
+        "C009"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": null,
+      "transfer": "Другие месяц и число",
+      "success": "Дата точна",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-05",
+      "skillIds": [
+        "C023",
+        "C035"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "R"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другие суммы",
+      "success": "Выбор в рамках вымышленного бюджета",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-06",
+      "skillIds": [
+        "C039",
+        "C009"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "R",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое расписание",
+      "success": "Действия и время согласованы",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-07",
+      "skillIds": [
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иной набор дел",
+      "success": "План понятен",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-TIM-08",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Недоступная услуга и другой срок",
+      "success": "Новый план соответствует условию",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-01",
+      "skillIds": [
+        "C002",
+        "C017"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой голос и вопрос с да/нет",
+      "success": "Осмысленный ответ либо уместный переспрос",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-02",
+      "skillIds": [
+        "C016",
+        "C027"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая проблема",
+      "success": "Запрос и причина понятны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-03",
+      "skillIds": [
+        "C020",
+        "C013"
+      ],
+      "sourceModalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Смена ошибочного факта",
+      "success": "Собеседник получил правильные сведения",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-04",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "S"
+      ],
+      "listen": null,
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое ограничение",
+      "success": "Выбран подходящий вариант",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-05",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Иные обстоятельства потери или ошибки",
+      "success": "Последовательность и результат верны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-06",
+      "skillIds": [
+        "C045",
+        "C044"
+      ],
+      "sourceModalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новое условие правила",
+      "success": "Не перепутана обязательность",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-07",
+      "skillIds": [
+        "C043",
+        "C050"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая локация",
+      "success": "План подтверждён",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-IND-08",
+      "skillIds": [
+        "C048",
+        "C049",
+        "C044"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое ограничение",
+      "success": "Критический факт и подтверждение точны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-01",
+      "skillIds": [
+        "C052"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другая дата переезда",
+      "success": "Срок передан верно",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-02",
+      "skillIds": [
+        "C052"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новый срок и план",
+      "success": "Договорённость подтверждена",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-03",
+      "skillIds": [
+        "C052"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой профиль жизни",
+      "success": "Контраст передан",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-04",
+      "skillIds": [
+        "C053"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое условие",
+      "success": "Условие и решение ясны",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-05",
+      "skillIds": [
+        "C053"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой исходный факт",
+      "success": "Сообщение не искажено",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-06",
+      "skillIds": [
+        "C053"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другой объект и статус",
+      "success": "Статус передан",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-07",
+      "skillIds": [
+        "C053"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Другое препятствие",
+      "success": "Возможность не представлена как факт",
+      "requiresLineLevelAuthoring": true
+    },
+    {
+      "id": "S-EXT-08",
+      "skillIds": [
+        "C053"
+      ],
+      "sourceModalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "listen": "audio_meaning_task",
+      "speak": "independent_spoken_intent",
+      "interaction": "turn_based_exchange",
+      "transfer": "Новая ситуация выбора",
+      "success": "Решение и действие понятны",
+      "requiresLineLevelAuthoring": true
+    }
+  ],
+  "exits": [
+    {
+      "id": "EXIT-TAXI",
+      "skillIds": [
+        "C021",
+        "C022",
+        "C023",
+        "C024",
+        "C017",
+        "C044"
+      ],
+      "critical": [
+        "destination",
+        "address",
+        "price",
+        "repair"
+      ],
+      "transfer": "новый адрес, сумма, голос, порядок уточнений",
+      "requiresAudioWithoutAnswerTranscript": true,
+      "requiresIndependentSpokenTurns": true,
+      "requiresRepairOpportunity": true,
+      "requireNewFacts": true,
+      "storyFallback": "available_no_oral_credit",
+      "assessment": "pending_stage_06_and_pilot"
+    },
+    {
+      "id": "EXIT-HOTEL",
+      "skillIds": [
+        "C025",
+        "C026",
+        "C027",
+        "C028",
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "critical": [
+        "reservation",
+        "identity",
+        "room",
+        "checkout",
+        "problem",
+        "solution"
+      ],
+      "transfer": "новый номер комнаты, неисправность, предложенная альтернатива",
+      "requiresAudioWithoutAnswerTranscript": true,
+      "requiresIndependentSpokenTurns": true,
+      "requiresRepairOpportunity": true,
+      "requireNewFacts": true,
+      "storyFallback": "available_no_oral_credit",
+      "assessment": "pending_stage_06_and_pilot"
+    },
+    {
+      "id": "EXIT-FOOD",
+      "skillIds": [
+        "C029",
+        "C030",
+        "C031",
+        "C048",
+        "C017"
+      ],
+      "critical": [
+        "dish",
+        "quantity",
+        "restriction",
+        "confirmation",
+        "bill"
+      ],
+      "transfer": "другое меню, другая порция и ограничение",
+      "requiresAudioWithoutAnswerTranscript": true,
+      "requiresIndependentSpokenTurns": true,
+      "requiresRepairOpportunity": true,
+      "requireNewFacts": true,
+      "storyFallback": "available_no_oral_credit",
+      "assessment": "pending_stage_06_and_pilot"
+    },
+    {
+      "id": "EXIT-CITY",
+      "skillIds": [
+        "C032",
+        "C033",
+        "C034",
+        "C050",
+        "C017"
+      ],
+      "critical": [
+        "destination",
+        "direction",
+        "landmark",
+        "repair",
+        "arrival"
+      ],
+      "transfer": "новая карта, ориентир, закрытый путь",
+      "requiresAudioWithoutAnswerTranscript": true,
+      "requiresIndependentSpokenTurns": true,
+      "requiresRepairOpportunity": true,
+      "requireNewFacts": true,
+      "storyFallback": "available_no_oral_credit",
+      "assessment": "pending_stage_06_and_pilot"
+    },
+    {
+      "id": "EXIT-PHARMACY",
+      "skillIds": [
+        "C037",
+        "C038",
+        "C045",
+        "C017",
+        "C044"
+      ],
+      "critical": [
+        "symptom",
+        "request",
+        "instruction",
+        "clarification"
+      ],
+      "transfer": "другой симптом и условная надпись, не реальные назначения",
+      "requiresAudioWithoutAnswerTranscript": true,
+      "requiresIndependentSpokenTurns": true,
+      "requiresRepairOpportunity": true,
+      "requireNewFacts": true,
+      "storyFallback": "available_no_oral_credit",
+      "assessment": "pending_stage_06_and_pilot"
+    }
+  ]
+}
