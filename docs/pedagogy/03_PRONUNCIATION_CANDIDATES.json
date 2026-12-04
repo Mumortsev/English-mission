@@ -7999,14 +7999,12 @@
           "word": "toothache",
           "variants": [
             {
-              "arpabet": "T UW1 TH EY2 K",
+              "arpabet": "T UW1 TH EY0 K",
               "ipaSegmental": "tuθeɪk",
               "primaryStressSyllables": [
                 1
               ],
-              "secondaryStressSyllables": [
-                2
-              ]
+              "secondaryStressSyllables": []
             }
           ],
           "source": "author_phonemic_transcription_checked_Cambridge_toothache"
@@ -27988,6 +27986,161 @@
       "status": "dictionary_or_author_candidate",
       "phraseStressStatus": "stage05_context_recording_review",
       "senseNote": null
+    },
+    {
+      "id": "L-U06-027",
+      "expression": "a hundred",
+      "components": [
+        {
+          "word": "a",
+          "variants": [
+            {
+              "arpabet": "AH0",
+              "ipaSegmental": "ə",
+              "primaryStressSyllables": [],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "EY1",
+              "ipaSegmental": "eɪ",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        },
+        {
+          "word": "hundred",
+          "variants": [
+            {
+              "arpabet": "HH AH1 N D R AH0 D",
+              "ipaSegmental": "hʌndɹəd",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "HH AH1 N D R IH0 D",
+              "ipaSegmental": "hʌndɹɪd",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "HH AH1 N ER0 D",
+              "ipaSegmental": "hʌnɚd",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            },
+            {
+              "arpabet": "HH AH1 N D ER0 D",
+              "ipaSegmental": "hʌndɚd",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "stage05_context_recording_review",
+      "senseNote": "Компоненты из того же словаря; фразовое ударение проверяется отдельно."
+    },
+    {
+      "id": "L-U06-028",
+      "expression": "would you like",
+      "components": [
+        {
+          "word": "would",
+          "variants": [
+            {
+              "arpabet": "W UH1 D",
+              "ipaSegmental": "wʊd",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        },
+        {
+          "word": "you",
+          "variants": [
+            {
+              "arpabet": "Y UW1",
+              "ipaSegmental": "ju",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        },
+        {
+          "word": "like",
+          "variants": [
+            {
+              "arpabet": "L AY1 K",
+              "ipaSegmental": "laɪk",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "stage05_context_recording_review",
+      "senseNote": "Компоненты из того же словаря; фразовое ударение проверяется отдельно."
+    },
+    {
+      "id": "L-U06-029",
+      "expression": "come back",
+      "components": [
+        {
+          "word": "come",
+          "variants": [
+            {
+              "arpabet": "K AH1 M",
+              "ipaSegmental": "kʌm",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        },
+        {
+          "word": "back",
+          "variants": [
+            {
+              "arpabet": "B AE1 K",
+              "ipaSegmental": "bæk",
+              "primaryStressSyllables": [
+                1
+              ],
+              "secondaryStressSyllables": []
+            }
+          ],
+          "source": "CMUdict"
+        }
+      ],
+      "status": "dictionary_or_author_candidate",
+      "phraseStressStatus": "stage05_context_recording_review",
+      "senseNote": "Компоненты из того же словаря; фразовое ударение проверяется отдельно."
     }
   ]
 }
