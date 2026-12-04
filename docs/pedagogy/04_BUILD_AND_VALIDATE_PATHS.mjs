@@ -154,10 +154,10 @@ function build(inputs){
  }
  const cards=new Map([...lines("04_ROLE_CARDS.tsv"),...lines("04_PROBE_ROLE_CARDS.tsv")].map(s=>{let [id,a,b]=s.split("|");return [id,[a,b]];}));
  const tasks=new Map(d.tasks.map(x=>[x.id.slice(2),x])),outcomes=new Map(o.outcomes.map(x=>[x.id,x])),skills=new Map(d.skills.map(x=>[x.id,x]));
- const skillProbeSlots={C001:["greeting_thanks_farewell"],C002:["polarity","repair"],C008:["number","digit_sequence","hundreds"],C020:["need","residence"],C035:["item","comparison"],C040:["prohibition","recipient_and_instruction"],C042:["event","detail"],C049:["sequence","result"]};
+ const skillProbeSlots={C001:["greeting_thanks_farewell"],C002:["polarity","repair"],C008:["number","digit_sequence","hundreds"],C020:["need","residence","other_need"],C035:["item","comparison"],C040:["prohibition","recipient_and_instruction"],C042:["event","detail"],C049:["problem","sequence","result"],C047:["quantity"]};
  // Indexes of deliberately obscured first listening prompts; text is the author-side original, never the displayed transcript.
  const masked={"AIR-05":1,"CTY-03":0,"MED-05":0,"WRK-04":1,"DIG-04":1,"IND-01":2,"A107":0,"A204":2,"A205":2,"A216":0,"C002":2};
- const separateCard={A103:6,"DIG-02":2,A210:5,C040:3};
+ const separateCard={A103:6,"DIG-02":2,"PKG-05":2,A210:5,C040:3};
  const raw=[...["04_PATHS_01.tsv","04_PATHS_02.tsv","04_PATHS_03.tsv"].flatMap(n=>lines(n).map(line=>({kind:"situation",line}))),...lines("04_OUTCOME_PROBES.tsv").map(line=>({kind:"outcome",line})),...lines("04_SKILL_PROBES.tsv").map(line=>({kind:"skill",line}))];
  const paths=raw.map(({kind,line})=>{
   const [id,truth,encoded]=line.split("|"),source=kind==="situation"?tasks.get(id):kind==="outcome"?outcomes.get(id):skills.get(id),band=source?.band,slots=kind==="skill"?skillProbeSlots[id]:source?.criticalSlots;
