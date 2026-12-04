@@ -1,0 +1,117 @@
+{
+  "status": "structural_component_checks_only",
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    {
+      "id": "24_unique_component_cases",
+      "passed": true
+    },
+    {
+      "id": "distinct_global_fact_ids",
+      "passed": true
+    },
+    {
+      "id": "all_four_future_pairs",
+      "passed": true
+    },
+    {
+      "id": "three_contexts_per_pair",
+      "passed": true
+    },
+    {
+      "id": "multiple_hidden_facts_same_role",
+      "passed": true
+    },
+    {
+      "id": "known_lexical_exact_surface []",
+      "passed": true
+    },
+    {
+      "id": "known_grammar_eligible_band",
+      "passed": true
+    },
+    {
+      "id": "lexical_placement_due",
+      "passed": true
+    },
+    {
+      "id": "grammar_placement_due",
+      "passed": true
+    },
+    {
+      "id": "all_observations_normative_pairs",
+      "passed": true
+    },
+    {
+      "id": "all_observation_steps_resolve",
+      "passed": true
+    },
+    {
+      "id": "all_edges_resolve",
+      "passed": true
+    },
+    {
+      "id": "conditional_ack_only_after_speech",
+      "passed": true
+    },
+    {
+      "id": "no_interaction_credit_from_choice",
+      "passed": true
+    },
+    {
+      "id": "listening_before_accept_and_feedback",
+      "passed": true
+    },
+    {
+      "id": "identical_choice_sets_within_context",
+      "passed": true
+    },
+    {
+      "id": "no_hidden_number_in_role",
+      "passed": true
+    },
+    {
+      "id": "no_full_outcome_or_grammar_credit",
+      "passed": true
+    },
+    {
+      "id": "H0_only_no_correction_credit",
+      "passed": true
+    }
+  ],
+  "branches": 24,
+  "contexts": 9,
+  "pairs": [
+    {
+      "outcomeId": "A202",
+      "modality": "I-oral",
+      "slot": "solution",
+      "branches": 6,
+      "contexts": 3
+    },
+    {
+      "outcomeId": "A209",
+      "modality": "I-oral",
+      "slot": "confirmation",
+      "branches": 12,
+      "contexts": 3
+    },
+    {
+      "outcomeId": "B101",
+      "modality": "L",
+      "slot": "agreement",
+      "branches": 6,
+      "contexts": 3
+    },
+    {
+      "outcomeId": "B101",
+      "modality": "I-oral",
+      "slot": "agreement",
+      "branches": 6,
+      "contexts": 3
+    }
+  ],
+  "fullOutcomeRunsAuthored": 0,
+  "stageAccepted": false
+}

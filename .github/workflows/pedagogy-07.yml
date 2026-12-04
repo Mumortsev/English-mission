@@ -20,3 +20,4 @@ jobs:
         with:
           node-version: '22'
       - run: node docs/pedagogy/07_BUILD_AND_VALIDATE.mjs
+      - run: node docs/pedagogy/07_BUILD_COMPONENTS.mjs
