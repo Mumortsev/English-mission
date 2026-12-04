@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "version": "2.0",
+  "version": "2.1",
   "foundation": "01_PEDAGOGICAL_ARCHITECTURE.md",
   "foundationCommit": "bf42867fe5a5eb087f4031c4a70f3eea34193c6a",
-  "status": "micrograph_author_specification_source_limits_documented",
+  "status": "author_project_specification_complete",
   "bands": {
     "R": "восстановление школьных знаний",
     "A1": "проектный базовый диапазон",
@@ -2808,7 +2808,8 @@
     "report": "02_GRAMMAR_VALIDATION.json",
     "releaseReady": false,
     "fullEGPItemVerification": false,
-    "sourceLimit": "EGP Online did not return readable records; independent item-by-item verification not claimed."
+    "sourceLimit": "EGP individual verification not claimed; commercial-safe author curriculum benchmark with CEFR/EAQUALS/British Council/A2 Key documented per target in 02_GRAMMAR_LEVEL_REVIEW.json.",
+    "levelReviewCount": 354
   },
   "outcomeContract": "01_OUTCOME_CONTRACT.json",
   "legacyPolicy": "97 parent IDs and their old requires/topologicalOrder/milestones are compatibility/catalogue metadata; DO NOT use them as a runtime prerequisite gate. Use microFiles, microTopologicalOrder, typed micro edges and 02_GRAMMAR_CROSSWALK.json. No removal or renumbering of existing G/F IDs.",
@@ -3172,5 +3173,6 @@
     "G77.gone",
     "G31.confirm",
     "G57.how"
-  ]
+  ],
+  "levelReviewFile": "02_GRAMMAR_LEVEL_REVIEW.json"
 }
