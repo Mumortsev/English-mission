@@ -27,5 +27,7 @@
     "Grammar and lexical references are candidate microgoal pools, not a simultaneous required list. Some vocabulary is recognition-only; production requires separate preparation.",
     "Lexical map and grammar map have not undergone full external ELT expert or learner validation. Audio, ASR and scoring not implemented."
   ],
-  "releaseReady": false
+  "releaseReady": false,
+  "status": "historical_v1_structural_report_not_current_acceptance",
+  "currentRevision": "04_COMPONENT_VALIDATION.json"
 }
