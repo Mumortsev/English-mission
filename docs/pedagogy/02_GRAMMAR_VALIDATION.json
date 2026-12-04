@@ -2,8 +2,8 @@
   "version": "2.0",
   "date": "2026-12-04",
   "validatedBlobs": {
-    "02_MICROSKILLS_R_A1.json": "ee6e7447dd8d2184673e30aa7dffe8e71d445454",
-    "02_MICROSKILLS_A2_B1.json": "e09869b4e34b7d80b3dafc9a811f4dce12f3e8cf",
+    "02_MICROSKILLS_R_A1.json": "aef365635d6a0106256c4f5c9fa08c5d40e97a2e",
+    "02_MICROSKILLS_A2_B1.json": "1176aac1567bc189760ab8ea82ed66d7bf402282",
     "02_GRAMMAR_GRAPH.json": "4b501d21d30fdbc19bf5c57e38ff880838d5b8c8",
     "02_GRAMMAR_CROSSWALK.json": "8321dc48a3dc6be8ef856d5646a3dfb4f6414712",
     "01_OUTCOME_CONTRACT.json": "3f7b117b171a120303f394b9cec4041346998b35"
@@ -89,7 +89,7 @@
   },
   "allPassed": true,
   "validator": "02_VALIDATE_GRAMMAR.mjs",
-  "execution": "The identical validate function was executed on JSON read back from main in the JS connector environment; the standalone Node CLI file was generated from that function, not executed via Node/npm in this environment.",
+  "execution": "Validator function executed twice on re-fetched JSON, last after semantic review patches; Node CLI entry saved for independent reproduction. CLI wrapper itself not executed in this environment.",
   "scope": "Data integrity, declared dependency rules and contract fixtures only; not exhaustive linguistic correctness or validation of app runtime.",
   "audit": {
     "A02": "micro-decomposition and dependency contract implemented; full item-level external EGP verification not completed",
@@ -104,5 +104,8 @@
   ],
   "stageStatus": "author_specification_complete_structure_passed_external_source_item_check_incomplete",
   "releaseReady": false,
-  "fullEGPItemVerification": false
+  "fullEGPItemVerification": false,
+  "catalogue": "02_GRAMMAR_MICROSKILLS.md",
+  "catalogueCharacters": 249005,
+  "architectureCharacters": 27414
 }
