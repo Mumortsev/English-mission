@@ -1,10 +1,10 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "foundationCommit": "5dc4fe7689e06c4a71f2aef234a16a83f0737687",
   "grammarCommit": "be56a159062ad0589f0b028910f75e090678e1ad",
-  "status": "design_draft",
+  "status": "design_draft_structural_checks_passed",
   "schema": {
-    "kind": "Лексическая/грамматическая категория либо pending_pos_review",
+    "kind": "Лексическая/грамматическая категория; предварительная морфологическая разметка, требующая экспертной проверки",
     "targetMode": "Планируемое узнавание или самостоятельное употребление, не доказательство владения",
     "band": "Проектная ступень, не индивидуальная оценка EVP",
     "forms": "Явно заданные формы/варианты; пусто не означает неизменяемость",
@@ -1337,7 +1337,12 @@
         "L-Z02-002",
         "L-Z02-003",
         "L-Z02-004",
-        "L-Z02-005"
+        "L-Z02-005",
+        "L-Z02-006",
+        "L-Z02-007",
+        "L-Z02-008",
+        "L-Z02-009",
+        "L-Z02-010"
       ]
     }
   ],
@@ -1372,7 +1377,7 @@
       "band": "R",
       "group": "P01",
       "firstContext": "0-ticket",
-      "targetMode": "recognition",
+      "targetMode": "production",
       "forms": [
         "cities"
       ],
@@ -1386,7 +1391,8 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "firstEncounterMode": "recognition"
     },
     {
       "id": "L-P01-003",
@@ -1396,7 +1402,7 @@
       "band": "R",
       "group": "P01",
       "firstContext": "0-ticket",
-      "targetMode": "recognition",
+      "targetMode": "production",
       "forms": [
         "tickets"
       ],
@@ -1417,7 +1423,8 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "firstEncounterMode": "recognition"
     },
     {
       "id": "L-P01-004",
@@ -1427,7 +1434,7 @@
       "band": "R",
       "group": "P01",
       "firstContext": "0-ticket",
-      "targetMode": "recognition",
+      "targetMode": "production",
       "forms": [
         "dates"
       ],
@@ -1441,7 +1448,8 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "firstEncounterMode": "recognition"
     },
     {
       "id": "L-P02-001",
@@ -4519,7 +4527,6 @@
       "example": null,
       "source": "author_selection",
       "grammarLinks": [
-        "G01",
         "G33"
       ],
       "audioStatus": "not_produced",
@@ -5625,7 +5632,9 @@
       "forms": [
         "check in",
         "checks in",
-        "checked in"
+        "checked in",
+        "checked in",
+        "checking in"
       ],
       "example": null,
       "source": "author_selection",
@@ -5648,7 +5657,9 @@
       "forms": [
         "check out",
         "checks out",
-        "checked out"
+        "checked out",
+        "checked out",
+        "checking out"
       ],
       "example": null,
       "source": "author_selection",
@@ -6660,9 +6671,7 @@
       "forms": [],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "F04"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
@@ -7168,9 +7177,7 @@
       ],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "G51"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
@@ -7732,8 +7739,7 @@
       "source": "author_selection",
       "grammarLinks": [
         "G43",
-        "G82",
-        "G88"
+        "G82"
       ],
       "audioStatus": "not_produced",
       "reviewContexts": [
@@ -9221,13 +9227,13 @@
       "forms": [],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "G49"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "usageNote": "Ссылка на раннюю форму L-Z02-010; повторение, не новый смысл.",
+      "aliasOf": "L-Z02-010"
     },
     {
       "id": "L-E02-012",
@@ -9491,9 +9497,7 @@
       "forms": [],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "G45"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
@@ -10629,7 +10633,6 @@
       "example": null,
       "source": "author_selection",
       "grammarLinks": [
-        "G06",
         "G79"
       ],
       "audioStatus": "not_produced",
@@ -10770,7 +10773,6 @@
       "example": null,
       "source": "author_selection",
       "grammarLinks": [
-        "G44",
         "G77"
       ],
       "audioStatus": "not_produced",
@@ -11204,7 +11206,6 @@
       "example": null,
       "source": "author_selection",
       "grammarLinks": [
-        "G61",
         "G88"
       ],
       "audioStatus": "not_produced",
@@ -11514,12 +11515,14 @@
       "id": "L-K01-001",
       "expression": "country",
       "meaningRu": "страна",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "countries"
+      ],
       "example": null,
       "referenceExample": "Which country are you from?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11530,18 +11533,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-002",
       "expression": "address",
       "meaningRu": "адрес",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "addresses"
+      ],
       "example": null,
       "referenceExample": "What's your address?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11552,18 +11558,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-003",
       "expression": "phone number",
       "meaningRu": "номер телефона",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "phone numbers"
+      ],
       "example": null,
       "referenceExample": "Please write your phone number.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11574,18 +11583,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-004",
       "expression": "friend",
       "meaningRu": "друг",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "friends"
+      ],
       "example": null,
       "referenceExample": "This is my friend Jo.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11596,18 +11608,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-005",
       "expression": "neighbour",
       "meaningRu": "сосед",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "neighbours"
+      ],
       "example": null,
       "referenceExample": "My neighbour is a teacher.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11618,18 +11633,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-006",
       "expression": "student",
       "meaningRu": "учащийся",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "students"
+      ],
       "example": null,
       "referenceExample": "I'm a student.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11640,18 +11658,21 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-007",
       "expression": "teacher",
       "meaningRu": "преподаватель",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "teachers"
+      ],
       "example": null,
       "referenceExample": "Our teacher is in room three.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11662,13 +11683,14 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-008",
       "expression": "meet",
       "meaningRu": "встречать, знакомиться",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
@@ -11692,18 +11714,25 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-009",
       "expression": "spell",
       "meaningRu": "произносить по буквам",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "spell",
+        "spells",
+        "spelled",
+        "spelt",
+        "spelling"
+      ],
       "example": null,
       "referenceExample": "Could you spell that?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11714,13 +11743,14 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K01-010",
       "expression": "welcome",
       "meaningRu": "добро пожаловать",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A1",
       "group": "K01",
       "firstContext": "1-airport",
@@ -11736,13 +11766,14 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-002",
       "expression": "go",
       "meaningRu": "идти, ехать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11773,13 +11804,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-003",
       "expression": "come",
       "meaningRu": "приходить, приезжать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11802,13 +11834,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-006",
       "expression": "give",
       "meaningRu": "давать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11833,13 +11866,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-007",
       "expression": "make",
       "meaningRu": "делать, создавать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11862,13 +11896,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-008",
       "expression": "know",
       "meaningRu": "знать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11893,13 +11928,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-009",
       "expression": "think",
       "meaningRu": "думать, считать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11922,18 +11958,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-010",
       "expression": "like",
       "meaningRu": "нравиться",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "like",
+        "likes",
+        "liked",
+        "liked",
+        "liking"
+      ],
       "example": null,
       "referenceExample": "I like this room.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11947,13 +11990,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-011",
       "expression": "see",
       "meaningRu": "видеть",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -11976,18 +12020,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-012",
       "expression": "look",
       "meaningRu": "смотреть",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "look",
+        "looks",
+        "looked",
+        "looked",
+        "looking"
+      ],
       "example": null,
       "referenceExample": "Look at the sign.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -11999,18 +12050,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-013",
       "expression": "listen",
       "meaningRu": "слушать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "listen",
+        "listens",
+        "listened",
+        "listened",
+        "listening"
+      ],
       "example": null,
       "referenceExample": "Please listen to me.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12022,13 +12080,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-014",
       "expression": "hear",
       "meaningRu": "слышать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12051,13 +12110,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-015",
       "expression": "say",
       "meaningRu": "сказать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12082,13 +12142,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-016",
       "expression": "tell",
       "meaningRu": "сообщать кому-либо",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12113,18 +12174,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-017",
       "expression": "ask",
       "meaningRu": "спрашивать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "ask",
+        "asks",
+        "asked",
+        "asked",
+        "asking"
+      ],
       "example": null,
       "referenceExample": "Can I ask a question?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12136,18 +12204,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-018",
       "expression": "answer",
       "meaningRu": "отвечать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "answer",
+        "answers",
+        "answered",
+        "answered",
+        "answering"
+      ],
       "example": null,
       "referenceExample": "Please answer the question.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12159,13 +12234,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-019",
       "expression": "understand",
       "meaningRu": "понимать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12188,18 +12264,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-020",
       "expression": "help",
       "meaningRu": "помогать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "help",
+        "helps",
+        "helped",
+        "helped",
+        "helping"
+      ],
       "example": null,
       "referenceExample": "Could you help me?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12217,18 +12300,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-021",
       "expression": "wait",
       "meaningRu": "ждать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "wait",
+        "waits",
+        "waited",
+        "waited",
+        "waiting"
+      ],
       "example": null,
       "referenceExample": "I'll wait here.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12247,18 +12337,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-022",
       "expression": "start",
       "meaningRu": "начинать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "start",
+        "starts",
+        "started",
+        "started",
+        "starting"
+      ],
       "example": null,
       "referenceExample": "We start at nine.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12270,18 +12367,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-023",
       "expression": "finish",
       "meaningRu": "заканчивать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "finish",
+        "finishes",
+        "finished",
+        "finished",
+        "finishing"
+      ],
       "example": null,
       "referenceExample": "I finish work at five.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12295,18 +12399,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-024",
       "expression": "open",
       "meaningRu": "открывать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "open",
+        "opens",
+        "opened",
+        "opened",
+        "opening"
+      ],
       "example": null,
       "referenceExample": "Can you open the door?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12320,18 +12431,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-025",
       "expression": "close",
       "meaningRu": "закрывать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "close",
+        "closes",
+        "closed",
+        "closed",
+        "closing"
+      ],
       "example": null,
       "referenceExample": "Please close the window.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12345,13 +12463,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-026",
       "expression": "find",
       "meaningRu": "находить",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12376,13 +12495,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-027",
       "expression": "lose",
       "meaningRu": "терять",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12408,13 +12528,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-028",
       "expression": "buy",
       "meaningRu": "покупать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12440,13 +12561,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-029",
       "expression": "pay",
       "meaningRu": "платить",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
@@ -12469,18 +12591,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-030",
       "expression": "use",
       "meaningRu": "использовать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "use",
+        "uses",
+        "used",
+        "used",
+        "using"
+      ],
       "example": null,
       "referenceExample": "Can I use your phone?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12492,18 +12621,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K02-031",
       "expression": "call",
       "meaningRu": "звонить",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K02",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "call",
+        "calls",
+        "called",
+        "called",
+        "calling"
+      ],
       "example": null,
       "referenceExample": "Please call me tomorrow.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12520,18 +12656,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-001",
       "expression": "mother",
       "meaningRu": "мать",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "mothers"
+      ],
       "example": null,
       "referenceExample": "My mother lives in Leeds.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12541,18 +12680,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-002",
       "expression": "father",
       "meaningRu": "отец",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "fathers"
+      ],
       "example": null,
       "referenceExample": "My father works at home.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12562,18 +12704,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-003",
       "expression": "parent",
       "meaningRu": "родитель",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "parents"
+      ],
       "example": null,
       "referenceExample": "I'm a parent of two children.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12583,18 +12728,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-004",
       "expression": "sister",
       "meaningRu": "сестра",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "sisters"
+      ],
       "example": null,
       "referenceExample": "My sister is twenty.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12604,18 +12752,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-005",
       "expression": "brother",
       "meaningRu": "брат",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "brothers"
+      ],
       "example": null,
       "referenceExample": "My brother can drive.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12625,18 +12776,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-007",
       "expression": "son",
       "meaningRu": "сын",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "sons"
+      ],
       "example": null,
       "referenceExample": "Her son is at school.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12646,18 +12800,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-008",
       "expression": "daughter",
       "meaningRu": "дочь",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "daughters"
+      ],
       "example": null,
       "referenceExample": "His daughter likes music.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12667,18 +12824,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-009",
       "expression": "husband",
       "meaningRu": "муж",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "husbands"
+      ],
       "example": null,
       "referenceExample": "My husband is at work.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12688,13 +12848,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-010",
       "expression": "wife",
       "meaningRu": "жена",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
@@ -12711,18 +12872,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-011",
       "expression": "family",
       "meaningRu": "семья",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "families"
+      ],
       "example": null,
       "referenceExample": "I live near my family.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12732,13 +12896,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-012",
       "expression": "person",
       "meaningRu": "человек",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
@@ -12755,13 +12920,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-013",
       "expression": "people",
       "meaningRu": "люди",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
@@ -12776,13 +12942,15 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "usageNote": "Обычная множественная форма person; не отдельная лемма для счёта",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-014",
       "expression": "woman",
       "meaningRu": "женщина",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
@@ -12799,13 +12967,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K03-015",
       "expression": "man",
       "meaningRu": "мужчина",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K03",
       "firstContext": "8-social",
@@ -12822,13 +12991,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-001",
       "expression": "umbrella",
       "meaningRu": "зонт",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
@@ -12847,18 +13017,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-002",
       "expression": "pen",
       "meaningRu": "ручка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "pens"
+      ],
       "example": null,
       "referenceExample": "Could I have a pen?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12868,18 +13041,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-003",
       "expression": "notebook",
       "meaningRu": "блокнот",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "notebooks"
+      ],
       "example": null,
       "referenceExample": "This is my notebook.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12889,13 +13065,14 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-004",
       "expression": "glasses",
       "meaningRu": "очки",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
@@ -12910,13 +13087,15 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "usageNote": "Обычно используется во множественном числе; a pair of …",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-005",
       "expression": "room",
       "meaningRu": "комната, номер",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
@@ -12939,18 +13118,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-006",
       "expression": "door",
       "meaningRu": "дверь",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "doors"
+      ],
       "example": null,
       "referenceExample": "The door is open.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12960,18 +13142,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-007",
       "expression": "window",
       "meaningRu": "окно",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "windows"
+      ],
       "example": null,
       "referenceExample": "Could you open the window?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -12981,18 +13166,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-008",
       "expression": "table",
       "meaningRu": "стол",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "tables"
+      ],
       "example": null,
       "referenceExample": "The key is on the table.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13002,13 +13190,14 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-009",
       "expression": "chair",
       "meaningRu": "стул",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
@@ -13027,13 +13216,14 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-010",
       "expression": "bed",
       "meaningRu": "кровать",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
@@ -13052,18 +13242,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-011",
       "expression": "bathroom",
       "meaningRu": "ванная комната",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "bathrooms"
+      ],
       "example": null,
       "referenceExample": "Where is the bathroom?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13073,18 +13266,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-012",
       "expression": "shower",
       "meaningRu": "душ",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "showers"
+      ],
       "example": null,
       "referenceExample": "Is there a shower?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13094,18 +13290,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-013",
       "expression": "towel",
       "meaningRu": "полотенце",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "towels"
+      ],
       "example": null,
       "referenceExample": "Could I have another towel?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13115,18 +13314,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-014",
       "expression": "kitchen",
       "meaningRu": "кухня",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "kitchens"
+      ],
       "example": null,
       "referenceExample": "The kitchen is downstairs.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13136,18 +13338,21 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K04-015",
       "expression": "floor",
       "meaningRu": "этаж",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "floors"
+      ],
       "example": null,
       "referenceExample": "My room is on the second floor.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13157,18 +13362,22 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K04-016",
       "expression": "lift",
       "meaningRu": "лифт (BrE)",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K04",
       "firstContext": "3-hotel",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "lifts"
+      ],
       "example": null,
       "referenceExample": "Is there a lift?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13180,13 +13389,14 @@
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-001",
       "expression": "water",
       "meaningRu": "вода",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13206,13 +13416,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-004",
       "expression": "milk",
       "meaningRu": "молоко",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13227,13 +13438,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-005",
       "expression": "juice",
       "meaningRu": "сок",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13248,13 +13460,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-006",
       "expression": "bread",
       "meaningRu": "хлеб",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13269,13 +13482,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-007",
       "expression": "rice",
       "meaningRu": "рис",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13290,18 +13504,21 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-008",
       "expression": "egg",
       "meaningRu": "яйцо",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "eggs"
+      ],
       "example": null,
       "referenceExample": "I have an egg for breakfast.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13311,13 +13528,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-009",
       "expression": "cheese",
       "meaningRu": "сыр",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13332,13 +13550,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-010",
       "expression": "meat",
       "meaningRu": "мясо",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13353,13 +13572,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-011",
       "expression": "fish",
       "meaningRu": "рыба",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13374,13 +13594,15 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-012",
       "expression": "chicken",
       "meaningRu": "курица как мясо",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13395,13 +13617,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-013",
       "expression": "fruit",
       "meaningRu": "фрукты",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13416,13 +13639,15 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-014",
       "expression": "vegetables",
       "meaningRu": "овощи",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13437,13 +13662,15 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "usageNote": "Множественное vegetable",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-015",
       "expression": "apple",
       "meaningRu": "яблоко",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13465,13 +13692,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-016",
       "expression": "soup",
       "meaningRu": "суп",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13486,18 +13714,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-017",
       "expression": "salad",
       "meaningRu": "салат",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "salads"
+      ],
       "example": null,
       "referenceExample": "I'll have a salad.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13507,18 +13739,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-018",
       "expression": "sandwich",
       "meaningRu": "сэндвич",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "sandwiches"
+      ],
       "example": null,
       "referenceExample": "I'd like a cheese sandwich.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13528,18 +13764,21 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-019",
       "expression": "breakfast",
       "meaningRu": "завтрак",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "breakfasts"
+      ],
       "example": null,
       "referenceExample": "What time is breakfast?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13549,18 +13788,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-020",
       "expression": "lunch",
       "meaningRu": "обед",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "lunches"
+      ],
       "example": null,
       "referenceExample": "We have lunch at one.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13572,18 +13815,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-021",
       "expression": "dinner",
       "meaningRu": "ужин",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "dinners"
+      ],
       "example": null,
       "referenceExample": "Let's have dinner at seven.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13593,18 +13840,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-022",
       "expression": "menu",
       "meaningRu": "меню",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "menus"
+      ],
       "example": null,
       "referenceExample": "Could I see the menu?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13614,18 +13865,21 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-023",
       "expression": "bill",
       "meaningRu": "счёт в ресторане (BrE)",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "bills"
+      ],
       "example": null,
       "referenceExample": "Could we have the bill?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13635,13 +13889,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-024",
       "expression": "cup",
       "meaningRu": "чашка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13660,13 +13915,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K05-025",
       "expression": "glass",
       "meaningRu": "стакан",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
@@ -13685,18 +13941,22 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K05-026",
       "expression": "bottle",
       "meaningRu": "бутылка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K05",
       "firstContext": "4-food",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "bottles"
+      ],
       "example": null,
       "referenceExample": "I'd like a bottle of water.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13706,13 +13966,14 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-001",
       "expression": "today",
       "meaningRu": "сегодня",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13728,13 +13989,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-002",
       "expression": "tomorrow",
       "meaningRu": "завтра",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13753,13 +14015,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-003",
       "expression": "yesterday",
       "meaningRu": "вчера",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13779,18 +14042,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-004",
       "expression": "morning",
       "meaningRu": "утро",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "mornings"
+      ],
       "example": null,
       "referenceExample": "I work in the morning.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13801,18 +14067,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-005",
       "expression": "afternoon",
       "meaningRu": "день после полудня",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "afternoons"
+      ],
       "example": null,
       "referenceExample": "I'm free in the afternoon.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13823,18 +14092,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-006",
       "expression": "evening",
       "meaningRu": "вечер",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "evenings"
+      ],
       "example": null,
       "referenceExample": "Let's meet this evening.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13845,18 +14117,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-007",
       "expression": "night",
       "meaningRu": "ночь",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "nights"
+      ],
       "example": null,
       "referenceExample": "The café is closed at night.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13867,13 +14142,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-008",
       "expression": "week",
       "meaningRu": "неделя",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13891,13 +14167,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-009",
       "expression": "month",
       "meaningRu": "месяц",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13915,18 +14192,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-010",
       "expression": "year",
       "meaningRu": "год",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "years"
+      ],
       "example": null,
       "referenceExample": "I moved here last year.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -13937,13 +14217,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-011",
       "expression": "minute",
       "meaningRu": "минута",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13961,13 +14242,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-012",
       "expression": "early",
       "meaningRu": "рано, ранний",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -13983,13 +14265,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-013",
       "expression": "late",
       "meaningRu": "поздно, опоздавший",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -14007,13 +14290,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-014",
       "expression": "always",
       "meaningRu": "всегда",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -14031,13 +14315,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-015",
       "expression": "usually",
       "meaningRu": "обычно",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -14056,13 +14341,14 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-016",
       "expression": "sometimes",
       "meaningRu": "иногда",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
@@ -14078,18 +14364,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K06-017",
       "expression": "time",
       "meaningRu": "время",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "times"
+      ],
       "example": null,
       "referenceExample": "What time does it open?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14103,18 +14392,22 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K06-018",
       "expression": "price",
       "meaningRu": "цена",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K06",
       "firstContext": "cross-time",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "prices"
+      ],
       "example": null,
       "referenceExample": "What's the price of this bag?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14125,18 +14418,21 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-001",
       "expression": "station",
       "meaningRu": "станция, вокзал",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "stations"
+      ],
       "example": null,
       "referenceExample": "The station is near the hotel.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14146,18 +14442,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-002",
       "expression": "bus",
       "meaningRu": "автобус",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "buses"
+      ],
       "example": null,
       "referenceExample": "I take the bus to work.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14167,18 +14466,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-003",
       "expression": "train",
       "meaningRu": "поезд",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "trains"
+      ],
       "example": null,
       "referenceExample": "The train leaves at nine.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14188,18 +14490,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-004",
       "expression": "taxi",
       "meaningRu": "такси",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "taxis"
+      ],
       "example": null,
       "referenceExample": "I need a taxi.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14214,18 +14519,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-005",
       "expression": "bus stop",
       "meaningRu": "автобусная остановка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "bus stops"
+      ],
       "example": null,
       "referenceExample": "Where is the bus stop?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14235,18 +14543,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-006",
       "expression": "platform",
       "meaningRu": "платформа",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "platforms"
+      ],
       "example": null,
       "referenceExample": "The train is at platform four.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14256,18 +14567,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-007",
       "expression": "street",
       "meaningRu": "улица",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "streets"
+      ],
       "example": null,
       "referenceExample": "The shop is on King Street.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14277,18 +14591,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-008",
       "expression": "road",
       "meaningRu": "дорога",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "roads"
+      ],
       "example": null,
       "referenceExample": "The hotel is across the road.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14298,18 +14615,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-009",
       "expression": "bridge",
       "meaningRu": "мост",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "bridges"
+      ],
       "example": null,
       "referenceExample": "Turn left at the bridge.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14319,18 +14639,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-010",
       "expression": "corner",
       "meaningRu": "угол",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "corners"
+      ],
       "example": null,
       "referenceExample": "The bank is at the corner.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14340,13 +14663,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-011",
       "expression": "bank",
       "meaningRu": "банк",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14365,18 +14689,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-012",
       "expression": "pharmacy",
       "meaningRu": "аптека",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "pharmacies"
+      ],
       "example": null,
       "referenceExample": "Is there a pharmacy nearby?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14386,18 +14713,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-013",
       "expression": "hospital",
       "meaningRu": "больница",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "hospitals"
+      ],
       "example": null,
       "referenceExample": "The hospital is near the park.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14407,13 +14737,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-014",
       "expression": "hotel",
       "meaningRu": "гостиница",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14433,13 +14764,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-015",
       "expression": "shop",
       "meaningRu": "магазин",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14458,18 +14790,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-016",
       "expression": "library",
       "meaningRu": "библиотека",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "libraries"
+      ],
       "example": null,
       "referenceExample": "I'm going to the library.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14479,18 +14814,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-017",
       "expression": "museum",
       "meaningRu": "музей",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "museums"
+      ],
       "example": null,
       "referenceExample": "The museum closes at five.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14500,18 +14838,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-018",
       "expression": "park",
       "meaningRu": "парк",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "parks"
+      ],
       "example": null,
       "referenceExample": "We meet at the park.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14521,13 +14862,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-019",
       "expression": "left",
       "meaningRu": "налево, слева",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14544,13 +14886,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-020",
       "expression": "straight",
       "meaningRu": "прямо",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14567,13 +14910,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-021",
       "expression": "near",
       "meaningRu": "рядом, возле",
-      "kind": "pending_pos_review",
+      "kind": "preposition",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14588,13 +14932,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-022",
       "expression": "next to",
       "meaningRu": "рядом с, непосредственно возле",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14611,13 +14956,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-023",
       "expression": "opposite",
       "meaningRu": "напротив",
-      "kind": "pending_pos_review",
+      "kind": "preposition",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14634,13 +14980,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-024",
       "expression": "between",
       "meaningRu": "между",
-      "kind": "pending_pos_review",
+      "kind": "preposition",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14657,13 +15004,14 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K07-025",
       "expression": "in front of",
       "meaningRu": "перед",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A1",
       "group": "K07",
       "firstContext": "5-directions",
@@ -14678,18 +15026,21 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-001",
       "expression": "coat",
       "meaningRu": "пальто",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "coats"
+      ],
       "example": null,
       "referenceExample": "I'm wearing a blue coat.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14699,18 +15050,21 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-002",
       "expression": "jacket",
       "meaningRu": "куртка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "jackets"
+      ],
       "example": null,
       "referenceExample": "This jacket is too small.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14720,13 +15074,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-003",
       "expression": "shoes",
       "meaningRu": "обувь, туфли",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14741,13 +15096,15 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "usageNote": "Множественное shoe",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-004",
       "expression": "trousers",
       "meaningRu": "брюки (BrE)",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14762,18 +15119,22 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "usageNote": "Обычно используется во множественном числе; a pair of …",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-005",
       "expression": "size",
       "meaningRu": "размер",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "sizes"
+      ],
       "example": null,
       "referenceExample": "What size do you need?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14783,18 +15144,21 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-006",
       "expression": "colour",
       "meaningRu": "цвет",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "colours"
+      ],
       "example": null,
       "referenceExample": "What colour is your bag?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14804,13 +15168,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-007",
       "expression": "cash",
       "meaningRu": "наличные",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14825,18 +15190,21 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-008",
       "expression": "card",
       "meaningRu": "карта",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "cards"
+      ],
       "example": null,
       "referenceExample": "Can I pay by card?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14846,18 +15214,21 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-009",
       "expression": "receipt",
       "meaningRu": "чек",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "receipts"
+      ],
       "example": null,
       "referenceExample": "Could I have a receipt?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -14867,13 +15238,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-010",
       "expression": "cheap",
       "meaningRu": "дешёвый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14894,13 +15266,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-011",
       "expression": "expensive",
       "meaningRu": "дорогой",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14921,13 +15294,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-012",
       "expression": "small",
       "meaningRu": "маленький",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14948,13 +15322,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-013",
       "expression": "big",
       "meaningRu": "большой",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14975,13 +15350,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-014",
       "expression": "quiet",
       "meaningRu": "тихий",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -14996,13 +15372,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-015",
       "expression": "busy",
       "meaningRu": "занятый, оживлённый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15017,13 +15394,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-016",
       "expression": "new",
       "meaningRu": "новый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15038,13 +15416,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-017",
       "expression": "old",
       "meaningRu": "старый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15059,13 +15438,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-018",
       "expression": "good",
       "meaningRu": "хороший",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15083,13 +15463,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-019",
       "expression": "bad",
       "meaningRu": "плохой",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15107,13 +15488,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-020",
       "expression": "ready",
       "meaningRu": "готовый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15131,13 +15513,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-021",
       "expression": "tired",
       "meaningRu": "уставший",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15154,13 +15537,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-022",
       "expression": "hungry",
       "meaningRu": "голодный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15175,13 +15559,14 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K08-023",
       "expression": "thirsty",
       "meaningRu": "испытывающий жажду",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A1",
       "group": "K08",
       "firstContext": "6-shopping",
@@ -15196,18 +15581,25 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-001",
       "expression": "work",
       "meaningRu": "работать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "work",
+        "works",
+        "worked",
+        "worked",
+        "working"
+      ],
       "example": null,
       "referenceExample": "I work in a hotel.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15225,18 +15617,22 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K09-002",
       "expression": "job",
       "meaningRu": "работа, должность",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "jobs"
+      ],
       "example": null,
       "referenceExample": "I have a new job.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15246,18 +15642,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-003",
       "expression": "office",
       "meaningRu": "офис",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "offices"
+      ],
       "example": null,
       "referenceExample": "The office opens at nine.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15267,18 +15666,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-004",
       "expression": "driver",
       "meaningRu": "водитель",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "drivers"
+      ],
       "example": null,
       "referenceExample": "The driver is here.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15288,18 +15690,21 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-005",
       "expression": "nurse",
       "meaningRu": "медсестра, медбрат",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "nurses"
+      ],
       "example": null,
       "referenceExample": "My sister is a nurse.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15309,18 +15714,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-006",
       "expression": "study",
       "meaningRu": "учиться",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "study",
+        "studies",
+        "studied",
+        "studied",
+        "studying"
+      ],
       "example": null,
       "referenceExample": "I study English every day.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15330,18 +15742,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-007",
       "expression": "learn",
       "meaningRu": "изучать, учиться",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "learn",
+        "learns",
+        "learned",
+        "learnt",
+        "learning"
+      ],
       "example": null,
       "referenceExample": "I want to learn English.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15351,13 +15770,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-008",
       "expression": "read",
       "meaningRu": "читать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15380,13 +15800,15 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "usageNote": "read /riːd/ в настоящем, /red/ в прошедшем и причастии; проверить звук",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-009",
       "expression": "write",
       "meaningRu": "писать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15409,13 +15831,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-010",
       "expression": "speak",
       "meaningRu": "говорить",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15436,18 +15859,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-011",
       "expression": "walk",
       "meaningRu": "ходить пешком",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "walk",
+        "walks",
+        "walked",
+        "walked",
+        "walking"
+      ],
       "example": null,
       "referenceExample": "I walk to work.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15463,13 +15893,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-012",
       "expression": "drive",
       "meaningRu": "водить машину",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15490,13 +15921,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-013",
       "expression": "swim",
       "meaningRu": "плавать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15517,18 +15949,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-014",
       "expression": "cook",
       "meaningRu": "готовить еду",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "cook",
+        "cooks",
+        "cooked",
+        "cooked",
+        "cooking"
+      ],
       "example": null,
       "referenceExample": "I like to cook.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15538,18 +15977,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-015",
       "expression": "watch",
       "meaningRu": "смотреть",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "watch",
+        "watches",
+        "watched",
+        "watched",
+        "watching"
+      ],
       "example": null,
       "referenceExample": "We watch films at weekends.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15559,18 +16005,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-016",
       "expression": "play",
       "meaningRu": "играть",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "play",
+        "plays",
+        "played",
+        "played",
+        "playing"
+      ],
       "example": null,
       "referenceExample": "I play tennis.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15580,18 +16033,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-017",
       "expression": "visit",
       "meaningRu": "посещать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "visit",
+        "visits",
+        "visited",
+        "visited",
+        "visiting"
+      ],
       "example": null,
       "referenceExample": "We visit friends on Sundays.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15601,18 +16061,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-018",
       "expression": "stay",
       "meaningRu": "оставаться, останавливаться",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "stay",
+        "stays",
+        "stayed",
+        "stayed",
+        "staying"
+      ],
       "example": null,
       "referenceExample": "I'll stay here for two nights.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15625,18 +16092,26 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-019",
       "expression": "travel",
       "meaningRu": "путешествовать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "travel",
+        "travels",
+        "travelled",
+        "traveled",
+        "travelling",
+        "traveling"
+      ],
       "example": null,
       "referenceExample": "I want to travel next year.",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15646,18 +16121,25 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-020",
       "expression": "arrive",
       "meaningRu": "прибывать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "arrive",
+        "arrives",
+        "arrived",
+        "arrived",
+        "arriving"
+      ],
       "example": null,
       "referenceExample": "What time do you arrive?",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -15667,13 +16149,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-021",
       "expression": "leave",
       "meaningRu": "уходить, уезжать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15694,13 +16177,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-022",
       "expression": "sleep",
       "meaningRu": "спать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15721,13 +16205,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-023",
       "expression": "get up",
       "meaningRu": "вставать",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15742,13 +16227,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K09-024",
       "expression": "go to bed",
       "meaningRu": "ложиться спать",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A1",
       "group": "K09",
       "firstContext": "8-social",
@@ -15763,13 +16249,14 @@
       "reviewContexts": [
         "8-social-return",
         "9-home"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-001",
       "expression": "and",
       "meaningRu": "и",
-      "kind": "pending_pos_review",
+      "kind": "conjunction",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15788,13 +16275,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-002",
       "expression": "but",
       "meaningRu": "но",
-      "kind": "pending_pos_review",
+      "kind": "conjunction",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15813,13 +16301,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-003",
       "expression": "because",
       "meaningRu": "потому что",
-      "kind": "pending_pos_review",
+      "kind": "conjunction",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15838,13 +16327,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-004",
       "expression": "so",
       "meaningRu": "поэтому",
-      "kind": "pending_pos_review",
+      "kind": "conjunction",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15863,13 +16353,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-005",
       "expression": "or",
       "meaningRu": "или",
-      "kind": "pending_pos_review",
+      "kind": "conjunction",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15888,13 +16379,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-006",
       "expression": "again",
       "meaningRu": "снова",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15911,13 +16403,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-007",
       "expression": "slowly",
       "meaningRu": "медленно",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15934,13 +16427,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-008",
       "expression": "together",
       "meaningRu": "вместе",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15957,13 +16451,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-009",
       "expression": "now",
       "meaningRu": "сейчас",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -15984,13 +16479,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K10-010",
       "expression": "then",
       "meaningRu": "затем",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K10",
       "firstContext": "cross-core",
@@ -16009,13 +16505,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-001",
       "expression": "all",
       "meaningRu": "все, весь",
-      "kind": "pending_pos_review",
+      "kind": "determiner",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16032,13 +16529,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-002",
       "expression": "every",
       "meaningRu": "каждый",
-      "kind": "pending_pos_review",
+      "kind": "determiner",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16055,13 +16553,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-003",
       "expression": "many",
       "meaningRu": "много (исчисл.)",
-      "kind": "pending_pos_review",
+      "kind": "determiner",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16078,13 +16577,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-004",
       "expression": "much",
       "meaningRu": "много (неисчисл.)",
-      "kind": "pending_pos_review",
+      "kind": "determiner",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16101,13 +16601,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-005",
       "expression": "very",
       "meaningRu": "очень",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16124,13 +16625,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-006",
       "expression": "more",
       "meaningRu": "больше",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16147,13 +16649,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-007",
       "expression": "half",
       "meaningRu": "половина",
-      "kind": "pending_pos_review",
+      "kind": "determiner",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16170,18 +16673,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-008",
       "expression": "weekend",
       "meaningRu": "выходные",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "weekends"
+      ],
       "example": null,
       "referenceExample": "at the weekend",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16193,13 +16699,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K11-009",
       "expression": "with",
       "meaningRu": "с",
-      "kind": "pending_pos_review",
+      "kind": "preposition",
       "band": "A1",
       "group": "K11",
       "firstContext": "cross-core",
@@ -16216,18 +16723,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-001",
       "expression": "head",
       "meaningRu": "голова",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "heads"
+      ],
       "example": null,
       "referenceExample": "my head",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16239,18 +16749,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-002",
       "expression": "face",
       "meaningRu": "лицо",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "faces"
+      ],
       "example": null,
       "referenceExample": "wash your face",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16262,18 +16775,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-003",
       "expression": "eye",
       "meaningRu": "глаз",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "eyes"
+      ],
       "example": null,
       "referenceExample": "blue eyes",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16285,18 +16801,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-004",
       "expression": "ear",
       "meaningRu": "ухо",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "ears"
+      ],
       "example": null,
       "referenceExample": "left ear",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16308,18 +16827,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-005",
       "expression": "nose",
       "meaningRu": "нос",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "noses"
+      ],
       "example": null,
       "referenceExample": "a red nose",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16331,18 +16853,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-006",
       "expression": "mouth",
       "meaningRu": "рот",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "mouths"
+      ],
       "example": null,
       "referenceExample": "open your mouth",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16354,18 +16879,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-007",
       "expression": "hand",
       "meaningRu": "кисть руки",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "hands"
+      ],
       "example": null,
       "referenceExample": "left hand",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16377,18 +16905,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-008",
       "expression": "arm",
       "meaningRu": "рука от плеча",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "arms"
+      ],
       "example": null,
       "referenceExample": "raise your arm",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16400,18 +16931,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-009",
       "expression": "leg",
       "meaningRu": "нога",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "legs"
+      ],
       "example": null,
       "referenceExample": "my left leg",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16423,13 +16957,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-010",
       "expression": "foot",
       "meaningRu": "ступня",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16448,13 +16983,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-011",
       "expression": "hair",
       "meaningRu": "волосы (неисчисл.)",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16471,13 +17007,15 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-012",
       "expression": "tooth",
       "meaningRu": "зуб",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16496,18 +17034,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-013",
       "expression": "hat",
       "meaningRu": "шляпа, головной убор",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "hats"
+      ],
       "example": null,
       "referenceExample": "wear a hat",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16519,18 +17060,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-014",
       "expression": "dress",
       "meaningRu": "платье",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "dresses"
+      ],
       "example": null,
       "referenceExample": "a blue dress",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16542,18 +17086,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-015",
       "expression": "skirt",
       "meaningRu": "юбка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "skirts"
+      ],
       "example": null,
       "referenceExample": "a long skirt",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16565,18 +17112,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-016",
       "expression": "sock",
       "meaningRu": "носок",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "socks"
+      ],
       "example": null,
       "referenceExample": "a pair of socks",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16588,13 +17138,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-017",
       "expression": "boots",
       "meaningRu": "ботинки, сапоги",
-      "kind": "pending_pos_review",
+      "kind": "plural",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16611,13 +17162,15 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "usageNote": "Множественное boot",
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-018",
       "expression": "wear",
       "meaningRu": "носить одежду",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16640,13 +17193,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-019",
       "expression": "snow",
       "meaningRu": "снег",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16663,13 +17217,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-020",
       "expression": "sun",
       "meaningRu": "солнце",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16686,13 +17241,15 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-021",
       "expression": "wind",
       "meaningRu": "ветер",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16709,18 +17266,22 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-023",
       "expression": "cloud",
       "meaningRu": "облако",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "clouds"
+      ],
       "example": null,
       "referenceExample": "a dark cloud",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16732,13 +17293,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-024",
       "expression": "sky",
       "meaningRu": "небо",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16755,18 +17317,22 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-025",
       "expression": "tree",
       "meaningRu": "дерево",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "trees"
+      ],
       "example": null,
       "referenceExample": "a tall tree",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16778,18 +17344,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-026",
       "expression": "flower",
       "meaningRu": "цветок",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "flowers"
+      ],
       "example": null,
       "referenceExample": "a yellow flower",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16801,18 +17370,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-027",
       "expression": "garden",
       "meaningRu": "сад",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "gardens"
+      ],
       "example": null,
       "referenceExample": "in the garden",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16824,13 +17396,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-028",
       "expression": "grass",
       "meaningRu": "трава",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16847,18 +17420,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-029",
       "expression": "dog",
       "meaningRu": "собака",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "dogs"
+      ],
       "example": null,
       "referenceExample": "walk the dog",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16870,18 +17446,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-030",
       "expression": "cat",
       "meaningRu": "кошка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "cats"
+      ],
       "example": null,
       "referenceExample": "a black cat",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16893,18 +17472,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-031",
       "expression": "bird",
       "meaningRu": "птица",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "birds"
+      ],
       "example": null,
       "referenceExample": "a little bird",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16916,18 +17498,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-032",
       "expression": "horse",
       "meaningRu": "лошадь",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "horses"
+      ],
       "example": null,
       "referenceExample": "ride a horse",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16939,18 +17524,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-033",
       "expression": "beach",
       "meaningRu": "пляж",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "beaches"
+      ],
       "example": null,
       "referenceExample": "at the beach",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -16962,13 +17550,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-034",
       "expression": "sea",
       "meaningRu": "море",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -16985,18 +17574,22 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-035",
       "expression": "river",
       "meaningRu": "река",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "rivers"
+      ],
       "example": null,
       "referenceExample": "cross the river",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17008,18 +17601,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-036",
       "expression": "mountain",
       "meaningRu": "гора",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "mountains"
+      ],
       "example": null,
       "referenceExample": "a high mountain",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17031,18 +17627,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-037",
       "expression": "flat",
       "meaningRu": "квартира (BrE)",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "flats"
+      ],
       "example": null,
       "referenceExample": "a small flat",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17054,18 +17653,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-038",
       "expression": "house",
       "meaningRu": "дом",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "houses"
+      ],
       "example": null,
       "referenceExample": "a large house",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17077,18 +17679,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-039",
       "expression": "wall",
       "meaningRu": "стена",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "walls"
+      ],
       "example": null,
       "referenceExample": "on the wall",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17100,18 +17705,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-040",
       "expression": "picture",
       "meaningRu": "картинка, фотография",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "pictures"
+      ],
       "example": null,
       "referenceExample": "a picture of my family",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17123,13 +17731,14 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-041",
       "expression": "light",
       "meaningRu": "свет; лампа по контексту",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
@@ -17146,18 +17755,22 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K12-042",
       "expression": "sofa",
       "meaningRu": "диван",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "sofas"
+      ],
       "example": null,
       "referenceExample": "sit on the sofa",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17169,18 +17782,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-044",
       "expression": "fridge",
       "meaningRu": "холодильник",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "fridges"
+      ],
       "example": null,
       "referenceExample": "in the fridge",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17192,18 +17808,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-045",
       "expression": "plate",
       "meaningRu": "тарелка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "plates"
+      ],
       "example": null,
       "referenceExample": "a clean plate",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17215,18 +17834,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-046",
       "expression": "spoon",
       "meaningRu": "ложка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "spoons"
+      ],
       "example": null,
       "referenceExample": "a soup spoon",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17238,18 +17860,21 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K12-047",
       "expression": "fork",
       "meaningRu": "вилка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A1",
       "group": "K12",
       "firstContext": "cross-core",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "forks"
+      ],
       "example": null,
       "referenceExample": "a knife and fork",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17261,18 +17886,25 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-001",
       "expression": "introduce",
       "meaningRu": "представлять кого-либо",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "introduce",
+        "introduces",
+        "introduced",
+        "introduced",
+        "introducing"
+      ],
       "example": null,
       "referenceExample": "introduce yourself",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17281,18 +17913,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-002",
       "expression": "invitation",
       "meaningRu": "приглашение",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "invitations"
+      ],
       "example": null,
       "referenceExample": "accept an invitation",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17301,18 +17936,25 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-003",
       "expression": "celebrate",
       "meaningRu": "праздновать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "celebrate",
+        "celebrates",
+        "celebrated",
+        "celebrated",
+        "celebrating"
+      ],
       "example": null,
       "referenceExample": "celebrate a birthday",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17321,18 +17963,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-004",
       "expression": "host",
       "meaningRu": "хозяин, принимающий гостей",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "hosts"
+      ],
       "example": null,
       "referenceExample": "a friendly host",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17341,18 +17986,22 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K13-005",
       "expression": "occasion",
       "meaningRu": "случай, особое событие",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "occasions"
+      ],
       "example": null,
       "referenceExample": "a special occasion",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17361,18 +18010,22 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K13-006",
       "expression": "surprise",
       "meaningRu": "сюрприз",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "surprises"
+      ],
       "example": null,
       "referenceExample": "a pleasant surprise",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17381,18 +18034,22 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K13-007",
       "expression": "present",
       "meaningRu": "подарок",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "presents"
+      ],
       "example": null,
       "referenceExample": "a birthday present",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17401,18 +18058,26 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending",
+      "usageNote": "Значение ограничено данным контекстом; исчисляемость и другие значения сверить перед созданием задания."
     },
     {
       "id": "L-K13-008",
       "expression": "wrap",
       "meaningRu": "заворачивать",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "wrap",
+        "wraps",
+        "wrapped",
+        "wrapped",
+        "wrapping"
+      ],
       "example": null,
       "referenceExample": "wrap a present",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17421,18 +18086,25 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-009",
       "expression": "tidy",
       "meaningRu": "приводить в порядок",
-      "kind": "pending_pos_review",
+      "kind": "verb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "tidy",
+        "tidies",
+        "tidied",
+        "tidied",
+        "tidying"
+      ],
       "example": null,
       "referenceExample": "tidy your room",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17441,13 +18113,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-010",
       "expression": "laundry",
       "meaningRu": "стирка, бельё",
-      "kind": "pending_pos_review",
+      "kind": "mass",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17461,18 +18134,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-011",
       "expression": "washing machine",
       "meaningRu": "стиральная машина",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "washing machines"
+      ],
       "example": null,
       "referenceExample": "use a washing machine",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17481,18 +18157,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-012",
       "expression": "dishwasher",
       "meaningRu": "посудомоечная машина",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "dishwashers"
+      ],
       "example": null,
       "referenceExample": "load the dishwasher",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17501,18 +18180,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-013",
       "expression": "vacuum cleaner",
       "meaningRu": "пылесос",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "vacuum cleaners"
+      ],
       "example": null,
       "referenceExample": "use the vacuum cleaner",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17521,18 +18203,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-014",
       "expression": "shelf",
       "meaningRu": "полка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "shelves"
+      ],
       "example": null,
       "referenceExample": "on the top shelf",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17541,18 +18226,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-015",
       "expression": "drawer",
       "meaningRu": "выдвижной ящик",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "drawers"
+      ],
       "example": null,
       "referenceExample": "in a drawer",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17561,18 +18249,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-016",
       "expression": "curtain",
       "meaningRu": "занавеска",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "curtains"
+      ],
       "example": null,
       "referenceExample": "close the curtains",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17581,18 +18272,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-017",
       "expression": "blanket",
       "meaningRu": "одеяло",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "blankets"
+      ],
       "example": null,
       "referenceExample": "a warm blanket",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17601,18 +18295,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-018",
       "expression": "pillow",
       "meaningRu": "подушка",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "pillows"
+      ],
       "example": null,
       "referenceExample": "an extra pillow",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17621,18 +18318,21 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-019",
       "expression": "mirror",
       "meaningRu": "зеркало",
-      "kind": "pending_pos_review",
+      "kind": "count",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
       "targetMode": "production",
-      "forms": [],
+      "forms": [
+        "mirrors"
+      ],
       "example": null,
       "referenceExample": "look in the mirror",
       "referenceExampleStatus": "not_checked_for_grammar_dependencies",
@@ -17641,13 +18341,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-020",
       "expression": "comfortable",
       "meaningRu": "удобный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17661,13 +18362,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-021",
       "expression": "uncomfortable",
       "meaningRu": "неудобный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17681,13 +18383,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-022",
       "expression": "safe",
       "meaningRu": "безопасный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17701,13 +18404,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-023",
       "expression": "dangerous",
       "meaningRu": "опасный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17721,13 +18425,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-024",
       "expression": "strange",
       "meaningRu": "странный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17741,13 +18446,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-025",
       "expression": "usual",
       "meaningRu": "обычный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17761,13 +18467,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-026",
       "expression": "different",
       "meaningRu": "разный, отличающийся",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17781,13 +18488,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-027",
       "expression": "similar",
       "meaningRu": "похожий",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17801,13 +18509,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-028",
       "expression": "possible",
       "meaningRu": "возможный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17821,13 +18530,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-029",
       "expression": "impossible",
       "meaningRu": "невозможный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17841,13 +18551,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-030",
       "expression": "important",
       "meaningRu": "важный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17861,13 +18572,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-031",
       "expression": "necessary",
       "meaningRu": "необходимый",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17881,13 +18593,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-032",
       "expression": "useful",
       "meaningRu": "полезный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17901,13 +18614,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-033",
       "expression": "careful",
       "meaningRu": "осторожный, внимательный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17921,13 +18635,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-034",
       "expression": "worried",
       "meaningRu": "обеспокоенный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17941,13 +18656,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-035",
       "expression": "excited",
       "meaningRu": "взволнованный в положительном смысле",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17961,13 +18677,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-036",
       "expression": "bored",
       "meaningRu": "испытывающий скуку",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -17981,13 +18698,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-037",
       "expression": "boring",
       "meaningRu": "скучный",
-      "kind": "pending_pos_review",
+      "kind": "adjective",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18001,13 +18719,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-038",
       "expression": "interested in",
       "meaningRu": "заинтересованный в",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18021,13 +18740,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-039",
       "expression": "nearly",
       "meaningRu": "почти",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18041,13 +18761,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-040",
       "expression": "still",
       "meaningRu": "всё ещё",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18061,13 +18782,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-041",
       "expression": "recently",
       "meaningRu": "недавно",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18081,13 +18803,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-042",
       "expression": "soon",
       "meaningRu": "скоро",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18101,13 +18824,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-043",
       "expression": "especially",
       "meaningRu": "особенно",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18121,13 +18845,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-044",
       "expression": "maybe",
       "meaningRu": "может быть",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18141,13 +18866,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-045",
       "expression": "probably",
       "meaningRu": "вероятно",
-      "kind": "pending_pos_review",
+      "kind": "adverb",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18161,13 +18887,14 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-K13-046",
       "expression": "instead of",
       "meaningRu": "вместо",
-      "kind": "pending_pos_review",
+      "kind": "chunk",
       "band": "A2",
       "group": "K13",
       "firstContext": "9-home-return",
@@ -18181,7 +18908,8 @@
       "audioStatus": "not_produced",
       "reviewContexts": [
         "a2-new-context"
-      ]
+      ],
+      "editorialStatus": "first_pass_pos_and_forms; expert_review_pending"
     },
     {
       "id": "L-Z01-001",
@@ -18219,9 +18947,7 @@
       "forms": [],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "G78"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "0-pack",
@@ -18484,9 +19210,7 @@
       ],
       "example": null,
       "source": "author_selection",
-      "grammarLinks": [
-        "G52"
-      ],
+      "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "0-pack",
@@ -18541,6 +19265,114 @@
         "2-taxi",
         "4-food",
         "8-social"
+      ]
+    },
+    {
+      "id": "L-Z02-006",
+      "expression": "live",
+      "meaningRu": "жить, проживать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "Z02",
+      "firstContext": "8-social",
+      "targetMode": "production",
+      "forms": [
+        "live",
+        "lives",
+        "lived",
+        "lived",
+        "living"
+      ],
+      "example": "I live here.",
+      "source": "author_selection",
+      "grammarLinks": [
+        "G22",
+        "G28",
+        "G82"
+      ],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "a2-new-context"
+      ]
+    },
+    {
+      "id": "L-Z02-007",
+      "expression": "food",
+      "meaningRu": "еда, продукты питания",
+      "kind": "mass",
+      "band": "A1",
+      "group": "Z02",
+      "firstContext": "4-food",
+      "targetMode": "production",
+      "forms": [],
+      "example": null,
+      "source": "author_selection",
+      "grammarLinks": [
+        "G79"
+      ],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "a2-new-context"
+      ]
+    },
+    {
+      "id": "L-Z02-008",
+      "expression": "never",
+      "meaningRu": "никогда (частота привычного действия)",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "Z02",
+      "firstContext": "cross-time",
+      "targetMode": "production",
+      "forms": [],
+      "example": null,
+      "source": "author_selection",
+      "grammarLinks": [
+        "G44"
+      ],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "a2-new-context"
+      ]
+    },
+    {
+      "id": "L-Z02-009",
+      "expression": "right",
+      "meaningRu": "направо, справа",
+      "kind": "direction",
+      "band": "A1",
+      "group": "Z02",
+      "firstContext": "5-directions",
+      "targetMode": "production",
+      "forms": [],
+      "example": null,
+      "source": "author_selection",
+      "grammarLinks": [
+        "G45"
+      ],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "a2-new-context"
+      ]
+    },
+    {
+      "id": "L-Z02-010",
+      "expression": "better",
+      "meaningRu": "лучше, сравнительная форма good",
+      "kind": "comparison",
+      "band": "A1",
+      "group": "Z02",
+      "firstContext": "6-shopping",
+      "targetMode": "production",
+      "forms": [],
+      "example": null,
+      "source": "author_selection",
+      "grammarLinks": [
+        "G49"
+      ],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "a2-new-context"
       ]
     }
   ],
@@ -18671,8 +19503,7 @@
         {
           "label": "one way",
           "lexicalIds": [
-            "L-P02-001",
-            "L-D02-003"
+            "L-P02-001"
           ],
           "generator": null
         },
@@ -18687,7 +19518,6 @@
       "additionalLexicalIds": [],
       "lexicalIds": [
         "L-P02-001",
-        "L-D02-003",
         "L-P02-002"
       ]
     },
@@ -18889,8 +19719,7 @@
         {
           "label": "you",
           "lexicalIds": [
-            "L-P06-002",
-            "L-A07-002"
+            "L-P06-002"
           ],
           "generator": null
         }
@@ -18898,8 +19727,7 @@
       "additionalLexicalIds": [],
       "lexicalIds": [
         "L-P06-001",
-        "L-P06-002",
-        "L-A07-002"
+        "L-P06-002"
       ]
     },
     {
@@ -19064,8 +19892,7 @@
         {
           "label": "that",
           "lexicalIds": [
-            "L-A02-002",
-            "L-E09-006"
+            "L-A02-002"
           ],
           "generator": null
         },
@@ -19088,7 +19915,6 @@
       "lexicalIds": [
         "L-A02-001",
         "L-A02-002",
-        "L-E09-006",
         "L-P04-002",
         "L-P04-001"
       ]
@@ -19691,7 +20517,9 @@
       "sourceLabelLinks": [
         {
           "label": "live",
-          "lexicalIds": [],
+          "lexicalIds": [
+            "L-Z02-006"
+          ],
           "generator": null
         },
         {
@@ -19711,6 +20539,7 @@
       ],
       "additionalLexicalIds": [],
       "lexicalIds": [
+        "L-Z02-006",
         "L-K09-001",
         "L-A01-008"
       ]
@@ -19899,7 +20728,9 @@
         },
         {
           "label": "live",
-          "lexicalIds": [],
+          "lexicalIds": [
+            "L-Z02-006"
+          ],
           "generator": null
         },
         {
@@ -19920,6 +20751,7 @@
       "additionalLexicalIds": [],
       "lexicalIds": [
         "L-A03-002",
+        "L-Z02-006",
         "L-A03-001",
         "L-P07-001"
       ]
@@ -20569,7 +21401,7 @@
         {
           "label": "never",
           "lexicalIds": [
-            "L-E09-013"
+            "L-Z02-008"
           ],
           "generator": null
         },
@@ -20585,7 +21417,7 @@
       "lexicalIds": [
         "L-K06-015",
         "L-K06-014",
-        "L-E09-013",
+        "L-Z02-008",
         "L-K09-011"
       ]
     },
@@ -20623,7 +21455,7 @@
         {
           "label": "right",
           "lexicalIds": [
-            "L-E03-013"
+            "L-Z02-009"
           ],
           "generator": null
         },
@@ -20657,7 +21489,7 @@
         "L-K07-014",
         "L-K07-022",
         "L-K07-019",
-        "L-E03-013",
+        "L-Z02-009",
         "L-K07-020",
         "L-K07-023",
         "L-K07-024",
@@ -20794,7 +21626,7 @@
         {
           "label": "better",
           "lexicalIds": [
-            "L-E02-011"
+            "L-Z02-010"
           ],
           "generator": null
         },
@@ -20812,7 +21644,7 @@
         "L-K08-013",
         "L-K08-010",
         "L-K08-011",
-        "L-E02-011",
+        "L-Z02-010",
         "L-C04-001"
       ]
     },
@@ -20876,7 +21708,6 @@
         {
           "label": "cold",
           "lexicalIds": [
-            "L-M01-004",
             "L-Z01-001"
           ],
           "generator": null
@@ -20900,7 +21731,6 @@
       "lexicalIds": [
         "L-E02-009",
         "L-E02-010",
-        "L-M01-004",
         "L-Z01-001",
         "L-Z02-004",
         "L-K04-005"
@@ -20919,8 +21749,7 @@
         {
           "label": "home",
           "lexicalIds": [
-            "L-C04-004",
-            "L-Z02-003"
+            "L-C04-004"
           ],
           "generator": null
         },
@@ -20936,7 +21765,6 @@
       "lexicalIds": [
         "L-K06-003",
         "L-C04-004",
-        "L-Z02-003",
         "L-A01-008"
       ]
     },
@@ -21190,8 +22018,7 @@
         {
           "label": "could",
           "lexicalIds": [
-            "L-E02-002",
-            "L-B01-008"
+            "L-E02-002"
           ],
           "generator": null
         },
@@ -21213,7 +22040,6 @@
       "additionalLexicalIds": [],
       "lexicalIds": [
         "L-E02-002",
-        "L-B01-008",
         "L-K02-020",
         "L-A07-001"
       ]
@@ -21826,8 +22652,7 @@
         {
           "label": "rain",
           "lexicalIds": [
-            "L-E09-017",
-            "L-Z01-002"
+            "L-E09-017"
           ],
           "generator": null
         },
@@ -21843,7 +22668,6 @@
       "lexicalIds": [
         "L-E09-005",
         "L-E09-017",
-        "L-Z01-002",
         "L-K09-018"
       ]
     },
@@ -21866,7 +22690,9 @@
         },
         {
           "label": "food",
-          "lexicalIds": [],
+          "lexicalIds": [
+            "L-Z02-007"
+          ],
           "generator": null
         },
         {
@@ -21895,6 +22721,7 @@
       "lexicalIds": [
         "L-K07-015",
         "L-S01-018",
+        "L-Z02-007",
         "L-E09-006",
         "L-E09-007",
         "L-E09-008"
@@ -21977,7 +22804,9 @@
       "sourceLabelLinks": [
         {
           "label": "live",
-          "lexicalIds": [],
+          "lexicalIds": [
+            "L-Z02-006"
+          ],
           "generator": null
         },
         {
@@ -22015,6 +22844,7 @@
       ],
       "additionalLexicalIds": [],
       "lexicalIds": [
+        "L-Z02-006",
         "L-B01-001",
         "L-B01-002",
         "L-C02-001",
@@ -22191,7 +23021,6 @@
         {
           "label": "may",
           "lexicalIds": [
-            "L-C02-005",
             "L-B01-006"
           ],
           "generator": null
@@ -22214,7 +23043,6 @@
       "additionalLexicalIds": [],
       "lexicalIds": [
         "L-B01-007",
-        "L-C02-005",
         "L-B01-006",
         "L-B01-008",
         "L-E09-017"
@@ -22503,119 +23331,34 @@
     }
   ],
   "validation": {
-    "entries": 780,
-    "distinctWrittenExpressions": 738,
+    "entries": 785,
+    "distinctWrittenExpressions": 740,
     "groups": 61,
     "bands": {
       "R": 82,
-      "A1": 512,
+      "A1": 517,
       "A2": 164,
       "B1": 22
     },
-    "recognition": 51,
-    "production": 729,
+    "recognition": 48,
+    "production": 737,
     "sourceReuse": 292,
     "grammarNodes": 97,
     "grammarNodesWithLinks": 97,
     "sourceLabels": 328,
-    "unresolvedLabels": [
-      [
-        "G22",
-        "live"
-      ],
-      [
-        "G28",
-        "live"
-      ],
-      [
-        "G79",
-        "food"
-      ],
-      [
-        "G82",
-        "live"
-      ]
-    ],
-    "ambiguousLabels": [
-      [
-        "F04",
-        "one way",
-        [
-          "L-P02-001",
-          "L-D02-003"
-        ]
-      ],
-      [
-        "G01",
-        "you",
-        [
-          "L-P06-002",
-          "L-A07-002"
-        ]
-      ],
-      [
-        "G06",
-        "that",
-        [
-          "L-A02-002",
-          "L-E09-006"
-        ]
-      ],
-      [
-        "G38",
-        "any",
-        [
-          "L-R02-003",
-          "L-R02-004"
-        ]
-      ],
-      [
-        "G51",
-        "cold",
-        [
-          "L-M01-004",
-          "L-Z01-001"
-        ]
-      ],
-      [
-        "G52",
-        "home",
-        [
-          "L-C04-004",
-          "L-Z02-003"
-        ]
-      ],
-      [
-        "G61",
-        "could",
-        [
-          "L-E02-002",
-          "L-B01-008"
-        ]
-      ],
-      [
-        "G78",
-        "rain",
-        [
-          "L-E09-017",
-          "L-Z01-002"
-        ]
-      ],
-      [
-        "G88",
-        "may",
-        [
-          "L-C02-005",
-          "L-B01-006"
-        ]
-      ]
-    ],
+    "unresolvedLabels": [],
+    "ambiguousLabels": [],
     "missions": 10,
     "uniqueIds": true,
     "allLexicalReferencesExist": true,
     "allMissionGroupsExist": true,
-    "legacyMorphologyReviewPending": 292,
+    "legacyMorphologyReviewPending": 0,
     "recordingsProduced": 0,
-    "releaseReady": false
+    "releaseReady": false,
+    "forwardBandLinks": [],
+    "legacyMorphologyFirstPass": 292,
+    "aliasesExcludedFromNewSenseCount": 1,
+    "structuralChecksPassed": true,
+    "expertReviewPending": true
   }
 }
