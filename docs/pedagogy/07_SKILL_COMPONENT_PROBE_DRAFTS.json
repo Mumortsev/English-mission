@@ -3709,9 +3709,9 @@
       "chapter": 7,
       "band": "A1",
       "modality": "R",
-      "prompt": "Найди карточку товара по его названию.",
+      "prompt": "Тебе нужна рубашка. Найди соответствующую карточку товара среди подписей.",
       "stimulus": "Shoes / Shirt / Bag",
-      "hiddenMeaning": "shirt (роль: нужна рубашка)",
+      "hiddenMeaning": "shirt",
       "referenceEvidence": [
         {
           "pathId": "S-SHP-01",
@@ -4780,9 +4780,9 @@
       "chapter": 12,
       "band": "A2",
       "modality": "L",
-      "prompt": "Выбери время обещанного звонка по аудио.",
+      "prompt": "Звонок запланирован утром. По аудио выбери время из 08:00, 09:00 и 10:00.",
       "stimulus": "I'll call you at nine.",
-      "hiddenMeaning": "09:00 or 21:00 if context supplied; nine",
+      "hiddenMeaning": "09:00",
       "referenceEvidence": [
         {
           "pathId": "C042",
@@ -6149,8 +6149,8 @@
       "chapter": 15,
       "band": "A2",
       "modality": "S",
-      "prompt": "Мастер может прийти в среду, тебе подходит. Подтверди.",
-      "stimulus": "Wednesday is OK for me.",
+      "prompt": "Мастер предлагает среду, тебе подходит. Подтверди день визита.",
+      "stimulus": "Can I come on Wednesday?",
       "hiddenMeaning": "agreement to Wednesday",
       "referenceEvidence": [
         {
