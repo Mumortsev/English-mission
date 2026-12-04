@@ -1,8 +1,8 @@
 {
-  "version": "2.0-draft",
+  "version": "2.0",
   "foundationCommit": "5dc4fe7689e06c4a71f2aef234a16a83f0737687",
   "grammarCommit": "be56a159062ad0589f0b028910f75e090678e1ad",
-  "status": "stage03_revision_in_progress",
+  "status": "author_project_specification_complete_external_validation_pending",
   "schema": {
     "kind": "Лексическая/грамматическая категория; предварительная морфологическая разметка, требующая экспертной проверки",
     "targetMode": "Планируемое узнавание или самостоятельное употребление, не доказательство владения",
@@ -45339,34 +45339,51 @@
     }
   ],
   "validation": {
-    "entries": 785,
-    "distinctWrittenExpressions": 740,
-    "groups": 61,
+    "entries": 998,
+    "distinctWrittenExpressions": 930,
+    "aliases": 1,
+    "groups": 67,
+    "verbs": 137,
     "bands": {
-      "R": 82,
-      "A1": 517,
-      "A2": 164,
-      "B1": 22
+      "R": 84,
+      "A1": 650,
+      "A2": 241,
+      "B1": 23
     },
-    "recognition": 48,
-    "production": 737,
-    "sourceReuse": 292,
-    "grammarNodes": 97,
-    "grammarNodesWithLinks": 97,
-    "sourceLabels": 328,
-    "unresolvedLabels": [],
-    "ambiguousLabels": [],
-    "missions": 10,
-    "uniqueIds": true,
-    "allLexicalReferencesExist": true,
-    "allMissionGroupsExist": true,
-    "legacyMorphologyReviewPending": 0,
-    "recordingsProduced": 0,
+    "modes": {
+      "recognition": 51,
+      "production": 947
+    },
+    "examples": 998,
+    "pronunciationRecords": 998,
+    "verbFormCandidates": 698,
+    "microBindings": 354,
+    "directModelLexicalIds": 372,
+    "coverageRows": 998,
+    "coveredOutcomes": 34,
+    "exitCriticalSlots": 25,
+    "ngslMatches": 649,
+    "cefrJMatches": 833,
+    "top100": 99,
+    "top300": 265,
+    "structuralChecks": 42,
+    "regressionChecks": 12,
+    "allPassed": true,
     "releaseReady": false,
-    "forwardBandLinks": [],
-    "legacyMorphologyFirstPass": 292,
-    "aliasesExcludedFromNewSenseCount": 1,
-    "structuralChecksPassed": true,
-    "expertReviewPending": true
-  }
+    "recordingsProduced": 0,
+    "expertReviewPending": true,
+    "individualEVPVerification": false,
+    "scope": "Author design structural and contract checks; not independent linguistic or learner validation"
+  },
+  "authoringPolicy": "Stage03 author lexical model; exact stage02 micro example/transfer model bindings in 03_MICRO_LEXICAL_BINDINGS.json, domain coverage and practice plans in 03_LEXICAL_CURRICULUM_COVERAGE.json. Legacy grammarLinks, grammarBindings and missionPools are historical parent pools, never runtime hard gates. Lexical records are senses, forms and expressions, not count of unique words.",
+  "revisionFiles": [
+    "03_LEXICAL_CATALOGUE.md",
+    "03_MICRO_LEXICAL_BINDINGS.json",
+    "03_LEXICAL_CURRICULUM_COVERAGE.json",
+    "03_LEXICAL_REFERENCE_REVIEW.json",
+    "03_PRONUNCIATION_CANDIDATES.json",
+    "03_VERB_FORM_PRONUNCIATION.json",
+    "03_VALIDATE_LEXICAL.mjs",
+    "03_LEXICAL_VALIDATION.json"
+  ]
 }
