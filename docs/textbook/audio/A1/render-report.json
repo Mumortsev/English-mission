@@ -594,6 +594,342 @@
     "source_text_sha256": "8b4f591bb45cc146bc1ddb4bcda374d93ed567cfc6ee546eb513bd787cda4bdc",
     "listening_review": "pending"
   },
+  "A1-DIALOG-003-HELP": {
+    "duration_seconds": 2.1,
+    "bytes": 17516,
+    "sha256": "fd5a5c4f1dc00269ba789cfc1cca53a2f73dbe91cb768ebbdfcdf8c934acf1f2",
+    "source_text_sha256": "c87dd008e914cecb2fc7f511e32c5d98307700cad879f7fa3b243f439ec1db6a",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-003-T1": {
+    "duration_seconds": 3.83,
+    "bytes": 31340,
+    "sha256": "54dbff9c597da96354c7b82eba3f7239c97074bb7489a5872e17921a150ff629",
+    "source_text_sha256": "fbf9b547bdc2d657ec50b941338cfdf3bed9a0bc59957e832b99b67958dedf3a",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-003-T2": {
+    "duration_seconds": 3.44,
+    "bytes": 28268,
+    "sha256": "2afa1ae16235db6ac4b584b6c1a046e00740bfb6c06135bd3bd697d676cd70e2",
+    "source_text_sha256": "2c1ee51719c7c181485592b8eb142241f643aa5310b649dd22054f61bb8ec2e3",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-003-T3": {
+    "duration_seconds": 3.17,
+    "bytes": 26156,
+    "sha256": "00ae72aa4032e21c7f91fedc00ccc0b8029dced5ee48dbd9e6835d6482a2d39b",
+    "source_text_sha256": "d677271e267436e4f0981a8346cc54a54e1a0014748a2733eb31d6d7cf6d1960",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-007-HELP": {
+    "duration_seconds": 2.27,
+    "bytes": 18860,
+    "sha256": "bc73cb36eb077593895a4534439d4288a210ddee30c1f3da929e83439bb4da1a",
+    "source_text_sha256": "2682d859bb0774a934f88ca22ee478f50c13a8908f0d9c0573dd21da01953e26",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-007-T1": {
+    "duration_seconds": 2.8,
+    "bytes": 23084,
+    "sha256": "21025155211a8a7e02dc06dc7fb3bb676d16dde9522b91022b0303bbeb93d731",
+    "source_text_sha256": "25e7737ffb88469b06a31af0b3e6802e000fb9fb8d248f401a43ba31d635f98b",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-007-T2": {
+    "duration_seconds": 3.66,
+    "bytes": 29996,
+    "sha256": "55cd0b802d53df2843e8782de4438ff1ff13e8092ca404240f6e5b02b207d79b",
+    "source_text_sha256": "66b0fa4f0c06a617fc29183048ad6687c7418c4f2e75bddc52cf413739fc5cdf",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-007-T3": {
+    "duration_seconds": 3.0,
+    "bytes": 24620,
+    "sha256": "ed7ac1787a862bdf3acf574d8f98c5f3f93fe4a1eaf9632daaf3c9614a2f62b2",
+    "source_text_sha256": "489411da17e4a5d01cf5ada9fd00be1a7444e62a681791505f63fc3e467b89d1",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-011-HELP": {
+    "duration_seconds": 1.88,
+    "bytes": 15788,
+    "sha256": "0becd14d7d01292a28a022aff47d99f2e56f81a8084dba4b97e93ac738bcbe19",
+    "source_text_sha256": "0343b999fa17115f8b70c357e991baf361e06d83377f19673fe59b4d86bc03ff",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-011-T1": {
+    "duration_seconds": 2.25,
+    "bytes": 18668,
+    "sha256": "3ae338ab2837ab229f6a4170cdb377103026833f022f14747f634bae49858efa",
+    "source_text_sha256": "07c17f3505b7554db9e5739f84f07ef049c91af277743bd70b732bc10bb22654",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-011-T2": {
+    "duration_seconds": 3.49,
+    "bytes": 28652,
+    "sha256": "16e10a568a01eaeaf6675dd9ebec4ca124dc5cb8b11d4f50af9990307af01b60",
+    "source_text_sha256": "6eddbc56c283836a992ab55c2853c34d97f3229a60b63696ffd889c56d0f512e",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-011-T3": {
+    "duration_seconds": 3.42,
+    "bytes": 28076,
+    "sha256": "05606503cb9b7d82efb5a46940fc68eacb5eb798af32306874e46ee1c10e3969",
+    "source_text_sha256": "d789a02d15e344b3a130d15f36296b773c8463024371d726c16da9977f194fc8",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-014-HELP": {
+    "duration_seconds": 2.24,
+    "bytes": 18668,
+    "sha256": "e809fc9df2f1eab0428eaa80b58f3c37d62d0689c9029ed1b4eea96a98effd6d",
+    "source_text_sha256": "5b8878388af0c1fe2b1eb0c50456fe79ad0570675fb614faf715ff4e582cedf0",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-014-T1": {
+    "duration_seconds": 2.61,
+    "bytes": 21548,
+    "sha256": "6f4412018a336203ee32b84bf8e4b5f6ba561b997263dc3565d6cd53ffeba286",
+    "source_text_sha256": "9427090fce5314d4e1790f7d15659c8ec22abb3b9c5cd30ddbe8ac4b5d34ab28",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-014-T2": {
+    "duration_seconds": 4.58,
+    "bytes": 37292,
+    "sha256": "fa740802c48c82287d12284038f622dcf7daf523f6b5cca0951a09249c7985c6",
+    "source_text_sha256": "7de33eebe0d2287b42cc0206ca6a36e49edcc21403e8610cb381bd83c9ae52a4",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-014-T3": {
+    "duration_seconds": 2.68,
+    "bytes": 22124,
+    "sha256": "e34104f72dc8ac06bf45436bce9afa01602e4a55fec31496571cc0b9fbb844a5",
+    "source_text_sha256": "5df4b72dc5b42c281f944032e8430151fcec28f0055aea90e18b7ef3286e3d7f",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-017-HELP": {
+    "duration_seconds": 2.75,
+    "bytes": 22700,
+    "sha256": "57a5e6dfb313d404504a2eeddb86d5903b4ba982f0549b8394cedfd5e0aa6c14",
+    "source_text_sha256": "10c177a744b2d12d5088ac76f28b7fb0d9eb50f4375e6254c900d371094399f4",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-017-T1": {
+    "duration_seconds": 4.62,
+    "bytes": 37676,
+    "sha256": "367c9d80826f97ec7cd80f49345069e22158d22e0d6b7ab387338ad1f4efa1d8",
+    "source_text_sha256": "f93f04bc5d02681a1a51d162a6eba9d2795dd2ff07bd03d96c72a066ee9abdeb",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-017-T2": {
+    "duration_seconds": 3.66,
+    "bytes": 29996,
+    "sha256": "31c89b55a3be709eb0df2a6c290f886661524696beef7956f7662e5d18c8fa36",
+    "source_text_sha256": "d74d9bfc0ea101568ed5ecc56f4f50b9b01d057dd1d8441545e465ae6d60d220",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-017-T3": {
+    "duration_seconds": 3.28,
+    "bytes": 26924,
+    "sha256": "bde708cb92d92a1b552e1835d640f3269dafa5cef32b7a058671b6279ff1c4e8",
+    "source_text_sha256": "86671a6318d91aef396ff5daada829a4580ff7741391d8f73d36412509964a21",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-019-HELP": {
+    "duration_seconds": 2.3,
+    "bytes": 19052,
+    "sha256": "dff55b0d08f59941c8847475633a4a4d7a1bf52cb6341573eb00dad742da6555",
+    "source_text_sha256": "9d8073c69406a5413b30f54387a61c468b443d2d44f2136b59f134008afb474f",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-019-T1": {
+    "duration_seconds": 2.41,
+    "bytes": 20012,
+    "sha256": "d58fe2b8ce0d10fec1db8758d48eb6fae004c548d939ba6d47493f017d3a925b",
+    "source_text_sha256": "8dae62c22f3ff36420bde3d5dac172d5c67219c7e3f3f452ea407b5fa1fefd17",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-019-T2": {
+    "duration_seconds": 4.8,
+    "bytes": 39212,
+    "sha256": "fd955782dead1cbce00cf2d3e06ffb84736f89f93542fb52bcfa5e3311079904",
+    "source_text_sha256": "9c6bd423174be6c0eadefde012f77c486a89f8e2713a8e7e599f9f9824bd1ad4",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-019-T3": {
+    "duration_seconds": 2.9,
+    "bytes": 23852,
+    "sha256": "6289d5e877e7212c361ac5622a2d2144f99fe0fc24dd62e00bb3b5a779a77138",
+    "source_text_sha256": "9e854900343692291a565c5380bdaacffb99ad45e60143adcf0e2f975245735d",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-021-HELP": {
+    "duration_seconds": 3.35,
+    "bytes": 27500,
+    "sha256": "a29b0b15b73de98604eb76e3f054e57b580e23ea4561c27bfded5c938cb96482",
+    "source_text_sha256": "c228eea2d4b91058772578bae018a18a17d1dbeb7357a039269559822a02cb68",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-021-T1": {
+    "duration_seconds": 4.59,
+    "bytes": 37484,
+    "sha256": "a0821e3baa0c3f193c107ba5d6827cbc2978648299f6d1e38691bac2c122df00",
+    "source_text_sha256": "940fcf90e1e960e1aac0e2dd53f0b4a1061a0d01887bea6561766d8f4150d61e",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-021-T2": {
+    "duration_seconds": 7.56,
+    "bytes": 61100,
+    "sha256": "5d59ed27de9cb1cfaf88e07900b69eb4a3f1d1716adc1cba1c02a28a58eabb12",
+    "source_text_sha256": "fbd1cb921ab3afdfe9cf9ea4ccc27582be1504267e037bfcf735123a863138b1",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-021-T3": {
+    "duration_seconds": 3.89,
+    "bytes": 31916,
+    "sha256": "3c2b82f962a7ac5046017c390ff90425639d56b5a98582ecb503fe2f3345b751",
+    "source_text_sha256": "53b04886f9650aa10155272eda80a7e84416d593eb4b744e639b7d01f82630a1",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-024-HELP": {
+    "duration_seconds": 2.43,
+    "bytes": 20204,
+    "sha256": "acfa9604ca62698d42978aaefcb6060f8f06fb7059eada1c606624304942c65e",
+    "source_text_sha256": "06f141239e0d6d4f66fe29481e6ef86cbfb824e3bb64898e955c53d316207788",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-024-T1": {
+    "duration_seconds": 2.35,
+    "bytes": 19628,
+    "sha256": "b6b9cbc351b3771d9bf4417f05a800a58b728755b8c11d6f8c621b9c212047ba",
+    "source_text_sha256": "06e8c7b9e991a9dee2d87b0bb5fbd06072177a698b85e509099df237d8711b05",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-024-T2": {
+    "duration_seconds": 3.59,
+    "bytes": 29420,
+    "sha256": "ae85c0016c083dbb731f7cc04b161556f3050a7ea66f0d82bca1366d4418ee97",
+    "source_text_sha256": "c11595fbdab5827be82865801b24a5307ac71b40f3d4fd33afc6812facba2f62",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-024-T3": {
+    "duration_seconds": 2.43,
+    "bytes": 20204,
+    "sha256": "7f18d5c36f43e521ab6132b5c478d3be87b9d6beae35d14e944aa604b241fa3b",
+    "source_text_sha256": "06c2ac9e5d45e59158030998afde3d909734d38f9de199b9841939431bcd2b27",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-026-HELP": {
+    "duration_seconds": 2.17,
+    "bytes": 18092,
+    "sha256": "ecd42da57d0557986b45a2dd36044d8367fb55415905a99e08f1f78059b7aa9f",
+    "source_text_sha256": "278594a78e5d90babdd19f6569b98f19a0d7cb33e627f4d3c03e752204f617a1",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-026-T1": {
+    "duration_seconds": 2.73,
+    "bytes": 22508,
+    "sha256": "f5980aace3e361408e2cd3cd9e95fe5761204dc97235ef1258adc19f1e2ebecf",
+    "source_text_sha256": "e9a8a6542846303add190805e44662a08a3e0990544a4d647a255057640c1b4a",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-026-T2": {
+    "duration_seconds": 3.46,
+    "bytes": 28460,
+    "sha256": "de1e1552d5ec2dd0028e0c3fc5088a550f4fe99cbaa01845a04168365d0f5eab",
+    "source_text_sha256": "124d1d70aac4c0b12297f98757451d6af49bc6b2aabef821a92836526048d512",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-026-T3": {
+    "duration_seconds": 3.0,
+    "bytes": 24812,
+    "sha256": "1fc0e13c17703de1aefc0758ddb56759ee68f8f5ff9507d2f5212ded2849a04b",
+    "source_text_sha256": "e183d7ed6ad36d10cd8651d7dd9ab99b29c5706a49180ce09127a590860ee826",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-029-HELP": {
+    "duration_seconds": 1.89,
+    "bytes": 15788,
+    "sha256": "44f6e6dbb8551c0962024a012aed1b0924d9fef2937681648b81ac0756fa15dc",
+    "source_text_sha256": "9b7157280fda6aaf4a123ee45361310d005f96c79a2f847f8633913300eaf0cd",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-029-T1": {
+    "duration_seconds": 2.1,
+    "bytes": 17516,
+    "sha256": "2b28bab7957f7c6ef435e19629b56579eec96833ccf94e5863f797277e1e5aa9",
+    "source_text_sha256": "7a638984c48549d25c18ba981d8af854986be13d15c1249d4d6ccb4d8d750f64",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-029-T2": {
+    "duration_seconds": 4.27,
+    "bytes": 34796,
+    "sha256": "6b53247dbfbb75f9df12fd1f33acd67af6f08224bf0bfa9de38a15ae13c15aec",
+    "source_text_sha256": "f90eb62f2eaa25d688f78aedaa98e0e0385238589e642a0d41dba534ca3d4324",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-029-T3": {
+    "duration_seconds": 2.68,
+    "bytes": 22124,
+    "sha256": "f77b45d88d2048259fd9145d433cc795bb24d862bd7195cf2c9735c0936e0caa",
+    "source_text_sha256": "ef8952df710f09ded0ae809590c741653d9d9109de2783803edae6c85fd5e25d",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-031-HELP": {
+    "duration_seconds": 2.77,
+    "bytes": 22892,
+    "sha256": "089465d0ea480e7126aa97ec9f79e1ec213da53c138c1b98a7599f18390a9375",
+    "source_text_sha256": "6e7db2a79501fe471d823005719797b5bda144d0f91557800890a64a1a3a59e5",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-031-T1": {
+    "duration_seconds": 4.85,
+    "bytes": 39404,
+    "sha256": "c278a10790cff6f0416450937cad8b0bde60f7ccbf5d6f29eb5b25d78cf1af83",
+    "source_text_sha256": "502130d27ada10f3efd71dd42872c96b911413cb75063a5f7a96a805daa0ed1e",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-031-T2": {
+    "duration_seconds": 4.05,
+    "bytes": 33068,
+    "sha256": "6ed2ea94cc8bff6b7fa476c88d5ea5c0318625763865a93a57220c3da1977950",
+    "source_text_sha256": "e966add71f265ff4a06bc8048c777b1a562140c79f83e891e7ca21d2cdfa5d30",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-031-T3": {
+    "duration_seconds": 4.72,
+    "bytes": 38444,
+    "sha256": "36eb787305dec2128fff2fd8b22bb75e32ec4435462b7ff070f18d9e9ab422f5",
+    "source_text_sha256": "d5acfb2f0be2c192ec3a0ce3397d03628f222db8f8840164ad5dece0abeacb24",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-032-HELP": {
+    "duration_seconds": 2.21,
+    "bytes": 18284,
+    "sha256": "3f1842a692abed3f2b27ecc12ada41d2feed70d0048552e2d240aaeebe562f52",
+    "source_text_sha256": "d347ab0d0ee67e86dc8dc6ff0dc291c70bbcb76a14a5ebda0c2095f8fb0693c5",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-032-T1": {
+    "duration_seconds": 2.41,
+    "bytes": 20012,
+    "sha256": "0e44bec919e6032b1affde90c91c58747fa1a743097ccec241aeeb66d1a8fe09",
+    "source_text_sha256": "76d083e80c50ee247d7b49fd0c77f583d718041d812d3e719a8886950bc291ef",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-032-T2": {
+    "duration_seconds": 4.42,
+    "bytes": 36140,
+    "sha256": "facdc184fb3f7a87789b10f5761784da2f6b9474115c54d6426401087e3cd339",
+    "source_text_sha256": "1956e3926386b3632dc2aff560c52ae93fd65b76650b6781d35a22123edcf495",
+    "listening_review": "pending"
+  },
+  "A1-DIALOG-032-T3": {
+    "duration_seconds": 2.61,
+    "bytes": 21548,
+    "sha256": "1c39caf67dc9ed37d584e97844678abf2feffa238ce52a11bbebe95eda5a8621",
+    "source_text_sha256": "9032323fb9e44320b6afb3b40fb3dcd043dec41ab47174234777d608cb176249",
+    "listening_review": "pending"
+  },
   "A1-EXT01": {
     "duration_seconds": 12.59,
     "bytes": 101420,
