@@ -1,9 +1,9 @@
 {
-  "schemaVersion": 1,
-  "version": "1.0",
+  "schemaVersion": 2,
+  "version": "2.0",
   "foundation": "01_PEDAGOGICAL_ARCHITECTURE.md",
-  "foundationCommit": "5dc4fe7689e06c4a71f2aef234a16a83f0737687",
-  "status": "design_draft_structural_checks_passed",
+  "foundationCommit": "bf42867fe5a5eb087f4031c4a70f3eea34193c6a",
+  "status": "micrograph_author_specification_source_limits_documented",
   "bands": {
     "R": "восстановление школьных знаний",
     "A1": "проектный базовый диапазон",
@@ -25,7 +25,14 @@
       ],
       "goal": "Начать и закончить встречу",
       "transferCheck": "Выбрать приветствие при новой встрече; сказать его самостоятельно",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F01.hello",
+        "F01.bye",
+        "F01.thanks",
+        "F01.intro"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F02",
@@ -41,7 +48,13 @@
       ],
       "goal": "Реагировать и попросить повторить",
       "transferCheck": "Ответить на понятный вопрос; переспросить при неясности",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F02.yesno",
+        "F02.please",
+        "F02.repair"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F03",
@@ -57,7 +70,11 @@
       ],
       "goal": "Найти поля сайта покупки билета",
       "transferCheck": "Соотнести четыре поля с русскими значениями, затем найти их в новом макете",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F03.labels"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F04",
@@ -73,7 +90,11 @@
       ],
       "goal": "Купить билет в один конец с опорой",
       "transferCheck": "Выбрать нужный тип поездки по изменённому условию",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F04.type"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F05",
@@ -86,7 +107,13 @@
       ],
       "goal": "Узнать номер и количество",
       "transferCheck": "Услышать и выбрать новые номера без текста",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F05.digits",
+        "F05.teens",
+        "F05.say"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F06",
@@ -101,7 +128,13 @@
       ],
       "goal": "Понять цену и номер",
       "transferCheck": "Различить thirteen/thirty и другие пары по звуку",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F06.tens",
+        "F06.compound",
+        "F06.hundred"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "F07",
@@ -119,7 +152,16 @@
       ],
       "goal": "Назвать телефон и прочитать цену",
       "transferCheck": "Записать произнесённые цифры и цену; продиктовать вымышленное имя",
-      "kind": "fixed_or_receptive"
+      "kind": "fixed_or_receptive",
+      "microIds": [
+        "F07.hundreds",
+        "F07.thousand",
+        "F07.phone",
+        "F07.letters",
+        "F07.alphabet",
+        "F07.letter-names"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G01",
@@ -133,7 +175,11 @@
       ],
       "goal": "Различить себя и собеседника",
       "transferCheck": "Выбрать I/you в двух новых ситуациях",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G01.subject"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G02",
@@ -152,7 +198,12 @@
       ],
       "goal": "Опознать свои вещи",
       "transferCheck": "Выбрать владельца и составить новое сочетание",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G02.my",
+        "G02.your"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G03",
@@ -167,7 +218,14 @@
       ],
       "goal": "Назвать себя и узнать собеседника",
       "transferCheck": "Представиться под новым именем; отличить I am и you are",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G03.am",
+        "G03.are",
+        "G03.short",
+        "G03.origin"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G04",
@@ -186,7 +244,15 @@
       ],
       "goal": "Указать человека, распознать погоду как готовый контекст",
       "transferCheck": "Выбрать is и местоимение для нового человека; понять It is cold",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G04.he",
+        "G04.she",
+        "G04.it",
+        "G04.itref",
+        "G04.short"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G05",
@@ -203,7 +269,13 @@
       ],
       "goal": "Описать местонахождение группы",
       "transferCheck": "Сказать, что другая группа здесь; выбрать am/is/are",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G05.we",
+        "G05.they",
+        "G05.short"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G06",
@@ -222,7 +294,12 @@
       ],
       "goal": "Опознать ближний/дальний предмет",
       "transferCheck": "Указать на новые объекты и назвать владельца",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G06.this",
+        "G06.that"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G07",
@@ -240,7 +317,12 @@
       ],
       "goal": "Назвать один предмет",
       "transferCheck": "Выбрать a/an по звуку начального слова, в том числе an hour после объяснения",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G07.a",
+        "G07.an"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G08",
@@ -260,7 +342,14 @@
       ],
       "goal": "Собрать вещи, сообщить о потребности",
       "transferCheck": "Заменить предмет в знакомой конструкции без подсказки",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G08.need",
+        "G08.have",
+        "G08.want",
+        "G08.havegot"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G09",
@@ -278,7 +367,13 @@
       ],
       "goal": "Запросить предмет или услугу",
       "transferCheck": "Попросить новый предмет; различить нуждаюсь/имею",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G09.need",
+        "G09.want",
+        "G09.have"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G10",
@@ -296,7 +391,13 @@
       ],
       "goal": "Сообщить отсутствие или состояние",
       "transferCheck": "Исправить утверждение по новой картинке",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G10.am",
+        "G10.is",
+        "G10.are"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G11",
@@ -314,7 +415,16 @@
       ],
       "goal": "Уточнить состояние",
       "transferCheck": "Задать вопрос и ответить с новым подлежащим",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G11.am",
+        "G11.is",
+        "G11.are",
+        "G11.yes",
+        "G11.yesis",
+        "G11.yesare"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G12",
@@ -331,7 +441,14 @@
       ],
       "goal": "Подтвердить отсутствие",
       "transferCheck": "Ответить на незнакомые вопросы по заданной ситуации",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G12.noam",
+        "G12.nois",
+        "G12.noare",
+        "G12.nothey"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G13",
@@ -349,7 +466,16 @@
       ],
       "goal": "Уточнить имя",
       "transferCheck": "Спросить имя и назвать другое имя",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G13.what",
+        "G13.name",
+        "G13.who",
+        "G13.when",
+        "G13.which",
+        "G13.whose"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G14",
@@ -368,7 +494,12 @@
       ],
       "goal": "Спросить, где вещь",
       "transferCheck": "Задать вопрос о новом предмете",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G14.where",
+        "G14.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G15",
@@ -391,7 +522,15 @@
       ],
       "goal": "Указать местонахождение",
       "transferCheck": "Описать новую раскладку предметов",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G15.in",
+        "G15.on",
+        "G15.at",
+        "G15.under",
+        "G15.clause"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G16",
@@ -410,7 +549,16 @@
       ],
       "goal": "Посчитать предметы",
       "transferCheck": "Назвать количество на новой картинке; проверить окончание на слух",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G16.s",
+        "G16.es",
+        "G16.irreg",
+        "G16.y",
+        "G16.men",
+        "G16.women"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G17",
@@ -430,7 +578,12 @@
       ],
       "goal": "Опознать несколько предметов",
       "transferCheck": "Различить близкие/дальние группы",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G17.these",
+        "G17.those"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G18",
@@ -447,7 +600,14 @@
       ],
       "goal": "Уточнить конкретную вещь",
       "transferCheck": "Различить первый запрос a ticket и известный the ticket после совместного объяснения",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G18.the",
+        "G18.zero",
+        "G18.zeroplural",
+        "G18.places"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G19",
@@ -469,7 +629,15 @@
       ],
       "goal": "Уточнить принадлежность",
       "transferCheck": "Определить владельца новых предметов",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G19.his",
+        "G19.her",
+        "G19.its",
+        "G19.our",
+        "G19.their"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G20",
@@ -486,7 +654,12 @@
       ],
       "goal": "Назвать владельца",
       "transferCheck": "Составить новое сочетание по карточке владельца",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G20.s",
+        "G20.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G21",
@@ -507,7 +680,15 @@
       ],
       "goal": "Описать вещь",
       "transferCheck": "Описать новую вещь двумя способами: прилагательное после be и перед существительным",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G21.pred",
+        "G21.attr",
+        "G21.ed",
+        "G21.ing",
+        "G21.prep"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G22",
@@ -526,7 +707,12 @@
       ],
       "goal": "Рассказать базовый факт",
       "transferCheck": "Назвать свой/вымышленный распорядок знакомым глаголом",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G22.base",
+        "G22.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G23",
@@ -548,7 +734,16 @@
       ],
       "goal": "Рассказать о другом человеке",
       "transferCheck": "Изменить I на she и форму глагола",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G23.s",
+        "G23.es",
+        "G23.ies",
+        "G23.has",
+        "G23.goes",
+        "G23.does"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G24",
@@ -565,7 +760,12 @@
       ],
       "goal": "Отказаться от ненужного",
       "transferCheck": "Сообщить об отсутствии потребности по новой карточке; a после G07",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G24.dont",
+        "G24.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G25",
@@ -582,7 +782,11 @@
       ],
       "goal": "Отрицать факт о другом",
       "transferCheck": "Исправить лишнее -s после doesn't",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G25.doesnt"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G26",
@@ -602,7 +806,13 @@
       ],
       "goal": "Уточнить потребность",
       "transferCheck": "Спросить о новом предмете и ответить по роли",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G26.question",
+        "G26.short",
+        "G26.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G27",
@@ -620,7 +830,12 @@
       ],
       "goal": "Узнать факт о другом",
       "transferCheck": "Задать вопрос и отрицательный ответ по новым данным",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G27.question",
+        "G27.short"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G28",
@@ -640,7 +855,18 @@
       ],
       "goal": "Узнать место и потребность",
       "transferCheck": "Задать два вопроса с новым контекстом",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G28.where",
+        "G28.what",
+        "G28.when",
+        "G28.how",
+        "G28.why",
+        "G28.howoften",
+        "G28.howlong",
+        "G28.howfar"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G29",
@@ -657,7 +883,13 @@
       ],
       "goal": "Узнать сведения о третьем лице",
       "transferCheck": "Сформулировать вопрос о новом персонаже",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G29.where",
+        "G29.what",
+        "G29.subject"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G30",
@@ -675,7 +907,14 @@
       ],
       "goal": "Сообщить возможность",
       "transferCheck": "По двум условиям сказать, что можно сделать",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G30.can",
+        "G30.cant",
+        "G30.q",
+        "G30.answer"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G31",
@@ -694,7 +933,20 @@
       ],
       "goal": "Попросить предмет или помощь",
       "transferCheck": "Попросить новый предмет, ответить на просьбу после модели",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G31.request",
+        "G31.permission",
+        "G31.have",
+        "G31.destination",
+        "G31.pay",
+        "G31.bill",
+        "G31.repeat",
+        "G31.help",
+        "G31.offer",
+        "G31.confirm"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G32",
@@ -713,7 +965,12 @@
       ],
       "goal": "Сделать заказ",
       "transferCheck": "Выбрать новое блюдо и заказать без подсказки",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G32.noun",
+        "G32.offer"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G33",
@@ -736,7 +993,17 @@
       ],
       "goal": "Уточнить адресата действия",
       "transferCheck": "Выбрать подходящее местоимение после глагола",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G33.me",
+        "G33.him",
+        "G33.her",
+        "G33.it",
+        "G33.us",
+        "G33.them",
+        "G33.you"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G34",
@@ -756,7 +1023,12 @@
       ],
       "goal": "Понять простое указание",
       "transferCheck": "Выполнить новое указание; it как объект после G33",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G34.positive",
+        "G34.negative"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G35",
@@ -778,7 +1050,13 @@
       ],
       "goal": "Описать наличие предметов",
       "transferCheck": "Описать новый номер с единственным/множественным числом",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G35.sing",
+        "G35.plural",
+        "G35.mass"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G36",
@@ -795,7 +1073,16 @@
       ],
       "goal": "Узнать наличие услуги",
       "transferCheck": "Спросить и ответить о новом объекте",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G36.isq",
+        "G36.areq",
+        "G36.isnot",
+        "G36.arenot",
+        "G36.massneg",
+        "G36.massq"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G37",
@@ -814,7 +1101,12 @@
       ],
       "goal": "Различать предметы и вещества",
       "transferCheck": "Выбрать допустимое количество или единицу измерения",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G37.count",
+        "G37.mass"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G38",
@@ -834,7 +1126,18 @@
       ],
       "goal": "Проверить наличие еды/воды",
       "transferCheck": "Задать вопрос и сказать об отсутствии по новой корзине",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G38.some",
+        "G38.anyneg",
+        "G38.anyq",
+        "G38.someplural",
+        "G38.anyplural",
+        "G38.anypluralneg",
+        "G38.anything",
+        "G38.something"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G39",
@@ -853,7 +1156,12 @@
       ],
       "goal": "Заказать количество",
       "transferCheck": "Попросить новый напиток и порцию",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G39.request",
+        "G39.unit"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G40",
@@ -874,7 +1182,12 @@
       ],
       "goal": "Узнать количество",
       "transferCheck": "Спросить о количестве новых предметов/вещества",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G40.many",
+        "G40.much"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G41",
@@ -895,7 +1208,13 @@
       ],
       "goal": "Узнать цену",
       "transferCheck": "Спросить цену одного/нескольких предметов; числа на слух",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G41.is",
+        "G41.are",
+        "G41.currency"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G42",
@@ -916,7 +1235,18 @@
       ],
       "goal": "Прочитать время и поставить будильник",
       "transferCheck": "Понять время на слух, выбрать его на новых часах",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G42.ask",
+        "G42.digital",
+        "G42.past",
+        "G42.to",
+        "G42.at",
+        "G42.quarterpast",
+        "G42.ampm",
+        "G42.noon"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G43",
@@ -934,7 +1264,14 @@
       ],
       "goal": "Понять дату и время билета",
       "transferCheck": "Различить день и время в новом расписании",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G43.on",
+        "G43.in",
+        "G43.ordinal",
+        "G43.ondate"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G44",
@@ -955,7 +1292,12 @@
       ],
       "goal": "Рассказать о привычках",
       "transferCheck": "Выбрать естественный порядок слов и описать новый график",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G44.verb",
+        "G44.be"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G45",
@@ -980,7 +1322,20 @@
       ],
       "goal": "Спросить и понять дорогу",
       "transferCheck": "Найти новый маршрут по короткой инструкции; вопрос Where is ...?",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G45.next",
+        "G45.opposite",
+        "G45.between",
+        "G45.directions",
+        "G45.straight",
+        "G45.tofrom",
+        "G45.by",
+        "G45.from",
+        "G45.across",
+        "G45.along"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G46",
@@ -1000,7 +1355,16 @@
       ],
       "goal": "Сообщить, что происходит сейчас",
       "transferCheck": "Описать действие на новой картинке",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G46.ing",
+        "G46.sing",
+        "G46.plural",
+        "G46.drop-e",
+        "G46.double",
+        "G46.stative"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G47",
@@ -1018,7 +1382,17 @@
       ],
       "goal": "Уточнить текущее действие",
       "transferCheck": "Спросить и ответить по двум новым ситуациям",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G47.question",
+        "G47.negative",
+        "G47.short",
+        "G47.otherq",
+        "G47.otherneg",
+        "G47.pluralq",
+        "G47.pluralneg"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G48",
@@ -1038,7 +1412,11 @@
       ],
       "goal": "Различить привычку и текущий момент",
       "transferCheck": "Выбрать форму по новой временной ситуации",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G48.contrast"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G49",
@@ -1060,7 +1438,16 @@
       ],
       "goal": "Сравнить две вещи",
       "transferCheck": "Сравнить новые товары; правильную форму better учить отдельно",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G49.er",
+        "G49.more",
+        "G49.better",
+        "G49.double",
+        "G49.ier",
+        "G49.worse"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G50",
@@ -1079,7 +1466,14 @@
       ],
       "goal": "Выбрать вариант из трёх",
       "transferCheck": "Выбрать и назвать наиболее дешёвый вариант по новым ценам",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G50.est",
+        "G50.most",
+        "G50.best",
+        "G50.worst"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G51",
@@ -1099,7 +1493,12 @@
       ],
       "goal": "Описать проблему с условиями",
       "transferCheck": "Сообщить, почему новый вариант не подходит",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G51.too",
+        "G51.enough"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G52",
@@ -1120,7 +1519,12 @@
       ],
       "goal": "Сказать, где был",
       "transferCheck": "Описать новое вчерашнее событие",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G52.was",
+        "G52.were"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G53",
@@ -1138,7 +1542,15 @@
       ],
       "goal": "Уточнить прошлое обстоятельство",
       "transferCheck": "Задать вопрос и ответить по новой карточке",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G53.neg",
+        "G53.negplural",
+        "G53.question",
+        "G53.wasq",
+        "G53.answer"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G54",
@@ -1159,7 +1571,15 @@
       ],
       "goal": "Сообщить завершённое действие",
       "transferCheck": "Изменить временной контекст; произношение -ed отдельно",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G54.ed",
+        "G54.d",
+        "G54.ied",
+        "G54.double",
+        "G54.ed-sound"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G55",
@@ -1180,9 +1600,21 @@
         "buy",
         "bought"
       ],
-      "goal": "get",
+      "goal": "Сообщить завершённое прошлое действие с изученными неправильными формами",
       "transferCheck": "Объяснить, что произошло",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G55.lose",
+        "G55.go",
+        "G55.have",
+        "G55.buy",
+        "G55.said",
+        "G55.get",
+        "G55.come",
+        "G55.see",
+        "G55.take"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G56",
@@ -1201,7 +1633,13 @@
       ],
       "goal": "Уточнить действие в прошлом",
       "transferCheck": "Задать вопрос о новом событии и отрицать его",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G56.neg",
+        "G56.question",
+        "G56.answer"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G57",
@@ -1218,7 +1656,15 @@
       ],
       "goal": "Выяснить обстоятельства",
       "transferCheck": "Задать уточняющий вопрос о новой поездке",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G57.where",
+        "G57.what",
+        "G57.when",
+        "G57.why",
+        "G57.how"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G58",
@@ -1237,7 +1683,13 @@
       ],
       "goal": "Сообщить о плане",
       "transferCheck": "Назвать новый план по карточке",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G58.plan",
+        "G58.other",
+        "G58.plural"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G59",
@@ -1254,7 +1706,12 @@
       ],
       "goal": "Согласовать план",
       "transferCheck": "Уточнить и изменить план",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G59.q",
+        "G59.neg"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G60",
@@ -1272,7 +1729,13 @@
       ],
       "goal": "Сообщить решение/обещание",
       "transferCheck": "Ответить на новую проблему простым обещанием",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G60.will",
+        "G60.wont",
+        "G60.q"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G61",
@@ -1291,7 +1754,12 @@
       ],
       "goal": "Попросить помощь вежливо",
       "transferCheck": "Сформулировать просьбу в новом месте; me после G33",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G61.you",
+        "G61.i"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G62",
@@ -1309,7 +1777,15 @@
       ],
       "goal": "Понять необходимость действия",
       "transferCheck": "Различить обязательное и необязательное действие",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G62.have",
+        "G62.dont",
+        "G62.has",
+        "G62.q",
+        "G62.doesnt"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G63",
@@ -1327,7 +1803,12 @@
       ],
       "goal": "Понять правило",
       "transferCheck": "Выбрать разрешённое действие по новым знакам",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G63.must",
+        "G63.mustnt"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G64",
@@ -1344,7 +1825,12 @@
       ],
       "goal": "Понять бытовой совет",
       "transferCheck": "Отличить совет от запрета после G63",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G64.should",
+        "G64.shouldnt"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G65",
@@ -1362,7 +1848,13 @@
       ],
       "goal": "Объяснить необходимое действие",
       "transferCheck": "Назвать новую цель без заученной реплики",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G65.need",
+        "G65.want",
+        "G65.purpose"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G66",
@@ -1380,7 +1872,11 @@
       ],
       "goal": "Вежливо сообщить намерение",
       "transferCheck": "Запросить новую услугу",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G66.to"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G67",
@@ -1401,7 +1897,14 @@
       ],
       "goal": "Рассказать об интересах",
       "transferCheck": "Назвать новое увлечение; не смешивать like с enjoy + to",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G67.noun",
+        "G67.ing",
+        "G67.enjoy",
+        "G67.like-to"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G68",
@@ -1425,7 +1928,16 @@
       ],
       "goal": "Опознать владельца",
       "transferCheck": "Заменить существительное притяжательным местоимением",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G68.mine",
+        "G68.yours",
+        "G68.his",
+        "G68.hers",
+        "G68.ours",
+        "G68.theirs"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G69",
@@ -1445,7 +1957,12 @@
       ],
       "goal": "Выбрать альтернативный товар",
       "transferCheck": "Выбрать нужный вариант без повторения существительного",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G69.one",
+        "G69.ones"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G70",
@@ -1466,7 +1983,17 @@
       ],
       "goal": "Уточнить достаточность и количество",
       "transferCheck": "Подобрать к новому существительному правильный квантификатор",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G70.lot",
+        "G70.few",
+        "G70.little",
+        "G70.much",
+        "G70.many",
+        "G70.notmuch",
+        "G70.notmany"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G71",
@@ -1485,7 +2012,13 @@
       ],
       "goal": "Объединить сведения и альтернативы",
       "transferCheck": "Соединить два новых факта; a после G07",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G71.and",
+        "G71.or",
+        "G71.but"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G72",
@@ -1506,7 +2039,12 @@
       ],
       "goal": "Объяснить причину",
       "transferCheck": "Связать два известных факта; be и a предварительно",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G72.because",
+        "G72.so"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G73",
@@ -1526,7 +2064,11 @@
       ],
       "goal": "Рассказать порядок действий",
       "transferCheck": "Восстановить и пересказать новую последовательность",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G73.order"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G74",
@@ -1543,7 +2085,12 @@
       ],
       "goal": "Описать фон события",
       "transferCheck": "Назвать действие, происходившее в заданный момент прошлого",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G74.was",
+        "G74.were"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G75",
@@ -1563,7 +2110,11 @@
       ],
       "goal": "Объяснить прерванное событие",
       "transferCheck": "Связать фоновое действие и новое событие",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G75.when"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G76",
@@ -1584,7 +2135,18 @@
       ],
       "goal": "Сообщить о проблеме сейчас",
       "transferCheck": "Сформулировать результат по новой ситуации",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G76.have",
+        "G76.has",
+        "G76.regular",
+        "G76.participle",
+        "G76.been",
+        "G76.bought",
+        "G76.taken",
+        "G76.done"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G77",
@@ -1609,7 +2171,21 @@
       ],
       "goal": "Уточнить опыт или результат",
       "transferCheck": "Отличить опыт/результат от завершённого времени по контексту",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G77.q",
+        "G77.neg",
+        "G77.ever",
+        "G77.never",
+        "G77.just",
+        "G77.already",
+        "G77.yet",
+        "G77.contrast",
+        "G77.hasq",
+        "G77.hasneg",
+        "G77.gone"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G78",
@@ -1629,7 +2205,11 @@
       ],
       "goal": "Согласовать план при условии",
       "transferCheck": "Выбрать план по новому условию",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G78.if"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G79",
@@ -1641,8 +2221,8 @@
         "G23",
         "G18"
       ],
-      "title": "Who/which/that: определительное придаточное без усложнений",
-      "example": "The shop that sells food.",
+      "title": "Определительные придаточные: поддержанное узнавание A2, самостоятельные who/which/that в расширении B1",
+      "example": "The shop that sells food. (A2 только с поддержкой; B1 продукция)",
       "lexicalPrerequisites": [
         "shop",
         "sell",
@@ -1651,9 +2231,16 @@
         "which",
         "who"
       ],
-      "goal": "Уточнить нужный предмет/место",
+      "goal": "Понять определение с опорой или построить его в расширении",
       "transferCheck": "Опознать место по новому описанию",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G79.who",
+        "G79.which",
+        "G79.that",
+        "G79.receptive"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G80",
@@ -1674,7 +2261,15 @@
       ],
       "goal": "Понять сроки и инструкции",
       "transferCheck": "Выполнить задачу по новым временным условиям",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G80.until",
+        "G80.before",
+        "G80.after",
+        "G80.before-clause",
+        "G80.after-clause"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G81",
@@ -1686,16 +2281,21 @@
         "G14",
         "G18"
       ],
-      "title": "Could you tell me ... + прямой порядок слов в косвенном вопросе",
-      "example": "Could you tell me where the hotel is?",
+      "title": "Вежливый прямой вопрос A2; косвенный вопрос с прямым порядком слов B1",
+      "example": "Excuse me. Where is the hotel? / Could you tell me where the hotel is? (B1)",
       "lexicalPrerequisites": [
         "tell",
         "hotel",
         "where"
       ],
-      "goal": "Вежливо запросить информацию",
+      "goal": "Вежливо запросить информацию по соответствующему маршруту",
       "transferCheck": "Спросить о новом месте без инверсии внутри",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G81.chunk",
+        "G81.embedded"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G82",
@@ -1715,7 +2315,12 @@
       ],
       "goal": "Рассказать, как долго живёт в городе",
       "transferCheck": "Различить срок и начальный момент",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G82.for",
+        "G82.since"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G83",
@@ -1733,7 +2338,12 @@
       ],
       "goal": "Согласовать разные типы планов",
       "transferCheck": "Выбрать форму по новому контексту",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G83.arrangement",
+        "G83.contrast"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G84",
@@ -1753,7 +2363,12 @@
       ],
       "goal": "Объяснить обстоятельства",
       "transferCheck": "Связать два факта с контрастом",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G84.although",
+        "G84.while"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G85",
@@ -1774,7 +2389,11 @@
       ],
       "goal": "Обсудить гипотетическую альтернативу",
       "transferCheck": "Предложить решение по воображаемому условию",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G85.hyp"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G86",
@@ -1795,7 +2414,12 @@
       ],
       "goal": "Понять статус услуги",
       "transferCheck": "Сообщить, что было сделано, без указания исполнителя",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G86.present",
+        "G86.past"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G87",
@@ -1814,7 +2438,12 @@
       ],
       "goal": "Передать сообщение другого",
       "transferCheck": "Передать короткое сообщение по новым данным",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G87.said",
+        "G87.say-now"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G88",
@@ -1836,7 +2465,13 @@
       ],
       "goal": "Обсудить возможное изменение условий",
       "transferCheck": "Различить возможность и уверенность",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G88.may",
+        "G88.might",
+        "G88.could"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G89",
@@ -1855,7 +2490,12 @@
       ],
       "goal": "Сравнить прежнюю и нынешнюю жизнь",
       "transferCheck": "Рассказать о новой паре привычек",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G89.used",
+        "G89.neg"
+      ],
+      "requiresStatus": "legacy_non_normative"
     },
     {
       "id": "G90",
@@ -1875,7 +2515,12 @@
       ],
       "goal": "Объяснить выбор и завершение действия",
       "transferCheck": "Выбрать изученную модель после конкретного глагола",
-      "kind": "construction"
+      "kind": "construction",
+      "microIds": [
+        "G90.decide",
+        "G90.finish"
+      ],
+      "requiresStatus": "legacy_non_normative"
     }
   ],
   "topologicalOrder": [
@@ -1985,7 +2630,9 @@
         "F03",
         "F04"
       ],
-      "support": "Переведены все остальные поля; цифры, имена и выбор могут быть предзаполнены/объяснены. Не проверять будущие формы."
+      "support": "Переведены все остальные поля; цифры, имена и выбор могут быть предзаполнены/объяснены. Не проверять будущие формы.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M0-TICKET"
     },
     {
       "id": "M0-PACK",
@@ -1994,7 +2641,9 @@
         "G02",
         "G08"
       ],
-      "support": "Отдельно обучить словам из инвентаря. Не требовать артиклей или do-questions раньше их узлов."
+      "support": "Отдельно обучить словам из инвентаря. Не требовать артиклей или do-questions раньше их узлов.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M0-PACK"
     },
     {
       "id": "M0-TIME",
@@ -2005,7 +2654,9 @@
         "G42",
         "G43"
       ],
-      "support": "Если узлы ещё не освоены, использовать объяснённые часы/календарь; независимый контроль отложить."
+      "support": "Если узлы ещё не освоены, использовать объяснённые часы/календарь; независимый контроль отложить.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M0-TIME"
     },
     {
       "id": "M1-AIRPORT",
@@ -2018,7 +2669,9 @@
         "G09",
         "G31"
       ],
-      "support": "Новые названия служб и команды сначала с переводом."
+      "support": "Новые названия служб и команды сначала с переводом.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M1-AIRPORT"
     },
     {
       "id": "M2-TAXI-BASIC",
@@ -2029,7 +2682,9 @@
         "G41",
         "F07"
       ],
-      "support": "To the airport, please — отдельная готовая формула; адрес и цены варьируются."
+      "support": "To the airport, please — отдельная готовая формула; адрес и цены варьируются.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M2-TAXI-BASIC"
     },
     {
       "id": "M3-HOTEL-BASIC",
@@ -2043,7 +2698,9 @@
         "G36",
         "F07"
       ],
-      "support": "I have a reservation: отдельное значение reservation, не требовать сложной формы."
+      "support": "I have a reservation: отдельное значение reservation, не требовать сложной формы.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M3-HOTEL-BASIC"
     },
     {
       "id": "M4-FOOD-BASIC",
@@ -2056,7 +2713,9 @@
         "G40",
         "G41"
       ],
-      "support": "Список блюд и единиц измерения обучается заранее."
+      "support": "Список блюд и единиц измерения обучается заранее.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M4-FOOD-BASIC"
     },
     {
       "id": "M5-DIRECTIONS",
@@ -2067,7 +2726,9 @@
         "G34",
         "G45"
       ],
-      "support": "Карта, короткая инструкция, затем новый маршрут."
+      "support": "Карта, короткая инструкция, затем новый маршрут.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M5-DIRECTIONS"
     },
     {
       "id": "M6-PHARMACY-BASIC",
@@ -2081,7 +2742,9 @@
         "G41",
         "G42"
       ],
-      "support": "I have a headache — обучить значение целиком; не диагностировать, не советовать реальный препарат. Сложные инструкции с переводом/обращением к фармацевту."
+      "support": "I have a headache — обучить значение целиком; не диагностировать, не советовать реальный препарат. Сложные инструкции с переводом/обращением к фармацевту.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M6-PHARMACY-BASIC"
     },
     {
       "id": "M-A2-SERVICE",
@@ -2100,32 +2763,414 @@
         "G80",
         "G81"
       ],
-      "support": "Новые факты в такси, отеле, ресторане, на улице и в аптеке; разные собеседники, уточнения."
+      "support": "Новые факты в такси, отеле, ресторане, на улице и в аптеке; разные собеседники, уточнения.",
+      "requiresStatus": "legacy_non_normative",
+      "microGateId": "M-A2-SERVICE"
     }
   ],
   "validation": {
-    "nodes": 97,
-    "edges": 282,
-    "bands": {
-      "R": 9,
-      "A1": 47,
-      "A2": 32,
-      "B1": 9
+    "legacy": {
+      "nodes": 97,
+      "edges": 282,
+      "bands": {
+        "R": 9,
+        "A1": 47,
+        "A2": 32,
+        "B1": 9
+      },
+      "missionGates": 10,
+      "checks": {
+        "uniqueIds": true,
+        "allPrerequisitesExist": true,
+        "noCycles": true,
+        "noFutureBandDependencies": true,
+        "allNodesReachable": true,
+        "allMilestoneReferencesExist": true,
+        "requiredFieldsPresent": true
+      },
+      "limitations": [
+        "Semantic and lexical coverage still requires independent methodological review.",
+        "Lexical prerequisites are human-readable draft labels; formal IDs are stage 03.",
+        "EGP item-level crosswalk and learner validation pending."
+      ]
     },
-    "missionGates": 10,
-    "checks": {
-      "uniqueIds": true,
-      "allPrerequisitesExist": true,
-      "noCycles": true,
-      "noFutureBandDependencies": true,
-      "allNodesReachable": true,
-      "allMilestoneReferencesExist": true,
-      "requiredFieldsPresent": true
+    "microCount": 354,
+    "microEdges": 431,
+    "recommendedEdges": 14,
+    "bandCounts": {
+      "R": 24,
+      "A1": 176,
+      "A2": 132,
+      "B1": 22
     },
-    "limitations": [
-      "Semantic and lexical coverage still requires independent methodological review.",
-      "Lexical prerequisites are human-readable draft labels; formal IDs are stage 03.",
-      "EGP item-level crosswalk and learner validation pending."
-    ]
-  }
+    "outcomeCoverage": 34,
+    "gateCount": 10,
+    "report": "02_GRAMMAR_VALIDATION.json",
+    "releaseReady": false,
+    "fullEGPItemVerification": false,
+    "sourceLimit": "EGP Online did not return readable records; independent item-by-item verification not claimed."
+  },
+  "outcomeContract": "01_OUTCOME_CONTRACT.json",
+  "legacyPolicy": "97 parent IDs and their old requires/topologicalOrder/milestones are compatibility/catalogue metadata; DO NOT use them as a runtime prerequisite gate. Use microFiles, microTopologicalOrder, typed micro edges and 02_GRAMMAR_CROSSWALK.json. No removal or renumbering of existing G/F IDs.",
+  "microFiles": [
+    "02_MICROSKILLS_R_A1.json",
+    "02_MICROSKILLS_A2_B1.json"
+  ],
+  "crosswalkFile": "02_GRAMMAR_CROSSWALK.json",
+  "microTopologicalOrder": [
+    "F01.hello",
+    "F01.bye",
+    "F01.thanks",
+    "F02.yesno",
+    "F02.please",
+    "F02.repair",
+    "F03.labels",
+    "F04.type",
+    "F05.digits",
+    "F05.teens",
+    "F05.say",
+    "F06.tens",
+    "F06.compound",
+    "F06.hundred",
+    "F07.hundreds",
+    "F07.thousand",
+    "F07.phone",
+    "F07.alphabet",
+    "F07.letter-names",
+    "F07.letters",
+    "G01.subject",
+    "G02.my",
+    "G02.your",
+    "G03.am",
+    "G03.are",
+    "G03.short",
+    "G04.he",
+    "G04.she",
+    "G04.it",
+    "G05.we",
+    "G05.they",
+    "G06.this",
+    "G06.that",
+    "G07.a",
+    "G07.an",
+    "G08.need",
+    "G08.have",
+    "G08.want",
+    "G09.need",
+    "G09.want",
+    "G09.have",
+    "G10.am",
+    "G10.is",
+    "G10.are",
+    "G11.am",
+    "G11.is",
+    "G11.are",
+    "G11.yes",
+    "G12.noam",
+    "G12.nois",
+    "G12.noare",
+    "G13.what",
+    "G13.name",
+    "G14.where",
+    "G15.in",
+    "G15.on",
+    "G15.at",
+    "G15.under",
+    "G15.clause",
+    "G16.s",
+    "G16.es",
+    "G16.irreg",
+    "G17.these",
+    "G17.those",
+    "G18.the",
+    "G19.his",
+    "G19.her",
+    "G19.its",
+    "G19.our",
+    "G19.their",
+    "G20.s",
+    "G21.pred",
+    "G21.attr",
+    "G22.base",
+    "G22.plural",
+    "G23.s",
+    "G23.es",
+    "G23.ies",
+    "G23.has",
+    "G23.goes",
+    "G23.does",
+    "G24.dont",
+    "G24.plural",
+    "G25.doesnt",
+    "G26.question",
+    "G26.short",
+    "G26.plural",
+    "G27.question",
+    "G27.short",
+    "G28.where",
+    "G28.what",
+    "G29.where",
+    "G29.what",
+    "G30.can",
+    "G30.cant",
+    "G31.request",
+    "G31.permission",
+    "G31.have",
+    "G32.noun",
+    "G33.me",
+    "G33.him",
+    "G33.her",
+    "G04.itref",
+    "G33.it",
+    "G33.us",
+    "G33.them",
+    "G34.positive",
+    "G34.negative",
+    "G35.sing",
+    "G35.plural",
+    "G36.isq",
+    "G36.areq",
+    "G36.isnot",
+    "G36.arenot",
+    "G37.count",
+    "G37.mass",
+    "G38.some",
+    "G38.anyneg",
+    "G38.anyq",
+    "G39.request",
+    "G39.unit",
+    "G40.many",
+    "G40.much",
+    "G41.is",
+    "G41.are",
+    "G42.ask",
+    "G42.digital",
+    "G42.past",
+    "G42.to",
+    "G42.at",
+    "G43.on",
+    "G43.in",
+    "G43.ordinal",
+    "G44.verb",
+    "G44.be",
+    "G45.next",
+    "G45.opposite",
+    "G45.between",
+    "G45.directions",
+    "G45.straight",
+    "G46.ing",
+    "G46.sing",
+    "G46.plural",
+    "G46.drop-e",
+    "G46.double",
+    "G47.question",
+    "G47.negative",
+    "G47.short",
+    "G48.contrast",
+    "G49.er",
+    "G49.more",
+    "G49.better",
+    "G03.origin",
+    "G05.short",
+    "G04.short",
+    "G11.yesis",
+    "G11.yesare",
+    "G12.nothey",
+    "G14.plural",
+    "G13.who",
+    "G28.when",
+    "G28.how",
+    "G30.q",
+    "G30.answer",
+    "G33.you",
+    "G16.y",
+    "G16.men",
+    "G16.women",
+    "G18.zero",
+    "G18.zeroplural",
+    "G18.places",
+    "G35.mass",
+    "G38.someplural",
+    "G38.anyplural",
+    "G38.anypluralneg",
+    "G41.currency",
+    "G42.quarterpast",
+    "G45.tofrom",
+    "G45.by",
+    "G47.otherq",
+    "G47.otherneg",
+    "G71.and",
+    "G71.or",
+    "F01.intro",
+    "G13.when",
+    "G13.which",
+    "G31.destination",
+    "G36.massneg",
+    "G36.massq",
+    "G42.ampm",
+    "G45.from",
+    "G47.pluralq",
+    "G47.pluralneg",
+    "G08.havegot",
+    "G43.ondate",
+    "G42.noon",
+    "G31.pay",
+    "G31.bill",
+    "G31.repeat",
+    "G31.help",
+    "G50.est",
+    "G50.most",
+    "G50.best",
+    "G51.too",
+    "G51.enough",
+    "G52.was",
+    "G52.were",
+    "G53.neg",
+    "G53.negplural",
+    "G53.question",
+    "G53.wasq",
+    "G53.answer",
+    "G54.ed",
+    "G54.d",
+    "G54.ied",
+    "G54.double",
+    "G55.lose",
+    "G55.go",
+    "G55.have",
+    "G55.buy",
+    "G56.neg",
+    "G56.question",
+    "G56.answer",
+    "G57.where",
+    "G57.what",
+    "G58.plan",
+    "G58.other",
+    "G58.plural",
+    "G59.q",
+    "G59.neg",
+    "G60.will",
+    "G60.wont",
+    "G61.you",
+    "G61.i",
+    "G62.have",
+    "G62.dont",
+    "G62.has",
+    "G63.must",
+    "G63.mustnt",
+    "G64.should",
+    "G64.shouldnt",
+    "G65.need",
+    "G65.want",
+    "G66.to",
+    "G67.noun",
+    "G67.ing",
+    "G67.enjoy",
+    "G68.mine",
+    "G68.yours",
+    "G68.his",
+    "G68.hers",
+    "G68.ours",
+    "G68.theirs",
+    "G69.one",
+    "G69.ones",
+    "G70.lot",
+    "G70.few",
+    "G70.little",
+    "G70.much",
+    "G70.many",
+    "G71.but",
+    "G72.because",
+    "G72.so",
+    "G73.order",
+    "G74.was",
+    "G74.were",
+    "G75.when",
+    "G76.have",
+    "G76.has",
+    "G77.q",
+    "G76.regular",
+    "G77.neg",
+    "G76.been",
+    "G77.ever",
+    "G77.never",
+    "G77.just",
+    "G77.already",
+    "G77.yet",
+    "G77.contrast",
+    "G78.if",
+    "G79.who",
+    "G79.which",
+    "G79.that",
+    "G79.receptive",
+    "G80.until",
+    "G80.before",
+    "G80.after",
+    "G81.chunk",
+    "G81.embedded",
+    "G82.for",
+    "G82.since",
+    "G83.arrangement",
+    "G83.contrast",
+    "G84.although",
+    "G84.while",
+    "G85.hyp",
+    "G86.present",
+    "G86.past",
+    "G55.said",
+    "G87.said",
+    "G88.may",
+    "G88.might",
+    "G88.could",
+    "G89.used",
+    "G90.decide",
+    "G90.finish",
+    "G28.why",
+    "G29.subject",
+    "G20.plural",
+    "G21.ed",
+    "G21.ing",
+    "G21.prep",
+    "G45.across",
+    "G45.along",
+    "G46.stative",
+    "G54.ed-sound",
+    "G55.get",
+    "G55.come",
+    "G55.see",
+    "G55.take",
+    "G57.when",
+    "G57.why",
+    "G60.q",
+    "G62.q",
+    "G65.purpose",
+    "G67.like-to",
+    "G70.notmuch",
+    "G70.notmany",
+    "G76.participle",
+    "G77.hasq",
+    "G77.hasneg",
+    "G80.before-clause",
+    "G80.after-clause",
+    "G87.say-now",
+    "G89.neg",
+    "G13.whose",
+    "G28.howoften",
+    "G28.howlong",
+    "G28.howfar",
+    "G31.offer",
+    "G32.offer",
+    "G38.anything",
+    "G38.something",
+    "G49.double",
+    "G49.ier",
+    "G49.worse",
+    "G50.worst",
+    "G62.doesnt",
+    "G76.bought",
+    "G76.taken",
+    "G76.done",
+    "G77.gone",
+    "G31.confirm",
+    "G57.how"
+  ]
 }
