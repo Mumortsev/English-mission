@@ -6,7 +6,8 @@
     "delivery": "R visible text, L audio only, S actual audio recording, W typed spontaneous response, I-oral / I-text actual NPC event and response; scripted masked input is not real technical failure. A nonverbal event in interaction must be independently reviewed for validity.",
     "security": "hiddenAnswer, lexicalBindings, target and scoring are evaluator data; do not show before response. Identical fixed formulas across contexts are allowed only as fixed-formula samples. Cross-channel cueing and semantic overlap must be audited.",
     "readiness": "minimumChapter is max of target placement and exact bound R lexical introductions. All prerequisites required; chapter alone does not grant readiness. Numeric and alphabet generators and visual concepts require validated rendering. Different grammar target cases with same underlying number or word are not automatically fresh.",
-    "noApproval": "No registry entries activated, no learner credit; variants and semantics, distractors, source-freshness and line readiness require review."
+    "noApproval": "No registry entries activated, no learner credit; variants and semantics, distractors, source-freshness and line readiness require review.",
+    "fixedNumber100": "F06.hundred tests the fixed number 100 only, unlike F07.hundreds. Same numeric value across contexts is not distinct numeric evidence; independent acceptance must explicitly review fixed-form eligibility."
   },
   "counts": {
     "microtargets": 24,
@@ -299,7 +300,7 @@
       "factId": "FACT-G07-F01.hello-I-oral-1",
       "context": "Сосед у двери",
       "role": "Ответь на приветствие голосом.",
-      "stimulus": "Hi!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -333,7 +334,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -345,7 +346,7 @@
       "factId": "FACT-G07-F01.hello-I-oral-2",
       "context": "Новая группа",
       "role": "Ответь участнику, который только подошел.",
-      "stimulus": "Hello!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -379,7 +380,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -391,7 +392,7 @@
       "factId": "FACT-G07-F01.hello-I-oral-3",
       "context": "Стойка информации",
       "role": "Ответь сотруднику, начавшему встречу.",
-      "stimulus": "Hi!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -425,7 +426,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -437,7 +438,7 @@
       "factId": "FACT-G07-F01.hello-I-text-1",
       "context": "Чат клуба",
       "role": "Ответь новому участнику текстом.",
-      "stimulus": "Hello!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -471,7 +472,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -483,7 +484,7 @@
       "factId": "FACT-G07-F01.hello-I-text-2",
       "context": "Чат соседей",
       "role": "Ответь собеседнику, начавшему диалог.",
-      "stimulus": "Hi!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -517,7 +518,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -529,7 +530,7 @@
       "factId": "FACT-G07-F01.hello-I-text-3",
       "context": "Чат поездки",
       "role": "Ответь новому собеседнику.",
-      "stimulus": "Hello!",
+      "stimulus": "[NPC opens encounter by waving; after learner response NPC returns greeting]",
       "options": null,
       "hiddenAnswer": "Hello / Hi",
       "lexicalBindings": [
@@ -563,7 +564,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English greeting before response; actual NPC event and reply required. No independent oral/text credit from imitation.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -827,7 +828,7 @@
       "factId": "FACT-G07-F01.bye-I-oral-1",
       "context": "Клуб",
       "role": "Собеседник уходит; ответь на его прощание.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -857,7 +858,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -869,7 +870,7 @@
       "factId": "FACT-G07-F01.bye-I-oral-2",
       "context": "Улица",
       "role": "Завершилась встреча; ответь голосом.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -899,7 +900,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -911,7 +912,7 @@
       "factId": "FACT-G07-F01.bye-I-oral-3",
       "context": "Библиотека",
       "role": "Сотрудник заканчивает разговор; попрощайся.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -941,7 +942,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -953,7 +954,7 @@
       "factId": "FACT-G07-F01.bye-I-text-1",
       "context": "Чат коллег",
       "role": "Собеседник завершает диалог. Ответь.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -983,7 +984,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -995,7 +996,7 @@
       "factId": "FACT-G07-F01.bye-I-text-2",
       "context": "Чат клуба",
       "role": "Участник уходит из чата; ответь.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -1025,7 +1026,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -1037,7 +1038,7 @@
       "factId": "FACT-G07-F01.bye-I-text-3",
       "context": "Чат друзей",
       "role": "Друг попрощался. Ответь коротко.",
-      "stimulus": "Bye!",
+      "stimulus": "[NPC signals end of encounter; learner initiates farewell, NPC responds after it]",
       "options": null,
       "hiddenAnswer": "Bye",
       "lexicalBindings": [
@@ -1067,7 +1068,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "No target English farewell before learner response; actual NPC event and reply required.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -4992,19 +4993,23 @@
       "channel": "S",
       "contextId": "CTX-G07-F06.hundred-S-1",
       "factId": "FACT-G07-F06.hundred-S-1",
-      "context": "Сумма на ценнике",
+      "context": "Касса: на ценнике ровно 100",
       "role": "Назови число на цифровой карточке голосом.",
-      "stimulus": "200",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "two hundred",
+      "hiddenAnswer": "one hundred / a hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-003",
-          "form": "two"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5030,7 +5035,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -5040,19 +5045,23 @@
       "channel": "S",
       "contextId": "CTX-G07-F06.hundred-S-2",
       "factId": "FACT-G07-F06.hundred-S-2",
-      "context": "Номер записи",
+      "context": "Склад: на табло ровно 100",
       "role": "Назови число на цифровой карточке голосом.",
-      "stimulus": "400",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "four hundred",
+      "hiddenAnswer": "a hundred / one hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-005",
-          "form": "four"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5078,7 +5087,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -5088,19 +5097,23 @@
       "channel": "S",
       "contextId": "CTX-G07-F06.hundred-S-3",
       "factId": "FACT-G07-F06.hundred-S-3",
-      "context": "Количество на табло",
+      "context": "Гардероб: код 100",
       "role": "Назови число на цифровой карточке голосом.",
-      "stimulus": "600",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "six hundred",
+      "hiddenAnswer": "one hundred / a hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-007",
-          "form": "six"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5126,7 +5139,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -5136,19 +5149,23 @@
       "channel": "W",
       "contextId": "CTX-G07-F06.hundred-W-1",
       "factId": "FACT-G07-F06.hundred-W-1",
-      "context": "Запись суммы",
+      "context": "Квитанция: сумма 100",
       "role": "Запиши число английскими словами, без образца.",
-      "stimulus": "300",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "three hundred",
+      "hiddenAnswer": "a hundred / one hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-004",
-          "form": "three"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5174,7 +5191,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -5184,19 +5201,23 @@
       "channel": "W",
       "contextId": "CTX-G07-F06.hundred-W-2",
       "factId": "FACT-G07-F06.hundred-W-2",
-      "context": "Карточка количества",
+      "context": "Учетная карточка: количество 100",
       "role": "Запиши число английскими словами, без образца.",
-      "stimulus": "500",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "five hundred",
+      "hiddenAnswer": "one hundred / a hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-006",
-          "form": "five"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5222,7 +5243,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
@@ -5232,19 +5253,23 @@
       "channel": "W",
       "contextId": "CTX-G07-F06.hundred-W-3",
       "factId": "FACT-G07-F06.hundred-W-3",
-      "context": "Номер очереди",
+      "context": "Пропуск: номер 100",
       "role": "Запиши число английскими словами, без образца.",
-      "stimulus": "900",
+      "stimulus": "100",
       "options": null,
-      "hiddenAnswer": "nine hundred",
+      "hiddenAnswer": "a hundred / one hundred",
       "lexicalBindings": [
         {
-          "key": "L-P10-010",
-          "form": "nine"
+          "key": "L-P10-002",
+          "form": "one"
         },
         {
           "key": "L-P13-001",
           "form": "hundred"
+        },
+        {
+          "key": "L-U06-027",
+          "form": "a hundred"
         }
       ],
       "minimumChapter": 1,
@@ -5270,7 +5295,7 @@
         ],
         "accentPenalty": false
       },
-      "notes": null,
+      "notes": "Same fixed number 100 in varied settings; does not prove productive hundreds. Both taught variants acceptable; do not score as distinct numerical values.",
       "authorValidated": false,
       "credit": "none_pending_review"
     },
