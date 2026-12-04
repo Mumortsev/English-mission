@@ -1,0 +1,22 @@
+name: Pedagogy 07 allocation
+on:
+  push:
+    paths:
+      - 'docs/pedagogy/**'
+      - '.github/workflows/pedagogy-07.yml'
+  pull_request:
+    paths:
+      - 'docs/pedagogy/**'
+      - '.github/workflows/pedagogy-07.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  allocation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node docs/pedagogy/07_BUILD_AND_VALIDATE.mjs

@@ -1,0 +1,132 @@
+{
+  "status": "allocation_checks_only_not_stage_acceptance",
+  "checks": [
+    {
+      "id": "18_unique_chapters",
+      "passed": true
+    },
+    {
+      "id": "128_missions",
+      "passed": true
+    },
+    {
+      "id": "core_120_optional_8",
+      "passed": true
+    },
+    {
+      "id": "354_micro_exact",
+      "passed": true
+    },
+    {
+      "id": "998_records_997_canonical",
+      "passed": true
+    },
+    {
+      "id": "alias_one_mastery_key",
+      "passed": true
+    },
+    {
+      "id": "34_outcomes",
+      "passed": true
+    },
+    {
+      "id": "53_skills",
+      "passed": true
+    },
+    {
+      "id": "15_phonology",
+      "passed": true
+    },
+    {
+      "id": "10_gates_5_exits",
+      "passed": true
+    },
+    {
+      "id": "171_reference_paths",
+      "passed": true
+    },
+    {
+      "id": "all_band_placements",
+      "passed": true
+    },
+    {
+      "id": "micro_prerequisites_prior",
+      "passed": true
+    },
+    {
+      "id": "model_lexical_prior",
+      "passed": true
+    },
+    {
+      "id": "skill_prior",
+      "passed": true
+    },
+    {
+      "id": "path_mission_same_chapter",
+      "passed": true
+    },
+    {
+      "id": "path_lexical_due_or_exception",
+      "passed": true
+    },
+    {
+      "id": "path_micro_due_or_exception",
+      "passed": true
+    },
+    {
+      "id": "later_band_exceptions_only_copy_or_supported",
+      "passed": true
+    },
+    {
+      "id": "future_observations_four",
+      "passed": true
+    },
+    {
+      "id": "overlay_22_reference_cases",
+      "passed": true
+    },
+    {
+      "id": "all_profiles_channels",
+      "passed": true
+    },
+    {
+      "id": "support_only_excluded",
+      "passed": true
+    },
+    {
+      "id": "core_does_not_depend_on_optional",
+      "passed": true
+    },
+    {
+      "id": "not_ready_by_assignment",
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "total": 25,
+  "counts": {
+    "chapters": 18,
+    "coreMissions": 120,
+    "optionalMissions": 8,
+    "micro": 354,
+    "canonicalLexical": 997,
+    "outcomes": 34,
+    "skills": 53,
+    "phonology": 15,
+    "referencePaths": 171,
+    "exceptions": 4,
+    "coreMicro": 331,
+    "optionalMicro": 22,
+    "supportMicro": 1,
+    "coreLexical": 974,
+    "optionalLexical": 23
+  },
+  "authoredIndependentTaskCount": 0,
+  "stageAccepted": false,
+  "remaining": [
+    "Author actual exercises with exact language, fact/context IDs, per-channel observations and form requirements; validate alternatives and freshness.",
+    "Author four missing observations A202/A209/B101 and independent A09 variants.",
+    "Prove per-channel and form coverage and route availability using actual task contracts, not only allocation.",
+    "Run complete stage01–06+A09 regression in CI and test negative fixtures; external semantic review and pilot remain separate."
+  ]
+}
