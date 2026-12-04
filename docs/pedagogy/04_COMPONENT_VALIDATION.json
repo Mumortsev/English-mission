@@ -1,0 +1,71 @@
+{
+  "version": "2.0-draft.2",
+  "date": "2026-12-04",
+  "status": "structural_draft_checks_only",
+  "sourceBlobs": {
+    "04_COMPONENT_CONTRACT_V2.json": "2e48fa768392f43ecce1bf0b10aa0096f456a6fe",
+    "04_COMMUNICATIVE_MAP.json": "59cdb2e6946948f6eb454be2d8eac72fad33073d",
+    "04_SITUATION_PORTFOLIO.json": "606c0b8cf3931c40bf983a680bf3b8dd293d26bd",
+    "01_OUTCOME_CONTRACT.json": "3f7b117b171a120303f394b9cec4041346998b35",
+    "03_LEXICAL_MAP.json": "f07324f344a3c0e9c63bb2e1ec0c396428f97ed0",
+    "03_MICRO_LEXICAL_BINDINGS.json": "5b865e1c3ee86569cef315b6ce29b14ca6a8fde0"
+  },
+  "checks": {
+    "skills53": true,
+    "situations128": true,
+    "outcomes34": true,
+    "candidateBands": true,
+    "skillBands": true,
+    "validSkillLinks": true,
+    "priorSkillsExist": true,
+    "outcomeSkillLinks": true,
+    "outcomeSituationLinks": true,
+    "reciprocalOutcomeSkills": true,
+    "reciprocalOutcomeSituations": true,
+    "outcomeSlotsPreserved": true,
+    "allRowsHaveComponents": true,
+    "microIdsExist": true,
+    "microBands": true,
+    "microModelBindingsPreserved": true,
+    "modelLexicalIdsExist": true,
+    "modelLexicalBands": true,
+    "topicIdsExist": true,
+    "topicBands": true,
+    "topicMetadataConsistent": true,
+    "fixedLexicalBands": true,
+    "supportedLaterExplicit": true,
+    "skillCriticalSlots": true,
+    "situationCriticalSlots": true,
+    "situationSuccessTransfer": true,
+    "exitsFive": true,
+    "exitSlotsMatchOutcome": true,
+    "taxiPayment": true,
+    "c050NoEmbedded": true,
+    "noIndependentReady": true,
+    "legacyPoolMarkedNonNormative": true
+  },
+  "regression": {
+    "missingMicro": true,
+    "futureLexical": true,
+    "missingPayment": true,
+    "futureMicro": true,
+    "orphanSituation": true,
+    "missingSlot": true
+  },
+  "passed": 38,
+  "total": 38,
+  "counts": {
+    "skills": 53,
+    "situations": 128,
+    "outcomes": 34,
+    "exits": 5,
+    "distinctMicroTargets": 146,
+    "distinctThematicLexicalIds": 215,
+    "independentReady": 0
+  },
+  "limitations": [
+    "Checks were run in JavaScript against re-read GitHub blobs, not against a learner or speech system.",
+    "No semantic acceptance of the individual component choices or complete prompt/answer paths has been claimed.",
+    "All exact utterance/form/sense/mode and acceptable alternatives checks must still be completed; A06 remains open."
+  ]
+}
