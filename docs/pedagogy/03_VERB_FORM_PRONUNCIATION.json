@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "sourceBlob": "2c0411740cce3e2026a80b90b650d5f6a7258164",
   "licensePath": "03_CMU_DICT_LICENSE.txt",
   "notation": "ARPAbet (0 unstressed, 1 primary, 2 secondary); broad segmental IPA without syllable boundaries; stress separately as vowel/syllable index; not a final learner IPA rendering. Multiword phrase prominence and reductions require stage05. All alternants retained unless documented sense selection.",
@@ -455,18 +455,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "EY1 EH1 M",
-                    "ipaSegmental": "eɪɛm",
-                    "primaryStressSyllables": [
-                      1,
-                      2
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           },
@@ -9720,22 +9712,6 @@
                 "word": "uses",
                 "variants": [
                   {
-                    "arpabet": "Y UW1 S AH0 Z",
-                    "ipaSegmental": "jusəz",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "Y UW1 S IH0 Z",
-                    "ipaSegmental": "jusɪz",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
-                  },
-                  {
                     "arpabet": "Y UW1 Z AH0 Z",
                     "ipaSegmental": "juzəz",
                     "primaryStressSyllables": [
@@ -9752,7 +9728,8 @@
                     "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           }
@@ -10215,17 +10192,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "L ER1 N IH0 D",
-                    "ipaSegmental": "lɝnɪd",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           },
@@ -10263,17 +10233,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "L ER1 N IH0 D",
-                    "ipaSegmental": "lɝnɪd",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           },
@@ -10425,17 +10388,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "R EH1 D IH0 NG",
-                    "ipaSegmental": "ɹɛdɪŋ",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           }
@@ -13165,17 +13121,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "L AY1 V Z",
-                    "ipaSegmental": "laɪvz",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           }
@@ -13194,17 +13143,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "L AY1 V D",
-                    "ipaSegmental": "laɪvd",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           }
@@ -13223,17 +13165,10 @@
                       1
                     ],
                     "secondaryStressSyllables": []
-                  },
-                  {
-                    "arpabet": "L AY1 V D",
-                    "ipaSegmental": "laɪvd",
-                    "primaryStressSyllables": [
-                      1
-                    ],
-                    "secondaryStressSyllables": []
                   }
                 ],
-                "source": "CMUdict"
+                "source": "CMUdict",
+                "selectionNote": "Sense/role selected, e.g. read verb vs place name or learned verb vs adjective."
               }
             ]
           }
