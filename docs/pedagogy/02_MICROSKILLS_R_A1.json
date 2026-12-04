@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "scope": "R and A1",
-  "status": "author_revision",
+  "status": "author_revision_checked_structure",
   "micros": [
     {
       "id": "F01.hello",
@@ -16,7 +16,13 @@
       "transferPrompt": "Новый собеседник входит.",
       "transferModel": "Hi!",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F01.bye",
@@ -31,7 +37,13 @@
       "transferPrompt": "Собеседник уходит.",
       "transferModel": "Bye!",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F01.thanks",
@@ -46,7 +58,13 @@
       "transferPrompt": "Персонаж вернул паспорт.",
       "transferModel": "Thank you.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F02.yesno",
@@ -61,7 +79,13 @@
       "transferPrompt": "NPC спрашивает о вещи, которой нет.",
       "transferModel": "No.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F02.please",
@@ -76,7 +100,13 @@
       "transferPrompt": "Попросить предмет после демонстрации.",
       "transferModel": "Please.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F02.repair",
@@ -91,7 +121,13 @@
       "transferPrompt": "NPC произносит неясное число.",
       "transferModel": "Sorry?",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F03.labels",
@@ -106,7 +142,13 @@
       "transferPrompt": "Указать поле даты на новом макете.",
       "transferModel": "Date",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F04.type",
@@ -123,7 +165,13 @@
       "transferPrompt": "Выбрать билет только в один конец.",
       "transferModel": "One way",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "FOUND"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F05.digits",
@@ -138,7 +186,13 @@
       "transferPrompt": "Услышать three и выбрать цифру.",
       "transferModel": "3",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F05.teens",
@@ -155,7 +209,13 @@
       "transferPrompt": "Услышать fifteen.",
       "transferModel": "15",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F05.say",
@@ -173,7 +233,13 @@
       "transferPrompt": "Карточка 18 без английского слова.",
       "transferModel": "Eighteen.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F06.tens",
@@ -190,7 +256,13 @@
       "transferPrompt": "Услышать sixty.",
       "transferModel": "60",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F06.compound",
@@ -208,7 +280,13 @@
       "transferPrompt": "Назвать 47.",
       "transferModel": "Forty-seven.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F06.hundred",
@@ -225,7 +303,13 @@
       "transferPrompt": "Назвать 100.",
       "transferModel": "A hundred.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F07.hundreds",
@@ -243,7 +327,13 @@
       "transferPrompt": "Назвать 307.",
       "transferModel": "Three hundred (and) seven.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F07.thousand",
@@ -260,7 +350,13 @@
       "transferPrompt": "Назвать 3000.",
       "transferModel": "Three thousand.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F07.phone",
@@ -277,7 +373,13 @@
       "transferPrompt": "Продиктовать код 509.",
       "transferModel": "Five, zero, nine.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "F07.letters",
@@ -292,7 +394,13 @@
       "transferPrompt": "Продиктовать SAM.",
       "transferModel": "S-A-M.",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G01.subject",
@@ -307,7 +415,14 @@
       "transferPrompt": "NPC меняет роль; выбрать местоимение для себя.",
       "transferModel": "I",
       "sourceCategory": "functional_foundation",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G02.my",
@@ -322,7 +437,14 @@
       "transferPrompt": "Назвать свою сумку.",
       "transferModel": "My bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G02.your",
@@ -337,7 +459,14 @@
       "transferPrompt": "Назвать паспорт собеседника.",
       "transferModel": "Your passport.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G03.am",
@@ -354,7 +483,14 @@
       "transferPrompt": "Имя героя Sam.",
       "transferModel": "I am Sam.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G03.are",
@@ -371,7 +507,14 @@
       "transferPrompt": "Назвать собеседника Anna.",
       "transferModel": "You are Anna.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G03.short",
@@ -389,7 +532,14 @@
       "transferPrompt": "Представиться как Ben сокращённо.",
       "transferModel": "I'm Ben.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G04.he",
@@ -406,7 +556,14 @@
       "transferPrompt": "Представить героя Alex.",
       "transferModel": "He is Alex.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G04.she",
@@ -423,7 +580,14 @@
       "transferPrompt": "Представить Mia.",
       "transferModel": "She is Mia.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G04.it",
@@ -438,7 +602,14 @@
       "transferPrompt": "Сообщить, что тепло.",
       "transferModel": "It is warm.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G05.we",
@@ -455,7 +626,14 @@
       "transferPrompt": "Группа сообщает, что готова.",
       "transferModel": "We are ready.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G05.they",
@@ -472,7 +650,14 @@
       "transferPrompt": "Люди готовы.",
       "transferModel": "They are ready.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G06.this",
@@ -489,7 +674,14 @@
       "transferPrompt": "Показать свой телефон рядом.",
       "transferModel": "This is my phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G06.that",
@@ -506,7 +698,14 @@
       "transferPrompt": "Указать дальнюю сумку.",
       "transferModel": "That is your bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G07.a",
@@ -521,7 +720,14 @@
       "transferPrompt": "Назвать новый билет.",
       "transferModel": "A ticket.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G07.an",
@@ -538,7 +744,14 @@
       "transferPrompt": "Назвать зонт.",
       "transferModel": "An umbrella.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G08.need",
@@ -556,7 +769,14 @@
       "transferPrompt": "Сообщить, что нужен паспорт.",
       "transferModel": "I need my passport.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G08.have",
@@ -574,7 +794,14 @@
       "transferPrompt": "Сообщить, что телефон уже есть.",
       "transferModel": "I have my phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G08.want",
@@ -592,7 +819,14 @@
       "transferPrompt": "Сообщить, что хочешь свой телефон.",
       "transferModel": "I want my phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G09.need",
@@ -610,7 +844,14 @@
       "transferPrompt": "Попросить билет формой need.",
       "transferModel": "I need a ticket.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G09.want",
@@ -628,7 +869,14 @@
       "transferPrompt": "Сообщить, что хочешь сумку.",
       "transferModel": "I want a bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G09.have",
@@ -646,7 +894,14 @@
       "transferPrompt": "Сказать, что есть ключ.",
       "transferModel": "I have a key.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G10.am",
@@ -663,7 +918,14 @@
       "transferPrompt": "Сказать, что ты не здесь.",
       "transferModel": "I'm not here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G10.is",
@@ -680,7 +942,14 @@
       "transferPrompt": "Сказать, что он не готов.",
       "transferModel": "He isn't ready.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G10.are",
@@ -697,7 +966,14 @@
       "transferPrompt": "Сказать, что собеседник не здесь.",
       "transferModel": "You aren't here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G11.am",
@@ -714,7 +990,14 @@
       "transferPrompt": "Спросить, здесь ли ты.",
       "transferModel": "Am I here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G11.is",
@@ -731,7 +1014,14 @@
       "transferPrompt": "Спросить, здесь ли он.",
       "transferModel": "Is he here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G11.are",
@@ -748,7 +1038,14 @@
       "transferPrompt": "Спросить, здесь ли собеседник.",
       "transferModel": "Are you here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G11.yes",
@@ -767,7 +1064,14 @@
       "transferPrompt": "Ответить да на Are you here?",
       "transferModel": "Yes, I am.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G12.noam",
@@ -786,7 +1090,14 @@
       "transferPrompt": "Ответить нет на Are you ready?",
       "transferModel": "No, I'm not.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G12.nois",
@@ -805,7 +1116,14 @@
       "transferPrompt": "Ответить нет на Is he here?",
       "transferModel": "No, he isn't.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G12.noare",
@@ -824,7 +1142,14 @@
       "transferPrompt": "Ответить другому на Am I ready? (нет).",
       "transferModel": "No, you aren't.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G13.what",
@@ -832,7 +1157,6 @@
       "band": "A1",
       "mode": "P",
       "requiresAll": [
-        "G11.is",
         "G02.your"
       ],
       "goal": "What is + именная группа?",
@@ -842,7 +1166,14 @@
       "transferPrompt": "Спросить имя у нового NPC.",
       "transferModel": "What's your name?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G13.name",
@@ -859,7 +1190,14 @@
       "transferPrompt": "Назвать имя Ben.",
       "transferModel": "My name is Ben.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G14.where",
@@ -877,7 +1215,14 @@
       "transferPrompt": "Спросить, где телефон.",
       "transferModel": "Where is my phone?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G15.in",
@@ -894,7 +1239,14 @@
       "transferPrompt": "Указать, что ключ внутри своей сумки.",
       "transferModel": "In my bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G15.on",
@@ -911,7 +1263,14 @@
       "transferPrompt": "Указать предмет на своей сумке.",
       "transferModel": "On my bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G15.at",
@@ -926,7 +1285,14 @@
       "transferPrompt": "Ответить местом на вопрос о нахождении дома.",
       "transferModel": "At home.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G15.under",
@@ -943,7 +1309,14 @@
       "transferPrompt": "Указать предмет под своей сумкой.",
       "transferModel": "Under my bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G15.clause",
@@ -961,7 +1334,14 @@
       "transferPrompt": "Сказать, что ключ в сумке.",
       "transferModel": "My key is in my bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G16.s",
@@ -976,7 +1356,14 @@
       "transferPrompt": "Назвать несколько ключей.",
       "transferModel": "Keys.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G16.es",
@@ -993,14 +1380,23 @@
       "transferPrompt": "Назвать несколько автобусов после обучения слову.",
       "transferModel": "Buses.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G16.irreg",
       "parentId": "G16",
       "band": "A1",
       "mode": "P",
-      "requiresAll": [],
+      "requiresAll": [
+        "F05.digits"
+      ],
       "goal": "Неправильная форма child → children",
       "example": "Children.",
       "error": "Childs.",
@@ -1008,7 +1404,14 @@
       "transferPrompt": "Назвать двух детей.",
       "transferModel": "Two children.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G17.these",
@@ -1026,7 +1429,14 @@
       "transferPrompt": "Указать свои сумки рядом.",
       "transferModel": "These are my bags.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G17.those",
@@ -1044,7 +1454,14 @@
       "transferPrompt": "Указать ключи собеседника вдали.",
       "transferModel": "Those are your keys.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G18.the",
@@ -1061,7 +1478,14 @@
       "transferPrompt": "Второй раз назвать ранее выбранную сумку.",
       "transferModel": "The bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G19.his",
@@ -1078,7 +1502,14 @@
       "transferPrompt": "Назвать его телефон.",
       "transferModel": "His phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G19.her",
@@ -1095,7 +1526,14 @@
       "transferPrompt": "Назвать её телефон.",
       "transferModel": "Her phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G19.its",
@@ -1112,7 +1550,14 @@
       "transferPrompt": "Назвать дверь машины.",
       "transferModel": "Its door.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G19.our",
@@ -1129,7 +1574,14 @@
       "transferPrompt": "Назвать нашу сумку.",
       "transferModel": "Our bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G19.their",
@@ -1146,7 +1598,14 @@
       "transferPrompt": "Назвать их ключ.",
       "transferModel": "Their key.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G20.s",
@@ -1161,7 +1620,14 @@
       "transferPrompt": "Назвать телефон Ben.",
       "transferModel": "Ben's phone.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G21.pred",
@@ -1178,7 +1644,14 @@
       "transferPrompt": "Описать маленькую сумку.",
       "transferModel": "The bag is small.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G21.attr",
@@ -1195,7 +1668,14 @@
       "transferPrompt": "Назвать большую сумку.",
       "transferModel": "A big bag.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G22.base",
@@ -1212,7 +1692,14 @@
       "transferPrompt": "Сообщить, что работаешь здесь.",
       "transferModel": "I work here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G22.plural",
@@ -1230,7 +1717,14 @@
       "transferPrompt": "Сообщить, что мы живём здесь.",
       "transferModel": "We live here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.s",
@@ -1248,7 +1742,14 @@
       "transferPrompt": "Сказать, что она живёт здесь.",
       "transferModel": "She lives here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.es",
@@ -1265,7 +1766,14 @@
       "transferPrompt": "Сообщить, что он моет машину (wash изучено).",
       "transferModel": "He washes the car.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.ies",
@@ -1282,7 +1790,14 @@
       "transferPrompt": "Сообщить, что он пытается (try изучено).",
       "transferModel": "He tries.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.has",
@@ -1300,7 +1815,14 @@
       "transferPrompt": "Сообщить, что у него мой ключ.",
       "transferModel": "He has my key.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.goes",
@@ -1318,7 +1840,14 @@
       "transferPrompt": "Сообщить, что она ходит домой.",
       "transferModel": "She goes home.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G23.does",
@@ -1336,7 +1865,14 @@
       "transferPrompt": "Сообщить, что она делает домашнюю работу.",
       "transferModel": "She does homework.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G24.dont",
@@ -1353,7 +1889,14 @@
       "transferPrompt": "Отрицать, что живёшь здесь.",
       "transferModel": "I don't live here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G24.plural",
@@ -1371,7 +1914,14 @@
       "transferPrompt": "Отрицать, что мы живём здесь.",
       "transferModel": "We don't live here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G25.doesnt",
@@ -1389,7 +1939,14 @@
       "transferPrompt": "Отрицать, что она живёт здесь.",
       "transferModel": "She doesn't live here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G26.question",
@@ -1406,7 +1963,14 @@
       "transferPrompt": "Узнать, живёт ли собеседник здесь.",
       "transferModel": "Do you live here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G26.short",
@@ -1424,7 +1988,14 @@
       "transferPrompt": "Ответить нет на Do you live here?",
       "transferModel": "No, I don't.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G26.plural",
@@ -1442,7 +2013,14 @@
       "transferPrompt": "Узнать, живут ли они здесь.",
       "transferModel": "Do they live here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G27.question",
@@ -1460,7 +2038,14 @@
       "transferPrompt": "Узнать, живёт ли она здесь.",
       "transferModel": "Does she live here?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G27.short",
@@ -1478,7 +2063,14 @@
       "transferPrompt": "Подтвердить, что она работает здесь.",
       "transferModel": "Yes, she does.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G28.where",
@@ -1495,7 +2087,14 @@
       "transferPrompt": "Узнать место работы.",
       "transferModel": "Where do you work?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G28.what",
@@ -1513,7 +2112,14 @@
       "transferPrompt": "Узнать, что хочет собеседник (want изучено).",
       "transferModel": "What do you want?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G29.where",
@@ -1531,7 +2137,14 @@
       "transferPrompt": "Узнать место её проживания.",
       "transferModel": "Where does she live?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G29.what",
@@ -1549,7 +2162,14 @@
       "transferPrompt": "Узнать, что она хочет.",
       "transferModel": "What does she want?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G30.can",
@@ -1566,7 +2186,14 @@
       "transferPrompt": "Сообщить, что можешь уйти.",
       "transferModel": "I can go.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G30.cant",
@@ -1583,7 +2210,14 @@
       "transferPrompt": "Сообщить, что не можешь помочь.",
       "transferModel": "I can't help.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G31.request",
@@ -1600,7 +2234,14 @@
       "transferPrompt": "Попросить собеседника подождать.",
       "transferModel": "Can you wait?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G31.permission",
@@ -1617,7 +2258,14 @@
       "transferPrompt": "Попросить разрешения войти.",
       "transferModel": "Can I come in?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G31.have",
@@ -1635,16 +2283,21 @@
       "transferPrompt": "Попросить ключ.",
       "transferModel": "Can I have a key?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G32.noun",
       "parentId": "G32",
       "band": "A1",
       "mode": "F",
-      "requiresAll": [
-        "G07.a"
-      ],
+      "requiresAll": [],
       "goal": "I'd like + noun: формула заказа",
       "example": "I'd like a tea, please.",
       "error": "I'd like to a tea.",
@@ -1652,7 +2305,14 @@
       "transferPrompt": "Заказать кофе (coffee как порция изучено).",
       "transferModel": "I'd like a coffee, please.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.me",
@@ -1669,7 +2329,14 @@
       "transferPrompt": "Попросить позвать тебя.",
       "transferModel": "Call me.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.him",
@@ -1686,7 +2353,14 @@
       "transferPrompt": "Сказать, что видишь его.",
       "transferModel": "I see him.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.her",
@@ -1703,7 +2377,14 @@
       "transferPrompt": "Сказать, что видишь её.",
       "transferModel": "I see her.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.it",
@@ -1720,7 +2401,14 @@
       "transferPrompt": "Сообщить, что он нужен (предмет).",
       "transferModel": "I need it.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.us",
@@ -1737,7 +2425,14 @@
       "transferPrompt": "Попросить позвонить нам.",
       "transferModel": "Call us.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G33.them",
@@ -1754,7 +2449,14 @@
       "transferPrompt": "Сказать, что видишь их.",
       "transferModel": "I see them.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G34.positive",
@@ -1769,7 +2471,14 @@
       "transferPrompt": "Попросить закрыть дверь.",
       "transferModel": "Close the door.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G34.negative",
@@ -1786,7 +2495,14 @@
       "transferPrompt": "Попросить не закрывать дверь.",
       "transferModel": "Don't close the door.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G35.sing",
@@ -1803,7 +2519,14 @@
       "transferPrompt": "Сообщить, что есть стул.",
       "transferModel": "There is a chair.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G35.plural",
@@ -1820,7 +2543,14 @@
       "transferPrompt": "Сообщить, что есть два ключа.",
       "transferModel": "There are two keys.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G36.isq",
@@ -1837,7 +2567,14 @@
       "transferPrompt": "Узнать, есть ли стул.",
       "transferModel": "Is there a chair?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G36.areq",
@@ -1854,7 +2591,14 @@
       "transferPrompt": "Узнать, есть ли два стула.",
       "transferModel": "Are there two chairs?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G36.isnot",
@@ -1871,7 +2615,14 @@
       "transferPrompt": "Сообщить, что нет кровати.",
       "transferModel": "There isn't a bed.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G36.arenot",
@@ -1888,7 +2639,14 @@
       "transferPrompt": "Сообщить, что нет двух стульев.",
       "transferModel": "There aren't two chairs.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G37.count",
@@ -1906,7 +2664,14 @@
       "transferPrompt": "Выбрать обозначение трёх сумок.",
       "transferModel": "Three bags.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G37.mass",
@@ -1921,7 +2686,14 @@
       "transferPrompt": "Назвать воду как вещество.",
       "transferModel": "Water.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "meaning_or_form_recognition_only",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G38.some",
@@ -1938,7 +2710,14 @@
       "transferPrompt": "Сказать, что есть немного риса.",
       "transferModel": "I have some rice.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G38.anyneg",
@@ -1956,7 +2735,14 @@
       "transferPrompt": "Сообщить, что нет молока.",
       "transferModel": "I don't have any milk.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G38.anyq",
@@ -1974,7 +2760,14 @@
       "transferPrompt": "Спросить, есть ли молоко.",
       "transferModel": "Do you have any milk?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G39.request",
@@ -1982,7 +2775,7 @@
       "band": "A1",
       "mode": "P",
       "requiresAll": [
-        "G31.have",
+        "G30.can",
         "G38.some"
       ],
       "goal": "Some в просьбе",
@@ -1992,7 +2785,14 @@
       "transferPrompt": "Попросить немного молока.",
       "transferModel": "Can I have some milk?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G39.unit",
@@ -2010,7 +2810,14 @@
       "transferPrompt": "Назвать чашку чая.",
       "transferModel": "A cup of tea.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G40.many",
@@ -2027,7 +2834,14 @@
       "transferPrompt": "Спросить количество ключей.",
       "transferModel": "How many keys?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G40.much",
@@ -2044,7 +2858,14 @@
       "transferPrompt": "Спросить количество молока.",
       "transferModel": "How much milk?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G41.is",
@@ -2061,7 +2882,14 @@
       "transferPrompt": "Узнать цену сумки.",
       "transferModel": "How much is the bag?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G41.are",
@@ -2079,7 +2907,14 @@
       "transferPrompt": "Узнать цену билетов.",
       "transferModel": "How much are the tickets?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G42.ask",
@@ -2094,7 +2929,15 @@
       "transferPrompt": "Спросить текущее время у NPC.",
       "transferModel": "What time is it?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G42.digital",
@@ -2112,7 +2955,15 @@
       "transferPrompt": "Сообщить 8:45.",
       "transferModel": "It's eight forty-five.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G42.past",
@@ -2122,14 +2973,22 @@
       "requiresAll": [
         "F05.say"
       ],
-      "goal": "Half past / quarter past",
+      "goal": "Half past + час",
       "example": "Half past six.",
       "error": "Half to six. (6:30)",
       "explanation": "Half past = полчаса после названного часа.",
       "transferPrompt": "Назвать 7:30.",
       "transferModel": "Half past seven.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G42.to",
@@ -2146,7 +3005,15 @@
       "transferPrompt": "Назвать 7:45.",
       "transferModel": "Quarter to eight.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G42.at",
@@ -2163,7 +3030,15 @@
       "transferPrompt": "Назвать время встречи в восемь.",
       "transferModel": "At eight.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G43.on",
@@ -2178,7 +3053,15 @@
       "transferPrompt": "Назвать день Tuesday.",
       "transferModel": "On Tuesday.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G43.in",
@@ -2193,7 +3076,15 @@
       "transferPrompt": "Назвать июнь.",
       "transferModel": "In June.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G43.ordinal",
@@ -2208,7 +3099,15 @@
       "transferPrompt": "Назвать 3 июня.",
       "transferModel": "The third of June.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G44.verb",
@@ -2225,7 +3124,14 @@
       "transferPrompt": "Сообщить, что всегда ходишь пешком.",
       "transferModel": "I always walk.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "ADVERB",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G44.be",
@@ -2242,7 +3148,14 @@
       "transferPrompt": "Сказать, что он обычно здесь.",
       "transferModel": "He is usually here.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "ADVERB",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G45.next",
@@ -2259,7 +3172,14 @@
       "transferPrompt": "Указать место рядом с банком.",
       "transferModel": "Next to the bank.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G45.opposite",
@@ -2276,7 +3196,14 @@
       "transferPrompt": "Указать напротив банка.",
       "transferModel": "Opposite the bank.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G45.between",
@@ -2293,7 +3220,14 @@
       "transferPrompt": "Указать между отелем и магазином.",
       "transferModel": "Between the hotel and the shop.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G45.directions",
@@ -2310,7 +3244,14 @@
       "transferPrompt": "Указать поворот направо.",
       "transferModel": "Turn right.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G45.straight",
@@ -2327,7 +3268,14 @@
       "transferPrompt": "Дать указание продолжить прямо на новой карте.",
       "transferModel": "Go straight.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G46.ing",
@@ -2344,7 +3292,14 @@
       "transferPrompt": "Сообщить, что работаешь сейчас.",
       "transferModel": "I'm working.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G46.sing",
@@ -2362,7 +3317,14 @@
       "transferPrompt": "Сказать, что он работает сейчас.",
       "transferModel": "He is working.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G46.plural",
@@ -2380,7 +3342,14 @@
       "transferPrompt": "Сообщить, что они ждут.",
       "transferModel": "They are waiting.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G46.drop-e",
@@ -2397,7 +3366,14 @@
       "transferPrompt": "Образовать -ing от take.",
       "transferModel": "Taking.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G46.double",
@@ -2414,7 +3390,14 @@
       "transferPrompt": "Образовать -ing от run.",
       "transferModel": "Running.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G47.question",
@@ -2432,7 +3415,14 @@
       "transferPrompt": "Спросить, работает ли собеседник сейчас.",
       "transferModel": "Are you working?",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G47.negative",
@@ -2450,7 +3440,14 @@
       "transferPrompt": "Сказать, что не работаешь сейчас.",
       "transferModel": "I'm not working.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G47.short",
@@ -2469,7 +3466,14 @@
       "transferPrompt": "Ответить нет на Are you working?",
       "transferModel": "No, I'm not.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G48.contrast",
@@ -2478,7 +3482,8 @@
       "mode": "P",
       "requiresAll": [
         "G22.base",
-        "G46.ing"
+        "G46.ing",
+        "G44.verb"
       ],
       "goal": "Привычное действие vs происходящее сейчас",
       "example": "I work here. / I'm working now.",
@@ -2487,7 +3492,14 @@
       "transferPrompt": "Карточка: обычно хожу пешком, сейчас жду.",
       "transferModel": "I usually walk. / I'm waiting now.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G49.er",
@@ -2504,7 +3516,14 @@
       "transferPrompt": "Сравнить более дешёвый билет.",
       "transferModel": "The ticket is cheaper than the other ticket.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G49.more",
@@ -2521,7 +3540,14 @@
       "transferPrompt": "Сравнить два отеля по цене.",
       "transferModel": "The hotel is more expensive than the other hotel.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     },
     {
       "id": "G49.better",
@@ -2538,7 +3564,756 @@
       "transferPrompt": "Выбрать лучший из двух билетов.",
       "transferModel": "This ticket is better.",
       "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G03.origin",
+      "parentId": "G03",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.am"
+      ],
+      "goal": "Be from + место происхождения",
+      "example": "I'm from Russia.",
+      "error": "I from Russia.",
+      "explanation": "Нужна форма be.",
+      "transferPrompt": "Сообщить происхождение вымышленного героя (Spain изучено).",
+      "transferModel": "I'm from Spain.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G04.itref",
+      "parentId": "G04",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "It is для известного предмета",
+      "example": "It is my key.",
+      "error": "He is my key. (предмет)",
+      "explanation": "Для неодушевлённого предмета it.",
+      "transferPrompt": "Сообщить, что это твой телефон.",
+      "transferModel": "It is my phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G05.short",
+      "parentId": "G05",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.we",
+        "G05.they"
+      ],
+      "goal": "Сокращения we're/they're",
+      "example": "We're ready.",
+      "error": "We'r ready.",
+      "explanation": "Апостроф заменяет a в are.",
+      "transferPrompt": "Сообщить, что они здесь.",
+      "transferModel": "They're here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G04.short",
+      "parentId": "G04",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he",
+        "G04.she",
+        "G04.itref"
+      ],
+      "goal": "Сокращения he's/she's/it's в значении is",
+      "example": "She's ready.",
+      "error": "She'is ready.",
+      "explanation": "Апостроф заменяет i в is.",
+      "transferPrompt": "Сообщить, что он здесь.",
+      "transferModel": "He's here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G11.yesis",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is",
+        "F02.yesno"
+      ],
+      "goal": "Положительный краткий ответ is",
+      "example": "Yes, he is.",
+      "error": "Yes, he does. (Is he ready?)",
+      "explanation": "Повторить be.",
+      "transferPrompt": "Ответить да на Is she here?",
+      "transferModel": "Yes, she is.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G11.yesare",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.are",
+        "F02.yesno"
+      ],
+      "goal": "Положительный краткий ответ are",
+      "example": "Yes, they are.",
+      "error": "Yes, they do. (Are they ready?)",
+      "explanation": "Повторить be.",
+      "transferPrompt": "Ответить да на Are they here?",
+      "transferModel": "Yes, they are.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G12.nothey",
+      "parentId": "G12",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.are",
+        "G10.are"
+      ],
+      "goal": "No + they/we + aren't",
+      "example": "No, they aren't.",
+      "error": "No, they isn't.",
+      "explanation": "С plural are.",
+      "transferPrompt": "Ответить нет на Are they ready?",
+      "transferModel": "No, they aren't.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G14.plural",
+      "parentId": "G14",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.are",
+        "G16.s"
+      ],
+      "goal": "Where are + plural?",
+      "example": "Where are my keys?",
+      "error": "Where is my keys?",
+      "explanation": "С plural — are.",
+      "transferPrompt": "Спросить, где сумки.",
+      "transferModel": "Where are my bags?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G13.who",
+      "parentId": "G13",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is"
+      ],
+      "goal": "Who is + subject?",
+      "example": "Who is that?",
+      "error": "Who that is? (прямой вопрос)",
+      "explanation": "В прямом вопросе be перед подлежащим.",
+      "transferPrompt": "Спросить, кто этот человек.",
+      "transferModel": "Who is this?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G28.when",
+      "parentId": "G28",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question"
+      ],
+      "goal": "When + do + subject + base?",
+      "example": "When do you work?",
+      "error": "When you work?",
+      "explanation": "В обычном прямом вопросе нужен do.",
+      "transferPrompt": "Спросить, когда собеседник начинает (start изучено).",
+      "transferModel": "When do you start?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G28.how",
+      "parentId": "G28",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question"
+      ],
+      "goal": "How + do + subject + base?",
+      "example": "How do you get there?",
+      "error": "How you get there? (прямой вопрос)",
+      "explanation": "Нужен do.",
+      "transferPrompt": "Спросить, как попасть домой.",
+      "transferModel": "How do I get home?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRESENT",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G30.q",
+      "parentId": "G30",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can"
+      ],
+      "goal": "Can + subject + base? вопрос о способности",
+      "example": "Can you swim?",
+      "error": "Do you can swim?",
+      "explanation": "Модальный can перед субъектом.",
+      "transferPrompt": "Узнать, умеет ли собеседник читать по-английски.",
+      "transferModel": "Can you read English?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G30.answer",
+      "parentId": "G30",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.q",
+        "F02.yesno"
+      ],
+      "goal": "Короткий ответ can/can't",
+      "example": "Yes, I can.",
+      "error": "Yes, I do. (Can you swim?)",
+      "explanation": "Повторить can.",
+      "transferPrompt": "Ответить нет на Can you help?",
+      "transferModel": "No, I can't.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G33.you",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "You как объект глагола",
+      "example": "I know you.",
+      "error": "I know your. (собеседник)",
+      "explanation": "You — объект, your — принадлежность.",
+      "transferPrompt": "Сообщить, что видишь собеседника.",
+      "transferModel": "I see you.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PRON",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G16.y",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s"
+      ],
+      "goal": "Согласная+y → -ies во множественном числе",
+      "example": "Cities.",
+      "error": "Citys.",
+      "explanation": "City → cities, но day → days.",
+      "transferPrompt": "Назвать несколько семей (family изучено).",
+      "transferModel": "Families.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G16.men",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Man → men в изученном значении",
+      "example": "Two men.",
+      "error": "Two mans.",
+      "explanation": "Форма men нерегулярна.",
+      "transferPrompt": "Назвать трёх мужчин.",
+      "transferModel": "Three men.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G16.women",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Woman → women",
+      "example": "Two women.",
+      "error": "Two womans.",
+      "explanation": "Форма women нерегулярна.",
+      "transferPrompt": "Назвать трёх женщин.",
+      "transferModel": "Three women.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G18.zero",
+      "parentId": "G18",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass"
+      ],
+      "goal": "Нулевой артикль для массы в общем значении",
+      "example": "I like tea.",
+      "error": "I like the tea. (чай вообще)",
+      "explanation": "The указывает на конкретный чай; общее значение без артикля.",
+      "transferPrompt": "Сообщить, что любишь кофе вообще.",
+      "transferModel": "I like coffee.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G18.zeroplural",
+      "parentId": "G18",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s"
+      ],
+      "goal": "Нулевой артикль для plural в общем значении",
+      "example": "I like apples.",
+      "error": "I like the apples. (яблоки вообще)",
+      "explanation": "The указывает на конкретные яблоки.",
+      "transferPrompt": "Сообщить, что любишь бананы вообще.",
+      "transferModel": "I like bananas.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G18.places",
+      "parentId": "G18",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Устойчивые сочетания home / at work / to work",
+      "example": "I go home.",
+      "error": "I go to home.",
+      "explanation": "Home как направление употребляется без to в этой модели.",
+      "transferPrompt": "Герой сообщает, что идёт домой после занятия.",
+      "transferModel": "I go home.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G35.mass",
+      "parentId": "G35",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G38.some"
+      ],
+      "goal": "There is + mass: наличие",
+      "example": "There is some water.",
+      "error": "There are some water.",
+      "explanation": "С неисчисляемым в этой модели is.",
+      "transferPrompt": "Сообщить, что есть немного молока.",
+      "transferModel": "There is some milk.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G38.someplural",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.count"
+      ],
+      "goal": "Some + plural в утверждении",
+      "example": "I have some apples.",
+      "error": "I have some apple. (несколько яблок)",
+      "explanation": "После some в данном значении plural.",
+      "transferPrompt": "Сообщить, что есть несколько билетов.",
+      "transferModel": "I have some tickets.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G38.anyplural",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.count",
+        "G26.question"
+      ],
+      "goal": "Any + plural в вопросе",
+      "example": "Do you have any tickets?",
+      "error": "Do you have any ticket? (обычный вопрос о нескольких)",
+      "explanation": "Для нескольких предметов plural.",
+      "transferPrompt": "Спросить, есть ли яблоки.",
+      "transferModel": "Do you have any apples?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G38.anypluralneg",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.count",
+        "G24.dont"
+      ],
+      "goal": "Any + plural в отрицании",
+      "example": "I don't have any tickets.",
+      "error": "I don't have some tickets. (нейтральное отсутствие)",
+      "explanation": "Any для отсутствия неопределённого количества.",
+      "transferPrompt": "Сообщить, что нет ключей.",
+      "transferModel": "I don't have any keys.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G41.currency",
+      "parentId": "G41",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F06.compound"
+      ],
+      "goal": "Сумма в валюте: число + форма названия валюты",
+      "example": "Twenty dollars.",
+      "error": "Twenty dollar.",
+      "explanation": "Для нескольких долларов — dollars.",
+      "transferPrompt": "Назвать цену 35 долларов.",
+      "transferModel": "Thirty-five dollars.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G42.quarterpast",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F05.say"
+      ],
+      "goal": "Quarter past + час",
+      "example": "Quarter past six.",
+      "error": "Quarter to six. (6:15)",
+      "explanation": "Past — после указанного часа.",
+      "transferPrompt": "Назвать 8:15.",
+      "transferModel": "Quarter past eight.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "NUMBER",
+        "DATE",
+        "BASIC"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G45.tofrom",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base"
+      ],
+      "goal": "To + место назначения",
+      "example": "I go to the hotel.",
+      "error": "I go from the hotel. (цель отель)",
+      "explanation": "To обозначает направление, from — источник; from обучается отдельно.",
+      "transferPrompt": "Сообщить, что едешь к банку.",
+      "transferModel": "I go to the bank.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G45.by",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "By + вид транспорта без артикля",
+      "example": "By bus.",
+      "error": "By a bus. (способ передвижения)",
+      "explanation": "В этой модели by bus/train/taxi.",
+      "transferPrompt": "Назвать такси как способ.",
+      "transferModel": "By taxi.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G47.otherq",
+      "parentId": "G47",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.sing",
+        "G11.is"
+      ],
+      "goal": "Is + he/she + -ing?",
+      "example": "Is she waiting?",
+      "error": "Does she waiting?",
+      "explanation": "Вопрос через be.",
+      "transferPrompt": "Узнать, работает ли она сейчас.",
+      "transferModel": "Is she working?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+    },
+    {
+      "id": "G47.otherneg",
+      "parentId": "G47",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.sing",
+        "G10.is"
+      ],
+      "goal": "Isn't + -ing",
+      "example": "She isn't waiting.",
+      "error": "She doesn't waiting.",
+      "explanation": "Отрицание через be.",
+      "transferPrompt": "Сообщить, что она не работает сейчас.",
+      "transferModel": "She isn't working.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
     }
-  ]
+  ],
+  "sourceRegistry": {
+    "FOUND": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors-search",
+    "NUMBER": "https://dictionary.cambridge.org/grammar/british-grammar/numbers",
+    "DATE": "https://dictionary.cambridge.org/grammar/british-grammar/dates",
+    "PRON": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+    "DET": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/determiners-quantifiers",
+    "BASIC": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2",
+    "REF": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference",
+    "PRESENT": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple",
+    "PAST": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past",
+    "PERFECT": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+    "MODAL": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+    "ADVERB": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/where-adverbials-go-sentence",
+    "EXT": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+    "REL": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/relative-clauses-defining-relative-clauses",
+    "EGP_METHOD": "https://www.cambridge.org/elt/blog/2021/06/23/using-cefr-criterial-features-for-grammar-instruction/",
+    "CAM": "https://dictionary.cambridge.org/uk/grammar/british-grammar/"
+  },
+  "dependencySemantics": "requiresAll is prerequisite knowledge for the target teaching objective, not exhaustive dependencies of examples; optional formulas and new lexical slots do not certify component grammar"
 }
