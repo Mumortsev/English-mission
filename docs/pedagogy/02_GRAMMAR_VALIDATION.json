@@ -107,5 +107,7 @@
   "fullEGPItemVerification": false,
   "catalogue": "02_GRAMMAR_MICROSKILLS.md",
   "catalogueCharacters": 249005,
-  "architectureCharacters": 27414
+  "architectureCharacters": 27770,
+  "sourceReview": "02_GRAMMAR_SOURCE_REVIEW.md",
+  "sourceReviewScope": "Cambridge A2 Key handbook pp.49–51, family-level comparison, not item-level EGP"
 }
