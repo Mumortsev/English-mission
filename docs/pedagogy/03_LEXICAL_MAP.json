@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
+  "version": "2.0-draft",
   "foundationCommit": "5dc4fe7689e06c4a71f2aef234a16a83f0737687",
   "grammarCommit": "be56a159062ad0589f0b028910f75e090678e1ad",
-  "status": "design_draft_structural_checks_passed",
+  "status": "stage03_revision_in_progress",
   "schema": {
     "kind": "Лексическая/грамматическая категория; предварительная морфологическая разметка, требующая экспертной проверки",
     "targetMode": "Планируемое узнавание или самостоятельное употребление, не доказательство владения",
@@ -1357,7 +1357,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Name: Alex.",
       "source": "author_selection",
       "grammarLinks": [
         "F03"
@@ -1367,7 +1367,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Имя: Алекс.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P01-002",
@@ -1381,7 +1383,7 @@
       "forms": [
         "cities"
       ],
-      "example": null,
+      "example": "City: Bristol.",
       "source": "author_selection",
       "grammarLinks": [
         "F03"
@@ -1392,7 +1394,9 @@
         "2-taxi",
         "3-hotel-return"
       ],
-      "firstEncounterMode": "recognition"
+      "firstEncounterMode": "recognition",
+      "exampleRu": "Город: Бристоль.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P01-003",
@@ -1406,7 +1410,7 @@
       "forms": [
         "tickets"
       ],
-      "example": null,
+      "example": "Ticket: one way.",
       "source": "author_selection",
       "grammarLinks": [
         "F03",
@@ -1424,7 +1428,9 @@
         "2-taxi",
         "3-hotel-return"
       ],
-      "firstEncounterMode": "recognition"
+      "firstEncounterMode": "recognition",
+      "exampleRu": "Билет: в один конец.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P01-004",
@@ -1438,7 +1444,7 @@
       "forms": [
         "dates"
       ],
-      "example": null,
+      "example": "Date: 12 May.",
       "source": "author_selection",
       "grammarLinks": [
         "F03"
@@ -1449,7 +1455,9 @@
         "2-taxi",
         "3-hotel-return"
       ],
-      "firstEncounterMode": "recognition"
+      "firstEncounterMode": "recognition",
+      "exampleRu": "Дата: 12 мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P02-001",
@@ -1463,7 +1471,7 @@
       "forms": [
         "one-way ticket"
       ],
-      "example": null,
+      "example": "One way, please.",
       "source": "author_selection",
       "grammarLinks": [
         "F04"
@@ -1473,7 +1481,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "В один конец, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P02-002",
@@ -1487,7 +1497,7 @@
       "forms": [
         "round-trip ticket"
       ],
-      "example": null,
+      "example": "A return ticket, please.",
       "source": "author_selection",
       "grammarLinks": [
         "F04"
@@ -1497,7 +1507,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Билет туда и обратно, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P02-003",
@@ -1509,7 +1521,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Book now.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1517,7 +1529,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Забронировать сейчас.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P02-004",
@@ -1529,7 +1543,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Departure: 08:15.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1537,7 +1551,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Отправление: 08:15.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-001",
@@ -1549,7 +1565,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "From: Moscow.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1557,7 +1573,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Откуда: Москва.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-002",
@@ -1569,7 +1587,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "To: Bristol.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1577,7 +1595,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Куда: Бристоль.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-003",
@@ -1589,7 +1609,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Destination: Bristol.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1597,7 +1617,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Пункт назначения: Бристоль.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-004",
@@ -1609,7 +1631,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "First name: Alex.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1617,7 +1639,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Имя: Алекс.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-005",
@@ -1631,7 +1655,7 @@
       "forms": [
         "last name"
       ],
-      "example": null,
+      "example": "Surname: Green.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1639,7 +1663,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Фамилия: Грин.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-006",
@@ -1651,7 +1677,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Email: alex@example.com.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1659,7 +1685,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Электронная почта: alex@example.com.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-007",
@@ -1671,7 +1699,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Continue to payment.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1679,7 +1707,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Перейти к оплате.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-008",
@@ -1691,7 +1721,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Back to search.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1699,7 +1729,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Назад к поиску.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-009",
@@ -1711,7 +1743,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Confirm booking.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1719,7 +1751,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Подтвердить бронирование.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-010",
@@ -1731,7 +1765,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Cancel booking.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1739,7 +1773,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Отменить бронирование.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-011",
@@ -1751,7 +1787,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Booking confirmed.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1759,7 +1795,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Бронирование подтверждено.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P03-012",
@@ -1771,7 +1809,7 @@
       "firstContext": "0-ticket",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Total: £45.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1779,7 +1817,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Итого: 45 фунтов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P04-001",
@@ -1793,7 +1833,7 @@
       "forms": [
         "phones"
       ],
-      "example": "my phone",
+      "example": "My phone.",
       "source": "author_selection",
       "grammarLinks": [
         "G02",
@@ -1807,7 +1847,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мой телефон.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P04-002",
@@ -1821,7 +1863,7 @@
       "forms": [
         "bags"
       ],
-      "example": "my bag",
+      "example": "My bag.",
       "source": "author_selection",
       "grammarLinks": [
         "G02",
@@ -1841,7 +1883,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя сумка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P04-003",
@@ -1855,7 +1899,7 @@
       "forms": [
         "passports"
       ],
-      "example": "my passport",
+      "example": "My passport.",
       "source": "author_selection",
       "grammarLinks": [
         "G02",
@@ -1866,7 +1910,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мой паспорт.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P04-004",
@@ -1880,7 +1926,7 @@
       "forms": [
         "keys"
       ],
-      "example": "my key",
+      "example": "My key.",
       "source": "author_selection",
       "grammarLinks": [
         "G17",
@@ -1891,7 +1937,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мой ключ.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P04-005",
@@ -1905,7 +1953,7 @@
       "forms": [
         "books"
       ],
-      "example": "my book",
+      "example": "My book.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1913,7 +1961,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя книга.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-001",
@@ -1927,7 +1977,7 @@
       "forms": [
         "suitcases"
       ],
-      "example": null,
+      "example": "My suitcase.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1935,7 +1985,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мой чемодан.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-002",
@@ -1949,7 +2001,7 @@
       "forms": [
         "wallets"
       ],
-      "example": null,
+      "example": "My wallet.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1957,7 +2009,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мой кошелёк.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-003",
@@ -1971,7 +2025,7 @@
       "forms": [
         "chargers"
       ],
-      "example": null,
+      "example": "My charger.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -1979,7 +2033,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моё зарядное устройство.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-004",
@@ -1993,7 +2049,7 @@
       "forms": [
         "shirts"
       ],
-      "example": null,
+      "example": "My shirt.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2001,7 +2057,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя рубашка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-005",
@@ -2015,7 +2073,7 @@
       "forms": [
         "T-shirts"
       ],
-      "example": null,
+      "example": "My T-shirt.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2023,7 +2081,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя футболка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P05-006",
@@ -2037,7 +2097,7 @@
       "forms": [
         "toothbrushes"
       ],
-      "example": null,
+      "example": "My toothbrush.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2045,7 +2105,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя зубная щётка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P06-001",
@@ -2057,7 +2119,7 @@
       "firstContext": "0-pack",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I am Alex.",
       "source": "author_selection",
       "grammarLinks": [
         "G01"
@@ -2067,7 +2129,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Я Алекс.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P06-002",
@@ -2079,7 +2143,7 @@
       "firstContext": "0-pack",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "You are here.",
       "source": "author_selection",
       "grammarLinks": [
         "G01"
@@ -2089,7 +2153,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Ты здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P06-003",
@@ -2101,7 +2167,7 @@
       "firstContext": "0-pack",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My bag.",
       "source": "author_selection",
       "grammarLinks": [
         "G02"
@@ -2111,7 +2177,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Моя сумка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P06-004",
@@ -2123,7 +2191,7 @@
       "firstContext": "0-pack",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Your passport.",
       "source": "author_selection",
       "grammarLinks": [
         "G02"
@@ -2133,7 +2201,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Ваш паспорт.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P07-001",
@@ -2164,7 +2234,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Мне нужен мой телефон.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P07-002",
@@ -2182,7 +2254,7 @@
         "had",
         "having"
       ],
-      "example": "I have my passport.",
+      "example": "I have my key.",
       "source": "author_selection",
       "grammarLinks": [
         "G08",
@@ -2195,7 +2267,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "У меня есть ключ.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P07-003",
@@ -2223,7 +2297,9 @@
         "1-airport",
         "3-hotel",
         "6-shopping"
-      ]
+      ],
+      "exampleRu": "Я хочу свою сумку.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-001",
@@ -2235,7 +2311,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Hello!",
       "source": "author_selection",
       "grammarLinks": [
         "F01"
@@ -2245,7 +2321,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Здравствуйте!",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-002",
@@ -2257,7 +2335,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Hi, Anna!",
       "source": "author_selection",
       "grammarLinks": [
         "F01"
@@ -2267,7 +2345,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Привет, Анна!",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-003",
@@ -2279,7 +2359,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Bye, Alex!",
       "source": "author_selection",
       "grammarLinks": [
         "F01"
@@ -2289,7 +2369,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Пока, Алекс!",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-004",
@@ -2301,7 +2383,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Thank you for your help.",
       "source": "author_selection",
       "grammarLinks": [
         "F01"
@@ -2311,7 +2393,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Спасибо за помощь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-005",
@@ -2323,7 +2407,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Yes, please.",
       "source": "author_selection",
       "grammarLinks": [
         "F02",
@@ -2335,7 +2419,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Да, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P08-006",
@@ -2347,7 +2433,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "No, thanks.",
       "source": "author_selection",
       "grammarLinks": [
         "F02",
@@ -2359,7 +2445,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Нет, спасибо.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-001",
@@ -2371,7 +2459,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A ticket, please.",
       "source": "author_selection",
       "grammarLinks": [
         "F02",
@@ -2382,7 +2470,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Билет, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-002",
@@ -2394,7 +2484,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Sorry?",
       "source": "author_selection",
       "grammarLinks": [
         "F02"
@@ -2404,7 +2494,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Простите, повторите?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-003",
@@ -2416,7 +2508,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm sorry I'm late.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2424,7 +2516,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Извините за опоздание.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-004",
@@ -2436,7 +2530,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Goodbye!",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2444,7 +2538,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "До свидания!",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-005",
@@ -2456,7 +2552,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Excuse me, where is the exit?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2464,7 +2560,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Извините, где выход?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P09-006",
@@ -2476,7 +2574,7 @@
       "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Thanks for the lift.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -2484,7 +2582,9 @@
         "1-airport",
         "3-hotel",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Спасибо, что подвезли.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-001",
@@ -2496,7 +2596,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Zero bags.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2509,7 +2609,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Ноль сумок.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-002",
@@ -2521,7 +2623,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "One ticket.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2534,7 +2636,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Один билет.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-003",
@@ -2546,7 +2650,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Two keys.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2559,7 +2663,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Два ключа.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-004",
@@ -2571,7 +2677,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Three rooms.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2584,7 +2690,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Три комнаты.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-005",
@@ -2596,7 +2704,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Four seats.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2609,7 +2717,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Четыре места.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-006",
@@ -2621,7 +2731,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Five dollars.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2634,7 +2744,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Пять долларов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-007",
@@ -2646,7 +2758,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Six chairs.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2659,7 +2771,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Шесть стульев.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-008",
@@ -2671,7 +2785,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Seven days.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2684,7 +2798,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Семь дней.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-009",
@@ -2696,7 +2812,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Eight apples.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2709,7 +2825,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Восемь яблок.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-010",
@@ -2721,7 +2839,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Nine guests.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2734,7 +2852,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Девять гостей.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P10-011",
@@ -2746,7 +2866,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Ten minutes.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2758,7 +2878,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Десять минут.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-001",
@@ -2770,7 +2892,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Eleven pounds.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2782,7 +2904,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Одиннадцать фунтов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-002",
@@ -2794,7 +2918,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Twelve tickets.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2806,7 +2930,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Двенадцать билетов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-003",
@@ -2818,7 +2944,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Thirteen seats.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2830,7 +2956,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Тринадцать мест.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-004",
@@ -2842,7 +2970,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Fourteen days.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2854,7 +2982,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Четырнадцать дней.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-005",
@@ -2866,7 +2996,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Fifteen minutes.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2878,7 +3008,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Пятнадцать минут.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-006",
@@ -2890,7 +3022,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Sixteen euros.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2902,7 +3034,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Шестнадцать евро.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-007",
@@ -2914,7 +3048,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Seventeen guests.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2926,7 +3060,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Семнадцать гостей.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-008",
@@ -2938,7 +3074,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Eighteen dollars.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2950,7 +3086,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Восемнадцать долларов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-009",
@@ -2962,7 +3100,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Nineteen rooms.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2974,7 +3112,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Девятнадцать комнат.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P11-010",
@@ -2986,7 +3126,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Twenty minutes.",
       "source": "author_selection",
       "grammarLinks": [
         "F05",
@@ -2998,7 +3138,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Двадцать минут.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-001",
@@ -3010,7 +3152,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Thirty pounds.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3021,7 +3163,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Тридцать фунтов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-002",
@@ -3033,7 +3177,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Forty dollars.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3044,7 +3188,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Сорок долларов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-003",
@@ -3056,7 +3202,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Fifty euros.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3067,7 +3213,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Пятьдесят евро.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-004",
@@ -3079,7 +3227,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Sixty minutes.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3090,7 +3238,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Шестьдесят минут.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-005",
@@ -3102,7 +3252,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Seventy tickets.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3113,7 +3263,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Семьдесят билетов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-006",
@@ -3125,7 +3277,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Eighty guests.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3136,7 +3288,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Восемьдесят гостей.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P12-007",
@@ -3148,7 +3302,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Ninety days.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3159,7 +3313,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Девяносто дней.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P13-001",
@@ -3171,7 +3327,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "One hundred dollars.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3183,7 +3339,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Сто долларов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P13-002",
@@ -3195,7 +3353,7 @@
       "firstContext": "0-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Two thousand pounds.",
       "source": "author_selection",
       "grammarLinks": [
         "F06",
@@ -3207,7 +3365,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Две тысячи фунтов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P14-001",
@@ -3219,7 +3379,7 @@
       "firstContext": "0-time",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Flight number: 305.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3227,7 +3387,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Номер рейса: 305.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P14-002",
@@ -3239,7 +3401,7 @@
       "firstContext": "0-time",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Boarding time: 07:30.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3247,7 +3409,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Время посадки: 07:30.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P14-003",
@@ -3259,7 +3423,7 @@
       "firstContext": "0-time",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Departure time: 08:10.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3267,7 +3431,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Время отправления: 08:10.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P14-004",
@@ -3279,7 +3445,7 @@
       "firstContext": "0-time",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "The flight is at 8 AM.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3287,7 +3453,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Рейс в восемь утра.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-P14-005",
@@ -3299,7 +3467,7 @@
       "firstContext": "0-time",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "The shop closes at 6 PM.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3307,7 +3475,9 @@
         "1-airport",
         "2-taxi",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Магазин закрывается в шесть вечера.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-001",
@@ -3319,7 +3489,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "He is my brother.",
       "source": "author_selection",
       "grammarLinks": [
         "G04"
@@ -3329,7 +3499,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Он мой брат.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-002",
@@ -3341,7 +3513,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "She is my friend.",
       "source": "author_selection",
       "grammarLinks": [
         "G04"
@@ -3351,7 +3523,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Она моя подруга.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-003",
@@ -3363,7 +3537,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "It is my key.",
       "source": "author_selection",
       "grammarLinks": [
         "G04"
@@ -3373,7 +3547,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Это мой ключ.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-004",
@@ -3385,7 +3561,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "It is cold today.",
       "source": "author_selection",
       "grammarLinks": [
         "G04"
@@ -3395,7 +3571,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Сегодня холодно.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-005",
@@ -3407,7 +3585,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We are ready.",
       "source": "author_selection",
       "grammarLinks": [
         "G05"
@@ -3417,7 +3595,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Мы готовы.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-006",
@@ -3429,7 +3609,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "They are here.",
       "source": "author_selection",
       "grammarLinks": [
         "G05"
@@ -3439,7 +3619,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Они здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-007",
@@ -3459,7 +3641,7 @@
         "been",
         "being"
       ],
-      "example": null,
+      "example": "I am ready.",
       "source": "author_selection",
       "grammarLinks": [
         "G03",
@@ -3472,7 +3654,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я готов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A01-008",
@@ -3484,7 +3668,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm here.",
       "source": "author_selection",
       "grammarLinks": [
         "G05",
@@ -3501,7 +3685,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-001",
@@ -3513,7 +3699,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "This is my bag.",
       "source": "author_selection",
       "grammarLinks": [
         "G06"
@@ -3523,7 +3709,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Это моя сумка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-002",
@@ -3535,7 +3723,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "That is your car.",
       "source": "author_selection",
       "grammarLinks": [
         "G06"
@@ -3545,7 +3733,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вон та машина ваша.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-003",
@@ -3557,7 +3747,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "These are my keys.",
       "source": "author_selection",
       "grammarLinks": [
         "G17"
@@ -3567,7 +3757,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Это мои ключи.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-004",
@@ -3579,7 +3771,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Those are your shoes.",
       "source": "author_selection",
       "grammarLinks": [
         "G17"
@@ -3589,7 +3781,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вон те туфли ваши.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-005",
@@ -3601,7 +3795,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A ticket, please.",
       "source": "author_selection",
       "grammarLinks": [
         "G07"
@@ -3611,7 +3805,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Билет, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-006",
@@ -3623,7 +3819,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "An apple, please.",
       "source": "author_selection",
       "grammarLinks": [
         "G07"
@@ -3633,7 +3829,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Яблоко, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-007",
@@ -3645,7 +3843,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The ticket is here.",
       "source": "author_selection",
       "grammarLinks": [
         "G18",
@@ -3656,7 +3854,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Этот билет здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A02-008",
@@ -3668,7 +3868,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm not ready.",
       "source": "author_selection",
       "grammarLinks": [
         "G10"
@@ -3678,7 +3878,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я не готов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-001",
@@ -3690,7 +3892,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "What is your name?",
       "source": "author_selection",
       "grammarLinks": [
         "G13",
@@ -3701,7 +3903,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Как вас зовут?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-002",
@@ -3713,7 +3917,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Where is the hotel?",
       "source": "author_selection",
       "grammarLinks": [
         "G14",
@@ -3727,7 +3931,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Где гостиница?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-003",
@@ -3739,7 +3945,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Who is that?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3747,7 +3953,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Кто это?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-004",
@@ -3759,7 +3967,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "When is the flight?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3767,7 +3975,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Когда рейс?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-005",
@@ -3779,7 +3989,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Why are you late?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3787,7 +3997,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Почему вы опоздали?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-006",
@@ -3799,7 +4011,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "How do I get home?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3807,7 +4019,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Как мне добраться домой?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-007",
@@ -3819,7 +4033,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Which ticket is mine?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3827,7 +4041,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Какой билет мой?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-008",
@@ -3839,7 +4055,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm from Russia.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3847,7 +4063,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я из России.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A03-009",
@@ -3861,7 +4079,7 @@
       "forms": [
         "names"
       ],
-      "example": null,
+      "example": "My name is Alex.",
       "source": "author_selection",
       "grammarLinks": [
         "G13"
@@ -3871,7 +4089,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Меня зовут Алекс.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-001",
@@ -3885,7 +4105,7 @@
       "forms": [
         "airports"
       ],
-      "example": null,
+      "example": "I'm at the airport.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3893,7 +4113,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я в аэропорту.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-002",
@@ -3907,7 +4129,7 @@
       "forms": [
         "flights"
       ],
-      "example": null,
+      "example": "My flight is at nine.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3915,7 +4137,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Мой рейс в девять.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-003",
@@ -3929,7 +4153,7 @@
       "forms": [
         "gates"
       ],
-      "example": null,
+      "example": "Where is gate five?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3937,7 +4161,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Где выход на посадку номер пять?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-004",
@@ -3951,7 +4177,7 @@
       "forms": [
         "boarding passes"
       ],
-      "example": null,
+      "example": "Here is my boarding pass.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3959,7 +4185,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вот мой посадочный талон.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-005",
@@ -3973,7 +4201,7 @@
       "forms": [
         "seats"
       ],
-      "example": null,
+      "example": "Is this my seat?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -3981,7 +4209,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Это моё место?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-006",
@@ -3995,7 +4225,7 @@
       "forms": [
         "window seats"
       ],
-      "example": null,
+      "example": "I'd like a window seat.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4003,7 +4233,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я хотел бы место у окна.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-007",
@@ -4017,7 +4249,7 @@
       "forms": [
         "aisle seats"
       ],
-      "example": null,
+      "example": "An aisle seat, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4025,7 +4257,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Место у прохода, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-008",
@@ -4039,7 +4273,7 @@
       "forms": [
         "terminals"
       ],
-      "example": null,
+      "example": "Which terminal?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4047,7 +4281,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Какой терминал?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-009",
@@ -4061,7 +4297,7 @@
       "forms": [
         "exits"
       ],
-      "example": null,
+      "example": "Where is the exit?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4069,7 +4305,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Где выход?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-010",
@@ -4081,7 +4319,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My luggage is here.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4089,7 +4327,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Мой багаж здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A04-011",
@@ -4103,7 +4343,7 @@
       "forms": [
         "hours"
       ],
-      "example": null,
+      "example": "The flight is in an hour.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4111,7 +4351,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Рейс через час.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-001",
@@ -4123,7 +4365,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Check-in opens at six.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4131,7 +4373,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Регистрация открывается в шесть.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-002",
@@ -4143,7 +4387,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Baggage claim: follow the signs.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4151,7 +4395,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Выдача багажа: следуйте указателям.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-003",
@@ -4163,7 +4409,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Arrivals.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4171,7 +4417,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Прилёт.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-004",
@@ -4183,7 +4431,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Departures.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4191,7 +4439,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вылет.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-005",
@@ -4203,7 +4453,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Security check.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4211,7 +4461,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Контроль безопасности.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-006",
@@ -4223,7 +4475,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Passport control.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4231,7 +4483,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Паспортный контроль.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-007",
@@ -4243,7 +4497,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Flight delayed.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4251,7 +4505,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Рейс задержан.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A05-008",
@@ -4263,7 +4519,7 @@
       "firstContext": "1-airport",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Boarding at gate three.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4271,7 +4527,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Посадка у выхода номер три.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-001",
@@ -4283,7 +4541,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My key is in my bag.",
       "source": "author_selection",
       "grammarLinks": [
         "G15"
@@ -4293,7 +4551,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Ключ в сумке.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-002",
@@ -4305,7 +4565,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My phone is on the table.",
       "source": "author_selection",
       "grammarLinks": [
         "G15"
@@ -4315,7 +4575,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Телефон на столе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-003",
@@ -4327,7 +4589,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm at the hotel.",
       "source": "author_selection",
       "grammarLinks": [
         "G15"
@@ -4337,7 +4599,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я в гостинице.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-004",
@@ -4349,7 +4613,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The bag is under the chair.",
       "source": "author_selection",
       "grammarLinks": [
         "G15"
@@ -4359,7 +4623,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Сумка под стулом.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-005",
@@ -4371,7 +4637,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The taxi is there.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4379,7 +4645,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Такси вон там.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-006",
@@ -4391,7 +4659,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "His ticket is here.",
       "source": "author_selection",
       "grammarLinks": [
         "G19"
@@ -4401,7 +4669,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Его билет здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-007",
@@ -4413,7 +4683,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Her bag is red.",
       "source": "author_selection",
       "grammarLinks": [
         "G19"
@@ -4423,7 +4693,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Её сумка красная.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-008",
@@ -4435,7 +4707,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Its door is open.",
       "source": "author_selection",
       "grammarLinks": [
         "G19"
@@ -4445,7 +4717,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Его дверца открыта.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-009",
@@ -4457,7 +4731,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Our room is ready.",
       "source": "author_selection",
       "grammarLinks": [
         "G19"
@@ -4467,7 +4741,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Наш номер готов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A06-010",
@@ -4479,7 +4755,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Their car is outside.",
       "source": "author_selection",
       "grammarLinks": [
         "G19"
@@ -4489,7 +4765,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Их машина снаружи.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-001",
@@ -4501,7 +4779,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can you help me?",
       "source": "author_selection",
       "grammarLinks": [
         "G33",
@@ -4512,7 +4790,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вы можете мне помочь?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-002",
@@ -4524,7 +4804,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I can see you.",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4534,7 +4814,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я вижу вас.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-003",
@@ -4546,7 +4828,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I know him.",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4556,7 +4838,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я его знаю.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-004",
@@ -4568,7 +4852,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I can call her.",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4578,7 +4862,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я могу ей позвонить.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-005",
@@ -4590,7 +4876,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have it.",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4600,7 +4886,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Он у меня (предмет).",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-006",
@@ -4612,7 +4900,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can you help us?",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4622,7 +4910,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вы можете нам помочь?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A07-007",
@@ -4634,7 +4924,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I know them.",
       "source": "author_selection",
       "grammarLinks": [
         "G33"
@@ -4644,7 +4934,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я их знаю.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-001",
@@ -4660,7 +4952,7 @@
         "does",
         "did"
       ],
-      "example": null,
+      "example": "Do you live here?",
       "source": "author_selection",
       "grammarLinks": [
         "G24",
@@ -4673,7 +4965,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вы здесь живёте?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-002",
@@ -4689,7 +4983,7 @@
         "can't",
         "cannot"
       ],
-      "example": null,
+      "example": "I can swim.",
       "source": "author_selection",
       "grammarLinks": [
         "G30"
@@ -4699,7 +4993,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я умею плавать.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-003",
@@ -4711,7 +5007,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I sit here?",
       "source": "author_selection",
       "grammarLinks": [
         "G31"
@@ -4721,7 +5017,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Можно мне здесь сесть?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-004",
@@ -4733,7 +5031,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'd like a coffee.",
       "source": "author_selection",
       "grammarLinks": [
         "G32"
@@ -4743,7 +5041,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я хотел бы кофе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-005",
@@ -4755,7 +5055,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "There is a bed.",
       "source": "author_selection",
       "grammarLinks": [
         "G35"
@@ -4765,7 +5065,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Есть кровать.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-006",
@@ -4777,7 +5079,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "There are two chairs.",
       "source": "author_selection",
       "grammarLinks": [
         "G35"
@@ -4787,7 +5089,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Есть два стула.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-007",
@@ -4799,7 +5103,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Here you are.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4807,7 +5111,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Вот, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-008",
@@ -4819,7 +5125,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I don't understand.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4827,7 +5133,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Я не понимаю.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-009",
@@ -4839,7 +5147,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Please repeat.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4847,7 +5155,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Повторите, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-010",
@@ -4859,7 +5169,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "More slowly, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4867,7 +5177,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Помедленнее, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-A08-011",
@@ -4879,7 +5191,7 @@
       "firstContext": "1-airport",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Nice to meet you.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4887,7 +5199,9 @@
         "2-taxi",
         "3-hotel",
         "5-directions"
-      ]
+      ],
+      "exampleRu": "Приятно познакомиться.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-001",
@@ -4901,7 +5215,7 @@
       "forms": [
         "cars"
       ],
-      "example": null,
+      "example": "The car is here.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4909,7 +5223,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Машина здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-002",
@@ -4923,7 +5239,7 @@
       "forms": [
         "rides"
       ],
-      "example": null,
+      "example": "Thanks for the ride.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4931,7 +5247,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Спасибо за поездку.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-003",
@@ -4945,7 +5263,7 @@
       "forms": [
         "fares"
       ],
-      "example": null,
+      "example": "How much is the fare?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4953,7 +5271,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Сколько стоит проезд?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-004",
@@ -4967,7 +5287,7 @@
       "forms": [
         "maps"
       ],
-      "example": null,
+      "example": "Look at the map.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4975,7 +5295,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Посмотрите на карту.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-005",
@@ -4989,7 +5311,7 @@
       "forms": [
         "numbers"
       ],
-      "example": null,
+      "example": "What is the room number?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -4997,7 +5319,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Какой номер комнаты?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-006",
@@ -5011,7 +5335,7 @@
       "forms": [
         "pounds"
       ],
-      "example": null,
+      "example": "Ten pounds, please.",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -5021,7 +5345,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Десять фунтов, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-007",
@@ -5035,7 +5361,7 @@
       "forms": [
         "dollars"
       ],
-      "example": null,
+      "example": "It costs five dollars.",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -5045,7 +5371,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Это стоит пять долларов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-008",
@@ -5059,7 +5387,7 @@
       "forms": [
         "euros"
       ],
-      "example": null,
+      "example": "The fare is twenty euros.",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -5069,7 +5397,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Проезд стоит двадцать евро.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-009",
@@ -5083,7 +5413,7 @@
       "forms": [
         "cents"
       ],
-      "example": null,
+      "example": "Fifty cents.",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -5093,7 +5423,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Пятьдесят центов.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-010",
@@ -5107,7 +5439,7 @@
       "forms": [
         "pence"
       ],
-      "example": null,
+      "example": "One penny.",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -5117,7 +5449,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Один пенни.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-011",
@@ -5129,7 +5463,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I don't have much money.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5137,7 +5471,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "У меня мало денег.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-012",
@@ -5149,7 +5485,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Here is your change.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5157,7 +5493,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Вот ваша сдача.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-013",
@@ -5175,7 +5513,7 @@
         "stopped",
         "stopping"
       ],
-      "example": null,
+      "example": "Please stop here.",
       "source": "author_selection",
       "grammarLinks": [
         "G63"
@@ -5185,7 +5523,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Остановитесь здесь, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-014",
@@ -5197,7 +5537,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "To the airport, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5205,7 +5545,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "В аэропорт, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-015",
@@ -5217,7 +5559,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Stop here, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5225,7 +5567,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Остановитесь здесь, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-016",
@@ -5237,7 +5581,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I pay by card?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5245,7 +5589,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Можно оплатить картой?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-017",
@@ -5257,7 +5603,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I can pay in cash.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5265,7 +5611,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Я могу оплатить наличными.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-T01-018",
@@ -5277,7 +5625,7 @@
       "firstContext": "2-taxi",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "How much is it?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -5285,7 +5633,9 @@
         "5-directions",
         "2-taxi-return",
         "3-hotel"
-      ]
+      ],
+      "exampleRu": "Сколько это стоит?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-001",
@@ -5299,14 +5649,16 @@
       "forms": [
         "reservations"
       ],
-      "example": null,
+      "example": "I have a reservation.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "У меня есть бронь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-002",
@@ -5318,14 +5670,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Where is reception?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Где стойка регистрации?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-003",
@@ -5339,14 +5693,16 @@
       "forms": [
         "receptionists"
       ],
-      "example": null,
+      "example": "Ask the receptionist.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Спросите администратора.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-004",
@@ -5360,14 +5716,16 @@
       "forms": [
         "guests"
       ],
-      "example": null,
+      "example": "I'm a guest at this hotel.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Я гость этой гостиницы.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-005",
@@ -5381,14 +5739,16 @@
       "forms": [
         "room numbers"
       ],
-      "example": null,
+      "example": "What is your room number?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Какой у вас номер комнаты?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-006",
@@ -5402,14 +5762,16 @@
       "forms": [
         "key cards"
       ],
-      "example": null,
+      "example": "Here is your key card.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Вот ваша ключ-карта.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-007",
@@ -5421,14 +5783,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Is there Wi-Fi?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Есть ли вайфай?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-008",
@@ -5440,14 +5804,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "There is no hot water.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Нет горячей воды.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-009",
@@ -5459,14 +5825,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I have some soap?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Можно мне мыла?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-010",
@@ -5478,14 +5846,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The room is clean.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Номер чистый.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-011",
@@ -5497,14 +5867,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The towel is dirty.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Полотенце грязное.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-012",
@@ -5516,14 +5888,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The room is noisy.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "В номере шумно.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-013",
@@ -5535,14 +5909,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Is this seat free?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Это место свободно?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-014",
@@ -5554,14 +5930,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The Wi-Fi is free.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Вайфай бесплатный.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-015",
@@ -5573,14 +5951,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The hotel is full.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Свободных номеров нет.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-016",
@@ -5592,14 +5972,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The bottle is empty.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Бутылка пустая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-017",
@@ -5611,14 +5993,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have a reservation.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "У меня бронирование.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-018",
@@ -5636,14 +6020,16 @@
         "checked in",
         "checking in"
       ],
-      "example": null,
+      "example": "Can I check in now?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Можно заселиться сейчас?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-019",
@@ -5661,14 +6047,16 @@
         "checked out",
         "checking out"
       ],
-      "example": null,
+      "example": "We check out tomorrow.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Мы выезжаем завтра.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-H01-020",
@@ -5680,14 +6068,16 @@
       "firstContext": "3-hotel",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "What time is check-out?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "9-home",
         "3-hotel-return"
-      ]
+      ],
+      "exampleRu": "Во сколько выезд?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-001",
@@ -5701,14 +6091,16 @@
       "forms": [
         "restaurants"
       ],
-      "example": null,
+      "example": "Where is the restaurant?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Где ресторан?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-002",
@@ -5722,14 +6114,16 @@
       "forms": [
         "cafés"
       ],
-      "example": null,
+      "example": "Let's meet at the café.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Давайте встретимся в кафе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-003",
@@ -5743,14 +6137,16 @@
       "forms": [
         "waiters"
       ],
-      "example": null,
+      "example": "Ask the waiter, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Спросите официанта, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-004",
@@ -5764,14 +6160,16 @@
       "forms": [
         "orders"
       ],
-      "example": null,
+      "example": "Here is your order.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Вот ваш заказ.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-005",
@@ -5789,14 +6187,16 @@
         "ordered",
         "ordering"
       ],
-      "example": null,
+      "example": "Can I order now?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Можно сделать заказ сейчас?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-006",
@@ -5810,14 +6210,16 @@
       "forms": [
         "dishes"
       ],
-      "example": null,
+      "example": "This dish is delicious.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Это блюдо вкусное.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-007",
@@ -5831,14 +6233,16 @@
       "forms": [
         "portions"
       ],
-      "example": null,
+      "example": "One portion, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Одну порцию, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-008",
@@ -5852,14 +6256,16 @@
       "forms": [
         "bananas"
       ],
-      "example": null,
+      "example": "I'd like a banana.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Я хотел бы банан.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-009",
@@ -5873,14 +6279,16 @@
       "forms": [
         "oranges"
       ],
-      "example": null,
+      "example": "An orange, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Апельсин, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-010",
@@ -5894,14 +6302,16 @@
       "forms": [
         "potatoes"
       ],
-      "example": null,
+      "example": "I need a potato.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Мне нужна картофелина.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-011",
@@ -5915,14 +6325,16 @@
       "forms": [
         "tomatoes"
       ],
-      "example": null,
+      "example": "Two tomatoes, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Два помидора, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-012",
@@ -5934,14 +6346,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Some salt, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Немного соли, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-013",
@@ -5953,14 +6367,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "No sugar, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Без сахара, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-014",
@@ -5974,7 +6390,7 @@
       "forms": [
         "teas"
       ],
-      "example": null,
+      "example": "Two teas, please.",
       "source": "author_selection",
       "grammarLinks": [
         "G32"
@@ -5983,7 +6399,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Два чая, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-015",
@@ -5997,14 +6415,16 @@
       "forms": [
         "coffees"
       ],
-      "example": null,
+      "example": "Two coffees, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Два кофе, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-016",
@@ -6022,14 +6442,16 @@
         "eaten",
         "eating"
       ],
-      "example": null,
+      "example": "I eat breakfast at eight.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Я завтракаю в восемь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-017",
@@ -6047,14 +6469,16 @@
         "drunk",
         "drinking"
       ],
-      "example": null,
+      "example": "I drink water.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Я пью воду.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-018",
@@ -6072,14 +6496,16 @@
         "chosen",
         "choosing"
       ],
-      "example": null,
+      "example": "Choose a dish.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Выберите блюдо.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-019",
@@ -6097,14 +6523,16 @@
         "brought",
         "bringing"
       ],
-      "example": null,
+      "example": "Can you bring the bill?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Можете принести счёт?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-020",
@@ -6116,14 +6544,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The soup is delicious.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Суп вкусный.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-021",
@@ -6135,14 +6565,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The tea is sweet.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Чай сладкий.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R01-022",
@@ -6154,14 +6586,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The bread is fresh.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Хлеб свежий.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-001",
@@ -6173,7 +6607,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have some rice.",
       "source": "author_selection",
       "grammarLinks": [
         "G38"
@@ -6182,7 +6616,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "У меня есть немного риса.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-002",
@@ -6194,7 +6630,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I have some milk?",
       "source": "author_selection",
       "grammarLinks": [
         "G39"
@@ -6203,7 +6639,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Можно мне немного молока?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-003",
@@ -6215,7 +6653,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Do you have any water?",
       "source": "author_selection",
       "grammarLinks": [
         "G38"
@@ -6224,7 +6662,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "У вас есть вода?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-004",
@@ -6236,7 +6676,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I don't have any milk.",
       "source": "author_selection",
       "grammarLinks": [
         "G38"
@@ -6245,7 +6685,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "У меня нет молока.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-005",
@@ -6257,7 +6699,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A glass of water.",
       "source": "author_selection",
       "grammarLinks": [
         "G39"
@@ -6266,7 +6708,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Стакан воды.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-006",
@@ -6278,7 +6722,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "How many apples?",
       "source": "author_selection",
       "grammarLinks": [
         "G40"
@@ -6287,7 +6731,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Сколько яблок?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-007",
@@ -6299,7 +6745,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "How much water?",
       "source": "author_selection",
       "grammarLinks": [
         "G40"
@@ -6308,7 +6754,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Сколько воды?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-008",
@@ -6320,7 +6768,7 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "How much is the soup?",
       "source": "author_selection",
       "grammarLinks": [
         "G41"
@@ -6329,7 +6777,9 @@
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Сколько стоит суп?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-009",
@@ -6341,14 +6791,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The bill, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Счёт, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-010",
@@ -6360,14 +6812,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I have some water?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Можно мне воды?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-011",
@@ -6379,14 +6833,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "For here or to go?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Здесь или с собой?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-012",
@@ -6398,14 +6854,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "To go, please.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "С собой, пожалуйста.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-R02-013",
@@ -6417,14 +6875,16 @@
       "firstContext": "4-food",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "No, thanks.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping",
         "4-food-return"
-      ]
+      ],
+      "exampleRu": "Нет, спасибо.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-001",
@@ -6438,14 +6898,16 @@
       "forms": [
         "crossings"
       ],
-      "example": null,
+      "example": "Use the crossing.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Воспользуйтесь переходом.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-002",
@@ -6459,14 +6921,16 @@
       "forms": [
         "traffic lights"
       ],
-      "example": null,
+      "example": "Turn left at the traffic light.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Поверните налево у светофора.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-003",
@@ -6478,14 +6942,16 @@
       "firstContext": "5-directions",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The bank is behind the hotel.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Банк за гостиницей.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-004",
@@ -6497,14 +6963,16 @@
       "firstContext": "5-directions",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The shop is across from the bank.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Магазин напротив банка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-005",
@@ -6522,7 +6990,7 @@
         "turned",
         "turning"
       ],
-      "example": null,
+      "example": "Turn right.",
       "source": "author_selection",
       "grammarLinks": [
         "G45"
@@ -6531,7 +6999,9 @@
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Поверните направо.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-006",
@@ -6549,14 +7019,16 @@
         "crossed",
         "crossing"
       ],
-      "example": null,
+      "example": "Cross the street.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Перейдите улицу.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-007",
@@ -6574,14 +7046,16 @@
         "followed",
         "following"
       ],
-      "example": null,
+      "example": "Follow the signs.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Следуйте указателям.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-008",
@@ -6593,14 +7067,16 @@
       "firstContext": "5-directions",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Get off at the next stop.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Выходите на следующей остановке.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D01-009",
@@ -6612,14 +7088,16 @@
       "firstContext": "5-directions",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Get on the bus here.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Садитесь в автобус здесь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-001",
@@ -6631,14 +7109,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Entrance.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Вход.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-002",
@@ -6650,14 +7130,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "No entry.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Вход запрещён.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-003",
@@ -6669,14 +7151,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "One way.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Одностороннее движение.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-004",
@@ -6688,14 +7172,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Lift out of service.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Лифт не работает.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-005",
@@ -6707,14 +7193,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Information desk.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Стойка информации.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-D02-006",
@@ -6726,14 +7214,16 @@
       "firstContext": "5-directions",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Toilets.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "2-taxi-return",
         "5-directions-return"
-      ]
+      ],
+      "exampleRu": "Туалеты.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-001",
@@ -6745,7 +7235,7 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A red shirt.",
       "source": "author_selection",
       "grammarLinks": [
         "G69"
@@ -6754,7 +7244,9 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Красная рубашка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-002",
@@ -6766,7 +7258,7 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A blue bag.",
       "source": "author_selection",
       "grammarLinks": [
         "G69"
@@ -6775,7 +7267,9 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Синяя сумка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-003",
@@ -6787,14 +7281,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A green coat.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Зелёное пальто.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-004",
@@ -6806,14 +7302,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A white T-shirt.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Белая футболка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-005",
@@ -6825,14 +7323,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Black shoes.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Чёрные туфли.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-006",
@@ -6846,14 +7346,16 @@
       "forms": [
         "gray"
       ],
-      "example": null,
+      "example": "A grey jacket.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Серая куртка.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-007",
@@ -6865,14 +7367,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A brown wallet.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Коричневый кошелёк.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-008",
@@ -6884,14 +7388,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "A yellow dress.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Жёлтое платье.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-009",
@@ -6903,14 +7409,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The coat is too long.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Пальто слишком длинное.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-010",
@@ -6922,14 +7430,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The sleeves are too short.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Рукава слишком короткие.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-011",
@@ -6943,14 +7453,16 @@
       "forms": [
         "pairs"
       ],
-      "example": null,
+      "example": "A pair of shoes.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Пара туфель.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-012",
@@ -6962,14 +7474,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "These jeans are blue.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Эти джинсы синие.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-013",
@@ -6983,14 +7497,16 @@
       "forms": [
         "customers"
       ],
-      "example": null,
+      "example": "The customer is waiting.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Покупатель ждёт.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-014",
@@ -7004,14 +7520,16 @@
       "forms": [
         "changing rooms"
       ],
-      "example": null,
+      "example": "Where is the changing room?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Где примерочная?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-015",
@@ -7025,14 +7543,16 @@
       "forms": [
         "discounts"
       ],
-      "example": null,
+      "example": "Is there a discount?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Есть скидка?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-016",
@@ -7044,14 +7564,16 @@
       "firstContext": "6-shopping",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Can I try on this jacket?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Можно примерить эту куртку?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-017",
@@ -7069,14 +7591,16 @@
         "fitted",
         "fitting"
       ],
-      "example": null,
+      "example": "These shoes fit me.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Эти туфли мне по размеру.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-S01-018",
@@ -7094,7 +7618,7 @@
         "sold",
         "selling"
       ],
-      "example": null,
+      "example": "Do you sell bags?",
       "source": "author_selection",
       "grammarLinks": [
         "G79"
@@ -7103,7 +7627,9 @@
       "reviewContexts": [
         "6-shopping-return",
         "9-home"
-      ]
+      ],
+      "exampleRu": "Вы продаёте сумки?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-001",
@@ -7117,13 +7643,15 @@
       "forms": [
         "headaches"
       ],
-      "example": null,
+      "example": "I have a headache.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит голова.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-002",
@@ -7135,13 +7663,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have toothache.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит зуб.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-003",
@@ -7155,13 +7685,15 @@
       "forms": [
         "coughs"
       ],
-      "example": null,
+      "example": "I have a cough.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня кашель.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-004",
@@ -7175,13 +7707,15 @@
       "forms": [
         "colds"
       ],
-      "example": null,
+      "example": "I have a cold.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня простуда.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-005",
@@ -7193,13 +7727,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have pain in my arm.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит рука.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-006",
@@ -7211,13 +7747,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Where is the medicine?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Где лекарство?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-007",
@@ -7229,13 +7767,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have back pain.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит спина.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-008",
@@ -7249,13 +7789,15 @@
       "forms": [
         "a sore throat"
       ],
-      "example": null,
+      "example": "I have a sore throat.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит горло.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-009",
@@ -7269,13 +7811,15 @@
       "forms": [
         "tablets"
       ],
-      "example": null,
+      "example": "Is this a tablet?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Это таблетка?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-010",
@@ -7289,13 +7833,15 @@
       "forms": [
         "pharmacists"
       ],
-      "example": null,
+      "example": "Can I speak to a pharmacist?",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Можно поговорить с фармацевтом?",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-011",
@@ -7309,13 +7855,15 @@
       "forms": [
         "temperatures"
       ],
-      "example": null,
+      "example": "I have a high temperature.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня высокая температура.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-012",
@@ -7327,13 +7875,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I feel ill.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Я плохо себя чувствую.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-013",
@@ -7345,13 +7895,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I feel well today.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Сегодня я хорошо себя чувствую.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-014",
@@ -7363,13 +7915,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I feel sick.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Мне плохо.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-015",
@@ -7381,13 +7935,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I feel dizzy.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня кружится голова.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-016",
@@ -7399,13 +7955,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have a headache.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит голова.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M01-017",
@@ -7417,13 +7975,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I have a sore throat.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "У меня болит горло.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M02-001",
@@ -7435,13 +7995,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Ask a pharmacist.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Спросите фармацевта.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M02-002",
@@ -7453,13 +8015,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Read the label.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Прочитайте этикетку.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-M02-003",
@@ -7471,13 +8035,15 @@
       "firstContext": "7-pharmacy",
       "targetMode": "recognition",
       "forms": [],
-      "example": null,
+      "example": "Keep out of reach of children.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
       "reviewContexts": [
         "7-pharmacy-return"
-      ]
+      ],
+      "exampleRu": "Хранить в недоступном для детей месте.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-001",
@@ -7489,7 +8055,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "See you on Monday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7499,7 +8065,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "До встречи в понедельник.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-002",
@@ -7511,7 +8079,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I work on Tuesday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7521,7 +8089,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я работаю во вторник.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-003",
@@ -7533,7 +8103,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The meeting is on Wednesday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7543,7 +8113,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Встреча в среду.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-004",
@@ -7555,7 +8127,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I'm free on Thursday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7565,7 +8137,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я свободен в четверг.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-005",
@@ -7577,7 +8151,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We leave on Friday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7587,7 +8161,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мы уезжаем в пятницу.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-006",
@@ -7599,7 +8175,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The shop is open on Saturday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7609,7 +8185,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Магазин открыт в субботу.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C01-007",
@@ -7621,7 +8199,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I rest on Sunday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7631,7 +8209,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я отдыхаю в воскресенье.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-001",
@@ -7643,7 +8223,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My birthday is in January.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7654,7 +8234,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мой день рождения в январе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-002",
@@ -7666,7 +8248,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We travel in February.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7677,7 +8259,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мы путешествуем в феврале.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-003",
@@ -7689,7 +8273,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The course starts in March.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7700,7 +8284,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Курс начинается в марте.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-004",
@@ -7712,7 +8298,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I move in April.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7723,7 +8309,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я переезжаю в апреле.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-005",
@@ -7735,7 +8323,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We meet in May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7746,7 +8334,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мы встречаемся в мае.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-006",
@@ -7758,7 +8348,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I start work in June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7769,7 +8359,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я начинаю работать в июне.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-007",
@@ -7781,7 +8373,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The hotel is busy in July.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7792,7 +8384,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "В гостинице много гостей в июле.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-008",
@@ -7804,7 +8398,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We visit in August.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7815,7 +8409,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мы приезжаем в августе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-009",
@@ -7827,7 +8423,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "School starts in September.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7838,7 +8434,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Учёба начинается в сентябре.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-010",
@@ -7850,7 +8448,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I travel in October.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7861,7 +8459,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Я путешествую в октябре.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-011",
@@ -7873,7 +8473,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "My ticket is for November.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7884,7 +8484,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мой билет на ноябрь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C02-012",
@@ -7896,7 +8498,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "We meet in December.",
       "source": "author_selection",
       "grammarLinks": [
         "G43",
@@ -7907,7 +8509,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Мы встречаемся в декабре.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-001",
@@ -7919,7 +8523,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Half past six.",
       "source": "author_selection",
       "grammarLinks": [
         "G42"
@@ -7929,7 +8533,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Половина седьмого.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-002",
@@ -7943,7 +8549,7 @@
       "forms": [
         "quarters"
       ],
-      "example": null,
+      "example": "A quarter past eight.",
       "source": "author_selection",
       "grammarLinks": [
         "G42"
@@ -7953,7 +8559,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Четверть девятого (8:15).",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-003",
@@ -7965,7 +8573,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "At nine.",
       "source": "author_selection",
       "grammarLinks": [
         "G42",
@@ -7976,7 +8584,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "В девять.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-004",
@@ -7988,7 +8598,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "On Friday.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -7998,7 +8608,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "В пятницу.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-005",
@@ -8010,7 +8622,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "In June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8020,7 +8632,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "В июне.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-006",
@@ -8032,7 +8646,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The first floor.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8042,7 +8656,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Первый этаж (BrE: над цокольным).",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-007",
@@ -8054,7 +8670,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The second day.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8064,7 +8680,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Второй день.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-008",
@@ -8076,7 +8694,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The third door.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8086,7 +8704,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Третья дверь.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-009",
@@ -8098,7 +8718,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The fourth seat.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8108,7 +8728,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Четвёртое место.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-010",
@@ -8120,7 +8742,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The fifth of May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8130,7 +8752,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Пятое мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-011",
@@ -8142,7 +8766,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The sixth of June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8152,7 +8776,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Шестое июня.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-012",
@@ -8164,7 +8790,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The seventh day.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8174,7 +8800,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Седьмой день.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-013",
@@ -8186,7 +8814,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The eighth seat.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8196,7 +8824,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Восьмое место.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-014",
@@ -8208,7 +8838,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The ninth of July.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8218,7 +8848,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Девятое июля.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-015",
@@ -8230,7 +8862,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The tenth of August.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8240,7 +8872,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Десятое августа.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-016",
@@ -8252,7 +8886,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The eleventh of May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8262,7 +8896,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Одиннадцатое мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-017",
@@ -8274,7 +8910,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The twelfth of June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8284,7 +8920,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Двенадцатое июня.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-018",
@@ -8296,7 +8934,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The thirteenth of July.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8306,7 +8944,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Тринадцатое июля.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-019",
@@ -8318,7 +8958,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The fourteenth of May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8328,7 +8968,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Четырнадцатое мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-020",
@@ -8340,7 +8982,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The fifteenth of June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8350,7 +8992,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Пятнадцатое июня.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-021",
@@ -8362,7 +9006,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The sixteenth of July.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8372,7 +9016,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Шестнадцатое июля.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-022",
@@ -8384,7 +9030,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The seventeenth of May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8394,7 +9040,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Семнадцатое мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-023",
@@ -8406,7 +9054,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The eighteenth of June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8416,7 +9064,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Восемнадцатое июня.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-024",
@@ -8428,7 +9078,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The nineteenth of July.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8438,7 +9088,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Девятнадцатое июля.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-025",
@@ -8450,7 +9102,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The twentieth of May.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8460,7 +9112,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Двадцатое мая.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-026",
@@ -8472,7 +9126,7 @@
       "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "The thirtieth of June.",
       "source": "author_selection",
       "grammarLinks": [
         "G43"
@@ -8482,7 +9136,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Тридцатое июня.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C03-027",
@@ -8496,7 +9152,7 @@
       "forms": [
         "days"
       ],
-      "example": null,
+      "example": "One day in the city.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -8504,7 +9160,9 @@
         "1-airport",
         "3-hotel",
         "9-home-return"
-      ]
+      ],
+      "exampleRu": "Один день в городе.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C04-001",
@@ -8516,7 +9174,7 @@
       "firstContext": "cross-core",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "This bag is cheaper than that one.",
       "source": "author_selection",
       "grammarLinks": [
         "G49"
@@ -8527,7 +9185,9 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Эта сумка дешевле той.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C04-002",
@@ -8539,7 +9199,7 @@
       "firstContext": "cross-core",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "Tea without sugar.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -8548,7 +9208,9 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Чай без сахара.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C04-003",
@@ -8560,7 +9222,7 @@
       "firstContext": "cross-core",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "There is a chair.",
       "source": "author_selection",
       "grammarLinks": [],
       "audioStatus": "not_produced",
@@ -8569,7 +9231,9 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Есть стул.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-C04-004",
@@ -8581,7 +9245,7 @@
       "firstContext": "cross-core",
       "targetMode": "production",
       "forms": [],
-      "example": null,
+      "example": "I go home at six.",
       "source": "author_selection",
       "grammarLinks": [
         "G15",
@@ -8593,7 +9257,9 @@
         "2-taxi",
         "4-food",
         "8-social"
-      ]
+      ],
+      "exampleRu": "Я иду домой в шесть.",
+      "exampleStatus": "author_context_model_not_independent_task"
     },
     {
       "id": "L-E01-001",
