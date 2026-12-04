@@ -1,0 +1,84 @@
+{
+  "version": "2.1-audit",
+  "validatedCommit": "89d6fb4731060c55bd22e3506f5857b5f1c49cc2",
+  "workflow": {
+    "runId": 47421272678,
+    "jobId": 145350124694,
+    "conclusion": "success",
+    "url": "https://github.com/Mumortsev/English-mission/actions/runs/47421272678",
+    "node": 22
+  },
+  "execution": "Cross-check and negative tests independently executed on files read back from pinned GitHub commit; same unified runner executed natively in GitHub Actions, verified successful job and log PASS for every historical validator.",
+  "checks": {
+    "01_outcomes_diagnostics": true,
+    "01_cross_stage_outcomes": true,
+    "02_graph": true,
+    "02_scoped_time": true,
+    "03_lexical_ids": true,
+    "03_coverage": true,
+    "03_alias": true,
+    "03_copy_card": true,
+    "04_paths": true,
+    "04_no_unhandled_future_lex": true,
+    "05_oral_links": true,
+    "05_phonology": true,
+    "04_restriction_replacements": true,
+    "05_family_ids": true,
+    "04_taxi_independent_variation": true,
+    "04_food_independent_variation": true,
+    "05_obligation_independent_variation": true,
+    "07_coverage_boundary": true
+  },
+  "regressions": {
+    "early_copy": true,
+    "duplicate_mastery": true,
+    "missing_taxi_correct": true,
+    "wrong_repair_credit": true,
+    "food_answer_visible": true,
+    "food_cancel_credit": true,
+    "missing_obligation_branch": true,
+    "bad_restriction_lex": true,
+    "broad_time_credit": true,
+    "wrong_coverage_stage": true
+  },
+  "historicalValidators": {
+    "02_VALIDATE_GRAMMAR.mjs": "PASS",
+    "03_VALIDATE_LEXICAL.mjs": "PASS",
+    "04_VALIDATE_COMPONENTS.mjs": "PASS",
+    "04_BUILD_AND_VALIDATE_PATHS.mjs": "PASS",
+    "05_BUILD_AND_VALIDATE.mjs": "PASS"
+  },
+  "counts": {
+    "outcomes": 34,
+    "microIds": 354,
+    "lexicalRecords": 998,
+    "canonicalKeysAfterIdentifiedAlias": 997,
+    "referencePaths": 171,
+    "legacyVariants": 342,
+    "listening": 180,
+    "speaking": 422,
+    "interaction": 148,
+    "newControlledCases": 22,
+    "unhandledFutureLexicalRefs": 0
+  },
+  "findingStatus": {
+    "F01": "resolved_by_explicit_full_goal_and_bounded_practice_policy",
+    "F02": "resolved_by_required_visible_copy_card_H4",
+    "F03": "resolved_by_canonical_mastery_key",
+    "F04": "resolved_in_normative_controlled_taxi_cases",
+    "F05": "resolved_in_normative_restriction_and_restaurant_cases",
+    "F06": "resolved_in_normative_factorial_obligation_cases",
+    "F07": "explicit_stage07_coverage_gate_not_current_full_curriculum",
+    "F08": "automated_project_gate_passed_external_semantic_validation_not_complete"
+  },
+  "automatedProjectGatePassed": true,
+  "externalValidated": false,
+  "releaseReady": false,
+  "remaining": [
+    "Independent linguistic and pedagogical review",
+    "Stage07 full curriculum mapping and fresh assessment variants",
+    "Audio/ASR production and QA",
+    "Learner pilot"
+  ],
+  "ownerAcceptance": "pending"
+}
