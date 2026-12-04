@@ -1,10 +1,11 @@
+import {readQueue,saveQueue,addDifficult} from './review-core.js';
 import {theory,questions,vocabulary,correct,result} from './interactive-001-data.js';
 const host=document.querySelector('#interactive-001');
 if(host){
 const fallback=document.querySelector('#original-lesson'),key='english-mission:textbook:interactive:001:v1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const total=theory.length+questions.length;let state={step:0,records:{},spoken:false};let storageOK=true;
-try{const old=JSON.parse(localStorage.getItem(key)||'null');if(old&&Number.isInteger(old.step)&&old.step>=0&&old.step<=total&&old.records&&typeof old.records==='object'){state={step:old.step,records:old.records,spoken:old.spoken===true};}}catch{storageOK=false;}
+try{const old=JSON.parse(localStorage.getItem(key)||'null');if(old&&Number.isInteger(old.step)&&old.step>=0&&old.step<=total&&old.records&&typeof old.records==='object'){state={step:old.step,records:old.records,spoken:old.spoken===true,reviewScheduled:old.reviewScheduled===true};}}catch{storageOK=false;}
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(state));}catch{storageOK=false;}};
 const setJournal=(value)=>{const s=document.querySelector('#status');if(s){s.value=value;s.dispatchEvent(new Event('change'));}};
 const syncDraft=()=>{const d=document.querySelector('#draft');if(d){d.value=questions.map((q,i)=>state.records[i]?.value?String(i+1)+'. '+state.records[i].value:'').filter(Boolean).join('\n');d.dispatchEvent(new Event('input'));}};
@@ -56,7 +57,7 @@ function render(focus=false){
   const help=host.querySelector('.vocab-help');if(help)help.addEventListener('toggle',()=>{if(help.open){state.records[i]={...state.records[i],hinted:true};save();}});
   const reveal=host.querySelector('#reveal');if(reveal)reveal.onclick=()=>{state.records[i]={...state.records[i],revealed:true};save();render();};
  }
- if(finished){const r=result(state.records);const journal=()=>setJournal(!state.spoken?'unchecked':r.first===r.total?'done':r.help?'help':'repeat');journal();const spoken=host.querySelector('#spoken');spoken.onchange=()=>{state.spoken=spoken.checked;save();journal();};host.querySelector('#restart-pilot').onclick=()=>{if(confirm('Начать заново? Результаты этого занятия будут сброшены, заметки сохранятся.')){state={step:0,records:{},spoken:false};save();syncDraft();setJournal('');render(true);}};}
+ if(finished){const r=result(state.records);if(!state.reviewScheduled){try{const difficult=questions.flatMap((q,i)=>!state.records[i]?.first?[{index:i,prompt:q.prompt+' — '+q.ru,answers:q.answers,why:q.why}]:[]);if(saveQueue(localStorage,addDifficult(readQueue(localStorage),'A1-001',difficult))){state.reviewScheduled=true;save();}}catch{storageOK=false;}}const journal=()=>setJournal(!state.spoken?'unchecked':r.first===r.total?'done':r.help?'help':'repeat');journal();const spoken=host.querySelector('#spoken');spoken.onchange=()=>{state.spoken=spoken.checked;save();journal();};host.querySelector('#restart-pilot').onclick=()=>{if(confirm('Начать заново? Результаты этого занятия будут сброшены, заметки сохранятся.')){state={step:0,records:{},spoken:false};save();syncDraft();setJournal('');render(true);}};}
 }
 render();
 }

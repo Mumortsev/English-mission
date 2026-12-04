@@ -22,6 +22,7 @@
     const draft=$('draft'),status=$('status'),note=$('note'),message=$('save-status');
     const old=data.lessons[id]||{};
     draft.value=old.draft||'';status.value=old.status||'';note.value=old.note||'';
+    if(old.draft){try{const backupKey='english-mission:textbook:original-draft:'+id;if(localStorage.getItem(backupKey)===null)localStorage.setItem(backupKey,old.draft);}catch{}}
     data.last=id;
     if(!save())message.textContent='Хранилище недоступно. Ответы могут потеряться при закрытии страницы.';
     const update=()=>{
@@ -50,8 +51,10 @@
       $('result-count').textContent='Найдено: '+count;$('empty').hidden=count!==0;
     };
     $('search').addEventListener('input',filter);$('category').addEventListener('change',filter);$('filter-status').addEventListener('change',filter);
+    const queue=(()=>{try{return JSON.parse(localStorage.getItem('english-mission:textbook:review-items:v1')||'{}')||{};}catch{return {};}})();
+    const reviewLink=$('review-link');if(reviewLink){const due=Object.values(queue).filter(v=>v&&Number.isFinite(v.due)&&v.due<=Date.now()).length;reviewLink.textContent='Повторение'+(due?' · '+due+' сегодня':'');}
     $('export').addEventListener('click',()=>{
-      const exportData={course:'English Mission A1',exportedAt:new Date().toISOString(),...data};
+      const exportData={course:'English Mission A1',exportedAt:new Date().toISOString(),...data,reviewQueue:queue};
       const url=URL.createObjectURL(new Blob([JSON.stringify(exportData,null,2)],{type:'application/json'}));
       const a=document.createElement('a');a.href=url;a.download='english-mission-a1-journal.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
     });

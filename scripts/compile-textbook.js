@@ -15,7 +15,7 @@ function classify(title,body,template){
  if(/письм|говорение|речь|произнос|перенос|новая ситуация|самостоятель|производство|отсрочен/i.test(title))return 'response';
  if(/провер|вопрос|трениров|задани|извлечение|различение|практик/i.test(title))return 'response';
  if(/аудирован|прослушив/i.test(title))return 'response';
- if(template==='assessment'&&/чтение|форма|слух/i.test(title))return 'response';
+ if(template==='assessment'&&(/чтение|форма|слух/i.test(title)||/^\d+\.\s/m.test(body)))return 'response';
  return /<details>/i.test(body)?'response':'study';
 }
 export function splitSource(source){
@@ -70,6 +70,8 @@ export function compileLesson({id,category,source,resolve}){
   for(const row of rows)steps.push({kind:'recall',title:'Вспомните английское слово',...row,answers:rows.filter(r=>r.meaning===row.meaning).map(r=>r.word)});
  }
  const strict=template==='practice'||template==='grammar'?closedGrammar(source,template==='grammar'):[];
+ const listenLinks=template==='listening'?[...source.matchAll(/^.*\.mp3\).*$/gm)]:[];
+ let lastReading='';
  for(const section of sections){
   let body=section.body;
   if(template==='vocabulary'){
@@ -77,9 +79,17 @@ export function compileLesson({id,category,source,resolve}){
    body=body.split('\n').filter(l=>!l.trim().startsWith('|')&&!/\.mp3\)/.test(l)).join('\n').trim();
   }
   if(!body)continue;
-  const kind=classify(section.title,body,template);
-  steps.push({kind,title:section.title,html:renderMarkdown(body,resolve)});
-  if((template==='practice'&&/^Проверка/.test(section.title))||(template==='grammar'&&/^Тренировка$/.test(section.title)))for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
+  const target=(template==='practice'&&/^Проверка/.test(section.title))||(template==='grammar'&&/^Тренировка$/.test(section.title));
+  if(target&&strict.length){
+   // Do not ask a learner to answer the same closed exercise twice.
+   const nums=new Set(strict.map(q=>q.number));
+   body=body.split('\n').filter(l=>{const m=/^(\d+)\.\s/.exec(l);return !m||!nums.has(m[1]);}).join('\n').trim();
+  }
+  if(template==='reading'&&/^Текст/.test(section.title)&&!body.includes('<details>'))lastReading=body;
+  if(template==='reading'&&/^Вопросы/.test(section.title)&&lastReading)body='<details>\n<summary>Открыть текст для чтения</summary>\n\n'+lastReading+'\n\n</details>\n\n'+body;
+  if(template==='listening'&&/^Вопросы/.test(section.title)&&listenLinks.length===1&&!body.includes('.mp3)'))body=listenLinks[0][0]+'\n\n'+body;
+  if(body){const kind=target&&!/^\d+\.\s/m.test(body)&&!body.includes('<details>')?'study':classify(section.title,body,template);steps.push({kind,title:section.title,html:renderMarkdown(body,resolve)});}
+  if(target)for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
  }
  if(!steps.length)throw Error('Empty lesson '+id);
  return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.filter(s=>['recall','closed'].includes(s.kind)).length};

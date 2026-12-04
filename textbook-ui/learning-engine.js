@@ -1,3 +1,4 @@
+import {readQueue,saveQueue,addDifficult} from './review-core.js';
 // Shared engine: all steps are generated from the source manuscript at build time.
 const root=document.querySelector('#learning-engine');
 if(root){
@@ -20,11 +21,8 @@ const phase={word:'Изучение',recall:'Воспроизведение',clo
 const skill={vocabulary:'Лексика',grammar:'Грамматика',practice:'Закрепление',pronunciation:'Произношение',integrated:'Практическая ситуация',speaking:'Говорение',writing:'Письмо',reading:'Чтение',listening:'Аудирование',review:'Повторение',assessment:'Контроль знаний',study:'Занятие'};
 function move(n){for(const a of root.querySelectorAll('audio'))a.pause();state.step=Math.max(0,Math.min(steps.length,n));save();render(true);}
 function scheduleReview(){
- const key='english-mission:textbook:review:v1';
- try{const queue=JSON.parse(localStorage.getItem(key)||'{}');
- const difficult=steps.flatMap((s,i)=>{const r=state.records[i];return ['recall','closed'].includes(s.kind)&&(!r?.first||r?.revealed)?[{index:i,title:s.title,prompt:s.prompt||s.meaning}]:[]});
- if(difficult.length){const today=new Date();const dates=[1,3,7,14].map(n=>{const d=new Date(today);d.setDate(d.getDate()+n);return d.toISOString();});queue[id]={dates,difficult};}else delete queue[id];
- localStorage.setItem(key,JSON.stringify(queue));}catch{saved=false;}
+ const difficult=steps.flatMap((s,i)=>{const r=state.records[i];return ['recall','closed'].includes(s.kind)&&(!r?.first||r?.revealed)?[{index:i,prompt:s.prompt||s.meaning,answers:s.answers,why:s.why||s.example}]:[]});
+ try{const queue=addDifficult(readQueue(localStorage),id,difficult);if(!saveQueue(localStorage,queue))saved=false;}catch{saved=false;}
 }
 function render(focus=false){
  const i=state.step,finished=i===steps.length,s=steps[i],r=state.records[i]||{},auto=s&&['recall','closed'].includes(s.kind),response=s&&['response','check'].includes(s.kind);
@@ -62,7 +60,7 @@ function render(focus=false){
   const d=root.querySelector('#engine-draft'),self=root.querySelector('#engine-self');self.value=r.self||'';
   d.oninput=()=>{record(i,{value:d.value});draft();};self.onchange=()=>record(i,{self:self.value});
   // Opening any source key remains deliberate and is recorded as support.
-  root.querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{if(el.open)record(i,{opened:true});}));
+  root.querySelectorAll('details').forEach(el=>el.addEventListener('toggle',()=>{if(el.open){record(i,{opened:true});if(!d.value.trim()&&!self.value){self.value='help';record(i,{self:'help'});}}}));
  }
  if(finished){
   if(!state.finished){state.finished=true;save();scheduleReview();}
