@@ -4,16 +4,16 @@ TKT-03|confirmed~confirmed;one way~return ticket|H@@1@Booking confirmed.~Booking
 TKT-04|AB17~CD28;5 May~3 June;10:30~8:45|R@F07.letters,F07.phone,G43.ordinal,G42.digital@1,2,3@Flight number: AB17. Date: 5 May. Departure time: 10:30.~Flight number: CD28. Date: 3 June. Departure time: 8:45.^A@@1,2,3@AB17; 5 May; 10:30~CD28; 3 June; 8:45
 TKT-05|10:30~8:45;20~35;dollars~dollars|R@G42.digital,G41.currency@1,2,3@10:30, twenty dollars. 8:45, forty dollars.~8:45, thirty-five dollars. 10:30, fifty dollars.^A@@1,2,3@10:30; 20 dollars~8:45; 35 dollars
 TKT-06|12~18;AB17~CD28|R@F07.letters,F07.phone@2@Flight number: AB17.~Flight number: CD28.^S@G14.where@1@Where is the gate?~Where is the gate?^L@F05.say@1@Gate twelve.~Gate eighteen.^A@@1,2@AB17; 12~CD28; 18
-TKT-07|too expensive~too late;cheaper ticket~earlier flight|S@G51.too,G21.pred@1@The ticket is too expensive.~The flight is too late.^S@G31.have,G49.er@2@Can I have a cheaper ticket?~Can I have an earlier flight?^L@F02.yesno@2@Yes.~Yes.
+TKT-07|too expensive~too late;cheaper ticket~earlier flight|S@G51.too,G21.pred@1@The ticket is too expensive.~The flight is too late.^S@G31.have,G49.er~G31.have,G49.ier@2@Can I have a cheaper ticket?~Can I have an earlier flight?^L@F02.yesno@2@Yes.~Yes.
 TKT-08|5 May~3 June;3 June~5 May|R@G43.ordinal@1@Date: 5 May.~Date: 3 June.^S@G21.pred,G43.ordinal@1,2@The date is wrong. The third of June, please.~The date is wrong. The fifth of May, please.^L@G43.ordinal@2@The third of June.~The fifth of May.^A@@2@3 June~5 May
 PKG-01|phone and passport~key and bag|L@@1@Phone. Passport.~Key. Bag.^A@@1@phone; passport~key; bag
 PKG-02|bag~passport;speaker~listener|L@G02.my~G02.your@1,2@My bag.~Your passport.^A@@1,2@bag; speaker~passport; listener
 PKG-03|need~need;passport~phone|S@G08.need@1,2@I need my passport.~I need my phone.
 PKG-04|have~have;phone~passport|S@G08.have@1,2@I have my phone.~I have my passport.
-PKG-05|keys~bags;2~3|L@F05.say,G16.s@1,2@Two keys.~Three bags.^A@@1,2@2 keys~3 bags
+PKG-05|L keys S bags~L bags S keys;L2 S3~L3 S2|L@F05.say,G16.s@1,2@Two keys.~Three bags.^A@@1,2@2 keys~3 bags^S@G17.these,G16.s,F05.say@1,2@These are three bags.~These are two keys.
 PKG-06|phone~key;in bag~in suitcase|S@G14.where@1@Where is my phone?~Where is my key?^L@G15.clause@1,2@Your phone is in your bag.~Your key is in your suitcase.^A@@1,2@phone in bag~key in suitcase
 PKG-07|open~close;bag~suitcase|L@G34.positive@1,2@Open your bag.~Close your suitcase.^A@@1,2@open bag~close suitcase
-PKG-08|bag~suitcase;mine~yours|S@G68.mine,G68.yours@1,2@This bag is mine.~This suitcase is yours.^L@F02.yesno@2@Yes.~Yes.
+PKG-08|bag~suitcase;mine~yours|S@G68.mine~G68.yours@1,2@This bag is mine.~This suitcase is yours.^L@F02.yesno@2@Yes.~Yes.
 AIR-01|check-in~passport control;check-in~passport control|R@@1@Check-in. Security. Passport control.~Security. Passport control. Check-in.^A@@1,2@check-in~passport control
 AIR-02|Alex~Sam;passport~boarding pass|L@G13.what@1@What's your name?~What's your name?^S@G13.name@1@My name is Alex.~My name is Sam.^L@G31.have@2@Can I have your passport?~Can I have your boarding pass?^A@@2@passport~boarding pass^S@@2@Here you are.~Here you are.
 AIR-03|window seat~aisle seat|S@G31.have@1@Can I have a window seat?~Can I have an aisle seat?^L@F02.yesno@1@Yes.~Yes.
