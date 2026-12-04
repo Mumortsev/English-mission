@@ -19,3 +19,4 @@ await writeFile(new URL('sw.js', dist), code
   .replace('__VERSION__', hash.digest('hex').slice(0, 16))
   .replace('__ASSETS__', JSON.stringify(['./', ...files])));
 console.log(`Built ${files.length} offline assets`);
+await import('./build-textbook.js');

@@ -15,6 +15,8 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
+  // The textbook is separate from the app offline shell.
+  if (url.pathname.startsWith(scope.pathname + 'textbook/')) return;
   if (request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(scope.pathname) || url.pathname.startsWith(scope.pathname + 'api/')) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);

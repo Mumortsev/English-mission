@@ -48,7 +48,7 @@ async function handle(req,res){
   }
   if(!['GET','HEAD'].includes(req.method))return send(res,405,{error:'Метод недоступен'});
   const relative=decodeURIComponent(url.pathname==='/'
-    ?'/index.html':url.pathname);
+    ?'/index.html':url.pathname.endsWith('/')&&url.pathname.startsWith('/textbook/')?url.pathname+'index.html':url.pathname);
   const target=resolve(root,'.'+relative);
   if(!target.startsWith(root+sep)||!mime[extname(target)])return send(res,404,{error:'Страница недоступна'});
   let data;

@@ -272,7 +272,7 @@ function render() {
   const content = (pagesHtml[page] ?? home)();
   root.innerHTML = '<aside class="sidebar"><a class="brand" href="#home"><span class="logo">✈</span><span>English Mission<small>MY NEW LIFE</small></span></a><nav aria-label="Разделы">'+
     pages.map(([url,icon,label])=>'<a href="#'+url+'" '+(url===page?'aria-current="page"':'')+'><span class="nav-icon" aria-hidden="true">'+icon+'</span>'+label+(url==='review'&&due().length?'<b>'+due().length+'</b>':'')+'</a>').join('')+
-    '</nav><div class="sidebar-bottom"><span class="live-dot"></span> '+(pwaReady?'Готово к офлайн':'Прогресс на устройстве')+'</div></aside><div class="shell"><header class="topbar"><button id="menu" class="button subtle" aria-expanded="false" aria-label="Меню">☰</button><span>MY NEW LIFE <i></i> УЧЕБНОЕ ПУТЕШЕСТВИЕ</span><a href="#passport" class="profile" aria-label="English Passport">EP</a></header><main id="main" tabindex="-1">'+
+    '<a href="./textbook/index.html"><span class="nav-icon" aria-hidden="true">▤</span>Учебник A1</a></nav><div class="sidebar-bottom"><span class="live-dot"></span> '+(pwaReady?'Готово к офлайн':'Прогресс на устройстве')+'</div></aside><div class="shell"><header class="topbar"><button id="menu" class="button subtle" aria-expanded="false" aria-label="Меню">☰</button><span>MY NEW LIFE <i></i> УЧЕБНОЕ ПУТЕШЕСТВИЕ</span><a href="#passport" class="profile" aria-label="English Passport">EP</a></header><main id="main" tabindex="-1">'+
     (storageError?'<p class="notice">Браузер заблокировал сохранение прогресса.</p>':'')+content+'</main></div>';
   document.querySelector('#menu').onclick = event => {
     const open = root.classList.toggle('menu-open');
