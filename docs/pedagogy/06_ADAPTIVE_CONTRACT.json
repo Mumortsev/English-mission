@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "foundationCommit": "d7a5a4bd7b142a611033fd5a34638473e299cace",
-  "status": "author_project_contract_pending_external_calibration",
+  "status": "revision_candidate_pending_CI",
   "modalities": [
     "R",
     "L",
@@ -685,15 +685,17 @@
         ],
         "I-oral": [
           "direction",
-          "repair",
-          "arrival"
+          "repair"
         ]
       },
       "credit": "independent",
       "writingScope": null,
       "sourcePath": "A204",
       "requiresRepair": true,
-      "overlay": null
+      "overlay": null,
+      "actionSlots": [
+        "arrival"
+      ]
     },
     {
       "id": "A205",
@@ -792,8 +794,7 @@
           "quantity"
         ],
         "I-oral": [
-          "item",
-          "quantity"
+          "price"
         ]
       },
       "credit": "independent",
@@ -31334,5 +31335,39 @@
         "branch": "not_required"
       }
     ]
-  }
+  },
+  "eventSchema": {
+    "current": 1,
+    "legacyMissing": "explicit v1 compatibility",
+    "unsupported": "quarantine",
+    "diagnosticSession": "diagnostic_start with unique sessionId; legacy absent ID belongs to initial session",
+    "h1Text": "textFollowup true, not audibleFollowup",
+    "freshness": "exposure history survives failure; retained requires a new context and fact"
+  },
+  "futureObservations": [
+    {
+      "outcomeId": "A202",
+      "modality": "I-oral",
+      "slot": "solution",
+      "requirement": "Learner negotiates and confirms a concrete solution with receptionist, response changes next turn."
+    },
+    {
+      "outcomeId": "A209",
+      "modality": "I-oral",
+      "slot": "confirmation",
+      "requirement": "Learner confirms task/time; interlocutor acknowledges or corrects it, consequential exchange."
+    },
+    {
+      "outcomeId": "B101",
+      "modality": "L",
+      "slot": "agreement",
+      "requirement": "Learner hears unseen final agreement and acts on it."
+    },
+    {
+      "outcomeId": "B101",
+      "modality": "I-oral",
+      "slot": "agreement",
+      "requirement": "Learner proposes or accepts a concrete alternative; interlocutor confirms the agreement."
+    }
+  ]
 }
