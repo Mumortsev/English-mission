@@ -1,0 +1,767 @@
+{
+  "version": "0.7-audit",
+  "status": "stage07_not_accepted",
+  "counts": {
+    "chapters": 18,
+    "missionCandidates": 128,
+    "grammarLessons": 354,
+    "lexicalLessons": 997,
+    "lexicalForms": 1868,
+    "phonologyLessons": 15,
+    "referenceRehearsals": 171,
+    "learningActivities": 7489,
+    "grammarChannelObligations": 729,
+    "lexicalFormChannelInventory": 7364,
+    "skills": 53,
+    "skillComponents": 113,
+    "outcomes": 34,
+    "independentOutcomes": 32,
+    "baselineOutcomes": 2,
+    "newFullCandidates": 54,
+    "newFullCandidateOutcomes": 7,
+    "independentOutcomesWithoutNewFullCandidates": 25,
+    "approvedFullContracts": 0,
+    "approvedOutcomeFamilies": 0,
+    "newOverlayBranches": 45,
+    "allNewRunAndOverlayCandidates": 81,
+    "exitFamiliesWithThreeCandidateContexts": 5
+  },
+  "checks": [
+    {
+      "id": "all_outcome_ids_preserved",
+      "passed": true
+    },
+    {
+      "id": "all_skill_ids_preserved",
+      "passed": true
+    },
+    {
+      "id": "all_learning_scope_preserved",
+      "passed": true
+    },
+    {
+      "id": "all_candidate_outcomes_known",
+      "passed": true
+    },
+    {
+      "id": "candidate_ids_unique",
+      "passed": true
+    },
+    {
+      "id": "all_full_candidate_pairs_present",
+      "passed": true
+    },
+    {
+      "id": "all_five_EXIT_have_three_candidate_contexts",
+      "passed": true
+    },
+    {
+      "id": "no_baseline_promoted",
+      "passed": true
+    },
+    {
+      "id": "no_candidate_treated_as_approved",
+      "passed": true
+    },
+    {
+      "id": "no_hidden_overlay_ID_implicitly_accepted",
+      "passed": true
+    },
+    {
+      "id": "scope_separate_from_acceptance",
+      "passed": true
+    }
+  ],
+  "passed": 11,
+  "total": 11,
+  "outcomes": [
+    {
+      "id": "R01",
+      "scope": "training_only",
+      "band": "R",
+      "credit": "baseline_only",
+      "chapter": 0,
+      "requiredPairs": [
+        "R:name",
+        "W:name"
+      ],
+      "referencePath": "R01",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "baseline_only"
+    },
+    {
+      "id": "R02",
+      "scope": "guided_baseline",
+      "band": "R",
+      "credit": "baseline_only",
+      "chapter": 1,
+      "requiredPairs": [
+        "L:object",
+        "L:number"
+      ],
+      "referencePath": "R02",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "baseline_only"
+    },
+    {
+      "id": "R03",
+      "scope": "foundation",
+      "band": "R",
+      "credit": "independent",
+      "chapter": 1,
+      "requiredPairs": [
+        "S:name",
+        "S:greeting",
+        "I-oral:greeting"
+      ],
+      "referencePath": "R03",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "R04",
+      "scope": "foundation",
+      "band": "R",
+      "credit": "independent",
+      "chapter": 0,
+      "requiredPairs": [
+        "R:trip_type",
+        "W:name"
+      ],
+      "referencePath": "R04",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A101",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "L:requested_fact",
+        "I-oral:requested_fact"
+      ],
+      "referencePath": "A101",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A102",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 9,
+      "requiredPairs": [
+        "S:identity",
+        "S:ownership"
+      ],
+      "referencePath": "A102",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A103",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "L:number",
+        "L:time",
+        "L:price",
+        "S:number",
+        "S:time",
+        "S:price"
+      ],
+      "referencePath": "A103",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A104",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "R:place",
+        "R:time",
+        "R:item"
+      ],
+      "referencePath": "A104",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A105",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 5,
+      "requiredPairs": [
+        "S:item",
+        "S:quantity",
+        "I-oral:item",
+        "I-oral:quantity"
+      ],
+      "referencePath": "A105",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A106",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 10,
+      "requiredPairs": [
+        "L:action",
+        "L:object"
+      ],
+      "referencePath": "A106",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A107",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "I-oral:repair"
+      ],
+      "referencePath": "A107",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A108",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "W:name",
+        "W:date",
+        "W:address"
+      ],
+      "referencePath": "A108",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A109",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "W:place",
+        "W:time"
+      ],
+      "referencePath": "A109",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A110",
+      "scope": "core",
+      "band": "A1",
+      "credit": "independent",
+      "chapter": 11,
+      "requiredPairs": [
+        "P:intelligibility"
+      ],
+      "referencePath": "A110",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A201",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:repair",
+        "L:price",
+        "S:destination",
+        "S:address",
+        "S:repair",
+        "S:payment",
+        "I-oral:repair",
+        "I-oral:payment"
+      ],
+      "referencePath": "A201",
+      "fullCandidates": 6,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A202",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:room",
+        "L:checkout",
+        "S:reservation",
+        "S:identity",
+        "S:problem",
+        "S:solution",
+        "I-oral:identity",
+        "I-oral:solution"
+      ],
+      "referencePath": "A202",
+      "fullCandidates": 6,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A203",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:confirmation",
+        "L:bill",
+        "S:dish",
+        "S:quantity",
+        "S:restriction",
+        "S:confirmation",
+        "I-oral:confirmation"
+      ],
+      "referencePath": "A203",
+      "fullCandidates": 12,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A204",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:direction",
+        "L:landmark",
+        "S:destination",
+        "S:repair",
+        "I-oral:direction",
+        "I-oral:repair"
+      ],
+      "referencePath": "A204",
+      "fullCandidates": 6,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A205",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:instruction",
+        "S:symptom",
+        "S:request",
+        "S:clarification",
+        "I-oral:clarification",
+        "I-oral:instruction"
+      ],
+      "referencePath": "A205",
+      "fullCandidates": 6,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A206",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 12,
+      "requiredPairs": [
+        "R:destination",
+        "R:date",
+        "R:time",
+        "L:price",
+        "I-oral:price"
+      ],
+      "referencePath": "A206",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A207",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 13,
+      "requiredPairs": [
+        "L:price",
+        "S:item",
+        "S:size",
+        "S:quantity",
+        "I-oral:price"
+      ],
+      "referencePath": "A207",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A208",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 14,
+      "requiredPairs": [
+        "S:personal_fact",
+        "S:routine",
+        "S:interest",
+        "L:interest",
+        "I-oral:interest"
+      ],
+      "referencePath": "A208",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A209",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 15,
+      "requiredPairs": [
+        "L:task",
+        "L:time",
+        "S:task",
+        "S:time",
+        "I-oral:confirmation"
+      ],
+      "referencePath": "A209",
+      "fullCandidates": 12,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "A210",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 15,
+      "requiredPairs": [
+        "S:problem",
+        "S:address",
+        "W:time",
+        "I-oral:time"
+      ],
+      "referencePath": "A210",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A211",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:time",
+        "S:activity",
+        "S:place",
+        "S:time",
+        "I-oral:time"
+      ],
+      "referencePath": "A211",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A212",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:gist",
+        "L:detail"
+      ],
+      "referencePath": "A212",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A213",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "R:purpose",
+        "R:detail"
+      ],
+      "referencePath": "A213",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A214",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "W:purpose",
+        "W:detail",
+        "W:request",
+        "I-text:detail",
+        "I-text:request"
+      ],
+      "referencePath": "A214",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A215",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "S:topic",
+        "S:sequence",
+        "S:fact"
+      ],
+      "referencePath": "A215",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A216",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "L:confirmation",
+        "I-oral:repair",
+        "I-oral:confirmation"
+      ],
+      "referencePath": "A216",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "A217",
+      "scope": "core",
+      "band": "A2",
+      "credit": "independent",
+      "chapter": 16,
+      "requiredPairs": [
+        "P:intelligibility",
+        "P:critical_fact"
+      ],
+      "referencePath": "A217",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "B101",
+      "scope": "optional",
+      "band": "B1",
+      "credit": "independent",
+      "chapter": 17,
+      "requiredPairs": [
+        "L:problem",
+        "L:agreement",
+        "S:alternative",
+        "I-oral:agreement"
+      ],
+      "referencePath": "B101",
+      "fullCandidates": 6,
+      "candidateContexts": 3,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "candidate_contracts_only"
+    },
+    {
+      "id": "B102",
+      "scope": "optional",
+      "band": "B1",
+      "credit": "independent",
+      "chapter": 17,
+      "requiredPairs": [
+        "S:sequence",
+        "S:reason",
+        "S:plan",
+        "L:plan"
+      ],
+      "referencePath": "B102",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    },
+    {
+      "id": "B103",
+      "scope": "optional",
+      "band": "B1",
+      "credit": "independent",
+      "chapter": 17,
+      "requiredPairs": [
+        "R:gist",
+        "R:fact",
+        "W:gist",
+        "W:fact"
+      ],
+      "referencePath": "B103",
+      "fullCandidates": 0,
+      "candidateContexts": 0,
+      "approvedContracts": 0,
+      "approvedContexts": 0,
+      "status": "fresh_full_contracts_not_authored"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B07-01",
+      "severity": "blocking",
+      "task": "Author and review exact microtarget × channel tasks, with at least two fresh facts/contexts and one new delayed sample, including alternatives and exact dependencies.",
+      "inventory": 729,
+      "approvedCoverage": 0
+    },
+    {
+      "id": "B07-02",
+      "severity": "blocking",
+      "task": "Decide required lexical form × channel scope by grammar band; author exact contextual tasks and review semantic equivalents. Inventory is not task count.",
+      "inventory": 7364,
+      "approvedCoverage": 0
+    },
+    {
+      "id": "B07-03",
+      "severity": "blocking",
+      "task": "Author complete component-level C observations with exact modalities; no automatic C credit from O or scene completion.",
+      "inventory": 113,
+      "approvedCoverage": 0
+    },
+    {
+      "id": "B07-04",
+      "severity": "blocking",
+      "task": "Author fresh full outcome variants for remaining O and semantically validate all candidates; ensure distinct facts and contexts, critical facts, and exact readiness.",
+      "remainingWithoutNewCandidates": 25,
+      "approvedFamilies": 0
+    },
+    {
+      "id": "B07-05",
+      "severity": "blocking",
+      "task": "Author actual diagnostic probes for all eight axes, pronunciation probes and route-specific task-ready dependencies; define conditional access without creating dead ends.",
+      "diagnosticAxes": 8,
+      "phonologyTargets": 15
+    },
+    {
+      "id": "B07-06",
+      "severity": "blocking",
+      "task": "Review and activate only validated new A09 case IDs in a compatible registry; replay positive and negative 06 tests; verify answer concealment and real event contracts.",
+      "candidateBranches": 45
+    },
+    {
+      "id": "B07-07",
+      "severity": "blocking",
+      "task": "Run final all-catalog semantic, coverage, dependency, freshness and negative-path audit against 01–06; owner accepts only after project-design obligations pass. Runtime ASR, production and pilot belong to later stages."
+    }
+  ],
+  "stageAccepted": false,
+  "policy": "These are structural coverage and content-candidate counts, not a percent-complete estimate. No new independent tasks declared approved; stages 08–10 remain separate. This report is a precise snapshot of the current unfinished stage."
+}
