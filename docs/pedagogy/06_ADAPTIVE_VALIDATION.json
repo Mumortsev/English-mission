@@ -1,14 +1,12 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "foundationCommit": "d7a5a4bd7b142a611033fd5a34638473e299cace",
-  "validatedCommit": "45c5a8b1e6472aa25f2ec3aca31799b1fd4e76e4",
+  "validatedCommit": "a9e3843fcebc2f64967fe5fe128eae4fbfd16582",
   "workflow": {
-    "runId": 47422676611,
-    "jobId": 145355009025,
-    "conclusion": "success",
-    "url": "https://github.com/Mumortsev/English-mission/actions/runs/47422676611"
+    "stage06": "https://github.com/Mumortsev/English-mission/actions/runs/47425301433",
+    "A09": "https://github.com/Mumortsev/English-mission/actions/runs/47425301430"
   },
-  "execution": "81 behavioral tests executed on GitHub-read-back code and contract; native Node 22 workflow verified successful and logs show all 11 structural + 81 behavioral checks and original A09 suite passed.",
+  "execution": "All 20 structural and 113 behavioral checks executed on fetched files; GitHub Actions stage06 and full A09 completed successfully on validatedCommit.",
   "checks": {
     "outcomes": true,
     "diagnostics": true,
@@ -20,7 +18,16 @@
     "overlay": true,
     "modalities": true,
     "baseline": true,
-    "optionalB1": true
+    "optionalB1": true,
+    "oralTraceability": true,
+    "arrivalAction": true,
+    "exitOutcomeParity": true,
+    "outcomeSourceParity": true,
+    "diagnosticSourceParity": true,
+    "microSourceParity": true,
+    "lexicalSourceParity": true,
+    "skillOralSourceParity": true,
+    "phonologyTraceability": true
   },
   "tests": {
     "one_answer_provisional": true,
@@ -103,12 +110,44 @@
     "skill_components_missing": true,
     "skill_component_specific_source": true,
     "gate_story_not_mastery": true,
-    "gate_scoped_task": true
+    "gate_scoped_task": true,
+    "B01_source_graph": true,
+    "B02_declared_channel": true,
+    "B03_target_band": true,
+    "B04_form": true,
+    "B05_exposure_after_failure": true,
+    "B06_retention_new_context": true,
+    "B07_closed_diagnostic": true,
+    "B08_active_axis": true,
+    "B09_text_H1": true,
+    "B10_hint_override": true,
+    "B11_taxi_critical_wrong": true,
+    "B12_food_critical_wrong": true,
+    "B13_wrong_mode_not_failure": true,
+    "B14_oral_stimulus": true,
+    "B15_unknown_schema": true,
+    "B16_attempt_conflict": true,
+    "B17_outcome_history": true,
+    "B18_unknown_outcome": true,
+    "B19_intro_before_early_review": true,
+    "B20_unknown_band": true,
+    "B21_H1_first_pass": true,
+    "new_diagnostic_session": true,
+    "arrival_action_not_oral": true,
+    "outcome_duplicate_idempotent": true,
+    "outcome_unknown_schema": true,
+    "mixed_reuse_does_not_make_fact_fresh": true,
+    "review_task_requires_new_context": true,
+    "source_graph_positive_control": true,
+    "C_conflicting_attempt_quarantined": true,
+    "C_old_exposure_not_reused_after_error": true,
+    "diagnostic_old_session_cannot_reset": true,
+    "O_mixed_reuse_does_not_make_fact_fresh": true
   },
   "counts": {
-    "structural": 11,
-    "behavioral": 81,
-    "total": 92,
+    "structural": 20,
+    "behavioral": 113,
+    "total": 133,
     "outcomes": 34,
     "skills": 53,
     "grammarMicroIds": 354,
@@ -118,18 +157,19 @@
     "exits": 5,
     "diagnostics": 8,
     "modalities": 7,
-    "overlayCases": 22
+    "overlayCases": 22,
+    "phonologyTargets": 15
   },
-  "priorA09": "PASS including all 5 original validators",
+  "priorA09": "PASS including five original validators",
   "passed": true,
-  "projectStatus": "author_design_and_reference_logic_validated",
+  "projectStatus": "technical_design_acceptance_passed",
   "externalValidation": false,
   "runtimeImplemented": false,
   "thresholdsCalibrated": false,
   "ownerAcceptance": "pending",
   "remaining": [
-    "Stage07 full authored task catalog, exact component/modality observations, fresh transfer pool and curriculum coverage",
-    "Stage09 trusted event adapter, UI/ASR and real offline/privacy implementation",
-    "Stage10 independent expert review, pilot and empirical calibration"
+    "Stage07 full authored task bank, exact source and action observations including futureObservations, full curriculum coverage and variation",
+    "Stage09 trusted adapters, ASR implementation, schema/security/privacy",
+    "Stage10 independent expert validation, calibration and pilot"
   ]
 }
