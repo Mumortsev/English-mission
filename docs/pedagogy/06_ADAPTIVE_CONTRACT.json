@@ -1,7 +1,7 @@
 {
   "version": "1.1",
   "foundationCommit": "d7a5a4bd7b142a611033fd5a34638473e299cace",
-  "status": "revision_candidate_pending_CI",
+  "status": "project_specification_v1_1",
   "modalities": [
     "R",
     "L",
@@ -54,9 +54,9 @@
   "policies": {
     "scope": "R/A1/A2 selected functional core, B1 optional. No CEFR certification.",
     "evidence": "Separate semantic success, target form, modality, interaction, pronunciation. No score transfer; no average over missing critical slots; no percent mastery on a single answer.",
-    "retention": "Two fresh independent samples in distinct contexts and fact combinations, then new delayed sample at least 24h after independent status. Review schedule is provisional and based on calendar UTC elapsed days, not local midnight.",
-    "diagnostic": "D01–D07 available in order adapted by axis; D08 only after prerequisite baseline. Skipping is allowed, does not mark knowledge. A diagnostic pass grants provisional evidence only; a second fresh assessment can confirm exact micro/sense; never whole band.",
-    "h1": "Natural repair requires audible follow-up, user initiation and no translation or hint. L after repeat separate from first-pass L; may meet L only when contract explicitly permits. S after natural repeat may count if no linguistic model. H2–H4 and imitation never independent.",
+    "retention": "Two fresh independent samples in distinct contexts and facts; delayed sample must use an unexposed context and fact, at least 24h after independent and at the scheduled due time. Earlier exposure never erased by failure; all used item/fact identities retained even on partial reuse.",
+    "diagnostic": "One active session; closed axes never reopen within it. A new unique session ID is required; previously used session IDs cannot reset it. D08 requires successful baseline D02/D03/D04/D06 and available audio and oral channels.",
+    "h1": "Natural repair requires user initiation and no translation or hint. Audible follow-up for oral evidence; I-text requires actual textFollowup. L after repeat separate from first-pass L. H2–H4 and imitation never independent for S.",
     "offline": "Unavailable channel → unverified, no skill loss, story fallback available, no XP/mastery equivalence. Queue event replay idempotently; avoid raw voice by default; require consent; no external ASR score unless calibrated for task, language and population.",
     "privacy": "No real names, addresses or health facts required; use fictional role cards. No raw recording persisted by default; explicit consent/retention/deletion for optional diagnostics. No provider confidence score alone qualifies a response.",
     "transfer": "Fresh contexts and fact combinations, not shuffled options or known answer. Author-certified distinct facts/contexts and hidden variant selection; do not rely on ID renaming.",
@@ -67,7 +67,7 @@
     "adapter": "Stage07 compiles immutable authored task contracts with exact source observations, channel, allowed H1, fact/context identity, expected semantic slots, alternatives and dependencies. Stage09 trusted adapter creates evidence from actual observed responses; never trust learner-supplied flags, provider confidence, or task completion alone. Reference model tests use fixtures, not a deployed verifier. New overlay variants require a revised validated registry, not arbitrary IDs.",
     "skill": "Skill components are assessed separately per explicitly selected modality using source path+slot references. A component with no authored modality contract stays unverified. All required components and channels must be independently evidenced; no automatic skill status from outcome or story progress.",
     "routing": "Prioritize due review and repair, then fresh verification, new lesson and story; max 3 reviews consecutively if other eligible work exists. After two technical failures offer switch to supported story/text or retry voluntarily; never treat failure as language error. An absent authored task is a stage07 coverage blocker, not automatic success.",
-    "exitH1": "H1 permitted only in an explicitly authored contract for a natural user-initiated clarification. A204/A205 permit this for required L; separate first-pass observations. A201 matching and A203 cancel are incomplete, not incorrect. For full outcome success require each required pair in same fresh run; no mixing facts across incompatible variants.",
+    "exitH1": "H1 only by authored contract. A201 matching and A203 cancellation are partial if otherwise correct; verified critical error overrides partial status. A204 arrival requires trusted simulator action; not speech. All required pairs and actions must occur in the same fresh run.",
     "migration": "Existing PWA progress is not evidence in the new model; user may keep old story progress separately. Recompute new profile from versioned event ledger; don't silently map legacy XP to knowledge. Unknown schema version requires migration or quarantine."
   },
   "diagnostics": [
@@ -8651,11 +8651,13 @@
         ],
         "I-oral": [
           "direction",
-          "repair",
-          "arrival"
+          "repair"
         ]
       },
-      "policy": "Two complete fresh runs with all required slot/modality pairs, at least one delayed 24h. A201 matching confirmation cannot satisfy repair; separate mismatch run necessary. A203 canceled order is partial evidence not complete. A204/A205 natural repair allowed; no other EXIT compensates."
+      "policy": "Two complete fresh runs with all required slot/modality pairs, at least one delayed 24h. A201 matching confirmation cannot satisfy repair; separate mismatch run necessary. A203 canceled order is partial evidence not complete. A204/A205 natural repair allowed; no other EXIT compensates.",
+      "actionSlots": [
+        "arrival"
+      ]
     },
     {
       "id": "EXIT-PHARMACY",
