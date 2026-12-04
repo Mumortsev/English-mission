@@ -400,7 +400,11 @@ addEventListener('hashchange',()=>{render();window.scrollTo(0,0);if(location.has
 render();
 void refreshStatus();
 if('serviceWorker' in navigator){
-  navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
+  navigator.serviceWorker.register('./sw.js', {updateViaCache:'none'}).then(registration=>{
+    // Existing clients may still have the pre-textbook service worker.
+    void registration.update().catch(()=>{});
+    return navigator.serviceWorker.ready;
+  }).then(()=>{
     pwaReady=true;
     const status=document.querySelector('.sidebar-bottom');
     if(status) status.innerHTML='<span class="live-dot"></span> Готово к офлайн';

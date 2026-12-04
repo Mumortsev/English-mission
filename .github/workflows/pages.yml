@@ -39,3 +39,22 @@ jobs:
       - name: Deploy GitHub Pages artifact
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify published textbook entry
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          base="${SITE%/}/textbook"
+          for attempt in 1 2 3 4 5; do
+            if curl -fsSL --max-time 25 "$base/index.html" -o /tmp/textbook.html && grep -q 'id="lessons"' /tmp/textbook.html && grep -q 'data-id="A1-V001-1"' /tmp/textbook.html; then
+              break
+            fi
+            sleep 3
+          done
+          grep -q 'id="lessons"' /tmp/textbook.html
+          grep -q 'data-id="A1-V001-1"' /tmp/textbook.html
+          curl -fsSL --max-time 25 "$base/reader.css" -o /tmp/reader.css
+          grep -q '.lesson-row' /tmp/reader.css
+          curl -fsSL --max-time 25 "$base/course/A1/A1-V001-1.html" -o /tmp/lesson.html
+          grep -q '<audio controls' /tmp/lesson.html
+          echo "Published textbook HTML, stylesheet and first lesson verified."

@@ -15,12 +15,17 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
-  // The textbook is separate from the app offline shell.
-  if (url.pathname.startsWith(scope.pathname + 'textbook/')) return;
   if (request.method !== 'GET' || url.origin !== self.location.origin || !url.pathname.startsWith(scope.pathname) || url.pathname.startsWith(scope.pathname + 'api/')) return;
+  // Never return the app shell for another document (including the textbook).
+  const appRoot = url.pathname === scope.pathname || url.pathname === scope.pathname + 'index.html';
+  if (url.pathname.startsWith(scope.pathname + 'textbook') && (url.pathname === scope.pathname + 'textbook' || url.pathname.startsWith(scope.pathname + 'textbook/'))) return;
+  if (request.mode === 'navigate' && !appRoot) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    if (request.mode === 'navigate') return (await cache.match(scope.href)) || fetch(request);
+    if (request.mode === 'navigate') {
+      try { return await fetch(request); }
+      catch { return (await cache.match(scope.href)) || Response.error(); }
+    }
     const cached = await cache.match(url.origin + url.pathname);
     if (!cached) return fetch(request);
     const range = request.headers.get('range');
