@@ -1,0 +1,2544 @@
+{
+  "version": "2.0",
+  "scope": "R and A1",
+  "status": "author_revision",
+  "micros": [
+    {
+      "id": "F01.hello",
+      "parentId": "F01",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Начать встречу",
+      "example": "Hello!",
+      "error": "Bye! (начало встречи)",
+      "explanation": "Bye завершает встречу.",
+      "transferPrompt": "Новый собеседник входит.",
+      "transferModel": "Hi!",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F01.bye",
+      "parentId": "F01",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Попрощаться",
+      "example": "Bye!",
+      "error": "Hello! (уход)",
+      "explanation": "Hello открывает встречу.",
+      "transferPrompt": "Собеседник уходит.",
+      "transferModel": "Bye!",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F01.thanks",
+      "parentId": "F01",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Поблагодарить",
+      "example": "Thank you.",
+      "error": "Please. (после получения вещи)",
+      "explanation": "Please сопровождает просьбу.",
+      "transferPrompt": "Персонаж вернул паспорт.",
+      "transferModel": "Thank you.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F02.yesno",
+      "parentId": "F02",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Подтвердить или отрицать известный факт",
+      "example": "Yes. / No.",
+      "error": "Yes. (факт ложен)",
+      "explanation": "Выбирать по факту.",
+      "transferPrompt": "NPC спрашивает о вещи, которой нет.",
+      "transferModel": "No.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F02.please",
+      "parentId": "F02",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Вежливо сопроводить просьбу",
+      "example": "Please.",
+      "error": "Thank you. (вместо просьбы)",
+      "explanation": "Please сопровождает просьбу, thank you — благодарность.",
+      "transferPrompt": "Попросить предмет после демонстрации.",
+      "transferModel": "Please.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F02.repair",
+      "parentId": "F02",
+      "band": "R",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Попросить повторить",
+      "example": "Sorry?",
+      "error": "Yes. (не понял)",
+      "explanation": "Не подтверждать неизвестный факт.",
+      "transferPrompt": "NPC произносит неясное число.",
+      "transferModel": "Sorry?",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F03.labels",
+      "parentId": "F03",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [],
+      "goal": "Узнать поля авиасайта",
+      "example": "Name / City / Ticket / Date",
+      "error": "City в поле имени",
+      "explanation": "Не путать имя и город; каждый ярлык отдельная лексическая цель.",
+      "transferPrompt": "Указать поле даты на новом макете.",
+      "transferModel": "Date",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F04.type",
+      "parentId": "F04",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [
+        "F03.labels"
+      ],
+      "goal": "Различить типы поездки",
+      "example": "One way / Return ticket",
+      "error": "Return ticket (поездка только туда)",
+      "explanation": "Return ticket здесь поездка туда и обратно.",
+      "transferPrompt": "Выбрать билет только в один конец.",
+      "transferModel": "One way",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F05.digits",
+      "parentId": "F05",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [],
+      "goal": "Узнать названия цифр 0–9",
+      "example": "Seven = 7",
+      "error": "Seven = 6",
+      "explanation": "Не смешивать соседние числа.",
+      "transferPrompt": "Услышать three и выбрать цифру.",
+      "transferModel": "3",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F05.teens",
+      "parentId": "F05",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [
+        "F05.digits"
+      ],
+      "goal": "Различить 10–20",
+      "example": "Thirteen = 13",
+      "error": "Thirteen = 30",
+      "explanation": "Окончание -teen отличать от -ty после обучения десяткам.",
+      "transferPrompt": "Услышать fifteen.",
+      "transferModel": "15",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F05.say",
+      "parentId": "F05",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F05.digits",
+        "F05.teens"
+      ],
+      "goal": "Назвать заданное число 0–20",
+      "example": "Twelve.",
+      "error": "Twenty. (карточка 12)",
+      "explanation": "Нужно передать именно 12.",
+      "transferPrompt": "Карточка 18 без английского слова.",
+      "transferModel": "Eighteen.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F06.tens",
+      "parentId": "F06",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [
+        "F05.digits"
+      ],
+      "goal": "Узнать десятки 20–90",
+      "example": "Forty = 40",
+      "error": "Forty = 14",
+      "explanation": "Не путать -ty и -teen.",
+      "transferPrompt": "Услышать sixty.",
+      "transferModel": "60",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F06.compound",
+      "parentId": "F06",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F06.tens",
+        "F05.digits"
+      ],
+      "goal": "Составить число 21–99",
+      "example": "Twenty-three.",
+      "error": "Thirty-two. (23)",
+      "explanation": "Сначала десяток, затем единица.",
+      "transferPrompt": "Назвать 47.",
+      "transferModel": "Forty-seven.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F06.hundred",
+      "parentId": "F06",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F05.digits"
+      ],
+      "goal": "Назвать 100",
+      "example": "One hundred.",
+      "error": "One hundreds.",
+      "explanation": "После точного числа hundred без -s.",
+      "transferPrompt": "Назвать 100.",
+      "transferModel": "A hundred.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F07.hundreds",
+      "parentId": "F07",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F06.hundred",
+        "F06.compound"
+      ],
+      "goal": "Назвать сотни и остаток",
+      "example": "Two hundred and five.",
+      "error": "Two hundreds five.",
+      "explanation": "Hundred после числительного без -s; and допустимо по варианту английского.",
+      "transferPrompt": "Назвать 307.",
+      "transferModel": "Three hundred (and) seven.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F07.thousand",
+      "parentId": "F07",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F06.hundred"
+      ],
+      "goal": "Назвать целые тысячи",
+      "example": "Two thousand.",
+      "error": "Two thousands.",
+      "explanation": "После числительного thousand без -s.",
+      "transferPrompt": "Назвать 3000.",
+      "transferModel": "Three thousand.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F07.phone",
+      "parentId": "F07",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [
+        "F05.digits"
+      ],
+      "goal": "Продиктовать цифры номера по одной",
+      "example": "Seven, zero, two.",
+      "error": "Seven hundred and two. (код по цифрам)",
+      "explanation": "Для номера использовать отдельные цифры.",
+      "transferPrompt": "Продиктовать код 509.",
+      "transferModel": "Five, zero, nine.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "F07.letters",
+      "parentId": "F07",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Назвать буквы вымышленного имени",
+      "example": "B-E-N.",
+      "error": "Ben. (произнесено целиком)",
+      "explanation": "В задаче spelling нужны названия букв.",
+      "transferPrompt": "Продиктовать SAM.",
+      "transferModel": "S-A-M.",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G01.subject",
+      "parentId": "G01",
+      "band": "R",
+      "mode": "R",
+      "requiresAll": [],
+      "goal": "Различить I и you",
+      "example": "I / you",
+      "error": "You (говорящий о себе)",
+      "explanation": "I — говорящий; you — собеседник.",
+      "transferPrompt": "NPC меняет роль; выбрать местоимение для себя.",
+      "transferModel": "I",
+      "sourceCategory": "functional_foundation",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G02.my",
+      "parentId": "G02",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Обозначить свою вещь",
+      "example": "My phone.",
+      "error": "I phone.",
+      "explanation": "I — субъект, my — определитель перед предметом.",
+      "transferPrompt": "Назвать свою сумку.",
+      "transferModel": "My bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G02.your",
+      "parentId": "G02",
+      "band": "R",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Обозначить вещь собеседника",
+      "example": "Your bag.",
+      "error": "You bag.",
+      "explanation": "Перед существительным нужна форма your.",
+      "transferPrompt": "Назвать паспорт собеседника.",
+      "transferModel": "Your passport.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G03.am",
+      "parentId": "G03",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "I + am для представления",
+      "example": "I am Alex.",
+      "error": "I Alex.",
+      "explanation": "В английском утверждении нужна связка am.",
+      "transferPrompt": "Имя героя Sam.",
+      "transferModel": "I am Sam.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G03.are",
+      "parentId": "G03",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "You + are",
+      "example": "You are Sam.",
+      "error": "You is Sam.",
+      "explanation": "С you используется are.",
+      "transferPrompt": "Назвать собеседника Anna.",
+      "transferModel": "You are Anna.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G03.short",
+      "parentId": "G03",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.am",
+        "G03.are"
+      ],
+      "goal": "Сокращения I'm/you're",
+      "example": "I'm Alex.",
+      "error": "I'am Alex.",
+      "explanation": "Апостроф заменяет пропущенную букву.",
+      "transferPrompt": "Представиться как Ben сокращённо.",
+      "transferModel": "I'm Ben.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G04.he",
+      "parentId": "G04",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "He + is",
+      "example": "He is Ben.",
+      "error": "He are Ben.",
+      "explanation": "С he — is.",
+      "transferPrompt": "Представить героя Alex.",
+      "transferModel": "He is Alex.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G04.she",
+      "parentId": "G04",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "She + is",
+      "example": "She is Anna.",
+      "error": "She am Anna.",
+      "explanation": "С she — is.",
+      "transferPrompt": "Представить Mia.",
+      "transferModel": "She is Mia.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G04.it",
+      "parentId": "G04",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "It is для погоды",
+      "example": "It is cold.",
+      "error": "Is cold.",
+      "explanation": "В утверждении о погоде нужно формальное it.",
+      "transferPrompt": "Сообщить, что тепло.",
+      "transferModel": "It is warm.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G05.we",
+      "parentId": "G05",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.are"
+      ],
+      "goal": "We + are",
+      "example": "We are here.",
+      "error": "We is here.",
+      "explanation": "С we — are.",
+      "transferPrompt": "Группа сообщает, что готова.",
+      "transferModel": "We are ready.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G05.they",
+      "parentId": "G05",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.are"
+      ],
+      "goal": "They + are",
+      "example": "They are here.",
+      "error": "They is here.",
+      "explanation": "С they — are.",
+      "transferPrompt": "Люди готовы.",
+      "transferModel": "They are ready.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G06.this",
+      "parentId": "G06",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my"
+      ],
+      "goal": "This is + именная группа",
+      "example": "This is my bag.",
+      "error": "This my bag.",
+      "explanation": "Для полной фразы нужна is.",
+      "transferPrompt": "Показать свой телефон рядом.",
+      "transferModel": "This is my phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G06.that",
+      "parentId": "G06",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.your"
+      ],
+      "goal": "That is + именная группа",
+      "example": "That is your phone.",
+      "error": "That are your phone.",
+      "explanation": "Для одного предмета — is.",
+      "transferPrompt": "Указать дальнюю сумку.",
+      "transferModel": "That is your bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G07.a",
+      "parentId": "G07",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "A + один неопределённый исчисляемый предмет",
+      "example": "A bag.",
+      "error": "Bag. (полная именная группа)",
+      "explanation": "Нужен a/an или другой определитель.",
+      "transferPrompt": "Назвать новый билет.",
+      "transferModel": "A ticket.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G07.an",
+      "parentId": "G07",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G07.a"
+      ],
+      "goal": "An перед гласным звуком",
+      "example": "An apple.",
+      "error": "A apple.",
+      "explanation": "Выбор зависит от звука, не только буквы.",
+      "transferPrompt": "Назвать зонт.",
+      "transferModel": "An umbrella.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G08.need",
+      "parentId": "G08",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject",
+        "G02.my"
+      ],
+      "goal": "I/you need + предмет",
+      "example": "I need my phone.",
+      "error": "I am need my phone.",
+      "explanation": "Need здесь обычный глагол, без am.",
+      "transferPrompt": "Сообщить, что нужен паспорт.",
+      "transferModel": "I need my passport.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G08.have",
+      "parentId": "G08",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject",
+        "G02.my"
+      ],
+      "goal": "I/you have + предмет",
+      "example": "I have my passport.",
+      "error": "I am have my passport.",
+      "explanation": "Have здесь смысловой глагол.",
+      "transferPrompt": "Сообщить, что телефон уже есть.",
+      "transferModel": "I have my phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G08.want",
+      "parentId": "G08",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject",
+        "G02.my"
+      ],
+      "goal": "I/you want + предмет",
+      "example": "I want my bag.",
+      "error": "I want to my bag.",
+      "explanation": "To не ставится перед предметом в этой модели.",
+      "transferPrompt": "Сообщить, что хочешь свой телефон.",
+      "transferModel": "I want my phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G09.need",
+      "parentId": "G09",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G08.need",
+        "G07.a"
+      ],
+      "goal": "Need + a/an + предмет",
+      "example": "I need a taxi.",
+      "error": "I need taxi.",
+      "explanation": "Один неопределённый предмет требует определителя.",
+      "transferPrompt": "Попросить билет формой need.",
+      "transferModel": "I need a ticket.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G09.want",
+      "parentId": "G09",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G08.want",
+        "G07.a"
+      ],
+      "goal": "Want + a/an + предмет",
+      "example": "I want a ticket.",
+      "error": "I want ticket.",
+      "explanation": "У одиночного исчисляемого существительного нужен определитель.",
+      "transferPrompt": "Сообщить, что хочешь сумку.",
+      "transferModel": "I want a bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G09.have",
+      "parentId": "G09",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G08.have",
+        "G07.a"
+      ],
+      "goal": "Have + a/an + предмет",
+      "example": "I have a ticket.",
+      "error": "I have ticket.",
+      "explanation": "Нужен определитель.",
+      "transferPrompt": "Сказать, что есть ключ.",
+      "transferModel": "I have a key.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G10.am",
+      "parentId": "G10",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.am"
+      ],
+      "goal": "I am not / I'm not",
+      "example": "I'm not ready.",
+      "error": "I don't ready.",
+      "explanation": "С be отрицание через not, без do.",
+      "transferPrompt": "Сказать, что ты не здесь.",
+      "transferModel": "I'm not here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G10.is",
+      "parentId": "G10",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he"
+      ],
+      "goal": "Is not / isn't",
+      "example": "He isn't here.",
+      "error": "He doesn't here.",
+      "explanation": "С be используется is not.",
+      "transferPrompt": "Сказать, что он не готов.",
+      "transferModel": "He isn't ready.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G10.are",
+      "parentId": "G10",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.are"
+      ],
+      "goal": "Are not / aren't",
+      "example": "You aren't ready.",
+      "error": "You isn't ready.",
+      "explanation": "С you — are.",
+      "transferPrompt": "Сказать, что собеседник не здесь.",
+      "transferModel": "You aren't here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G11.am",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.am"
+      ],
+      "goal": "Am I + complement?",
+      "example": "Am I ready?",
+      "error": "I am ready? (нейтральный общий вопрос)",
+      "explanation": "В целевой форме am перед I; интонационный переспрос возможен отдельно.",
+      "transferPrompt": "Спросить, здесь ли ты.",
+      "transferModel": "Am I here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G11.is",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he"
+      ],
+      "goal": "Is + subject + complement?",
+      "example": "Is he ready?",
+      "error": "Does he ready?",
+      "explanation": "Если сказуемое be, do не нужен.",
+      "transferPrompt": "Спросить, здесь ли он.",
+      "transferModel": "Is he here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G11.are",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.are"
+      ],
+      "goal": "Are + subject + complement?",
+      "example": "Are you ready?",
+      "error": "Do you ready?",
+      "explanation": "С be вопрос через перестановку.",
+      "transferPrompt": "Спросить, здесь ли собеседник.",
+      "transferModel": "Are you here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G11.yes",
+      "parentId": "G11",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F02.yesno",
+        "G11.are",
+        "G03.am"
+      ],
+      "goal": "Короткий положительный ответ с be",
+      "example": "Yes, I am.",
+      "error": "Yes, I do. (Are you ready?)",
+      "explanation": "В ответе сохраняется соответствующая форма be.",
+      "transferPrompt": "Ответить да на Are you here?",
+      "transferModel": "Yes, I am.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G12.noam",
+      "parentId": "G12",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G10.am",
+        "G11.are",
+        "F02.yesno"
+      ],
+      "goal": "Короткий отрицательный ответ I am not",
+      "example": "No, I'm not.",
+      "error": "No, I don't.",
+      "explanation": "В ответе на be сохраняется be.",
+      "transferPrompt": "Ответить нет на Are you ready?",
+      "transferModel": "No, I'm not.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G12.nois",
+      "parentId": "G12",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G10.is",
+        "G11.is",
+        "F02.yesno"
+      ],
+      "goal": "No + he/she/it + isn't",
+      "example": "No, he isn't.",
+      "error": "No, he doesn't.",
+      "explanation": "Не заменять be на do.",
+      "transferPrompt": "Ответить нет на Is he here?",
+      "transferModel": "No, he isn't.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G12.noare",
+      "parentId": "G12",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G10.are",
+        "G11.am",
+        "F02.yesno"
+      ],
+      "goal": "No + you/we/they + aren't",
+      "example": "No, you aren't.",
+      "error": "No, you isn't.",
+      "explanation": "Согласовать be с субъектом.",
+      "transferPrompt": "Ответить другому на Am I ready? (нет).",
+      "transferModel": "No, you aren't.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G13.what",
+      "parentId": "G13",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is",
+        "G02.your"
+      ],
+      "goal": "What is + именная группа?",
+      "example": "What is your name?",
+      "error": "What your name?",
+      "explanation": "Нужна is; what's = what is.",
+      "transferPrompt": "Спросить имя у нового NPC.",
+      "transferModel": "What's your name?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G13.name",
+      "parentId": "G13",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my"
+      ],
+      "goal": "My name is + имя",
+      "example": "My name is Alex.",
+      "error": "My name Alex.",
+      "explanation": "Для именного сказуемого нужна is.",
+      "transferPrompt": "Назвать имя Ben.",
+      "transferModel": "My name is Ben.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G14.where",
+      "parentId": "G14",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is",
+        "G02.my"
+      ],
+      "goal": "Where is + предмет?",
+      "example": "Where is my bag?",
+      "error": "Where my bag is? (прямой вопрос)",
+      "explanation": "В прямом вопросе where + is + subject.",
+      "transferPrompt": "Спросить, где телефон.",
+      "transferModel": "Where is my phone?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G15.in",
+      "parentId": "G15",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my"
+      ],
+      "goal": "In: внутри предмета",
+      "example": "In my bag.",
+      "error": "On my bag. (внутри)",
+      "explanation": "In обозначает внутри.",
+      "transferPrompt": "Указать, что ключ внутри своей сумки.",
+      "transferModel": "In my bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G15.on",
+      "parentId": "G15",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my"
+      ],
+      "goal": "On: на поверхности",
+      "example": "On my bag.",
+      "error": "In my bag. (сверху)",
+      "explanation": "On обозначает на поверхности.",
+      "transferPrompt": "Указать предмет на своей сумке.",
+      "transferModel": "On my bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G15.at",
+      "parentId": "G15",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "At для знакомой точки; at home",
+      "example": "At home.",
+      "error": "In home. (значение дома)",
+      "explanation": "At home — устойчивая модель.",
+      "transferPrompt": "Ответить местом на вопрос о нахождении дома.",
+      "transferModel": "At home.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G15.under",
+      "parentId": "G15",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my"
+      ],
+      "goal": "Under: под объектом",
+      "example": "Under my bag.",
+      "error": "On my bag. (под)",
+      "explanation": "Under обозначает под.",
+      "transferPrompt": "Указать предмет под своей сумкой.",
+      "transferModel": "Under my bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G15.clause",
+      "parentId": "G15",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G02.my",
+        "G15.in"
+      ],
+      "goal": "Предмет + is + предлог места",
+      "example": "My phone is in my bag.",
+      "error": "My phone in my bag.",
+      "explanation": "В полной фразе нужна is.",
+      "transferPrompt": "Сказать, что ключ в сумке.",
+      "transferModel": "My key is in my bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G16.s",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Регулярное множественное число -s",
+      "example": "Bags.",
+      "error": "Two bag.",
+      "explanation": "Для двух исчисляемых предметов нужна plural.",
+      "transferPrompt": "Назвать несколько ключей.",
+      "transferModel": "Keys.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G16.es",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s"
+      ],
+      "goal": "Множественное число -es",
+      "example": "Boxes.",
+      "error": "Boxs.",
+      "explanation": "После x в box прибавляется -es.",
+      "transferPrompt": "Назвать несколько автобусов после обучения слову.",
+      "transferModel": "Buses.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G16.irreg",
+      "parentId": "G16",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Неправильная форма child → children",
+      "example": "Children.",
+      "error": "Childs.",
+      "explanation": "Children — готовая неправильная форма.",
+      "transferPrompt": "Назвать двух детей.",
+      "transferModel": "Two children.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G17.these",
+      "parentId": "G17",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s",
+        "G02.my"
+      ],
+      "goal": "These are + plural рядом",
+      "example": "These are my keys.",
+      "error": "This are my keys.",
+      "explanation": "These для нескольких близких предметов.",
+      "transferPrompt": "Указать свои сумки рядом.",
+      "transferModel": "These are my bags.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G17.those",
+      "parentId": "G17",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s",
+        "G02.your"
+      ],
+      "goal": "Those are + plural вдали",
+      "example": "Those are your bags.",
+      "error": "Those is your bags.",
+      "explanation": "Those требует are в этой конструкции.",
+      "transferPrompt": "Указать ключи собеседника вдали.",
+      "transferModel": "Those are your keys.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G18.the",
+      "parentId": "G18",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G07.a"
+      ],
+      "goal": "The при известном предмете",
+      "example": "The ticket.",
+      "error": "A ticket. (конкретный уже названный билет)",
+      "explanation": "The отсылает к определённому.",
+      "transferPrompt": "Второй раз назвать ранее выбранную сумку.",
+      "transferModel": "The bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G19.his",
+      "parentId": "G19",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he"
+      ],
+      "goal": "His + noun",
+      "example": "His bag.",
+      "error": "He bag.",
+      "explanation": "His перед существительным.",
+      "transferPrompt": "Назвать его телефон.",
+      "transferModel": "His phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G19.her",
+      "parentId": "G19",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.she"
+      ],
+      "goal": "Her + noun",
+      "example": "Her bag.",
+      "error": "She bag.",
+      "explanation": "Her — определитель, she — субъект.",
+      "transferPrompt": "Назвать её телефон.",
+      "transferModel": "Her phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G19.its",
+      "parentId": "G19",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.it"
+      ],
+      "goal": "Its + noun без апострофа",
+      "example": "Its door.",
+      "error": "It's door.",
+      "explanation": "Its — принадлежность; it's = it is/has.",
+      "transferPrompt": "Назвать дверь машины.",
+      "transferModel": "Its door.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G19.our",
+      "parentId": "G19",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.we"
+      ],
+      "goal": "Our + noun",
+      "example": "Our room.",
+      "error": "We room.",
+      "explanation": "Our перед существительным.",
+      "transferPrompt": "Назвать нашу сумку.",
+      "transferModel": "Our bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G19.their",
+      "parentId": "G19",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.they"
+      ],
+      "goal": "Their + noun",
+      "example": "Their room.",
+      "error": "They room.",
+      "explanation": "Their перед существительным.",
+      "transferPrompt": "Назвать их ключ.",
+      "transferModel": "Their key.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G20.s",
+      "parentId": "G20",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Имя владельца + 's + предмет",
+      "example": "Anna's bag.",
+      "error": "Anna bag.",
+      "explanation": "Притяжательное 's указывает владельца.",
+      "transferPrompt": "Назвать телефон Ben.",
+      "transferModel": "Ben's phone.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G21.pred",
+      "parentId": "G21",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G18.the"
+      ],
+      "goal": "Предмет + is + прилагательное",
+      "example": "The bag is big.",
+      "error": "The bag big.",
+      "explanation": "Нужна связка is.",
+      "transferPrompt": "Описать маленькую сумку.",
+      "transferModel": "The bag is small.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G21.attr",
+      "parentId": "G21",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G07.a"
+      ],
+      "goal": "Прилагательное перед существительным",
+      "example": "A small bag.",
+      "error": "A bag small.",
+      "explanation": "В базовой именной группе прилагательное перед существительным.",
+      "transferPrompt": "Назвать большую сумку.",
+      "transferModel": "A big bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G22.base",
+      "parentId": "G22",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "I/you + base verb: регулярный факт",
+      "example": "I live here.",
+      "error": "I am live here.",
+      "explanation": "Обычный глагол без be.",
+      "transferPrompt": "Сообщить, что работаешь здесь.",
+      "transferModel": "I work here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G22.plural",
+      "parentId": "G22",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.we",
+        "G22.base"
+      ],
+      "goal": "We/they + base verb",
+      "example": "We work here.",
+      "error": "We works here.",
+      "explanation": "Для we/they нет окончания третьего лица.",
+      "transferPrompt": "Сообщить, что мы живём здесь.",
+      "transferModel": "We live here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.s",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base",
+        "G04.she"
+      ],
+      "goal": "He/she/it + -s",
+      "example": "She works here.",
+      "error": "She work here.",
+      "explanation": "В утвердительном Present Simple третьего лица прибавить -s.",
+      "transferPrompt": "Сказать, что она живёт здесь.",
+      "transferModel": "She lives here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.es",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G23.s"
+      ],
+      "goal": "Третье лицо: -es",
+      "example": "He watches TV.",
+      "error": "He watchs TV.",
+      "explanation": "Watch → watches.",
+      "transferPrompt": "Сообщить, что он моет машину (wash изучено).",
+      "transferModel": "He washes the car.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.ies",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G23.s"
+      ],
+      "goal": "Согласная + y → -ies",
+      "example": "She studies.",
+      "error": "She studys.",
+      "explanation": "Study → studies, но play → plays.",
+      "transferPrompt": "Сообщить, что он пытается (try изучено).",
+      "transferModel": "He tries.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.has",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G08.have",
+        "G04.he"
+      ],
+      "goal": "Have → has",
+      "example": "He has my ticket.",
+      "error": "He haves my ticket.",
+      "explanation": "Has — отдельная форма.",
+      "transferPrompt": "Сообщить, что у него мой ключ.",
+      "transferModel": "He has my key.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.goes",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base",
+        "G04.he"
+      ],
+      "goal": "Go → goes",
+      "example": "He goes home.",
+      "error": "He gos home.",
+      "explanation": "Go → goes.",
+      "transferPrompt": "Сообщить, что она ходит домой.",
+      "transferModel": "She goes home.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G23.does",
+      "parentId": "G23",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base",
+        "G04.he"
+      ],
+      "goal": "Do → does как смысловой глагол",
+      "example": "He does homework.",
+      "error": "He dos homework.",
+      "explanation": "Does здесь смысловой глагол.",
+      "transferPrompt": "Сообщить, что она делает домашнюю работу.",
+      "transferModel": "She does homework.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G24.dont",
+      "parentId": "G24",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base"
+      ],
+      "goal": "I/you don't + base",
+      "example": "I don't work here.",
+      "error": "I not work here.",
+      "explanation": "Отрицание обычного глагола через do not.",
+      "transferPrompt": "Отрицать, что живёшь здесь.",
+      "transferModel": "I don't live here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G24.plural",
+      "parentId": "G24",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.plural",
+        "G24.dont"
+      ],
+      "goal": "We/they don't + base",
+      "example": "We don't work here.",
+      "error": "We doesn't work here.",
+      "explanation": "Для we/they — don't.",
+      "transferPrompt": "Отрицать, что мы живём здесь.",
+      "transferModel": "We don't live here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G25.doesnt",
+      "parentId": "G25",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G23.s",
+        "G24.dont"
+      ],
+      "goal": "He/she/it doesn't + base",
+      "example": "She doesn't work here.",
+      "error": "She doesn't works here.",
+      "explanation": "Окончание у does; основной глагол без -s.",
+      "transferPrompt": "Отрицать, что она живёт здесь.",
+      "transferModel": "She doesn't live here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G26.question",
+      "parentId": "G26",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base"
+      ],
+      "goal": "Do + I/you + base?",
+      "example": "Do you work here?",
+      "error": "Are you work here?",
+      "explanation": "Вопрос к обычному глаголу через do.",
+      "transferPrompt": "Узнать, живёт ли собеседник здесь.",
+      "transferModel": "Do you live here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G26.short",
+      "parentId": "G26",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question",
+        "F02.yesno"
+      ],
+      "goal": "Yes, I do / No, I don't",
+      "example": "Yes, I do.",
+      "error": "Yes, I am. (Do you work here?)",
+      "explanation": "В коротком ответе повторить do.",
+      "transferPrompt": "Ответить нет на Do you live here?",
+      "transferModel": "No, I don't.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G26.plural",
+      "parentId": "G26",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question",
+        "G22.plural"
+      ],
+      "goal": "Do + we/they + base?",
+      "example": "Do they work here?",
+      "error": "Does they work here?",
+      "explanation": "Для they — do.",
+      "transferPrompt": "Узнать, живут ли они здесь.",
+      "transferModel": "Do they live here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G27.question",
+      "parentId": "G27",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G23.s",
+        "G26.question"
+      ],
+      "goal": "Does + he/she/it + base?",
+      "example": "Does she work here?",
+      "error": "Does she works here?",
+      "explanation": "После does — базовая форма.",
+      "transferPrompt": "Узнать, живёт ли она здесь.",
+      "transferModel": "Does she live here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G27.short",
+      "parentId": "G27",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G27.question",
+        "F02.yesno"
+      ],
+      "goal": "Yes, she does / No, she doesn't",
+      "example": "No, she doesn't.",
+      "error": "No, she don't.",
+      "explanation": "Для she — does/doesn't.",
+      "transferPrompt": "Подтвердить, что она работает здесь.",
+      "transferModel": "Yes, she does.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G28.where",
+      "parentId": "G28",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question"
+      ],
+      "goal": "Where + do + subject + base?",
+      "example": "Where do you live?",
+      "error": "Where you live? (нейтральный вопрос)",
+      "explanation": "Для прямого вопроса с live нужно do.",
+      "transferPrompt": "Узнать место работы.",
+      "transferModel": "Where do you work?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G28.what",
+      "parentId": "G28",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question",
+        "G08.need"
+      ],
+      "goal": "What + do + subject + base?",
+      "example": "What do you need?",
+      "error": "What you need?",
+      "explanation": "Нужен do в прямом вопросе.",
+      "transferPrompt": "Узнать, что хочет собеседник (want изучено).",
+      "transferModel": "What do you want?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G29.where",
+      "parentId": "G29",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G27.question",
+        "G28.where"
+      ],
+      "goal": "Where + does + subject + base?",
+      "example": "Where does she work?",
+      "error": "Where does she works?",
+      "explanation": "После does основной глагол без -s.",
+      "transferPrompt": "Узнать место её проживания.",
+      "transferModel": "Where does she live?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G29.what",
+      "parentId": "G29",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G27.question",
+        "G28.what"
+      ],
+      "goal": "What + does + subject + base?",
+      "example": "What does he need?",
+      "error": "What does he needs?",
+      "explanation": "Does несёт показатель третьего лица.",
+      "transferPrompt": "Узнать, что она хочет.",
+      "transferModel": "What does she want?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G30.can",
+      "parentId": "G30",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "Can + base: способность",
+      "example": "I can help.",
+      "error": "I can to help.",
+      "explanation": "После can — base без to.",
+      "transferPrompt": "Сообщить, что можешь уйти.",
+      "transferModel": "I can go.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G30.cant",
+      "parentId": "G30",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can"
+      ],
+      "goal": "Can't + base: невозможность",
+      "example": "I can't go.",
+      "error": "I don't can go.",
+      "explanation": "Отрицание у can, без do.",
+      "transferPrompt": "Сообщить, что не можешь помочь.",
+      "transferModel": "I can't help.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G31.request",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can"
+      ],
+      "goal": "Can you + base? просьба",
+      "example": "Can you help?",
+      "error": "Do you can help?",
+      "explanation": "Can перед подлежащим; do не нужен.",
+      "transferPrompt": "Попросить собеседника подождать.",
+      "transferModel": "Can you wait?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G31.permission",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can"
+      ],
+      "goal": "Can I + base? разрешение",
+      "example": "Can I sit here?",
+      "error": "Can I to sit here?",
+      "explanation": "После can — базовая форма.",
+      "transferPrompt": "Попросить разрешения войти.",
+      "transferModel": "Can I come in?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G31.have",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can",
+        "G07.a"
+      ],
+      "goal": "Can I have + предмет?",
+      "example": "Can I have a ticket?",
+      "error": "Can I has a ticket?",
+      "explanation": "После can только have.",
+      "transferPrompt": "Попросить ключ.",
+      "transferModel": "Can I have a key?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G32.noun",
+      "parentId": "G32",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [
+        "G07.a"
+      ],
+      "goal": "I'd like + noun: формула заказа",
+      "example": "I'd like a tea, please.",
+      "error": "I'd like to a tea.",
+      "explanation": "To не ставится перед существительным.",
+      "transferPrompt": "Заказать кофе (coffee как порция изучено).",
+      "transferModel": "I'd like a coffee, please.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.me",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G01.subject"
+      ],
+      "goal": "Me в позиции объекта",
+      "example": "Help me.",
+      "error": "Help I.",
+      "explanation": "После help нужен объект me.",
+      "transferPrompt": "Попросить позвать тебя.",
+      "transferModel": "Call me.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.him",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he"
+      ],
+      "goal": "Him в позиции объекта",
+      "example": "I know him.",
+      "error": "I know he.",
+      "explanation": "После глагола — him.",
+      "transferPrompt": "Сказать, что видишь его.",
+      "transferModel": "I see him.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.her",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.she"
+      ],
+      "goal": "Her в позиции объекта",
+      "example": "I know her.",
+      "error": "I know she.",
+      "explanation": "После глагола — her.",
+      "transferPrompt": "Сказать, что видишь её.",
+      "transferModel": "I see her.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.it",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.it"
+      ],
+      "goal": "It для уже названного предмета",
+      "example": "I have it.",
+      "error": "I have he. (предмет)",
+      "explanation": "Для предмета используется it.",
+      "transferPrompt": "Сообщить, что он нужен (предмет).",
+      "transferModel": "I need it.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.us",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.we"
+      ],
+      "goal": "Us в позиции объекта",
+      "example": "Help us.",
+      "error": "Help we.",
+      "explanation": "We — субъект, us — объект.",
+      "transferPrompt": "Попросить позвонить нам.",
+      "transferModel": "Call us.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G33.them",
+      "parentId": "G33",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.they"
+      ],
+      "goal": "Them в позиции объекта",
+      "example": "I know them.",
+      "error": "I know they.",
+      "explanation": "They — субъект, them — объект.",
+      "transferPrompt": "Сказать, что видишь их.",
+      "transferModel": "I see them.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G34.positive",
+      "parentId": "G34",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Указание с базовой формой",
+      "example": "Open the door.",
+      "error": "To open the door. (самостоятельное указание)",
+      "explanation": "Для команды base без to.",
+      "transferPrompt": "Попросить закрыть дверь.",
+      "transferModel": "Close the door.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G34.negative",
+      "parentId": "G34",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G34.positive"
+      ],
+      "goal": "Don't + base: запрет",
+      "example": "Don't open the door.",
+      "error": "Not open the door.",
+      "explanation": "Начинать обычный запрет с don't.",
+      "transferPrompt": "Попросить не закрывать дверь.",
+      "transferModel": "Don't close the door.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G35.sing",
+      "parentId": "G35",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G07.a"
+      ],
+      "goal": "There is + singular: наличие",
+      "example": "There is a bed.",
+      "error": "There are a bed.",
+      "explanation": "Для одного предмета в стандартной форме is.",
+      "transferPrompt": "Сообщить, что есть стул.",
+      "transferModel": "There is a chair.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G35.plural",
+      "parentId": "G35",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s"
+      ],
+      "goal": "There are + plural",
+      "example": "There are two chairs.",
+      "error": "There is two chairs. (стандартная письменная модель)",
+      "explanation": "С множественным числом — are; разговорное there's + plural узнавать отдельно.",
+      "transferPrompt": "Сообщить, что есть два ключа.",
+      "transferModel": "There are two keys.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G36.isq",
+      "parentId": "G36",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G35.sing"
+      ],
+      "goal": "Is there + singular?",
+      "example": "Is there a lift?",
+      "error": "Does there is a lift?",
+      "explanation": "Переставить is перед there.",
+      "transferPrompt": "Узнать, есть ли стул.",
+      "transferModel": "Is there a chair?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G36.areq",
+      "parentId": "G36",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G35.plural"
+      ],
+      "goal": "Are there + plural?",
+      "example": "Are there two beds?",
+      "error": "Is there two beds? (стандартная модель)",
+      "explanation": "При множественном числе are.",
+      "transferPrompt": "Узнать, есть ли два стула.",
+      "transferModel": "Are there two chairs?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G36.isnot",
+      "parentId": "G36",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G35.sing"
+      ],
+      "goal": "There isn't + singular",
+      "example": "There isn't a lift.",
+      "error": "There doesn't a lift.",
+      "explanation": "Отрицание is not.",
+      "transferPrompt": "Сообщить, что нет кровати.",
+      "transferModel": "There isn't a bed.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G36.arenot",
+      "parentId": "G36",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G35.plural"
+      ],
+      "goal": "There aren't + plural",
+      "example": "There aren't two beds.",
+      "error": "There isn't two beds. (стандартная модель)",
+      "explanation": "Согласование с plural.",
+      "transferPrompt": "Сообщить, что нет двух стульев.",
+      "transferModel": "There aren't two chairs.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G37.count",
+      "parentId": "G37",
+      "band": "A1",
+      "mode": "R",
+      "requiresAll": [
+        "G07.a",
+        "G16.s"
+      ],
+      "goal": "Исчисляемое значение: единицы",
+      "example": "An apple / two apples",
+      "error": "Two apple.",
+      "explanation": "При счёте больше одного — plural.",
+      "transferPrompt": "Выбрать обозначение трёх сумок.",
+      "transferModel": "Three bags.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G37.mass",
+      "parentId": "G37",
+      "band": "A1",
+      "mode": "R",
+      "requiresAll": [],
+      "goal": "Неисчисляемое значение",
+      "example": "Water.",
+      "error": "A water. (вещество, не порция)",
+      "explanation": "Water как вещество не принимает a; порция — отдельное значение.",
+      "transferPrompt": "Назвать воду как вещество.",
+      "transferModel": "Water.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G38.some",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass"
+      ],
+      "goal": "Some + mass/plural в утверждении",
+      "example": "I have some water.",
+      "error": "I have a water. (вещество)",
+      "explanation": "Some обозначает неопределённое количество.",
+      "transferPrompt": "Сказать, что есть немного риса.",
+      "transferModel": "I have some rice.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G38.anyneg",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass",
+        "G24.dont"
+      ],
+      "goal": "Any в обычном отрицании",
+      "example": "I don't have any water.",
+      "error": "I don't have some water. (нейтральное отсутствие)",
+      "explanation": "Any обычно используется при отрицании наличия.",
+      "transferPrompt": "Сообщить, что нет молока.",
+      "transferModel": "I don't have any milk.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G38.anyq",
+      "parentId": "G38",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass",
+        "G26.question"
+      ],
+      "goal": "Any в нейтральном вопросе",
+      "example": "Do you have any water?",
+      "error": "Do you have a water? (вещество)",
+      "explanation": "Any для неопределённого количества.",
+      "transferPrompt": "Спросить, есть ли молоко.",
+      "transferModel": "Do you have any milk?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G39.request",
+      "parentId": "G39",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G31.have",
+        "G38.some"
+      ],
+      "goal": "Some в просьбе",
+      "example": "Can I have some water?",
+      "error": "Can I have a water? (вещество, не порция)",
+      "explanation": "В просьбе о некотором количестве употребляется some.",
+      "transferPrompt": "Попросить немного молока.",
+      "transferModel": "Can I have some milk?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G39.unit",
+      "parentId": "G39",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass",
+        "G07.a"
+      ],
+      "goal": "Мера + of + вещество",
+      "example": "A glass of water.",
+      "error": "A glass water.",
+      "explanation": "Of соединяет меру и вещество.",
+      "transferPrompt": "Назвать чашку чая.",
+      "transferModel": "A cup of tea.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G40.many",
+      "parentId": "G40",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.count"
+      ],
+      "goal": "How many + plural: количество",
+      "example": "How many bags?",
+      "error": "How much bags?",
+      "explanation": "С plural — many.",
+      "transferPrompt": "Спросить количество ключей.",
+      "transferModel": "How many keys?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G40.much",
+      "parentId": "G40",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G37.mass"
+      ],
+      "goal": "How much + mass: количество",
+      "example": "How much water?",
+      "error": "How many water?",
+      "explanation": "С веществом much.",
+      "transferPrompt": "Спросить количество молока.",
+      "transferModel": "How much milk?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G41.is",
+      "parentId": "G41",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G18.the"
+      ],
+      "goal": "How much is + singular? цена",
+      "example": "How much is the ticket?",
+      "error": "How many is the ticket?",
+      "explanation": "Для цены how much.",
+      "transferPrompt": "Узнать цену сумки.",
+      "transferModel": "How much is the bag?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G41.are",
+      "parentId": "G41",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G16.s",
+        "G18.the"
+      ],
+      "goal": "How much are + plural? цена",
+      "example": "How much are the apples?",
+      "error": "How much is the apples?",
+      "explanation": "С plural — are.",
+      "transferPrompt": "Узнать цену билетов.",
+      "transferModel": "How much are the tickets?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G42.ask",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "What time is it? готовая формула",
+      "example": "What time is it?",
+      "error": "What time it is? (прямой вопрос)",
+      "explanation": "В прямом вопросе is перед it.",
+      "transferPrompt": "Спросить текущее время у NPC.",
+      "transferModel": "What time is it?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G42.digital",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F06.compound",
+        "F05.say"
+      ],
+      "goal": "Цифровое время",
+      "example": "It's ten thirty.",
+      "error": "It's thirty ten. (10:30)",
+      "explanation": "Сначала часы, затем минуты.",
+      "transferPrompt": "Сообщить 8:45.",
+      "transferModel": "It's eight forty-five.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G42.past",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F05.say"
+      ],
+      "goal": "Half past / quarter past",
+      "example": "Half past six.",
+      "error": "Half to six. (6:30)",
+      "explanation": "Half past = полчаса после названного часа.",
+      "transferPrompt": "Назвать 7:30.",
+      "transferModel": "Half past seven.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G42.to",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F05.say"
+      ],
+      "goal": "Quarter to: четверть до часа",
+      "example": "Quarter to six.",
+      "error": "Quarter past six. (5:45)",
+      "explanation": "To отсылает к следующему часу.",
+      "transferPrompt": "Назвать 7:45.",
+      "transferModel": "Quarter to eight.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G42.at",
+      "parentId": "G42",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "F05.say"
+      ],
+      "goal": "At + время",
+      "example": "At six.",
+      "error": "On six. (время)",
+      "explanation": "Для точного времени at.",
+      "transferPrompt": "Назвать время встречи в восемь.",
+      "transferModel": "At eight.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G43.on",
+      "parentId": "G43",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "On + день или конкретная дата",
+      "example": "On Monday.",
+      "error": "In Monday.",
+      "explanation": "Для дня/даты on.",
+      "transferPrompt": "Назвать день Tuesday.",
+      "transferModel": "On Tuesday.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G43.in",
+      "parentId": "G43",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "In + месяц/год",
+      "example": "In May.",
+      "error": "On May. (только месяц)",
+      "explanation": "Для месяца без числа in.",
+      "transferPrompt": "Назвать июнь.",
+      "transferModel": "In June.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G43.ordinal",
+      "parentId": "G43",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [],
+      "goal": "Порядковая форма в дате",
+      "example": "The fifth of May.",
+      "error": "The five of May. (целевая устная форма)",
+      "explanation": "Порядковое числительное; May fifth допустимо.",
+      "transferPrompt": "Назвать 3 июня.",
+      "transferModel": "The third of June.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G44.verb",
+      "parentId": "G44",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base"
+      ],
+      "goal": "Наречие частоты перед смысловым глаголом",
+      "example": "I usually walk.",
+      "error": "I walk usually. (нейтральная позиция)",
+      "explanation": "Обычно перед глаголом; иные позиции зависят от акцента.",
+      "transferPrompt": "Сообщить, что всегда ходишь пешком.",
+      "transferModel": "I always walk.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G44.be",
+      "parentId": "G44",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he"
+      ],
+      "goal": "Наречие частоты после be",
+      "example": "He is always here.",
+      "error": "He always is here. (нейтральный порядок)",
+      "explanation": "Обычно после be; иной порядок возможен для эмфазы.",
+      "transferPrompt": "Сказать, что он обычно здесь.",
+      "transferModel": "He is usually here.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G45.next",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G18.the"
+      ],
+      "goal": "Next to: рядом",
+      "example": "Next to the hotel.",
+      "error": "Opposite the hotel. (рядом)",
+      "explanation": "Next to — рядом, opposite — напротив.",
+      "transferPrompt": "Указать место рядом с банком.",
+      "transferModel": "Next to the bank.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G45.opposite",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G18.the"
+      ],
+      "goal": "Opposite: напротив",
+      "example": "Opposite the hotel.",
+      "error": "Next to the hotel. (напротив)",
+      "explanation": "Opposite — с другой стороны напротив.",
+      "transferPrompt": "Указать напротив банка.",
+      "transferModel": "Opposite the bank.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G45.between",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G18.the"
+      ],
+      "goal": "Between X and Y: между ориентирами",
+      "example": "Between the bank and the hotel.",
+      "error": "Between the bank. (нужны два ориентира)",
+      "explanation": "Назвать обе точки границы.",
+      "transferPrompt": "Указать между отелем и магазином.",
+      "transferModel": "Between the hotel and the shop.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G45.directions",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G34.positive"
+      ],
+      "goal": "Turn left/right",
+      "example": "Turn left.",
+      "error": "Turn right. (маршрут налево)",
+      "explanation": "Выбор left/right определяет маршрут.",
+      "transferPrompt": "Указать поворот направо.",
+      "transferModel": "Turn right.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G45.straight",
+      "parentId": "G45",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G34.positive"
+      ],
+      "goal": "Go straight: идти прямо",
+      "example": "Go straight.",
+      "error": "Turn left. (маршрут прямо)",
+      "explanation": "Go straight — движение прямо.",
+      "transferPrompt": "Дать указание продолжить прямо на новой карте.",
+      "transferModel": "Go straight.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G46.ing",
+      "parentId": "G46",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G03.am"
+      ],
+      "goal": "I am + verb-ing: действие сейчас",
+      "example": "I'm waiting.",
+      "error": "I waiting.",
+      "explanation": "Нужен am.",
+      "transferPrompt": "Сообщить, что работаешь сейчас.",
+      "transferModel": "I'm working.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G46.sing",
+      "parentId": "G46",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G04.he",
+        "G46.ing"
+      ],
+      "goal": "He/she/it is + verb-ing",
+      "example": "He is waiting.",
+      "error": "He are waiting.",
+      "explanation": "С he — is.",
+      "transferPrompt": "Сказать, что он работает сейчас.",
+      "transferModel": "He is working.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G46.plural",
+      "parentId": "G46",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G05.they",
+        "G46.ing"
+      ],
+      "goal": "We/they are + verb-ing",
+      "example": "They are working.",
+      "error": "They is working.",
+      "explanation": "С they — are.",
+      "transferPrompt": "Сообщить, что они ждут.",
+      "transferModel": "They are waiting.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G46.drop-e",
+      "parentId": "G46",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.ing"
+      ],
+      "goal": "Образование -ing: немое e опускается",
+      "example": "Making.",
+      "error": "Makeing.",
+      "explanation": "Make → making; не все слова с e подчиняются одному правилу.",
+      "transferPrompt": "Образовать -ing от take.",
+      "transferModel": "Taking.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G46.double",
+      "parentId": "G46",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.ing"
+      ],
+      "goal": "Удвоение согласной в частых формах",
+      "example": "Sitting.",
+      "error": "Siting.",
+      "explanation": "Sit → sitting; учитывать ударение и структуру.",
+      "transferPrompt": "Образовать -ing от run.",
+      "transferModel": "Running.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G47.question",
+      "parentId": "G47",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.ing",
+        "G11.are"
+      ],
+      "goal": "Be + subject + -ing?",
+      "example": "Are you waiting?",
+      "error": "Do you waiting?",
+      "explanation": "Вопрос через be.",
+      "transferPrompt": "Спросить, работает ли собеседник сейчас.",
+      "transferModel": "Are you working?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G47.negative",
+      "parentId": "G47",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G46.ing",
+        "G10.am"
+      ],
+      "goal": "Be not + -ing",
+      "example": "I'm not waiting.",
+      "error": "I don't waiting.",
+      "explanation": "Отрицание через be not.",
+      "transferPrompt": "Сказать, что не работаешь сейчас.",
+      "transferModel": "I'm not working.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G47.short",
+      "parentId": "G47",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G47.question",
+        "G11.yes",
+        "G12.noam"
+      ],
+      "goal": "Короткий ответ be",
+      "example": "Yes, I am.",
+      "error": "Yes, I do.",
+      "explanation": "В ответе сохраняется be.",
+      "transferPrompt": "Ответить нет на Are you working?",
+      "transferModel": "No, I'm not.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G48.contrast",
+      "parentId": "G48",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G22.base",
+        "G46.ing"
+      ],
+      "goal": "Привычное действие vs происходящее сейчас",
+      "example": "I work here. / I'm working now.",
+      "error": "I work now. (в контексте действия в момент речи)",
+      "explanation": "Для текущего действия в этом контексте Continuous; Simple для привычки/факта.",
+      "transferPrompt": "Карточка: обычно хожу пешком, сейчас жду.",
+      "transferModel": "I usually walk. / I'm waiting now.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G49.er",
+      "parentId": "G49",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G21.pred"
+      ],
+      "goal": "Короткое прилагательное + -er + than",
+      "example": "The bag is smaller than the box.",
+      "error": "The bag is more smaller than the box.",
+      "explanation": "Не сочетать more и -er.",
+      "transferPrompt": "Сравнить более дешёвый билет.",
+      "transferModel": "The ticket is cheaper than the other ticket.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G49.more",
+      "parentId": "G49",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G21.pred"
+      ],
+      "goal": "More + длинное прилагательное + than",
+      "example": "The room is more expensive than the other room.",
+      "error": "The room is expensiver.",
+      "explanation": "Для expensive — more.",
+      "transferPrompt": "Сравнить два отеля по цене.",
+      "transferModel": "The hotel is more expensive than the other hotel.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    },
+    {
+      "id": "G49.better",
+      "parentId": "G49",
+      "band": "A1",
+      "mode": "P",
+      "requiresAll": [
+        "G21.pred"
+      ],
+      "goal": "Good → better",
+      "example": "This room is better.",
+      "error": "This room is gooder.",
+      "explanation": "Better — неправильная форма.",
+      "transferPrompt": "Выбрать лучший из двух билетов.",
+      "transferModel": "This ticket is better.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked"
+    }
+  ]
+}
