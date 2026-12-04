@@ -13,7 +13,7 @@ function auditGrammar(m,source,f,early,...banks){
  const sourceMap=new Map(source.bindings.map(x=>[x.grammarMicroId,x]));
  const names=new Set("Anna Ben Mia Leo Eva Sam Ivy Noah Luca Maya Owen Nina Milo Liam Zoe Theo Ella Dana Erin Lina Max Ava Lea Rob Nia Tom".split(" "));
  function scan(text,id){
- const ts=tokenize(text), dp=new Array(ts.length+1);dp[ts.length]={unknown:0,parts:[],ambiguity:0};
+ const ts=tokenize(text).flatMap(w=>/^(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth)$/i.test(w)?w.split('-'):[w]), dp=new Array(ts.length+1);dp[ts.length]={unknown:0,parts:[],ambiguity:0};
  for(let i=ts.length-1;i>=0;i--){
  let candidates=[];const s=ts[i];
  for(let n=1;n<=Math.min(10,ts.length-i);n++){
