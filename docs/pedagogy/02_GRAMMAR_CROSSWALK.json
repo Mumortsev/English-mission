@@ -1,0 +1,1768 @@
+{
+  "version": "2.0",
+  "foundation": "01_OUTCOME_CONTRACT.json",
+  "status": "author_crosswalk_for_selected_grammar_targets",
+  "policy": {
+    "routeSemantics": "anyOf = альтернативные образцы для данного компонента; внутри выбранного пути нужны перечисленные микроцели и точные зависимости конкретного задания. Сценарий выбирает соответствующий вариант, не произвольный путь. Наличие маршрута не доказывает покрытие всех будущих реплик.",
+    "noGlobalGate": "Не требовать все компоненты каждого результата одновременно при отдельной тренировке. Для итоговой задачи подтвердить каждый требуемый факт и модальность. Грамматический граф не определяет лексическую/фонетическую готовность.",
+    "stages": "Связь O→C→S/EXIT и точные зависимости всех реплик проверяются на этапах 03/04/07; P отдельно на 05; диагностика и независимый зачёт на 06."
+  },
+  "outcomes": [
+    {
+      "outcomeId": "R01",
+      "band": "R",
+      "domain": "core",
+      "goal": "Распознать поля и переписать вымышленное имя латиницей",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Поля",
+          "anyOf": [
+            [
+              "F03.labels"
+            ]
+          ]
+        },
+        {
+          "component": "латиница",
+          "anyOf": [
+            [
+              "F07.alphabet"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "training_only"
+    },
+    {
+      "outcomeId": "R02",
+      "band": "R",
+      "domain": "core",
+      "goal": "Распознать знакомый предмет и число",
+      "modalities": [
+        "L"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Цифры",
+          "anyOf": [
+            [
+              "F05.digits"
+            ],
+            [
+              "F05.teens"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "guided_baseline"
+    },
+    {
+      "outcomeId": "R03",
+      "band": "R",
+      "domain": "core",
+      "goal": "Назвать имя и обменяться базовым приветствием",
+      "modalities": [
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Имя",
+          "anyOf": [
+            [
+              "F01.intro"
+            ]
+          ]
+        },
+        {
+          "component": "приветствие",
+          "anyOf": [
+            [
+              "F01.hello"
+            ]
+          ]
+        },
+        {
+          "component": "прощание",
+          "anyOf": [
+            [
+              "F01.bye"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "foundation"
+    },
+    {
+      "outcomeId": "R04",
+      "band": "R",
+      "domain": "travel",
+      "goal": "Сориентироваться в простом интерфейсе",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Поля",
+          "anyOf": [
+            [
+              "F03.labels"
+            ]
+          ]
+        },
+        {
+          "component": "тип поездки",
+          "anyOf": [
+            [
+              "F04.type"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "foundation"
+    },
+    {
+      "outcomeId": "A101",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Понять короткий вопрос о знакомом факте и ответить",
+      "modalities": [
+        "L",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Вопрос и реакция",
+          "anyOf": [
+            [
+              "G11.are",
+              "G11.yes",
+              "G12.noam"
+            ],
+            [
+              "G26.question",
+              "G26.short"
+            ],
+            [
+              "G30.q",
+              "G30.answer"
+            ]
+          ]
+        },
+        {
+          "component": "переспрос",
+          "anyOf": [
+            [
+              "F02.repair"
+            ],
+            [
+              "G31.repeat"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A102",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Представить себя, человека и принадлежащую ему вещь",
+      "modalities": [
+        "S"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Самопредставление",
+          "anyOf": [
+            [
+              "G03.am"
+            ],
+            [
+              "F01.intro"
+            ]
+          ]
+        },
+        {
+          "component": "другой человек",
+          "anyOf": [
+            [
+              "G04.he"
+            ],
+            [
+              "G04.she"
+            ]
+          ]
+        },
+        {
+          "component": "принадлежность",
+          "anyOf": [
+            [
+              "G19.his"
+            ],
+            [
+              "G19.her"
+            ],
+            [
+              "G20.s"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A103",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Понять и назвать базовые числа, время и стоимость",
+      "modalities": [
+        "L",
+        "S"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Числа",
+          "anyOf": [
+            [
+              "F05.say",
+              "F06.compound"
+            ]
+          ]
+        },
+        {
+          "component": "цена",
+          "anyOf": [
+            [
+              "G41.currency"
+            ]
+          ]
+        },
+        {
+          "component": "время",
+          "anyOf": [
+            [
+              "G42.digital"
+            ],
+            [
+              "G42.past"
+            ],
+            [
+              "G42.quarterpast"
+            ],
+            [
+              "G42.to"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A104",
+      "band": "A1",
+      "domain": "travel",
+      "goal": "Извлечь сведения из билета, вывески или меню",
+      "modalities": [
+        "R"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Реквизиты",
+          "anyOf": [
+            [
+              "F03.labels",
+              "F04.type"
+            ],
+            [
+              "G42.ampm",
+              "G43.ordinal"
+            ],
+            [
+              "G37.count",
+              "G38.someplural"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A105",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Попросить предмет, еду или напиток",
+      "modalities": [
+        "I-oral",
+        "S"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Предмет",
+          "anyOf": [
+            [
+              "G31.have"
+            ],
+            [
+              "G09.need"
+            ]
+          ]
+        },
+        {
+          "component": "напиток/еда",
+          "anyOf": [
+            [
+              "G39.request"
+            ],
+            [
+              "G32.noun"
+            ]
+          ]
+        },
+        {
+          "component": "количество",
+          "anyOf": [
+            [
+              "G39.unit"
+            ],
+            [
+              "G40.many"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A106",
+      "band": "A1",
+      "domain": "city",
+      "goal": "Выполнить короткую бытовую инструкцию",
+      "modalities": [
+        "L"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Указание",
+          "anyOf": [
+            [
+              "G34.positive"
+            ]
+          ]
+        },
+        {
+          "component": "запрет",
+          "anyOf": [
+            [
+              "G34.negative"
+            ]
+          ]
+        },
+        {
+          "component": "место",
+          "anyOf": [
+            [
+              "G15.in"
+            ],
+            [
+              "G15.on"
+            ],
+            [
+              "G15.under"
+            ],
+            [
+              "G45.directions"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A107",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Сообщить, что не понял собеседника",
+      "modalities": [
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Переспрос",
+          "anyOf": [
+            [
+              "F02.repair"
+            ],
+            [
+              "G31.repeat"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A108",
+      "band": "A1",
+      "domain": "hotel",
+      "goal": "Заполнить стандартную форму",
+      "modalities": [
+        "W"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Поля и буквы",
+          "anyOf": [
+            [
+              "F03.labels",
+              "F07.alphabet"
+            ]
+          ]
+        },
+        {
+          "component": "дата",
+          "anyOf": [
+            [
+              "G43.ordinal"
+            ]
+          ]
+        },
+        {
+          "component": "номер",
+          "anyOf": [
+            [
+              "F05.digits"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A109",
+      "band": "A1",
+      "domain": "social",
+      "goal": "Оставить простую записку о месте и времени",
+      "modalities": [
+        "W"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Место",
+          "anyOf": [
+            [
+              "G15.at"
+            ],
+            [
+              "G15.in"
+            ]
+          ]
+        },
+        {
+          "component": "время",
+          "anyOf": [
+            [
+              "G42.at"
+            ]
+          ]
+        },
+        {
+          "component": "смысл",
+          "anyOf": [
+            [
+              "G03.am"
+            ],
+            [
+              "G22.base"
+            ],
+            [
+              "G08.need"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A110",
+      "band": "A1",
+      "domain": "core",
+      "goal": "Произнести изученную формулу достаточно понятно",
+      "modalities": [
+        "P"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Формулы для материала",
+          "anyOf": [
+            [
+              "F01.hello"
+            ],
+            [
+              "F01.intro"
+            ],
+            [
+              "G31.repeat"
+            ]
+          ]
+        }
+      ],
+      "purpose": "sample_language_for_stage05_pronunciation_no_grammar_credit",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A201",
+      "band": "A2",
+      "domain": "taxi",
+      "goal": "Заказать такси и подтвердить поездку",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Пункт назначения",
+          "anyOf": [
+            [
+              "G31.destination"
+            ],
+            [
+              "G31.request",
+              "G45.tofrom"
+            ]
+          ]
+        },
+        {
+          "component": "номер адреса",
+          "anyOf": [
+            [
+              "F05.say",
+              "F06.compound"
+            ],
+            [
+              "F07.hundreds"
+            ]
+          ]
+        },
+        {
+          "component": "цена",
+          "anyOf": [
+            [
+              "G41.is",
+              "G41.currency"
+            ]
+          ]
+        },
+        {
+          "component": "уточнение",
+          "anyOf": [
+            [
+              "G31.confirm"
+            ],
+            [
+              "G31.repeat"
+            ]
+          ]
+        },
+        {
+          "component": "оплата",
+          "anyOf": [
+            [
+              "G31.pay"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core",
+      "exitId": "EXIT-TAXI"
+    },
+    {
+      "outcomeId": "A202",
+      "band": "A2",
+      "domain": "hotel",
+      "goal": "Заселиться и сообщить о простой неисправности",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Бронь",
+          "anyOf": [
+            [
+              "G09.have"
+            ]
+          ]
+        },
+        {
+          "component": "личность",
+          "anyOf": [
+            [
+              "F01.intro"
+            ],
+            [
+              "G13.name"
+            ]
+          ]
+        },
+        {
+          "component": "номер",
+          "anyOf": [
+            [
+              "F05.say",
+              "F06.compound"
+            ]
+          ]
+        },
+        {
+          "component": "выезд",
+          "anyOf": [
+            [
+              "G42.at",
+              "G42.digital"
+            ]
+          ]
+        },
+        {
+          "component": "проблема",
+          "anyOf": [
+            [
+              "G51.too"
+            ],
+            [
+              "G36.isnot"
+            ],
+            [
+              "G56.neg"
+            ]
+          ]
+        },
+        {
+          "component": "решение",
+          "anyOf": [
+            [
+              "G31.request"
+            ],
+            [
+              "G61.you"
+            ],
+            [
+              "G66.to"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core",
+      "exitId": "EXIT-HOTEL"
+    },
+    {
+      "outcomeId": "A203",
+      "band": "A2",
+      "domain": "food",
+      "goal": "Сделать заказ и проверить заданное ограничение",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Заказ",
+          "anyOf": [
+            [
+              "G31.have"
+            ],
+            [
+              "G32.noun"
+            ],
+            [
+              "G39.request"
+            ]
+          ]
+        },
+        {
+          "component": "количество",
+          "anyOf": [
+            [
+              "G39.unit"
+            ],
+            [
+              "G40.many"
+            ],
+            [
+              "G38.someplural"
+            ]
+          ]
+        },
+        {
+          "component": "ограничение",
+          "anyOf": [
+            [
+              "G30.cant",
+              "G27.question"
+            ],
+            [
+              "G25.doesnt",
+              "G27.question"
+            ]
+          ]
+        },
+        {
+          "component": "подтверждение",
+          "anyOf": [
+            [
+              "G27.short"
+            ],
+            [
+              "G31.repeat"
+            ]
+          ]
+        },
+        {
+          "component": "счёт",
+          "anyOf": [
+            [
+              "G31.bill"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core",
+      "exitId": "EXIT-FOOD"
+    },
+    {
+      "outcomeId": "A204",
+      "band": "A2",
+      "domain": "city",
+      "goal": "Спросить дорогу и добраться до места",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Цель",
+          "anyOf": [
+            [
+              "G14.where"
+            ],
+            [
+              "G28.how"
+            ]
+          ]
+        },
+        {
+          "component": "указание",
+          "anyOf": [
+            [
+              "G45.directions",
+              "G45.straight"
+            ],
+            [
+              "G45.along",
+              "G45.across"
+            ]
+          ]
+        },
+        {
+          "component": "ориентир",
+          "anyOf": [
+            [
+              "G45.next"
+            ],
+            [
+              "G45.opposite"
+            ],
+            [
+              "G45.between"
+            ]
+          ]
+        },
+        {
+          "component": "уточнение",
+          "anyOf": [
+            [
+              "G31.repeat"
+            ],
+            [
+              "G81.chunk"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core",
+      "exitId": "EXIT-CITY"
+    },
+    {
+      "outcomeId": "A205",
+      "band": "A2",
+      "domain": "pharmacy",
+      "goal": "Сообщить вымышленный симптом и попросить объяснение",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Симптом",
+          "anyOf": [
+            [
+              "G09.have"
+            ],
+            [
+              "G21.pred"
+            ]
+          ]
+        },
+        {
+          "component": "просьба",
+          "anyOf": [
+            [
+              "G31.help"
+            ],
+            [
+              "G61.you"
+            ]
+          ]
+        },
+        {
+          "component": "инструкция",
+          "anyOf": [
+            [
+              "G34.positive",
+              "G34.negative"
+            ],
+            [
+              "G80.until"
+            ],
+            [
+              "G62.have"
+            ]
+          ]
+        },
+        {
+          "component": "уточнение",
+          "anyOf": [
+            [
+              "G31.repeat"
+            ],
+            [
+              "G31.confirm"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core",
+      "exitId": "EXIT-PHARMACY"
+    },
+    {
+      "outcomeId": "A206",
+      "band": "A2",
+      "domain": "travel",
+      "goal": "Выбрать поездку и проверить её реквизиты",
+      "modalities": [
+        "R",
+        "L",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Тип и цель",
+          "anyOf": [
+            [
+              "F04.type",
+              "G45.tofrom"
+            ]
+          ]
+        },
+        {
+          "component": "дата",
+          "anyOf": [
+            [
+              "G43.ondate"
+            ],
+            [
+              "G43.ordinal"
+            ]
+          ]
+        },
+        {
+          "component": "время",
+          "anyOf": [
+            [
+              "G42.digital",
+              "G42.ampm"
+            ]
+          ]
+        },
+        {
+          "component": "цена",
+          "anyOf": [
+            [
+              "G41.currency"
+            ]
+          ]
+        },
+        {
+          "component": "уточнение",
+          "anyOf": [
+            [
+              "G31.confirm"
+            ],
+            [
+              "G28.when"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A207",
+      "band": "A2",
+      "domain": "shopping",
+      "goal": "Уточнить наличие, размер, количество и цену",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Наличие",
+          "anyOf": [
+            [
+              "G36.isq"
+            ],
+            [
+              "G38.anyq"
+            ],
+            [
+              "G38.anyplural"
+            ]
+          ]
+        },
+        {
+          "component": "размер",
+          "anyOf": [
+            [
+              "G21.attr"
+            ],
+            [
+              "G49.er"
+            ],
+            [
+              "G51.enough"
+            ]
+          ]
+        },
+        {
+          "component": "количество",
+          "anyOf": [
+            [
+              "G40.many"
+            ],
+            [
+              "G39.unit"
+            ]
+          ]
+        },
+        {
+          "component": "цена",
+          "anyOf": [
+            [
+              "G41.is",
+              "G41.currency"
+            ]
+          ]
+        },
+        {
+          "component": "альтернатива",
+          "anyOf": [
+            [
+              "G69.one"
+            ],
+            [
+              "G69.ones"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A208",
+      "band": "A2",
+      "domain": "social",
+      "goal": "Обменяться сведениями о семье, интересах и распорядке",
+      "modalities": [
+        "S",
+        "L",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Сведения",
+          "anyOf": [
+            [
+              "G03.origin",
+              "G09.have"
+            ],
+            [
+              "G19.his",
+              "G23.s"
+            ]
+          ]
+        },
+        {
+          "component": "интересы",
+          "anyOf": [
+            [
+              "G67.noun"
+            ],
+            [
+              "G67.ing"
+            ],
+            [
+              "G21.prep"
+            ]
+          ]
+        },
+        {
+          "component": "распорядок",
+          "anyOf": [
+            [
+              "G22.base",
+              "G44.verb"
+            ]
+          ]
+        },
+        {
+          "component": "обмен",
+          "anyOf": [
+            [
+              "G26.question"
+            ],
+            [
+              "G28.what"
+            ],
+            [
+              "G28.where"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A209",
+      "band": "A2",
+      "domain": "work",
+      "goal": "Понять простую рабочую задачу и согласовать время",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Задача",
+          "anyOf": [
+            [
+              "G34.positive"
+            ],
+            [
+              "G62.have"
+            ],
+            [
+              "G63.must"
+            ]
+          ]
+        },
+        {
+          "component": "срок",
+          "anyOf": [
+            [
+              "G42.at"
+            ],
+            [
+              "G80.before"
+            ],
+            [
+              "G80.until"
+            ]
+          ]
+        },
+        {
+          "component": "подтверждение",
+          "anyOf": [
+            [
+              "G26.short"
+            ],
+            [
+              "G31.confirm"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A210",
+      "band": "A2",
+      "domain": "housing",
+      "goal": "Сообщить бытовую проблему и договориться о визите",
+      "modalities": [
+        "S",
+        "W",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Проблема",
+          "anyOf": [
+            [
+              "G51.too"
+            ],
+            [
+              "G36.isnot"
+            ],
+            [
+              "G55.lose"
+            ]
+          ]
+        },
+        {
+          "component": "адрес",
+          "anyOf": [
+            [
+              "F07.phone"
+            ],
+            [
+              "F07.hundreds"
+            ]
+          ]
+        },
+        {
+          "component": "время",
+          "anyOf": [
+            [
+              "G42.at",
+              "G43.on"
+            ]
+          ]
+        },
+        {
+          "component": "просьба",
+          "anyOf": [
+            [
+              "G61.you"
+            ],
+            [
+              "G65.need"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A211",
+      "band": "A2",
+      "domain": "plans",
+      "goal": "Договориться о встрече или изменить простой план",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "План",
+          "anyOf": [
+            [
+              "G58.plan",
+              "G59.q"
+            ],
+            [
+              "G60.will",
+              "G60.q"
+            ]
+          ]
+        },
+        {
+          "component": "место",
+          "anyOf": [
+            [
+              "G15.at"
+            ],
+            [
+              "G45.tofrom"
+            ]
+          ]
+        },
+        {
+          "component": "время",
+          "anyOf": [
+            [
+              "G42.at",
+              "G43.on"
+            ]
+          ]
+        },
+        {
+          "component": "изменение",
+          "anyOf": [
+            [
+              "G71.but"
+            ],
+            [
+              "G78.if"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A212",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Извлечь смысл и нужные детали короткого сообщения",
+      "modalities": [
+        "L"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Смысл сообщения",
+          "anyOf": [
+            [
+              "G34.positive",
+              "G42.at"
+            ],
+            [
+              "G62.have",
+              "G80.until"
+            ],
+            [
+              "G54.ed",
+              "G73.order"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A213",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Найти конкретные сведения в бытовом тексте",
+      "modalities": [
+        "R"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Бытовой текст",
+          "anyOf": [
+            [
+              "F03.labels",
+              "G43.ordinal"
+            ],
+            [
+              "G38.someplural",
+              "G41.currency"
+            ],
+            [
+              "G62.have",
+              "G80.before"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A214",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Написать короткое сообщение о просьбе или изменении",
+      "modalities": [
+        "W",
+        "I-text"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Сообщение",
+          "anyOf": [
+            [
+              "G08.need",
+              "G71.and"
+            ],
+            [
+              "G65.need",
+              "G72.because"
+            ],
+            [
+              "G58.plan",
+              "G71.but"
+            ]
+          ]
+        },
+        {
+          "component": "детали",
+          "anyOf": [
+            [
+              "G42.at"
+            ],
+            [
+              "G43.on"
+            ],
+            [
+              "G15.at"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A215",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Кратко описать свою жизнь или прошедшее бытовое событие",
+      "modalities": [
+        "S"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Жизнь",
+          "anyOf": [
+            [
+              "G22.base",
+              "G44.verb"
+            ],
+            [
+              "G67.ing",
+              "G71.and"
+            ]
+          ]
+        },
+        {
+          "component": "событие",
+          "anyOf": [
+            [
+              "G54.ed",
+              "G73.order"
+            ],
+            [
+              "G55.go",
+              "G55.buy",
+              "G73.order"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A216",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Переспросить, уточнить и проверить понимание",
+      "modalities": [
+        "I-oral",
+        "L"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Уточнение",
+          "anyOf": [
+            [
+              "G31.repeat"
+            ],
+            [
+              "G31.confirm"
+            ],
+            [
+              "G81.chunk"
+            ]
+          ]
+        },
+        {
+          "component": "подтверждение",
+          "anyOf": [
+            [
+              "G26.short"
+            ],
+            [
+              "G11.yes"
+            ],
+            [
+              "G56.answer"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "A217",
+      "band": "A2",
+      "domain": "core",
+      "goal": "Передать знакомые слова и короткую реплику разборчиво",
+      "modalities": [
+        "P"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Материал речи",
+          "anyOf": [
+            [
+              "G31.destination"
+            ],
+            [
+              "G31.bill"
+            ],
+            [
+              "G61.you"
+            ],
+            [
+              "G54.ed"
+            ]
+          ]
+        }
+      ],
+      "purpose": "sample_language_for_stage05_pronunciation_no_grammar_credit",
+      "scope": "core"
+    },
+    {
+      "outcomeId": "B101",
+      "band": "B1",
+      "domain": "travel",
+      "goal": "Обсудить менее типичную проблему поездки и альтернативу",
+      "modalities": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Проблема и альтернатива",
+          "anyOf": [
+            [
+              "G85.hyp"
+            ],
+            [
+              "G88.might",
+              "G72.so"
+            ]
+          ]
+        },
+        {
+          "component": "уточнение",
+          "anyOf": [
+            [
+              "G81.embedded"
+            ],
+            [
+              "G61.you"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "optional"
+    },
+    {
+      "outcomeId": "B102",
+      "band": "B1",
+      "domain": "social",
+      "goal": "Связно рассказать о переменах и планах",
+      "modalities": [
+        "S",
+        "L"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Перемены",
+          "anyOf": [
+            [
+              "G82.for"
+            ],
+            [
+              "G82.since"
+            ],
+            [
+              "G89.used"
+            ]
+          ]
+        },
+        {
+          "component": "планы",
+          "anyOf": [
+            [
+              "G83.arrangement",
+              "G84.although"
+            ],
+            [
+              "G83.contrast"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "optional"
+    },
+    {
+      "outcomeId": "B103",
+      "band": "B1",
+      "domain": "core",
+      "goal": "Передать основное содержание знакомого сообщения",
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarCoverage": [
+        {
+          "component": "Передача содержания",
+          "anyOf": [
+            [
+              "G87.said"
+            ],
+            [
+              "G87.say-now"
+            ]
+          ]
+        },
+        {
+          "component": "основная мысль",
+          "anyOf": [
+            [
+              "G71.and",
+              "G72.because"
+            ],
+            [
+              "G73.order"
+            ]
+          ]
+        }
+      ],
+      "purpose": "candidate_grammar_paths_per_component_not_complete_utterance_permission",
+      "scope": "optional"
+    }
+  ],
+  "gates": [
+    {
+      "id": "M0-TICKET",
+      "maxBand": "R",
+      "outcomeIds": [
+        "R01",
+        "R04"
+      ],
+      "policy": "Покупка с переводом остальных полей; самостоятельный зачёт только изученных ярлыков.",
+      "additionalCandidateIds": [],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M0-PACK",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "R02",
+        "A102"
+      ],
+      "policy": "Именные группы my/your и потребность/наличие после обучения G02.my/G02.your/G08.need/G08.have; не требовать артикли и вопросы до обучения.",
+      "additionalCandidateIds": [
+        "G02.my",
+        "G02.your",
+        "G08.need",
+        "G08.have"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M0-TIME",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A103",
+        "A104"
+      ],
+      "policy": "Сложные даты и цены разрешено предварительно объяснить или заполнить; самостоятельный зачёт позднее.",
+      "additionalCandidateIds": [],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M1-AIRPORT",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "R03",
+        "A101",
+        "A103",
+        "A104",
+        "A107"
+      ],
+      "policy": "Выбирать точные компоненты для конкретной задачи, а не все одновременно.",
+      "additionalCandidateIds": [],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M2-TAXI-BASIC",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A105",
+        "A103",
+        "A107"
+      ],
+      "policy": "Для базовой поездки использовать G31.destination или G31.request, цену и способ оплаты по готовой формуле.",
+      "additionalCandidateIds": [
+        "G31.destination",
+        "G41.currency",
+        "G31.pay"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M3-HOTEL-BASIC",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A102",
+        "A103",
+        "A108"
+      ],
+      "policy": "Базовое заселение: G09.have, F01.intro, номер, место и время.",
+      "additionalCandidateIds": [
+        "G09.have",
+        "F01.intro",
+        "G14.where"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M4-FOOD-BASIC",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A105",
+        "A103"
+      ],
+      "policy": "Простой заказ, количество, счёт.",
+      "additionalCandidateIds": [
+        "G31.bill"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M5-DIRECTIONS",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A106",
+        "A107"
+      ],
+      "policy": "Where is ...?, Turn left/right, Go straight, знакомые ориентиры.",
+      "additionalCandidateIds": [
+        "G14.where",
+        "G45.directions",
+        "G45.straight"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M6-PHARMACY-BASIC",
+      "maxBand": "A1",
+      "outcomeIds": [
+        "A105",
+        "A106",
+        "A107"
+      ],
+      "policy": "Учебный симптом I have a headache после лексического обучения; запрос помощи и простые инструкции, без реального лечения.",
+      "additionalCandidateIds": [
+        "G09.have",
+        "G31.help"
+      ],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    },
+    {
+      "id": "M-A2-SERVICE",
+      "maxBand": "A2",
+      "outcomeIds": [
+        "A201",
+        "A202",
+        "A203",
+        "A204",
+        "A205"
+      ],
+      "policy": "Оценивать отдельные сценарии EXIT; НЕ объединять все грамматические темы в один барьер.",
+      "additionalCandidateIds": [],
+      "storyFallback": "available_with_support_no_independent_credit",
+      "independentGate": "choose one appropriate path per required component; exact utterance G/L dependencies and modality evidence must pass; no parent aggregate or B1 barrier"
+    }
+  ],
+  "downstreamCorrections": [
+    {
+      "id": "C050",
+      "band": "A2",
+      "file": "04_COMMUNICATIVE_MAP.json",
+      "finding": "Старая модель Could you tell me where the hotel is? использует G81.embedded (B1). Старые G79/G81 в пуле не являются обязательными зависимостями.",
+      "requiredRevision": "На этапе 04 заменить модель на Excuse me. Where is the hotel? или How do I get to the hotel?, по точным ID. Для B1 можно оставить G81.embedded; G79.receptive только с поддержкой."
+    },
+    {
+      "id": "C053",
+      "band": "B1",
+      "file": "04_COMMUNICATIVE_MAP.json",
+      "finding": "Простая передача высказывания — ограниченное расширение, не вся система reported speech.",
+      "requiredRevision": "Не обещать освоение полной косвенной речи."
+    },
+    {
+      "id": "G55",
+      "file": "02_GRAMMAR_GRAPH.json",
+      "finding": "Старое goal = get.",
+      "requiredRevision": "Исправлено в v2.0: сообщить завершённое прошлое действие с изученными неправильными формами."
+    }
+  ]
+}
