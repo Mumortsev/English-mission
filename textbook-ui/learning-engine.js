@@ -6,7 +6,7 @@ const lesson=JSON.parse(raw.textContent),steps=lesson.steps,id=lesson.id,storage
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const norm=s=>String(s??'').normalize('NFC').trim().toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ');
 let state={step:0,records:{},finished:false};let saved=true;
-try{const old=JSON.parse(localStorage.getItem(storageKey)||'null');if(old&&Number.isInteger(old.step)&&old.step>=0&&old.step<=steps.length&&old.records&&typeof old.records==='object')state={step:old.step,records:old.records,finished:old.finished===true};}catch{saved=false;}
+try{const old=JSON.parse(localStorage.getItem(storageKey)||'null');if(old&&Number.isInteger(old.step)&&old.step>=0&&old.step<=steps.length&&old.records&&typeof old.records==='object')state={step:old.step,records:old.records,finished:old.finished===true,finalStatus:['done','help','repeat','unchecked'].includes(old.finalStatus)?old.finalStatus:''};}catch{saved=false;}
 function save(){try{localStorage.setItem(storageKey,JSON.stringify(state));}catch{saved=false;}}
 function record(i,patch){state.records[i]={...(state.records[i]||{}),...patch};save();}
 function journal(status){
@@ -32,7 +32,7 @@ function render(focus=false){
  if(finished){
   const all=steps.map((s,j)=>({s,r:state.records[j]||{}})),automatic=all.filter(x=>['recall','closed'].includes(x.s.kind)),first=automatic.filter(x=>x.r.first===true).length,solved=automatic.filter(x=>x.r.solved===true).length,help=automatic.filter(x=>x.r.revealed).length,manual=all.filter(x=>['response','check'].includes(x.s.kind)),review=manual.filter(x=>x.r.self==='repeat').length;
   html+='<p>Вы дошли до конца занятия. Результаты автоматических заданий и личная самопроверка учитываются отдельно.</p>';
-  if(automatic.length)html+='<div class="pilot-score"><strong>'+first+' / '+automatic.length+'</strong><span>совпали с ключом с первой попытки</span></div><p>Совпали после исправлений: '+solved+' · Открыто образцов: '+help+'</p>';
+  if(automatic.length)html+='<div class="pilot-score"><strong>'+first+' / '+automatic.length+'</strong><span>совпали с ключом с первой попытки</span></div><p>Всего совпали с ключом: '+solved+' · Открыто образцов: '+help+'</p>';
   if(manual.length)html+='<p>Блоков самостоятельной работы: '+manual.length+' · Отмечено на повторение: '+review+'. Открытые ответы и произношение автоматически не оцениваются.</p>';
   html+='<div class="pilot-tip"><strong>Что дальше?</strong><p>Повторите трудные задания через 1, 3, 7 и 14 дней. Отметка о выполнении не является подтверждением уровня A1.</p></div><label for="engine-final-status">Личная отметка занятия</label><select id="engine-final-status"><option value="unchecked">Навык не проверен</option><option value="repeat">Нужно повторить</option><option value="help">С подсказкой</option><option value="done">Самостоятельно выполнено (самооценка)</option></select><button class="btn secondary" id="engine-restart" type="button">Начать занятие заново</button>';
  }else if(s.kind==='word'){
@@ -66,8 +66,8 @@ function render(focus=false){
  }
  if(finished){
   if(!state.finished){state.finished=true;save();scheduleReview();}
-  const field=root.querySelector('#engine-final-status'),current=document.querySelector('#status')?.value;
-  field.value=state.finalStatus||current||'unchecked';
+  const field=root.querySelector('#engine-final-status');
+  field.value=state.finalStatus||'unchecked';
   if(!state.finalStatus){state.finalStatus=field.value;save();journal(field.value);}
   field.onchange=()=>{state.finalStatus=field.value;save();journal(field.value);};
   root.querySelector('#engine-restart').onclick=()=>{if(confirm('Начать заново? Заметки к занятию сохранятся.')){state={step:0,records:{},finished:false};save();draft();journal('');render(true);}};

@@ -33,7 +33,9 @@ jobs:
           python -m pip install playwright
           python -m playwright install --with-deps chromium
       - name: Test interactive lesson on mobile viewport
-        run: python scripts/browser-textbook-pilot.py
+        run: |
+          python scripts/browser-textbook-pilot.py
+          python scripts/browser-textbook-engine.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
@@ -68,7 +70,9 @@ jobs:
           curl -fsSL --max-time 25 "$base/reader.css" -o /tmp/reader.css
           grep -q '.lesson-row' /tmp/reader.css
           curl -fsSL --max-time 25 "$base/course/A1/A1-V001-1.html" -o /tmp/lesson.html
-          grep -q '<audio controls' /tmp/lesson.html
+          grep -q 'id="learning-engine"' /tmp/lesson.html
+          curl -fsSL --max-time 25 "$base/interactive-report.json" -o /tmp/interactive-report.json
+          python -c 'import json; d=json.load(open("/tmp/interactive-report.json")); assert d["total"] == 286 and d["compiled"] == 285'
           curl -fsSL --max-time 25 "$base/course/A1/A1-001.html" -o /tmp/pilot.html
           grep -q 'id="interactive-001"' /tmp/pilot.html
           curl -fsSL --max-time 25 "$base/interactive-001.js" -o /tmp/pilot.js

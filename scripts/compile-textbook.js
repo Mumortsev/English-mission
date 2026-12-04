@@ -40,16 +40,16 @@ export function splitSource(source){
 }
 // Strict extraction for numbered grammar practice with explicit explanations.
 // Compound/multi-answer items remain self-checked from the original manuscript.
-export function closedGrammar(source){
- const task=source.match(/^### Проверка[^\n]*\n([\s\S]*?)(?=^### |^<details>)/m)?.[1];
- const key=source.match(/<summary>Ответы после попытки<\/summary>\s*([\s\S]*?)(?=\n\*\*Пример|<\/details>)/)?.[1];
+export function closedGrammar(source,core=false){
+ const task=(core?source.match(/^### Тренировка\s*\n([\s\S]*?)(?=^### |^<details>)/m):source.match(/^### Проверка[^\n]*\n([\s\S]*?)(?=^### |^<details>)/m))?.[1];
+ const key=(core?source.match(/<summary>Ответы A1-\d{3}[^\n]*<\/summary>\s*([\s\S]*?)(?=\n\n(?:Модел|Карточк|Возможн|По схеме)|<\/details>)/):source.match(/<summary>Ответы после попытки<\/summary>\s*([\s\S]*?)(?=\n\*\*Пример|<\/details>)/))?.[1];
  if(!task||!key)return [];
  const prompts=new Map(),answers=new Map();
  for(const m of task.matchAll(/^(\d+)\.\s+(.+)$/gm)){
   if(prompts.has(m[1]))return [];prompts.set(m[1],m[2]);
  }
- for(const m of key.matchAll(/^(\d+)\.\s+(.+?)\s+—\s+\*\*Почему:\*\*\s*(.+)$/gm)){
-  if(answers.has(m[1]))return [];answers.set(m[1],{answer:m[2],why:m[3]});
+ for(const m of key.matchAll(core?/^(\d+)\.\s+(.+)$/gm:/^(\d+)\.\s+(.+?)\s+—\s+\*\*Почему:\*\*\s*(.+)$/gm)){
+  if(answers.has(m[1]))return [];answers.set(m[1],{answer:m[2],why:m[3]||'Сверьте с моделью этого урока.'});
  }
  if(!prompts.size||prompts.size!==answers.size||[...prompts.keys()].some(n=>!answers.has(n)))return [];
  return [...prompts].flatMap(([n,prompt])=>{
@@ -65,11 +65,11 @@ export function compileLesson({id,category,source,resolve}){
   const rows=lexicalRows(source);
   if(!rows.length)throw Error('Missing lexical table '+id);
   const links=[...source.matchAll(/\[[^\]\n]+\]\(([^)]+\.mp3)\)/g)].map(m=>resolve(m[1])).filter(Boolean);
-  if(links.length)steps.push({kind:'study',title:'Послушайте слова и примеры',html:renderMarkdown(sections.flatMap(s=>s.body.split('\n').filter(l=>/\.mp3\)/.test(l)).join('\n'),resolve)});
+  if(links.length)steps.push({kind:'study',title:'Послушайте слова и примеры',html:renderMarkdown(sections.flatMap(s=>s.body.split('\n').filter(l=>/\.mp3\)/.test(l))).join('\n'),resolve)});
   for(const row of rows)steps.push({kind:'word',title:'Новое слово',...row});
   for(const row of rows)steps.push({kind:'recall',title:'Вспомните английское слово',...row,answers:rows.filter(r=>r.meaning===row.meaning).map(r=>r.word)});
  }
- const strict=template==='practice'?closedGrammar(source):[];
+ const strict=template==='practice'||template==='grammar'?closedGrammar(source,template==='grammar'):[];
  for(const section of sections){
   let body=section.body;
   if(template==='vocabulary'){
@@ -79,7 +79,7 @@ export function compileLesson({id,category,source,resolve}){
   if(!body)continue;
   const kind=classify(section.title,body,template);
   steps.push({kind,title:section.title,html:renderMarkdown(body,resolve)});
-  if(template==='practice'&&/^Проверка/.test(section.title))for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
+  if((template==='practice'&&/^Проверка/.test(section.title))||(template==='grammar'&&/^Тренировка$/.test(section.title)))for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
  }
  if(!steps.length)throw Error('Empty lesson '+id);
  return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.filter(s=>['recall','closed'].includes(s.kind)).length};
