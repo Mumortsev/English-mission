@@ -24,3 +24,4 @@ jobs:
       - run: node docs/pedagogy/07_BUILD_FULL_RUNS.mjs
       - run: node docs/pedagogy/07_BUILD_LEARNING.mjs
       - run: node docs/pedagogy/07_BUILD_OVERLAY.mjs
+      - run: node docs/pedagogy/07_BUILD_REPAIR_EXITS.mjs

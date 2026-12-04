@@ -1,0 +1,5480 @@
+{
+  "version": "0.6",
+  "sourceCommit": "f925fa77fcb77c75bdd48ce7091930d8056003b0",
+  "status": "new_full_repair_exit_candidates",
+  "tasks": [
+    {
+      "id": "07-REPAIR-A204-city-square-museum-left",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "city-square-museum",
+      "visibleKey": "city-square-museum",
+      "roleCardRu": "На площади после изменения привычного маршрута тебе нужно найти музей. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "museum",
+        "direction": [
+          "left",
+          "straight"
+        ],
+        "landmark": "library",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "museum",
+          "node": "L2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the museum?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "museum",
+                "lexicalId": "L-K07-017"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "museum"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Left, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The museum is next to the library.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "museum",
+                "lexicalId": "L-K07-017"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "library",
+                "lexicalId": "L-K07-016"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "library"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "library"
+          },
+          "expected": {
+            "arrival": "museum",
+            "node": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "library"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "museum"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "library"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "L2",
+            "destination": "museum"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "museum",
+            "lexicalId": "L-K07-017"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "left",
+            "lexicalId": "L-K07-019"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "library",
+            "lexicalId": "L-K07-016"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"museum\",\"direction\":[\"left\",\"straight\"],\"landmark\":\"library\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"museum\",\"node\":\"L2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A204-city-square-museum-right",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "city-square-museum",
+      "visibleKey": "city-square-museum",
+      "roleCardRu": "На площади после изменения привычного маршрута тебе нужно найти музей. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "museum",
+        "direction": [
+          "right",
+          "straight"
+        ],
+        "landmark": "bank",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "museum",
+          "node": "R2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the museum?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "museum",
+                "lexicalId": "L-K07-017"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "museum"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Right, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The museum is next to the bank.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "museum",
+                "lexicalId": "L-K07-017"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "bank",
+                "lexicalId": "L-K07-011"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "bank"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "bank"
+          },
+          "expected": {
+            "arrival": "museum",
+            "node": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "bank"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "museum"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "bank"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "R2",
+            "destination": "museum"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "museum",
+            "lexicalId": "L-K07-017"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "right",
+            "lexicalId": "L-Z02-009"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "bank",
+            "lexicalId": "L-K07-011"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"museum\",\"direction\":[\"right\",\"straight\"],\"landmark\":\"bank\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"museum\",\"node\":\"R2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A204-station-library-walk-left",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "station-library-walk",
+      "visibleKey": "station-library-walk",
+      "roleCardRu": "У вокзала после выхода из транспорта тебе нужно найти библиотеку. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "library",
+        "direction": [
+          "left",
+          "straight"
+        ],
+        "landmark": "shop",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "library",
+          "node": "L2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the library?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "library",
+                "lexicalId": "L-K07-016"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "library"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Left, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The library is next to the shop.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "library",
+                "lexicalId": "L-K07-016"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "shop",
+                "lexicalId": "L-K07-015"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "shop"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "shop"
+          },
+          "expected": {
+            "arrival": "library",
+            "node": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "shop"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "library"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "shop"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "L2",
+            "destination": "library"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "library",
+            "lexicalId": "L-K07-016"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "left",
+            "lexicalId": "L-K07-019"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "shop",
+            "lexicalId": "L-K07-015"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"library\",\"direction\":[\"left\",\"straight\"],\"landmark\":\"shop\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"library\",\"node\":\"L2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A204-station-library-walk-right",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "station-library-walk",
+      "visibleKey": "station-library-walk",
+      "roleCardRu": "У вокзала после выхода из транспорта тебе нужно найти библиотеку. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "library",
+        "direction": [
+          "right",
+          "straight"
+        ],
+        "landmark": "park",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "library",
+          "node": "R2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the library?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "library",
+                "lexicalId": "L-K07-016"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "library"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Right, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The library is next to the park.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "library",
+                "lexicalId": "L-K07-016"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "park",
+                "lexicalId": "L-K07-018"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "park"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "park"
+          },
+          "expected": {
+            "arrival": "library",
+            "node": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "park"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "library"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "park"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "R2",
+            "destination": "library"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "library",
+            "lexicalId": "L-K07-016"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "right",
+            "lexicalId": "L-Z02-009"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "park",
+            "lexicalId": "L-K07-018"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"library\",\"direction\":[\"right\",\"straight\"],\"landmark\":\"park\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"library\",\"node\":\"R2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A204-riverside-pharmacy-walk-left",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "riverside-pharmacy-walk",
+      "visibleKey": "riverside-pharmacy-walk",
+      "roleCardRu": "В незнакомом квартале у набережной тебе нужно найти аптеку. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "pharmacy",
+        "direction": [
+          "left",
+          "straight"
+        ],
+        "landmark": "hotel",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "pharmacy",
+          "node": "L2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the pharmacy?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "pharmacy",
+                "lexicalId": "L-K07-012"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "pharmacy"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn left. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Left, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "left",
+                "lexicalId": "L-K07-019"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The pharmacy is next to the hotel.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "pharmacy",
+                "lexicalId": "L-K07-012"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "hotel",
+                "lexicalId": "L-K07-014"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "hotel"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "hotel"
+          },
+          "expected": {
+            "arrival": "pharmacy",
+            "node": "L2",
+            "route": [
+              "left",
+              "straight"
+            ],
+            "landmark": "hotel"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "pharmacy"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "left",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "hotel"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "L2",
+            "destination": "pharmacy"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "pharmacy",
+            "lexicalId": "L-K07-012"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "left",
+            "lexicalId": "L-K07-019"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "hotel",
+            "lexicalId": "L-K07-014"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"pharmacy\",\"direction\":[\"left\",\"straight\"],\"landmark\":\"hotel\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"pharmacy\",\"node\":\"L2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A204-riverside-pharmacy-walk-right",
+      "outcomeId": "A204",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "riverside-pharmacy-walk",
+      "visibleKey": "riverside-pharmacy-walk",
+      "roleCardRu": "В незнакомом квартале у набережной тебе нужно найти аптеку. Спроси дорогу и самостоятельно доберись до места.",
+      "truth": {
+        "destination": "pharmacy",
+        "direction": [
+          "right",
+          "straight"
+        ],
+        "landmark": "station",
+        "repair": "user_initiated_repeat_resolved",
+        "arrival": {
+          "destination": "pharmacy",
+          "node": "R2"
+        }
+      },
+      "steps": [
+        {
+          "id": "destination",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Excuse me. Where is the pharmacy?",
+            "grammarIds": [
+              "G81.chunk",
+              "G14.where",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "excuse me",
+                "lexicalId": "L-P09-005"
+              },
+              {
+                "surface": "where",
+                "lexicalId": "L-A03-002"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "pharmacy",
+                "lexicalId": "L-K07-012"
+              }
+            ]
+          },
+          "expected": {
+            "destination": "pharmacy"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible direction]",
+          "presentation": "Pre-authored simulated conversational obstruction, not device failure. No transcript or intelligible direction; actual audio/device failure is unverified.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Turn right. Go straight.",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "turn",
+                "lexicalId": "L-D01-005"
+              },
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "go",
+                "lexicalId": "L-K02-002"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "next": "observe-direction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-direction",
+          "kind": "learner_action",
+          "promptRu": "Укажи поворот и последующее действие, которые услышал.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "confirm-direction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-direction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Right, then straight?",
+            "grammarIds": [
+              "G45.directions",
+              "G45.straight"
+            ],
+            "lexical": [
+              {
+                "surface": "right",
+                "lexicalId": "L-Z02-009"
+              },
+              {
+                "surface": "then",
+                "lexicalId": "L-K10-010"
+              },
+              {
+                "surface": "straight",
+                "lexicalId": "L-K07-020"
+              }
+            ]
+          },
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "onCorrect": "ack-direction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-direction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "landmark",
+          "support": "H0"
+        },
+        {
+          "id": "landmark",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "The pharmacy is next to the station.",
+            "grammarIds": [
+              "G45.next",
+              "G15.clause",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "pharmacy",
+                "lexicalId": "L-K07-012"
+              },
+              {
+                "surface": "is",
+                "lexicalId": "L-A01-007"
+              },
+              {
+                "surface": "next to",
+                "lexicalId": "L-K07-022"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "station",
+                "lexicalId": "L-K07-001"
+              }
+            ]
+          },
+          "next": "observe-landmark",
+          "support": "H0"
+        },
+        {
+          "id": "observe-landmark",
+          "kind": "learner_action",
+          "promptRu": "Какой ориентир назвал собеседник?",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "landmark": "station"
+          },
+          "onCorrect": "walk",
+          "onIncorrect": "remediate",
+          "support": "H0",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "walk",
+          "kind": "world_navigation",
+          "promptRu": "Пройди услышанный маршрут. У перекрёстка выбери поворот, затем продолжи прямо. На месте проверь ориентир.",
+          "visibleGraph": {
+            "start": "J0",
+            "nodes": [
+              "J0",
+              "L1",
+              "R1",
+              "L2",
+              "R2"
+            ],
+            "edges": [
+              {
+                "from": "J0",
+                "direction": "left",
+                "to": "L1"
+              },
+              {
+                "from": "J0",
+                "direction": "right",
+                "to": "R1"
+              },
+              {
+                "from": "L1",
+                "direction": "straight",
+                "to": "L2"
+              },
+              {
+                "from": "R1",
+                "direction": "straight",
+                "to": "R2"
+              }
+            ]
+          },
+          "authorPrivate": {
+            "destinationNode": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "station"
+          },
+          "expected": {
+            "arrival": "pharmacy",
+            "node": "R2",
+            "route": [
+              "right",
+              "straight"
+            ],
+            "landmark": "station"
+          },
+          "onCorrect": "complete",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "destination",
+          "steps": [
+            "destination"
+          ],
+          "expected": {
+            "destination": "pharmacy"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "repair",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "direction",
+          "steps": [
+            "repeated",
+            "observe-direction",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "route": [
+              "right",
+              "straight"
+            ]
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-direction",
+            "ack-direction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "landmark",
+          "steps": [
+            "landmark",
+            "observe-landmark"
+          ],
+          "expected": {
+            "landmark": "station"
+          },
+          "support": "H0",
+          "firstPass": true
+        }
+      ],
+      "actionObservations": [
+        {
+          "slot": "arrival",
+          "step": "walk",
+          "expected": {
+            "node": "R2",
+            "destination": "pharmacy"
+          },
+          "policy": "Trusted simulator navigation event, not speech, tap on a label, or client-provided success flag."
+        }
+      ],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G14.where",
+          "G15.clause",
+          "G18.the",
+          "G31.repeat",
+          "G45.directions",
+          "G45.next",
+          "G45.straight",
+          "G81.chunk"
+        ],
+        "lexical": [
+          {
+            "surface": "excuse me",
+            "lexicalId": "L-P09-005"
+          },
+          {
+            "surface": "where",
+            "lexicalId": "L-A03-002"
+          },
+          {
+            "surface": "is",
+            "lexicalId": "L-A01-007"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "pharmacy",
+            "lexicalId": "L-K07-012"
+          },
+          {
+            "surface": "turn",
+            "lexicalId": "L-D01-005"
+          },
+          {
+            "surface": "right",
+            "lexicalId": "L-Z02-009"
+          },
+          {
+            "surface": "go",
+            "lexicalId": "L-K02-002"
+          },
+          {
+            "surface": "straight",
+            "lexicalId": "L-K07-020"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "then",
+            "lexicalId": "L-K10-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          },
+          {
+            "surface": "next to",
+            "lexicalId": "L-K07-022"
+          },
+          {
+            "surface": "station",
+            "lexicalId": "L-K07-001"
+          }
+        ]
+      },
+      "factId": "{\"destination\":\"pharmacy\",\"direction\":[\"right\",\"straight\"],\"landmark\":\"station\",\"repair\":\"user_initiated_repeat_resolved\",\"arrival\":{\"destination\":\"pharmacy\",\"node\":\"R2\"}}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-station-counter-ask",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-station-counter",
+      "visibleKey": "pharmacy-station-counter",
+      "roleCardRu": "В учебной аптеке у вокзала у вымышленного героя кашель. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "cough",
+        "request": "help",
+        "instruction": "ask pharmacist",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have a cough.",
+            "grammarIds": [
+              "G09.have",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "cough",
+                "lexicalId": "L-M01-003"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "cough"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Ask a pharmacist.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "ask a pharmacist",
+                "lexicalId": "L-M02-001"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Ask a pharmacist.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "ask a pharmacist",
+                "lexicalId": "L-M02-001"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll ask a pharmacist.",
+            "grammarIds": [
+              "G60.will",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "ask",
+                "lexicalId": "L-K02-017"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "pharmacist",
+                "lexicalId": "L-M01-010"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "ask pharmacist",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "cough"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G07.a",
+          "G09.have",
+          "G31.repeat",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "a",
+            "lexicalId": "L-A02-005"
+          },
+          {
+            "surface": "cough",
+            "lexicalId": "L-M01-003"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "ask a pharmacist",
+            "lexicalId": "L-M02-001"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "ask",
+            "lexicalId": "L-K02-017"
+          },
+          {
+            "surface": "pharmacist",
+            "lexicalId": "L-M01-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"cough\",\"request\":\"help\",\"instruction\":\"ask pharmacist\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-station-counter-read",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-station-counter",
+      "visibleKey": "pharmacy-station-counter",
+      "roleCardRu": "В учебной аптеке у вокзала у вымышленного героя кашель. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "cough",
+        "request": "help",
+        "instruction": "read label",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have a cough.",
+            "grammarIds": [
+              "G09.have",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "cough",
+                "lexicalId": "L-M01-003"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "cough"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Read the label.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "read the label",
+                "lexicalId": "L-M02-002"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Read the label.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "read the label",
+                "lexicalId": "L-M02-002"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "read label"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll read the label.",
+            "grammarIds": [
+              "G60.will",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "read",
+                "lexicalId": "L-K09-008"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "read label",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "cough"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "read label"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "read label"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G07.a",
+          "G09.have",
+          "G18.the",
+          "G31.repeat",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "a",
+            "lexicalId": "L-A02-005"
+          },
+          {
+            "surface": "cough",
+            "lexicalId": "L-M01-003"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "read the label",
+            "lexicalId": "L-M02-002"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "read",
+            "lexicalId": "L-K09-008"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "label",
+            "lexicalId": "L-E06-008"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"cough\",\"request\":\"help\",\"instruction\":\"read label\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-market-help-read",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-market-help",
+      "visibleKey": "pharmacy-market-help",
+      "roleCardRu": "У справочной стойки учебной аптеки на рынке у вымышленного героя зубная боль. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "toothache",
+        "request": "help",
+        "instruction": "read label",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have a toothache.",
+            "grammarIds": [
+              "G09.have",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "toothache",
+                "lexicalId": "L-M01-002"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "toothache"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Read the label.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "read the label",
+                "lexicalId": "L-M02-002"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Read the label.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "read the label",
+                "lexicalId": "L-M02-002"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "read label"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll read the label.",
+            "grammarIds": [
+              "G60.will",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "read",
+                "lexicalId": "L-K09-008"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "read label",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "toothache"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "read label"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "read label"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G07.a",
+          "G09.have",
+          "G18.the",
+          "G31.repeat",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "a",
+            "lexicalId": "L-A02-005"
+          },
+          {
+            "surface": "toothache",
+            "lexicalId": "L-M01-002"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "read the label",
+            "lexicalId": "L-M02-002"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "read",
+            "lexicalId": "L-K09-008"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "label",
+            "lexicalId": "L-E06-008"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"toothache\",\"request\":\"help\",\"instruction\":\"read label\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-market-help-show",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-market-help",
+      "visibleKey": "pharmacy-market-help",
+      "roleCardRu": "У справочной стойки учебной аптеки на рынке у вымышленного героя зубная боль. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "toothache",
+        "request": "help",
+        "instruction": "show label",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have a toothache.",
+            "grammarIds": [
+              "G09.have",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "toothache",
+                "lexicalId": "L-M01-002"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "toothache"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Show the label.",
+            "grammarIds": [
+              "G34.positive",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Show the label.",
+            "grammarIds": [
+              "G34.positive",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "show label"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll show the label.",
+            "grammarIds": [
+              "G60.will",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "show label",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "toothache"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "show label"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "show label"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G07.a",
+          "G09.have",
+          "G18.the",
+          "G31.repeat",
+          "G34.positive",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "a",
+            "lexicalId": "L-A02-005"
+          },
+          {
+            "surface": "toothache",
+            "lexicalId": "L-M01-002"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "show",
+            "lexicalId": "L-U01-004"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "label",
+            "lexicalId": "L-E06-008"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"toothache\",\"request\":\"help\",\"instruction\":\"show label\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-evening-service-show",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-evening-service",
+      "visibleKey": "pharmacy-evening-service",
+      "roleCardRu": "В учебном пункте аптечного обслуживания вечером у вымышленного героя боль в спине. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "back pain",
+        "request": "help",
+        "instruction": "show label",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have back pain.",
+            "grammarIds": [
+              "G08.have"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "back pain",
+                "lexicalId": "L-M01-007"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "back pain"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Show the label.",
+            "grammarIds": [
+              "G34.positive",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Show the label.",
+            "grammarIds": [
+              "G34.positive",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "show label"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll show the label.",
+            "grammarIds": [
+              "G60.will",
+              "G18.the"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "show",
+                "lexicalId": "L-U01-004"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "label",
+                "lexicalId": "L-E06-008"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "show label",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "back pain"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "show label"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "show label"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G08.have",
+          "G18.the",
+          "G31.repeat",
+          "G34.positive",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "back pain",
+            "lexicalId": "L-M01-007"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "show",
+            "lexicalId": "L-U01-004"
+          },
+          {
+            "surface": "the",
+            "lexicalId": "L-A02-007"
+          },
+          {
+            "surface": "label",
+            "lexicalId": "L-E06-008"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"back pain\",\"request\":\"help\",\"instruction\":\"show label\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    },
+    {
+      "id": "07-REPAIR-A205-pharmacy-evening-service-ask",
+      "outcomeId": "A205",
+      "band": "A2",
+      "chapter": 16,
+      "contextId": "pharmacy-evening-service",
+      "visibleKey": "pharmacy-evening-service",
+      "roleCardRu": "В учебном пункте аптечного обслуживания вечером у вымышленного героя боль в спине. Попроси помощь, выясни, какое действие назвал сотрудник, и подтверди понимание. Это языковая игра, не медицинский совет.",
+      "truth": {
+        "symptom": "back pain",
+        "request": "help",
+        "instruction": "ask pharmacist",
+        "clarification": "user_initiated_repeat_resolved"
+      },
+      "steps": [
+        {
+          "id": "symptom",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I have back pain.",
+            "grammarIds": [
+              "G08.have"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "back pain",
+                "lexicalId": "L-M01-007"
+              }
+            ]
+          },
+          "expected": {
+            "symptom": "back pain"
+          },
+          "onCorrect": "request",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "request",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Could you help me?",
+            "grammarIds": [
+              "G61.you"
+            ],
+            "lexical": [
+              {
+                "surface": "could",
+                "lexicalId": "L-E02-002"
+              },
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "help",
+                "lexicalId": "L-K02-020"
+              },
+              {
+                "surface": "me",
+                "lexicalId": "L-A07-001"
+              }
+            ]
+          },
+          "expected": {
+            "request": "help"
+          },
+          "onCorrect": "unclear",
+          "onIncorrect": "remediate",
+          "support": "H0"
+        },
+        {
+          "id": "unclear",
+          "kind": "simulated_obscured_audio",
+          "stimulus": {
+            "text": "Ask a pharmacist.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "ask a pharmacist",
+                "lexicalId": "L-M02-001"
+              }
+            ]
+          },
+          "audibleSurface": "[unintelligible instruction]",
+          "presentation": "Pre-authored simulated conversational obstruction. No real health data or treatment instruction.",
+          "next": "request-repeat"
+        },
+        {
+          "id": "request-repeat",
+          "kind": "learner_speech",
+          "model": {
+            "text": "Can you repeat that, please?",
+            "grammarIds": [
+              "G31.repeat",
+              "F02.please"
+            ],
+            "lexical": [
+              {
+                "surface": "can you repeat that",
+                "lexicalId": "L-U05-029"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "onCorrect": "repeated",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "repeated",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Ask a pharmacist.",
+            "grammarIds": [],
+            "lexical": [
+              {
+                "surface": "ask a pharmacist",
+                "lexicalId": "L-M02-001"
+              }
+            ]
+          },
+          "next": "observe-instruction",
+          "support": "H1"
+        },
+        {
+          "id": "observe-instruction",
+          "kind": "learner_action",
+          "promptRu": "Что сказал сотрудник? Выбери действие в учебном интерфейсе, не реальное медицинское действие.",
+          "responseType": "free_entry_or_unlabeled_action",
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "onCorrect": "confirm-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1",
+          "feedbackBeforeNext": false
+        },
+        {
+          "id": "confirm-instruction",
+          "kind": "learner_speech",
+          "model": {
+            "text": "I'll ask a pharmacist.",
+            "grammarIds": [
+              "G60.will",
+              "G07.a"
+            ],
+            "lexical": [
+              {
+                "surface": "i'll",
+                "lexicalId": "L-U05-019"
+              },
+              {
+                "surface": "ask",
+                "lexicalId": "L-K02-017"
+              },
+              {
+                "surface": "a",
+                "lexicalId": "L-A02-005"
+              },
+              {
+                "surface": "pharmacist",
+                "lexicalId": "L-M01-010"
+              }
+            ]
+          },
+          "expected": {
+            "instruction": "ask pharmacist",
+            "commitment": true
+          },
+          "onCorrect": "ack-instruction",
+          "onIncorrect": "remediate",
+          "support": "H1"
+        },
+        {
+          "id": "ack-instruction",
+          "kind": "npc_audio",
+          "stimulus": {
+            "text": "Yes.",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "next": "complete",
+          "support": "H0"
+        }
+      ],
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "symptom",
+          "steps": [
+            "symptom"
+          ],
+          "expected": {
+            "symptom": "back pain"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "request",
+          "steps": [
+            "request"
+          ],
+          "expected": {
+            "request": "help"
+          },
+          "support": "H0",
+          "firstPass": null
+        },
+        {
+          "modality": "S",
+          "slot": "clarification",
+          "steps": [
+            "request-repeat"
+          ],
+          "expected": {
+            "intent": "request_repeat"
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "L",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction"
+          ],
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "support": "H1",
+          "firstPass": false
+        },
+        {
+          "modality": "I-oral",
+          "slot": "clarification",
+          "steps": [
+            "unclear",
+            "request-repeat",
+            "repeated",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "resolved": true
+          },
+          "support": "H1",
+          "firstPass": null
+        },
+        {
+          "modality": "I-oral",
+          "slot": "instruction",
+          "steps": [
+            "repeated",
+            "observe-instruction",
+            "confirm-instruction",
+            "ack-instruction"
+          ],
+          "expected": {
+            "instruction": "ask pharmacist"
+          },
+          "support": "H1",
+          "firstPass": null
+        }
+      ],
+      "actionObservations": [],
+      "dependencies": {
+        "microIds": [
+          "F02.please",
+          "F02.yesno",
+          "G07.a",
+          "G08.have",
+          "G31.repeat",
+          "G60.will",
+          "G61.you"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "have",
+            "lexicalId": "L-P07-002"
+          },
+          {
+            "surface": "back pain",
+            "lexicalId": "L-M01-007"
+          },
+          {
+            "surface": "could",
+            "lexicalId": "L-E02-002"
+          },
+          {
+            "surface": "you",
+            "lexicalId": "L-P06-002"
+          },
+          {
+            "surface": "help",
+            "lexicalId": "L-K02-020"
+          },
+          {
+            "surface": "me",
+            "lexicalId": "L-A07-001"
+          },
+          {
+            "surface": "ask a pharmacist",
+            "lexicalId": "L-M02-001"
+          },
+          {
+            "surface": "can you repeat that",
+            "lexicalId": "L-U05-029"
+          },
+          {
+            "surface": "please",
+            "lexicalId": "L-P09-001"
+          },
+          {
+            "surface": "i'll",
+            "lexicalId": "L-U05-019"
+          },
+          {
+            "surface": "ask",
+            "lexicalId": "L-K02-017"
+          },
+          {
+            "surface": "a",
+            "lexicalId": "L-A02-005"
+          },
+          {
+            "surface": "pharmacist",
+            "lexicalId": "L-M01-010"
+          },
+          {
+            "surface": "yes",
+            "lexicalId": "L-P08-005"
+          }
+        ]
+      },
+      "factId": "{\"symptom\":\"back pain\",\"request\":\"help\",\"instruction\":\"ask pharmacist\",\"clarification\":\"user_initiated_repeat_resolved\"}",
+      "authorValidated": false,
+      "status": "full_outcome_candidate_pending_semantic_review",
+      "h1Policy": {
+        "allowed": true,
+        "requiredOnlyOnRepair": true,
+        "userInitiated": true,
+        "noTranslationOrHint": true,
+        "audibleFollowupRequired": true,
+        "firstPassListening": false,
+        "actualDeviceFailure": "unverified; do not score as language error"
+      },
+      "presentationPolicy": "Role card and active prompt only. Do not send expected responses, truth, hidden destination node, model speech or clear version of obscured audio before the learner response; no transcript during L; no automatic repeat or hint in H1.",
+      "creditPolicy": "Complete all critical slots and modality pairs within one fresh run. No independent credit from copying, replaying model, or a button as speech. Calibration/trusted adapter required. No runtime evidence yet."
+    }
+  ]
+}

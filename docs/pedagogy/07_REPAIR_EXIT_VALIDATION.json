@@ -1,0 +1,94 @@
+{
+  "status": "structural_candidate_checks_only",
+  "checks": [
+    {
+      "id": "12_unique_cases",
+      "passed": true
+    },
+    {
+      "id": "all_pairs_match_stage06",
+      "passed": true
+    },
+    {
+      "id": "all_critical_facts",
+      "passed": true
+    },
+    {
+      "id": "action_slots_match_stage06",
+      "passed": true
+    },
+    {
+      "id": "same_visible_roles_distinct_hidden_facts",
+      "passed": true
+    },
+    {
+      "id": "three_contexts_per_outcome",
+      "passed": true
+    },
+    {
+      "id": "exact_surfaces []",
+      "passed": true
+    },
+    {
+      "id": "known_micro []",
+      "passed": true
+    },
+    {
+      "id": "micro_placement",
+      "passed": true
+    },
+    {
+      "id": "lexical_placement",
+      "passed": true
+    },
+    {
+      "id": "valid_observation_refs_edges",
+      "passed": true
+    },
+    {
+      "id": "H1_user_initiated_before_audible_followup",
+      "passed": true
+    },
+    {
+      "id": "H1_never_first_pass",
+      "passed": true
+    },
+    {
+      "id": "all_L_observed_before_speech",
+      "passed": true
+    },
+    {
+      "id": "all_oral_pairs_have_actual_speech",
+      "passed": true
+    },
+    {
+      "id": "arrival_not_speech",
+      "passed": true
+    },
+    {
+      "id": "no_medical_dose_or_treatment",
+      "passed": true
+    },
+    {
+      "id": "no_automatic_approval",
+      "passed": true
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "cases": 12,
+  "outcomes": [
+    {
+      "id": "A204",
+      "cases": 6,
+      "contexts": 3
+    },
+    {
+      "id": "A205",
+      "cases": 6,
+      "contexts": 3
+    }
+  ],
+  "approvedIndependentTasks": 0,
+  "stageAccepted": false
+}
