@@ -26,7 +26,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G50.most",
@@ -51,7 +60,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G50.best",
@@ -76,7 +94,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G51.too",
@@ -100,7 +127,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G51.enough",
@@ -124,7 +160,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G52.was",
@@ -148,7 +193,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G52.were",
@@ -172,7 +226,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G53.neg",
@@ -196,7 +259,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G53.negplural",
@@ -220,7 +292,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G53.question",
@@ -244,7 +325,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G53.wasq",
@@ -268,7 +358,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G53.answer",
@@ -293,7 +392,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G54.ed",
@@ -317,7 +425,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G54.d",
@@ -341,7 +458,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G54.ied",
@@ -365,7 +491,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G54.double",
@@ -389,7 +524,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.lose",
@@ -413,7 +557,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.go",
@@ -437,7 +590,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.have",
@@ -461,7 +623,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.buy",
@@ -485,7 +656,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G56.neg",
@@ -510,7 +690,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G56.question",
@@ -534,7 +723,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G56.answer",
@@ -559,7 +757,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G57.where",
@@ -584,7 +791,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G57.what",
@@ -609,7 +825,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G58.plan",
@@ -633,7 +858,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G58.other",
@@ -658,7 +892,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G58.plural",
@@ -683,7 +926,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G59.q",
@@ -708,7 +960,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G59.neg",
@@ -733,7 +994,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G60.will",
@@ -755,7 +1025,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G60.wont",
@@ -779,16 +1058,23 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G61.you",
       "parentId": "G61",
       "band": "A2",
       "mode": "P",
-      "requiresAll": [
-        "G31.request"
-      ],
+      "requiresAll": [],
       "goal": "Could you + base? вежливая просьба",
       "example": "Could you help me?",
       "error": "Could you to help me?",
@@ -803,16 +1089,25 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [
+        "G31.request"
+      ],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G61.i",
       "parentId": "G61",
       "band": "A2",
       "mode": "P",
-      "requiresAll": [
-        "G31.permission"
-      ],
+      "requiresAll": [],
       "goal": "Could I + base? разрешение/просьба",
       "example": "Could I sit here?",
       "error": "Could I to sit here?",
@@ -827,7 +1122,18 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [
+        "G31.permission"
+      ],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G62.have",
@@ -851,7 +1157,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G62.dont",
@@ -876,7 +1191,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G62.has",
@@ -901,7 +1225,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G63.must",
@@ -925,7 +1258,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G63.mustnt",
@@ -949,7 +1291,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G64.should",
@@ -973,7 +1324,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G64.shouldnt",
@@ -997,7 +1357,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G65.need",
@@ -1021,7 +1390,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G65.want",
@@ -1045,7 +1423,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G66.to",
@@ -1070,7 +1457,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G67.noun",
@@ -1094,7 +1490,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G67.ing",
@@ -1119,7 +1524,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G67.enjoy",
@@ -1143,7 +1557,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.mine",
@@ -1158,7 +1581,7 @@
       "example": "This bag is mine.",
       "error": "This bag is my.",
       "explanation": "My перед существительным, mine заменяет всю группу.",
-      "transferPrompt": "Сказать от лица героя, что этот ключ принадлежит ему самому.",
+      "transferPrompt": "От лица героя: этот ключ принадлежит мне.",
       "transferModel": "This key is mine.",
       "sourceCategory": "basic_reference",
       "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
@@ -1168,7 +1591,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.yours",
@@ -1193,7 +1625,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.his",
@@ -1218,7 +1659,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.hers",
@@ -1243,7 +1693,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.ours",
@@ -1268,7 +1727,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G68.theirs",
@@ -1293,7 +1761,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G69.one",
@@ -1318,7 +1795,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G69.ones",
@@ -1343,7 +1829,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.lot",
@@ -1368,7 +1863,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.few",
@@ -1392,7 +1896,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.little",
@@ -1416,7 +1929,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.much",
@@ -1441,7 +1963,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.many",
@@ -1466,29 +1997,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
-    },
-    {
-      "id": "G71.and",
-      "parentId": "G71",
-      "band": "A2",
-      "mode": "P",
-      "requiresAll": [],
-      "goal": "And соединяет добавляемые факты/предметы",
-      "example": "A bag and a ticket.",
-      "error": "A bag or a ticket. (требуются оба)",
-      "explanation": "And соединяет оба элемента.",
-      "transferPrompt": "Назвать оба предмета — ключ и билет.",
-      "transferModel": "A key and a ticket.",
-      "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
-      "references": [
-        "BASIC",
-        "REF"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
       ],
-      "levelEvidence": "author_sequence_reference_family_only",
-      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G71.but",
@@ -1510,29 +2028,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
-    },
-    {
-      "id": "G71.or",
-      "parentId": "G71",
-      "band": "A2",
-      "mode": "P",
-      "requiresAll": [],
-      "goal": "Or обозначает альтернативу",
-      "example": "Tea or coffee?",
-      "error": "Tea and coffee? (выбрать одно)",
-      "explanation": "Or предлагает альтернативы.",
-      "transferPrompt": "Предложить выбрать воду или молоко.",
-      "transferModel": "Water or milk?",
-      "sourceCategory": "basic_reference",
-      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
-      "references": [
-        "BASIC",
-        "REF"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
       ],
-      "levelEvidence": "author_sequence_reference_family_only",
-      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G72.because",
@@ -1556,7 +2061,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G72.so",
@@ -1580,7 +2094,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G73.order",
@@ -1604,7 +2127,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G74.was",
@@ -1629,7 +2161,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G74.were",
@@ -1654,7 +2195,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G75.when",
@@ -1679,7 +2229,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G76.have",
@@ -1703,7 +2262,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G76.has",
@@ -1729,7 +2297,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.q",
@@ -1753,7 +2330,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.neg",
@@ -1777,7 +2363,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.ever",
@@ -1802,7 +2397,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.never",
@@ -1827,7 +2431,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.just",
@@ -1851,7 +2464,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.already",
@@ -1875,7 +2497,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.yet",
@@ -1899,7 +2530,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.contrast",
@@ -1924,7 +2564,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G78.if",
@@ -1949,7 +2598,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G79.who",
@@ -1973,7 +2631,16 @@
       ],
       "levelEvidence": "conservative_B1_production_or_A2_supported_reception",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "requiredForCore": false,
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G79.which",
@@ -1997,7 +2664,16 @@
       ],
       "levelEvidence": "conservative_B1_production_or_A2_supported_reception",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "requiredForCore": false,
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G79.that",
@@ -2021,7 +2697,16 @@
       ],
       "levelEvidence": "conservative_B1_production_or_A2_supported_reception",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "requiredForCore": false,
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G79.receptive",
@@ -2042,8 +2727,18 @@
         "EXT"
       ],
       "levelEvidence": "conservative_B1_production_or_A2_supported_reception",
-      "assessmentPolicy": "meaning_or_form_recognition_only",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "assessmentPolicy": "supported_reception_only_no_independent_production_or_rule_credit",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "requiredSupport": true,
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "R",
+        "L"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G80.until",
@@ -2067,7 +2762,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G80.before",
@@ -2089,7 +2793,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G80.after",
@@ -2111,7 +2824,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G81.chunk",
@@ -2135,7 +2857,18 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G81.embedded",
@@ -2160,7 +2893,16 @@
       ],
       "levelEvidence": "published_EGP_B1_example",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "requiredForCore": false,
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G82.for",
@@ -2184,7 +2926,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G82.since",
@@ -2208,7 +2959,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G83.arrangement",
@@ -2233,7 +2993,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G83.contrast",
@@ -2259,7 +3028,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G84.although",
@@ -2285,7 +3063,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G84.while",
@@ -2310,7 +3097,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G85.hyp",
@@ -2335,7 +3131,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G86.present",
@@ -2359,7 +3164,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G86.past",
@@ -2384,7 +3198,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G87.said",
@@ -2409,7 +3232,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G88.may",
@@ -2433,7 +3265,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G88.might",
@@ -2457,7 +3298,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G88.could",
@@ -2481,7 +3331,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G89.used",
@@ -2505,7 +3364,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G90.decide",
@@ -2529,7 +3397,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G90.finish",
@@ -2553,7 +3430,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G28.why",
@@ -2577,7 +3463,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G29.subject",
@@ -2601,7 +3496,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G20.plural",
@@ -2626,7 +3530,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G21.ed",
@@ -2650,7 +3563,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G21.ing",
@@ -2674,7 +3596,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G21.prep",
@@ -2698,7 +3629,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G45.across",
@@ -2722,7 +3662,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G45.along",
@@ -2746,7 +3695,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G46.stative",
@@ -2771,7 +3729,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G54.ed-sound",
@@ -2795,7 +3762,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "meaning_or_form_recognition_only",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "R",
+        "L"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.said",
@@ -2819,7 +3795,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.get",
@@ -2843,7 +3828,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.come",
@@ -2867,7 +3861,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.see",
@@ -2891,7 +3894,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G55.take",
@@ -2915,7 +3927,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G57.when",
@@ -2939,7 +3960,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G57.why",
@@ -2964,7 +3994,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G60.q",
@@ -2988,7 +4027,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G62.q",
@@ -3013,7 +4061,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G65.purpose",
@@ -3037,7 +4094,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G67.like-to",
@@ -3061,7 +4127,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.notmuch",
@@ -3086,7 +4161,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G70.notmany",
@@ -3111,7 +4195,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G76.regular",
@@ -3135,7 +4228,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G76.participle",
@@ -3159,7 +4261,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G76.been",
@@ -3183,7 +4294,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.hasq",
@@ -3207,7 +4327,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G77.hasneg",
@@ -3232,7 +4361,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G80.before-clause",
@@ -3257,7 +4395,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G80.after-clause",
@@ -3282,7 +4429,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G87.say-now",
@@ -3307,7 +4463,16 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     },
     {
       "id": "G89.neg",
@@ -3332,7 +4497,581 @@
       ],
       "levelEvidence": "author_sequence_reference_family_only",
       "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
-      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks"
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": false,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G13.whose",
+      "parentId": "G13",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is"
+      ],
+      "goal": "Whose + noun + is this? вопрос о принадлежности",
+      "example": "Whose bag is this?",
+      "error": "Who's bag is this?",
+      "explanation": "Whose — чей; who's = who is/has.",
+      "transferPrompt": "Узнать, чей ключ.",
+      "transferModel": "Whose key is this?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G28.howoften",
+      "parentId": "G28",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G26.question"
+      ],
+      "goal": "How often + do + subject + base?",
+      "example": "How often do you work?",
+      "error": "How often you work? (прямой вопрос)",
+      "explanation": "Использовать do в вопросе к обычному глаголу.",
+      "transferPrompt": "Спросить, как часто собеседник гуляет.",
+      "transferModel": "How often do you walk?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G28.howlong",
+      "parentId": "G28",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G62.q"
+      ],
+      "goal": "How long + do + subject + base? длительность",
+      "example": "How long do I have to wait?",
+      "error": "How many do I have to wait?",
+      "explanation": "How long запрашивает длительность.",
+      "transferPrompt": "Спросить, сколько времени нужно ждать в другом месте.",
+      "transferModel": "How long do I have to wait here?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G28.howfar",
+      "parentId": "G28",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G11.is"
+      ],
+      "goal": "How far is + место? расстояние",
+      "example": "How far is the hotel?",
+      "error": "How much is the hotel? (расстояние)",
+      "explanation": "How far запрашивает расстояние, не цену.",
+      "transferPrompt": "Спросить, далеко ли банк.",
+      "transferModel": "How far is the bank?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G31.offer",
+      "parentId": "G31",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G30.can"
+      ],
+      "goal": "Can I + base? предложение помощи",
+      "example": "Can I help?",
+      "error": "Can I to help?",
+      "explanation": "Can перед подлежащим, base без to.",
+      "transferPrompt": "Предложить позвонить за собеседника.",
+      "transferModel": "Can I call?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G32.offer",
+      "parentId": "G32",
+      "band": "A2",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Would you like + noun? предложение",
+      "example": "Would you like some tea?",
+      "error": "Would you like to some tea?",
+      "explanation": "Перед именной группой нет to.",
+      "transferPrompt": "Предложить немного кофе.",
+      "transferModel": "Would you like some coffee?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G38.anything",
+      "parentId": "G38",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G38.anyq"
+      ],
+      "goal": "Anything в нейтральном вопросе о неопределённом предмете",
+      "example": "Do you need anything?",
+      "error": "Do you need any? (без понятного предшествующего существительного)",
+      "explanation": "Anything не требует названия предмета после себя.",
+      "transferPrompt": "Спросить, хочет ли собеседник что-нибудь.",
+      "transferModel": "Do you want anything?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G38.something",
+      "parentId": "G38",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G08.need"
+      ],
+      "goal": "Something в утверждении о неопределённом предмете",
+      "example": "I need something.",
+      "error": "I need a something. (обычное значение)",
+      "explanation": "Не ставить a перед something в этой модели.",
+      "transferPrompt": "Сообщить, что хочешь что-нибудь.",
+      "transferModel": "I want something.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "DET",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G49.double",
+      "parentId": "G49",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G49.er"
+      ],
+      "goal": "Big → bigger: удвоение согласной в сравнении",
+      "example": "This bag is bigger.",
+      "error": "This bag is biger.",
+      "explanation": "Big → bigger.",
+      "transferPrompt": "Сравнить более горячий напиток.",
+      "transferModel": "This tea is hotter.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G49.ier",
+      "parentId": "G49",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G49.er"
+      ],
+      "goal": "Easy → easier: согласная+y в сравнении",
+      "example": "This route is easier.",
+      "error": "This route is easyer.",
+      "explanation": "Easy → easier.",
+      "transferPrompt": "Назвать более тяжёлую сумку.",
+      "transferModel": "This bag is heavier.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G49.worse",
+      "parentId": "G49",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G21.pred"
+      ],
+      "goal": "Bad → worse",
+      "example": "This room is worse.",
+      "error": "This room is badder.",
+      "explanation": "Worse — неправильная форма.",
+      "transferPrompt": "Назвать худший из двух вариантов.",
+      "transferModel": "This ticket is worse.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G50.worst",
+      "parentId": "G50",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G49.worse"
+      ],
+      "goal": "Bad → the worst",
+      "example": "The worst room.",
+      "error": "The baddest room. (целевая стандартная форма)",
+      "explanation": "Worst — неправильная форма.",
+      "transferPrompt": "Назвать худший из трёх билетов.",
+      "transferModel": "The worst ticket.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G62.doesnt",
+      "parentId": "G62",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G62.has",
+        "G25.doesnt"
+      ],
+      "goal": "Doesn't have to: нет обязанности у третьего лица",
+      "example": "She doesn't have to wait.",
+      "error": "She doesn't has to wait.",
+      "explanation": "После doesn't — have.",
+      "transferPrompt": "Сообщить, что ему необязательно звонить.",
+      "transferModel": "He doesn't have to call.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G76.bought",
+      "parentId": "G76",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G55.buy",
+        "G76.have"
+      ],
+      "goal": "Buy → bought как причастие",
+      "example": "I've bought a ticket.",
+      "error": "I've buy a ticket.",
+      "explanation": "Bought — причастие.",
+      "transferPrompt": "Сообщить, что купил сумку.",
+      "transferModel": "I've bought a bag.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PERFECT",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G76.taken",
+      "parentId": "G76",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G55.take",
+        "G76.have"
+      ],
+      "goal": "Take → taken как причастие",
+      "example": "I've taken a taxi.",
+      "error": "I've took a taxi.",
+      "explanation": "Taken — причастие, took — прошлое.",
+      "transferPrompt": "Сообщить, что уже сел на автобус.",
+      "transferModel": "I've taken a bus.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PERFECT",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G76.done",
+      "parentId": "G76",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G76.have"
+      ],
+      "goal": "Do → done как причастие",
+      "example": "I've done the work.",
+      "error": "I've did the work.",
+      "explanation": "Done — причастие, did — прошлое.",
+      "transferPrompt": "Сообщить, что закончил домашнюю работу.",
+      "transferModel": "I've done my homework.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PERFECT",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+    },
+    {
+      "id": "G77.gone",
+      "parentId": "G77",
+      "band": "A2",
+      "mode": "P",
+      "requiresAll": [
+        "G76.has",
+        "G55.go"
+      ],
+      "goal": "Has gone to: ушёл туда, сейчас отсутствует",
+      "example": "He has gone to the hotel.",
+      "error": "He has went to the hotel.",
+      "explanation": "Gone — причастие; been to означает посещение в другом контексте.",
+      "transferPrompt": "Сообщить, что она ушла в магазин.",
+      "transferModel": "She has gone to the shop.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "PERFECT",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_target_form_and_separate_meaning_on_new_facts",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
     }
   ],
   "sourceRegistry": {
