@@ -1,0 +1,74 @@
+{
+  "A1-001-EX-1": [
+    {
+      "text": "I am Lina.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-2": [
+    {
+      "text": "He is a student.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-3": [
+    {
+      "text": "She is from Italy.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-4": [
+    {
+      "text": "We are here.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-5": [
+    {
+      "text": "My parents are at home.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-6": [
+    {
+      "text": "I'm ready.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-7": [
+    {
+      "text": "You're Sam.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ],
+  "A1-001-EX-8": [
+    {
+      "text": "They are ready.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.3
+    }
+  ]
+}
