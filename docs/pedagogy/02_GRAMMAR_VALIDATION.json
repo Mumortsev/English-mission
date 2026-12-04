@@ -1,25 +1,108 @@
 {
-  "nodes": 97,
-  "edges": 282,
-  "bands": {
-    "R": 9,
-    "A1": 47,
-    "A2": 32,
-    "B1": 9
+  "version": "2.0",
+  "date": "2026-12-04",
+  "validatedBlobs": {
+    "02_MICROSKILLS_R_A1.json": "ee6e7447dd8d2184673e30aa7dffe8e71d445454",
+    "02_MICROSKILLS_A2_B1.json": "e09869b4e34b7d80b3dafc9a811f4dce12f3e8cf",
+    "02_GRAMMAR_GRAPH.json": "4b501d21d30fdbc19bf5c57e38ff880838d5b8c8",
+    "02_GRAMMAR_CROSSWALK.json": "8321dc48a3dc6be8ef856d5646a3dfb4f6414712",
+    "01_OUTCOME_CONTRACT.json": "3f7b117b171a120303f394b9cec4041346998b35"
   },
-  "missionGates": 10,
+  "summary": {
+    "parents": 97,
+    "microSkills": 354,
+    "requiredEdges": 431,
+    "recommendedEdges": 14,
+    "bands": {
+      "R": 24,
+      "A1": 176,
+      "A2": 132,
+      "B1": 22
+    },
+    "modes": {
+      "R": 15,
+      "F": 19,
+      "P": 320
+    },
+    "outcomes": 34,
+    "components": 95,
+    "alternativePaths": 193,
+    "gates": 10,
+    "exitTargets": 5,
+    "sourceFamilies": 16,
+    "structuralChecks": 38,
+    "contractRegressionChecks": 12
+  },
   "checks": {
-    "uniqueIds": true,
-    "allPrerequisitesExist": true,
-    "noCycles": true,
-    "noFutureBandDependencies": true,
-    "allNodesReachable": true,
-    "allMilestoneReferencesExist": true,
-    "requiredFieldsPresent": true
+    "parentIdsPreserved": true,
+    "microIdsUnique": true,
+    "everyParentHasMicros": true,
+    "microParentIdValid": true,
+    "legacyNotRuntime": true,
+    "legacyRefsExist": true,
+    "everyMicroHasFullContent": true,
+    "allModesValid": true,
+    "typedDependenciesExist": true,
+    "noLaterDependencies": true,
+    "topologicalOrderComplete": true,
+    "noCyclesTopological": true,
+    "noSelfOrDuplicateEdges": true,
+    "dependencyNotesAligned": true,
+    "sourceRegistryConsistent": true,
+    "sourceLinksExist": true,
+    "allEvidenceChannelsValid": true,
+    "recognitionNotProduction": true,
+    "formulasNotGeneralRules": true,
+    "optionalB1NeverCore": true,
+    "supportedReceptionNotIndependent": true,
+    "spellingNotOral": true,
+    "correctedG55": true,
+    "allOutcomesMapped": true,
+    "outcomesMatchFoundation": true,
+    "pathsNonempty": true,
+    "pathsUseKnownMicros": true,
+    "pathsNoFutureOrSupportOnly": true,
+    "allExitIdsCovered": true,
+    "allGatesCovered": true,
+    "gateReferencesValid": true,
+    "gateStoryFallback": true,
+    "pronunciationOnlyAnchors": true,
+    "G79B1Production": true,
+    "G81B1Indirect": true,
+    "paymentAndBillExplicit": true,
+    "graphCountsAgree": true,
+    "noFalseEGPClaim": true
+  },
+  "cases": {
+    "need_a_taxi_without_possessive": true,
+    "telephone_not_blocked_by_hundreds": true,
+    "spelling_independent_of_numbers": true,
+    "third_person_forms_separate": true,
+    "questions_without_negative_or_third_person_s": true,
+    "polite_request_without_ability_mastery": true,
+    "taxi_alternative_not_all_paths": true,
+    "no_indirect_question_in_core_exit": true,
+    "not_obligatory_vs_prohibited": true,
+    "reception_not_spoken_credit": true,
+    "alphabet_root": true,
+    "B1_extension_not_core": true
+  },
+  "allPassed": true,
+  "validator": "02_VALIDATE_GRAMMAR.mjs",
+  "execution": "The identical validate function was executed on JSON read back from main in the JS connector environment; the standalone Node CLI file was generated from that function, not executed via Node/npm in this environment.",
+  "scope": "Data integrity, declared dependency rules and contract fixtures only; not exhaustive linguistic correctness or validation of app runtime.",
+  "audit": {
+    "A02": "micro-decomposition and dependency contract implemented; full item-level external EGP verification not completed",
+    "A03": "G55 goal corrected; all micro examples/contrasts/explanations/transfer tasks author-written; external linguistic review pending",
+    "A09": "stage02 reproducible validator and contract tests added; global validator and external trial remain"
   },
   "limitations": [
-    "Semantic and lexical coverage still requires independent methodological review.",
-    "Lexical prerequisites are human-readable draft labels; formal IDs are stage 03.",
-    "EGP item-level crosswalk and learner validation pending."
-  ]
+    "Full EGP Online records unavailable through accessible source; references are topic-level guidance and original band decisions, except explicit published example G81.embedded. No EGP database copied.",
+    "Exact lexical values, pronunciations and inflections must be bound on stage03; exact dependencies of each exercise/dialogue at stage04/07/08. Examples are not executable independent assessment items.",
+    "Independent expert review and learner evidence remain for stage10; author review is not external certification.",
+    "C050 still requires correction during stage04; no edits to stage03–05 artifacts or PWA."
+  ],
+  "stageStatus": "author_specification_complete_structure_passed_external_source_item_check_incomplete",
+  "releaseReady": false,
+  "fullEGPItemVerification": false
 }
