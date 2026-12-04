@@ -1,0 +1,2366 @@
+{
+  "version": "2.1-audit",
+  "status": "normative_author_design_overlay_not_runtime_or_external_validation",
+  "baseCommit": "831a1384f0590cce78f8d8e6c086c6a599d083fc",
+  "precedence": "Mandatory for stages 06–10. Apply after 01–05 v2.x historical generated files; patched paths may not be assessed independently by their legacy A/B contracts. Preserve IDs and historical validators; do not treat overlay as optional advice.",
+  "grammar": {
+    "microId": "G42.at",
+    "fullRangePrerequisite": "F05.say",
+    "policy": "Whole time-production microgoal intentionally requires previously taught 0–20; do not mark whole microgoal complete from a single time. For a known digit such as six, allow bounded supported practice without the full F05.say prerequisite; only actual sampled number/time evidence, no independent G42.at credit until full goal prerequisites are met.",
+    "boundedPractice": {
+      "example": "At six.",
+      "lexicalIds": [
+        "L-C03-003",
+        "L-P10-007"
+      ],
+      "recognitionMicro": "F05.digits",
+      "support": "H2",
+      "credit": "sample_only_not_G42.at_mastery"
+    }
+  },
+  "lexicalAliases": [
+    {
+      "alias": "L-E02-011",
+      "canonical": "L-Z02-010",
+      "reason": "Same surface, sense and grammatical category; retain A2 historical reference as review context, not a second skill or unique learned sense.",
+      "masteryKey": "L-Z02-010"
+    }
+  ],
+  "copyPath": {
+    "pathId": "S-TKT-01",
+    "variants": {
+      "A": {
+        "visibleCard": {
+          "name": "Alex",
+          "city": "York",
+          "date": "5 May"
+        },
+        "instructionRu": "Перепиши данные с карточки в соответствующие поля.",
+        "responseTurn": 1,
+        "support": "H4",
+        "credit": "copy_only"
+      },
+      "B": {
+        "visibleCard": {
+          "name": "Sam",
+          "city": "Bath",
+          "date": "3 June"
+        },
+        "instructionRu": "Перепиши данные с карточки в соответствующие поля.",
+        "responseTurn": 1,
+        "support": "H4",
+        "credit": "copy_only"
+      }
+    },
+    "policy": "Only label recognition may be independently observed; date copying is not spelling, month knowledge or free writing."
+  },
+  "restrictionReplacements": [
+    {
+      "pathId": "A203",
+      "variantId": "B",
+      "turn": 3,
+      "replacement": {
+        "text": "I can't eat food with milk.",
+        "mode": "S",
+        "grammarIds": [
+          "G30.cant"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "can't",
+            "lexicalId": "L-A08-002"
+          },
+          {
+            "surface": "eat",
+            "lexicalId": "L-R01-016"
+          },
+          {
+            "surface": "food",
+            "lexicalId": "L-Z02-007"
+          },
+          {
+            "surface": "with",
+            "lexicalId": "L-K11-009"
+          },
+          {
+            "surface": "milk",
+            "lexicalId": "L-K05-004"
+          }
+        ]
+      }
+    },
+    {
+      "pathId": "S-CAF-06",
+      "variantId": "B",
+      "turn": 0,
+      "replacement": {
+        "text": "I can't eat food with milk.",
+        "mode": "S",
+        "grammarIds": [
+          "G30.cant"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "can't",
+            "lexicalId": "L-A08-002"
+          },
+          {
+            "surface": "eat",
+            "lexicalId": "L-R01-016"
+          },
+          {
+            "surface": "food",
+            "lexicalId": "L-Z02-007"
+          },
+          {
+            "surface": "with",
+            "lexicalId": "L-K11-009"
+          },
+          {
+            "surface": "milk",
+            "lexicalId": "L-K05-004"
+          }
+        ]
+      }
+    },
+    {
+      "pathId": "S-IND-08",
+      "variantId": "B",
+      "turn": 0,
+      "replacement": {
+        "text": "I can't eat food with milk.",
+        "mode": "S",
+        "grammarIds": [
+          "G30.cant"
+        ],
+        "lexical": [
+          {
+            "surface": "i",
+            "lexicalId": "L-P06-001"
+          },
+          {
+            "surface": "can't",
+            "lexicalId": "L-A08-002"
+          },
+          {
+            "surface": "eat",
+            "lexicalId": "L-R01-016"
+          },
+          {
+            "surface": "food",
+            "lexicalId": "L-Z02-007"
+          },
+          {
+            "surface": "with",
+            "lexicalId": "L-K11-009"
+          },
+          {
+            "surface": "milk",
+            "lexicalId": "L-K05-004"
+          }
+        ]
+      }
+    }
+  ],
+  "families": [
+    {
+      "pathId": "A201",
+      "replacesIndependentLegacy": true,
+      "hiddenFactor": "heardAddressCorrect",
+      "visibleFactor": "requestedAddress",
+      "cases": [
+        {
+          "id": "A-match",
+          "visibleKey": "A",
+          "roleCardRu": "Нужна поездка на вокзал по адресу 24 King Street, оплата картой. Цена неизвестна.",
+          "hidden": {
+            "heardAddressCorrect": true,
+            "heardAddress": "24 King Street"
+          },
+          "audio": {
+            "text": "Twenty-four King Street?",
+            "mode": "L",
+            "grammarIds": [
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "twenty",
+                "lexicalId": "L-P11-010"
+              },
+              {
+                "surface": "four",
+                "lexicalId": "L-P10-005"
+              },
+              {
+                "surface": "king",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Укажи адрес, который произнёс водитель.",
+            "expected": "24 King Street",
+            "answerVisibility": "hidden",
+            "beforeSpeaking": true
+          },
+          "response": {
+            "text": "Yes.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "expectedDecision": "confirm",
+          "expectedAddress": "24 King Street",
+          "repairEvidence": false,
+          "continuation": {
+            "confirmedAddress": {
+              "text": "Twenty-four King Street.",
+              "mode": "L",
+              "grammarIds": [
+                "F06.compound"
+              ],
+              "lexical": [
+                {
+                  "surface": "twenty",
+                  "lexicalId": "L-P11-010"
+                },
+                {
+                  "surface": "four",
+                  "lexicalId": "L-P10-005"
+                },
+                {
+                  "surface": "king",
+                  "generator": "GEN-PLACE-NAMES"
+                },
+                {
+                  "surface": "street",
+                  "lexicalId": "L-K07-007"
+                }
+              ]
+            },
+            "retainLegacyTurns": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "A-mismatch",
+          "visibleKey": "A",
+          "roleCardRu": "Нужна поездка на вокзал по адресу 24 King Street, оплата картой. Цена неизвестна.",
+          "hidden": {
+            "heardAddressCorrect": false,
+            "heardAddress": "42 King Street"
+          },
+          "audio": {
+            "text": "Forty-two King Street?",
+            "mode": "L",
+            "grammarIds": [
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "forty",
+                "lexicalId": "L-P12-002"
+              },
+              {
+                "surface": "two",
+                "lexicalId": "L-P10-003"
+              },
+              {
+                "surface": "king",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Укажи адрес, который произнёс водитель.",
+            "expected": "42 King Street",
+            "answerVisibility": "hidden",
+            "beforeSpeaking": true
+          },
+          "response": {
+            "text": "No. Twenty-four King Street, please.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "twenty",
+                "lexicalId": "L-P11-010"
+              },
+              {
+                "surface": "four",
+                "lexicalId": "L-P10-005"
+              },
+              {
+                "surface": "king",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expectedDecision": "correct",
+          "expectedAddress": "24 King Street",
+          "repairEvidence": true,
+          "continuation": {
+            "confirmedAddress": {
+              "text": "Twenty-four King Street.",
+              "mode": "L",
+              "grammarIds": [
+                "F06.compound"
+              ],
+              "lexical": [
+                {
+                  "surface": "twenty",
+                  "lexicalId": "L-P11-010"
+                },
+                {
+                  "surface": "four",
+                  "lexicalId": "L-P10-005"
+                },
+                {
+                  "surface": "king",
+                  "generator": "GEN-PLACE-NAMES"
+                },
+                {
+                  "surface": "street",
+                  "lexicalId": "L-K07-007"
+                }
+              ]
+            },
+            "retainLegacyTurns": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "B-match",
+          "visibleKey": "B",
+          "roleCardRu": "Нужна поездка в аэропорт по адресу 35 Park Street, наличные. Новый водитель, неизвестная цена.",
+          "hidden": {
+            "heardAddressCorrect": true,
+            "heardAddress": "35 Park Street"
+          },
+          "audio": {
+            "text": "Thirty-five Park Street?",
+            "mode": "L",
+            "grammarIds": [
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "thirty",
+                "lexicalId": "L-P12-001"
+              },
+              {
+                "surface": "five",
+                "lexicalId": "L-P10-006"
+              },
+              {
+                "surface": "park",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Укажи адрес, который произнёс водитель.",
+            "expected": "35 Park Street",
+            "answerVisibility": "hidden",
+            "beforeSpeaking": true
+          },
+          "response": {
+            "text": "Yes.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "yes",
+                "lexicalId": "L-P08-005"
+              }
+            ]
+          },
+          "expectedDecision": "confirm",
+          "expectedAddress": "35 Park Street",
+          "repairEvidence": false,
+          "continuation": {
+            "confirmedAddress": {
+              "text": "Thirty-five Park Street.",
+              "mode": "L",
+              "grammarIds": [
+                "F06.compound"
+              ],
+              "lexical": [
+                {
+                  "surface": "thirty",
+                  "lexicalId": "L-P12-001"
+                },
+                {
+                  "surface": "five",
+                  "lexicalId": "L-P10-006"
+                },
+                {
+                  "surface": "park",
+                  "generator": "GEN-PLACE-NAMES"
+                },
+                {
+                  "surface": "street",
+                  "lexicalId": "L-K07-007"
+                }
+              ]
+            },
+            "retainLegacyTurns": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "id": "B-mismatch",
+          "visibleKey": "B",
+          "roleCardRu": "Нужна поездка в аэропорт по адресу 35 Park Street, наличные. Новый водитель, неизвестная цена.",
+          "hidden": {
+            "heardAddressCorrect": false,
+            "heardAddress": "53 Park Street"
+          },
+          "audio": {
+            "text": "Fifty-three Park Street?",
+            "mode": "L",
+            "grammarIds": [
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "fifty",
+                "lexicalId": "L-P12-003"
+              },
+              {
+                "surface": "three",
+                "lexicalId": "L-P10-004"
+              },
+              {
+                "surface": "park",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Укажи адрес, который произнёс водитель.",
+            "expected": "53 Park Street",
+            "answerVisibility": "hidden",
+            "beforeSpeaking": true
+          },
+          "response": {
+            "text": "No. Thirty-five Park Street, please.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "F06.compound"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "thirty",
+                "lexicalId": "L-P12-001"
+              },
+              {
+                "surface": "five",
+                "lexicalId": "L-P10-006"
+              },
+              {
+                "surface": "park",
+                "generator": "GEN-PLACE-NAMES"
+              },
+              {
+                "surface": "street",
+                "lexicalId": "L-K07-007"
+              },
+              {
+                "surface": "please",
+                "lexicalId": "L-P09-001"
+              }
+            ]
+          },
+          "expectedDecision": "correct",
+          "expectedAddress": "35 Park Street",
+          "repairEvidence": true,
+          "continuation": {
+            "confirmedAddress": {
+              "text": "Thirty-five Park Street.",
+              "mode": "L",
+              "grammarIds": [
+                "F06.compound"
+              ],
+              "lexical": [
+                {
+                  "surface": "thirty",
+                  "lexicalId": "L-P12-001"
+                },
+                {
+                  "surface": "five",
+                  "lexicalId": "L-P10-006"
+                },
+                {
+                  "surface": "park",
+                  "generator": "GEN-PLACE-NAMES"
+                },
+                {
+                  "surface": "street",
+                  "lexicalId": "L-K07-007"
+                }
+              ]
+            },
+            "retainLegacyTurns": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        }
+      ],
+      "policy": "Do not announce whether driver is mistaken. Capture heard number before response, accept confirmation only for correct address and correction only for wrong address; correct case never proves repair. Sample repair separately. Existing price/payment turns still required."
+    },
+    {
+      "pathId": "A203",
+      "replacesIndependentLegacy": true,
+      "hiddenFactor": "ingredientOutcome",
+      "visibleFactor": "ingredient",
+      "cases": [
+        {
+          "id": "A-clear",
+          "visibleKey": "A",
+          "roleCardRu": "Закажи два бутерброда. У вымышленного героя ограничение на орехи. Получи явное подтверждение и счёт.",
+          "restriction": {
+            "text": "I don't eat nuts.",
+            "mode": "S",
+            "grammarIds": [
+              "G24.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain nuts?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "clear"
+          },
+          "firstAudio": {
+            "text": "No nuts.",
+            "mode": "L",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "absent"
+          },
+          "firstResponse": {
+            "text": "Thank you.",
+            "mode": "S",
+            "grammarIds": [
+              "F01.thanks"
+            ],
+            "lexical": [
+              {
+                "surface": "thank you",
+                "lexicalId": "L-P08-004"
+              }
+            ]
+          },
+          "firstDecision": "accept",
+          "secondAudio": null,
+          "secondObservation": null,
+          "finalResponse": null,
+          "finalDecision": "accept",
+          "completedExit": true,
+          "retainLegacyTurns": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "A-replacement_clear",
+          "visibleKey": "A",
+          "roleCardRu": "Закажи два бутерброда. У вымышленного героя ограничение на орехи. Получи явное подтверждение и счёт.",
+          "restriction": {
+            "text": "I don't eat nuts.",
+            "mode": "S",
+            "grammarIds": [
+              "G24.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain nuts?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "replacement_clear"
+          },
+          "firstAudio": {
+            "text": "It contains nuts.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "firstResponse": {
+            "text": "No, thanks. Can I have two sandwiches without nuts?",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "G31.have",
+              "G16.es",
+              "F05.say"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              },
+              {
+                "surface": "can",
+                "lexicalId": "L-A08-003"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "two",
+                "lexicalId": "L-P10-003"
+              },
+              {
+                "surface": "sandwiches",
+                "lexicalId": "L-K05-018"
+              },
+              {
+                "surface": "without",
+                "lexicalId": "L-C04-002"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "firstDecision": "request_change",
+          "secondAudio": {
+            "text": "No nuts.",
+            "mode": "L",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "secondObservation": {
+            "promptRu": "Что сотрудник подтвердил после просьбы изменить заказ?",
+            "answerVisibility": "hidden",
+            "expected": "absent"
+          },
+          "finalResponse": null,
+          "finalDecision": "accept",
+          "completedExit": true,
+          "retainLegacyTurns": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "A-replacement_unavailable",
+          "visibleKey": "A",
+          "roleCardRu": "Закажи два бутерброда. У вымышленного героя ограничение на орехи. Получи явное подтверждение и счёт.",
+          "restriction": {
+            "text": "I don't eat nuts.",
+            "mode": "S",
+            "grammarIds": [
+              "G24.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain nuts?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "replacement_unavailable"
+          },
+          "firstAudio": {
+            "text": "It contains nuts.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "firstResponse": {
+            "text": "No, thanks. Can I have two sandwiches without nuts?",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "G31.have",
+              "G16.es",
+              "F05.say"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              },
+              {
+                "surface": "can",
+                "lexicalId": "L-A08-003"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "two",
+                "lexicalId": "L-P10-003"
+              },
+              {
+                "surface": "sandwiches",
+                "lexicalId": "L-K05-018"
+              },
+              {
+                "surface": "without",
+                "lexicalId": "L-C04-002"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "firstDecision": "request_change",
+          "secondAudio": {
+            "text": "It contains nuts.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "nuts",
+                "lexicalId": "L-E03-003"
+              }
+            ]
+          },
+          "secondObservation": {
+            "promptRu": "Что сотрудник подтвердил после просьбы изменить заказ?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "finalResponse": {
+            "text": "No, thanks.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              }
+            ]
+          },
+          "finalDecision": "cancel",
+          "completedExit": false,
+          "retainLegacyTurns": []
+        },
+        {
+          "id": "B-clear",
+          "visibleKey": "B",
+          "roleCardRu": "Закажи три салата. Вымышленное ограничение на молоко. Получи подтверждение и счёт.",
+          "restriction": {
+            "text": "I can't eat food with milk.",
+            "mode": "S",
+            "grammarIds": [
+              "G30.cant"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "can't",
+                "lexicalId": "L-A08-002"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "food",
+                "lexicalId": "L-Z02-007"
+              },
+              {
+                "surface": "with",
+                "lexicalId": "L-K11-009"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain milk?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "clear"
+          },
+          "firstAudio": {
+            "text": "No milk.",
+            "mode": "L",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "absent"
+          },
+          "firstResponse": {
+            "text": "Thank you.",
+            "mode": "S",
+            "grammarIds": [
+              "F01.thanks"
+            ],
+            "lexical": [
+              {
+                "surface": "thank you",
+                "lexicalId": "L-P08-004"
+              }
+            ]
+          },
+          "firstDecision": "accept",
+          "secondAudio": null,
+          "secondObservation": null,
+          "finalResponse": null,
+          "finalDecision": "accept",
+          "completedExit": true,
+          "retainLegacyTurns": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "B-replacement_clear",
+          "visibleKey": "B",
+          "roleCardRu": "Закажи три салата. Вымышленное ограничение на молоко. Получи подтверждение и счёт.",
+          "restriction": {
+            "text": "I can't eat food with milk.",
+            "mode": "S",
+            "grammarIds": [
+              "G30.cant"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "can't",
+                "lexicalId": "L-A08-002"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "food",
+                "lexicalId": "L-Z02-007"
+              },
+              {
+                "surface": "with",
+                "lexicalId": "L-K11-009"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain milk?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "replacement_clear"
+          },
+          "firstAudio": {
+            "text": "It contains milk.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "firstResponse": {
+            "text": "No, thanks. Can I have three salads without milk?",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "G31.have",
+              "G16.s",
+              "F05.say",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              },
+              {
+                "surface": "can",
+                "lexicalId": "L-A08-003"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "three",
+                "lexicalId": "L-P10-004"
+              },
+              {
+                "surface": "salads",
+                "lexicalId": "L-K05-017"
+              },
+              {
+                "surface": "without",
+                "lexicalId": "L-C04-002"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "firstDecision": "request_change",
+          "secondAudio": {
+            "text": "No milk.",
+            "mode": "L",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no",
+                "lexicalId": "L-P08-006"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "secondObservation": {
+            "promptRu": "Что сотрудник подтвердил после просьбы изменить заказ?",
+            "answerVisibility": "hidden",
+            "expected": "absent"
+          },
+          "finalResponse": null,
+          "finalDecision": "accept",
+          "completedExit": true,
+          "retainLegacyTurns": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "id": "B-replacement_unavailable",
+          "visibleKey": "B",
+          "roleCardRu": "Закажи три салата. Вымышленное ограничение на молоко. Получи подтверждение и счёт.",
+          "restriction": {
+            "text": "I can't eat food with milk.",
+            "mode": "S",
+            "grammarIds": [
+              "G30.cant"
+            ],
+            "lexical": [
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "can't",
+                "lexicalId": "L-A08-002"
+              },
+              {
+                "surface": "eat",
+                "lexicalId": "L-R01-016"
+              },
+              {
+                "surface": "food",
+                "lexicalId": "L-Z02-007"
+              },
+              {
+                "surface": "with",
+                "lexicalId": "L-K11-009"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "question": {
+            "text": "Does it contain milk?",
+            "mode": "S",
+            "grammarIds": [
+              "G27.question"
+            ],
+            "lexical": [
+              {
+                "surface": "does",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contain",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "hidden": {
+            "ingredientOutcome": "replacement_unavailable"
+          },
+          "firstAudio": {
+            "text": "It contains milk.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "firstObservation": {
+            "promptRu": "Что сотрудник сказал о составе?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "firstResponse": {
+            "text": "No, thanks. Can I have three salads without milk?",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno",
+              "G31.have",
+              "G16.s",
+              "F05.say",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              },
+              {
+                "surface": "can",
+                "lexicalId": "L-A08-003"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have",
+                "lexicalId": "L-P07-002"
+              },
+              {
+                "surface": "three",
+                "lexicalId": "L-P10-004"
+              },
+              {
+                "surface": "salads",
+                "lexicalId": "L-K05-017"
+              },
+              {
+                "surface": "without",
+                "lexicalId": "L-C04-002"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "firstDecision": "request_change",
+          "secondAudio": {
+            "text": "It contains milk.",
+            "mode": "L",
+            "grammarIds": [
+              "G23.s"
+            ],
+            "lexical": [
+              {
+                "surface": "it",
+                "lexicalId": "L-A01-003"
+              },
+              {
+                "surface": "contains",
+                "lexicalId": "L-U01-016"
+              },
+              {
+                "surface": "milk",
+                "lexicalId": "L-K05-004"
+              }
+            ]
+          },
+          "secondObservation": {
+            "promptRu": "Что сотрудник подтвердил после просьбы изменить заказ?",
+            "answerVisibility": "hidden",
+            "expected": "present"
+          },
+          "finalResponse": {
+            "text": "No, thanks.",
+            "mode": "S",
+            "grammarIds": [
+              "F02.yesno"
+            ],
+            "lexical": [
+              {
+                "surface": "no thanks",
+                "lexicalId": "L-R02-013"
+              }
+            ]
+          },
+          "finalDecision": "cancel",
+          "completedExit": false,
+          "retainLegacyTurns": []
+        }
+      ],
+      "policy": "First answer must be observed before any substitution. Independently vary initial ingredient answer for same visible card; later answer may confirm substitution or reject. Refusal is a valid safety/communication branch, not completed bill EXIT; take a fresh successful order for remaining critical fields. No medical advice."
+    },
+    {
+      "pathId": "S-HOM-06",
+      "replacesIndependentLegacy": true,
+      "hiddenFactor": "obligation",
+      "visibleFactor": "action",
+      "cases": [
+        {
+          "id": "A-required",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязан ли герой внести вымышленный залог. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to pay the deposit?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "deposit",
+                "lexicalId": "L-E07-006"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to pay the deposit.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "deposit",
+                "lexicalId": "L-E07-006"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "A-optional",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязан ли герой внести вымышленный залог. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to pay the deposit?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "deposit",
+                "lexicalId": "L-E07-006"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to pay the deposit.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "deposit",
+                "lexicalId": "L-E07-006"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        },
+        {
+          "id": "B-required",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязан ли герой платить условную аренду. Не юридическая консультация.",
+          "question": {
+            "text": "Do I have to pay the rent?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "rent",
+                "lexicalId": "L-E07-001"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to pay the rent.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "rent",
+                "lexicalId": "L-E07-001"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "B-optional",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязан ли герой платить условную аренду. Не юридическая консультация.",
+          "question": {
+            "text": "Do I have to pay the rent?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "rent",
+                "lexicalId": "L-E07-001"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to pay the rent.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G18.the",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "pay",
+                "lexicalId": "L-K02-029"
+              },
+              {
+                "surface": "the",
+                "lexicalId": "L-A02-007"
+              },
+              {
+                "surface": "rent",
+                "lexicalId": "L-E07-001"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        }
+      ],
+      "policy": "Same visible role card for both obligations. Listen before choosing required/not required. Correct answer not predicted by action; do not infer prohibition from absence of obligation."
+    },
+    {
+      "pathId": "S-WRK-07",
+      "replacesIndependentLegacy": true,
+      "hiddenFactor": "obligation",
+      "visibleFactor": "action",
+      "cases": [
+        {
+          "id": "A-required",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязательно ли ждать. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to wait?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to wait.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "A-optional",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязательно ли ждать. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to wait?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to wait.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        },
+        {
+          "id": "B-required",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязательно ли звонить. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to call?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to call.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "B-optional",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязательно ли звонить. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to call?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to call.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        }
+      ],
+      "policy": "Same visible role card for both obligations. Listen before choosing required/not required. Correct answer not predicted by action; do not infer prohibition from absence of obligation."
+    },
+    {
+      "pathId": "S-IND-06",
+      "replacesIndependentLegacy": true,
+      "hiddenFactor": "obligation",
+      "visibleFactor": "action",
+      "cases": [
+        {
+          "id": "A-required",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязан ли ждать. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to wait?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to wait.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "A-optional",
+          "visibleKey": "A",
+          "roleCardRu": "Уточни, обязан ли ждать. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to wait?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to wait.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "wait",
+                "lexicalId": "L-K02-021"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        },
+        {
+          "id": "B-required",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязан ли звонить. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to call?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "required"
+          },
+          "audio": {
+            "text": "You have to call.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.have",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "required"
+          }
+        },
+        {
+          "id": "B-optional",
+          "visibleKey": "B",
+          "roleCardRu": "Уточни, обязан ли звонить. Ответ неизвестен.",
+          "question": {
+            "text": "Do I have to call?",
+            "mode": "S",
+            "grammarIds": [
+              "G62.q",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "do",
+                "lexicalId": "L-A08-001"
+              },
+              {
+                "surface": "i",
+                "lexicalId": "L-P06-001"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "hidden": {
+            "obligation": "not_required"
+          },
+          "audio": {
+            "text": "You don't have to call.",
+            "mode": "L",
+            "grammarIds": [
+              "G62.dont",
+              "G01.subject"
+            ],
+            "lexical": [
+              {
+                "surface": "you",
+                "lexicalId": "L-P06-002"
+              },
+              {
+                "surface": "don't",
+                "lexicalId": "L-U05-010"
+              },
+              {
+                "surface": "have to",
+                "lexicalId": "L-E02-003"
+              },
+              {
+                "surface": "call",
+                "lexicalId": "L-K02-031"
+              }
+            ]
+          },
+          "observation": {
+            "promptRu": "Это обязательно или нет?",
+            "answerVisibility": "hidden",
+            "expected": "not_required"
+          }
+        }
+      ],
+      "policy": "Same visible role card for both obligations. Listen before choosing required/not required. Correct answer not predicted by action; do not infer prohibition from absence of obligation."
+    }
+  ],
+  "coverage": {
+    "fullCurriculumStage": 7,
+    "grammarTotal": 354,
+    "lexicalRecordTotal": 998,
+    "canonicalLexicalMasteryKeys": 997,
+    "requirement": "For every required microgoal and canonical lexical sense map introduction, practice, independent fresh probe per target modality, and delayed retention. Track optional B1 separately. Reference paths are not full coverage."
+  },
+  "externalGates": [
+    "independent linguistic review",
+    "audio production and blind audio QA",
+    "learner pilot",
+    "ASR calibration"
+  ],
+  "assessmentPolicy": {
+    "freshSampling": "Select hidden branch independently of visible factor; randomize order and distractors. Never send answer/branch ID to presentation before response. These authored cases are not a complete transfer pool; stage 07 produces fresh combinations.",
+    "criticalFacts": "Wrong or unresolved observations fail relevant slot. Confirming a correct address does not prove error repair; canceled order does not prove bill. Do not average missing facts away.",
+    "grammarReadiness": "Each grammarId uses the current typed graph recursively including requiresAll and a valid requiresAny path. Exact lexical surface and sense must be known before independent production; stage 07 checks actual voice and line-level authoring.",
+    "routing": "A203 uses legacy turns 0–2 before replacement restriction/question; A201 legacy turns 0–1 before hidden address audio. For all five families use new case observations and decisions instead of historical coupled slot evidence."
+  }
+}
