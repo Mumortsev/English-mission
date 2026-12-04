@@ -1959,6 +1959,41 @@
     "source_text_sha256": "be4885030f561a689cd3943539e02b78e02a230a441d035f0f56bf614f621ea9",
     "listening_review": "pending"
   },
+  "Z01-LETTERS-1": {
+    "duration_seconds": 17.02,
+    "bytes": 136940,
+    "sha256": "723b7448a67a1d688ca343bb876aae295f9ef8b7d2e03bbd9789a7412ad30171",
+    "source_text_sha256": "16d7e8ff4792dbdcdeb49a21f4fa79137d25ffd7a8f19c9c50474d67aafc2776",
+    "listening_review": "pending"
+  },
+  "Z01-LETTERS-2": {
+    "duration_seconds": 17.12,
+    "bytes": 137708,
+    "sha256": "5d22379a6bcf03b1e58b83e3a5158c05a517c3b556ab2b99a96443fa01623512",
+    "source_text_sha256": "b94dbc9522de40b0f7b238e9a67c8065d9f9d3dabbf0aca8db242b121e42e849",
+    "listening_review": "pending"
+  },
+  "Z01-LETTERS-3": {
+    "duration_seconds": 17.21,
+    "bytes": 138476,
+    "sha256": "6cdcc47190f42b6ef2bbb8348b724f25f3e11b3af48c2ed7d89aea6b0dc609f9",
+    "source_text_sha256": "bf716644e4d082f39d096d5bb2d5c4d46f4c72c4ba78ce13ae550c5116448bfc",
+    "listening_review": "pending"
+  },
+  "Z01-LETTERS-4": {
+    "duration_seconds": 12.38,
+    "bytes": 99692,
+    "sha256": "46463f7541adec62233f17d25679d303f5d6f6c1cd3a48655cfac2e0533234fe",
+    "source_text_sha256": "51cd968aadbe032ea5599a341b918be6f0fe83a7ec816b712f64f56b994dd1f8",
+    "listening_review": "pending"
+  },
+  "Z01-LETTERS-PRACTICE": {
+    "duration_seconds": 24.92,
+    "bytes": 200108,
+    "sha256": "6fcf5543542aa6973c96f5e51ac194b375e80cee716bc20af6356099cf983f4a",
+    "source_text_sha256": "91e7eb9c385fa4f6dd251622d802cf2e7ce71d8021ed9cb7232b708e8f93739f",
+    "listening_review": "pending"
+  },
   "Z01-TEST": {
     "duration_seconds": 8.27,
     "bytes": 66860,
@@ -1980,6 +2015,27 @@
     "source_text_sha256": "e9f11560f0fc555e9593e64df2a4fac8c9011d9994256b450fc3730ce99dd08e",
     "listening_review": "pending"
   },
+  "Z02-TRANSFER": {
+    "duration_seconds": 8.51,
+    "bytes": 68780,
+    "sha256": "a60e4189494a914ce3ba911382d2c2e1664269ea328b4e649dbde6ab05a58ef3",
+    "source_text_sha256": "aea87eb3059e7ce00fdb6814fc2e4baa41f241fa70caf80d09e018ffd66a4ee6",
+    "listening_review": "pending"
+  },
+  "Z03-COMMANDS-MODEL": {
+    "duration_seconds": 20.67,
+    "bytes": 166124,
+    "sha256": "41e2576486995dba999c82b3e5b1a1285617a00165d740943a027101148070fa",
+    "source_text_sha256": "6e3e8a317ddbb299870d70ec7c8bd6d6a30063f9ee9afbba8cbaea25e2b07a4e",
+    "listening_review": "pending"
+  },
+  "Z03-NUMBERS-MODEL": {
+    "duration_seconds": 39.09,
+    "bytes": 313388,
+    "sha256": "0f8f10f333254c93cedc9b522b0a2b44780bb1fa2f0dcde087547187cc72ae4a",
+    "source_text_sha256": "3c0e9d98858cb8b7e6e139e5675af8c794efbd3a4893f8738b3a426e269d7e47",
+    "listening_review": "pending"
+  },
   "Z03-PRACTICE": {
     "duration_seconds": 18.0,
     "bytes": 144620,
@@ -1992,6 +2048,13 @@
     "bytes": 70892,
     "sha256": "af397a38db2d2bf4180db079fdc32238f7fc011f43d934a70552dad8ddda760e",
     "source_text_sha256": "5f7cbe8554b847b02fbb80898b64fe630a29e6832d857ead16a97900be9624f1",
+    "listening_review": "pending"
+  },
+  "Z04-DIALOG-MODEL": {
+    "duration_seconds": 19.03,
+    "bytes": 152876,
+    "sha256": "33cfffb09d38621d4ce7f4b05e469bf04663139dc6f5ef8951eb8a1484c40400",
+    "source_text_sha256": "25d8738b7b0b1db83abecdfe7ab5183c8c0ec0fb57b79272e6445fc8006c9dfb",
     "listening_review": "pending"
   },
   "Z04-TEST": {
