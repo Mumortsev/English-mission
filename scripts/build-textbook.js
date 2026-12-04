@@ -60,6 +60,7 @@ for(const [p,source] of contents){
   let body='<a class="crumb" href="'+esc(home)+'">← Все занятия A1</a>'+banner+'<article class="paper">'+content+'</article>'+workspace+(lesson?lessonNav(p,i):'<a class="btn primary" href="'+esc(home)+'">К учебнику</a>');
   if(id==='A1-001'){
     const clips=Array.from({length:8},(_,n)=>String(n+1)).filter(n=>assets.has('audio/A1/A1-001-EX-'+n+'.mp3'));
+    if(clips.length!==8)throw Error('Interactive A1-001 requires all eight example recordings');
     body='<a class="crumb" href="'+esc(home)+'">← Оглавление</a><div id="interactive-001" data-audio="'+clips.join(',')+'" hidden></div><article id="original-lesson" class="paper">'+content+'</article><noscript><p>Интерактивный режим требует JavaScript. Выше доступна полная текстовая версия.</p></noscript><details class="pilot-journal"><summary>Заметка к занятию</summary><label for="note">Что непонятно или нужно исправить?</label><textarea id="note" rows="3"></textarea><div hidden><textarea id="draft"></textarea><select id="status"><option value="">Не отмечено</option><option value="done">Самостоятельно</option><option value="help">С подсказкой</option><option value="repeat">Повторить</option><option value="unchecked">Не проверено</option></select></div><p id="save-status" class="muted" role="status">Сохранение на устройстве</p></details><script type="module" src="../../interactive-001.js"></script><a class="pilot-exit" href="A1-V001-1.html">← Предыдущее занятие</a>';
   }
   await mkdir(join(dest,posix.dirname(out)),{recursive:true});

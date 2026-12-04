@@ -34,10 +34,10 @@ function render(focus=false){
   if(r.solved)html+='<div class="feedback good" role="status"><strong>Верно!</strong><p>'+esc(q.why)+'</p></div>';
   else if(r.revealed)html+='<div class="feedback neutral" role="status"><strong>Образец: <span lang="en">'+esc(q.answers[0])+'</span></strong><p>'+esc(q.why)+'</p><p>Этот ответ не считается самостоятельным.</p></div>';
   else if(r.tries)html+='<div class="feedback bad" role="status"><strong>'+(q.kind==='choice'?'Не совсем. Попробуйте ещё раз.':'Ответ не совпал с известными вариантами.')+'</strong><p>'+(q.kind==='choice'?'Вспомните, о ком говорится в предложении.':'Проверьте форму am/is/are, порядок слов и полный смысл. Другой естественный вариант может быть допустим.')+'</p></div><button class="btn secondary" type="button" id="reveal">Посмотреть образец</button>';
-  if(!done)html+=wordHelp;
+  if(!done&&i<8)html+=wordHelp;
  }else{
   const r=result(state.records);
-  html+='<div class="pilot-score"><strong>'+r.first+' / '+r.total+'</strong><span>верно с первой попытки</span></div><p>Решено: '+r.solved+' из '+r.total+' · С просмотром образца: '+r.help+'.</p><p>'+ (r.first===r.total?'Все письменные задания выполнены с первой попытки.':'Повторите задания, в которых потребовались исправления или образцы.')+'</p><div class="pilot-tip"><strong>Закрепите устно</strong><p>Закройте ответы. Представьте Sam и Lina: имя, страна, занятие. Запишите себя на диктофон и сравните с изученными моделями. Это самостоятельная репетиция; качество речи автоматически не оценено.</p><label><input type="checkbox" id="spoken" '+(state.spoken?'checked':'')+'> Я произнёс(ла) шесть фраз вслух</label></div><p class="muted">Завтра повторите три трудных пункта; через 3–7 дней представьте других людей.</p><button id="restart-pilot" class="btn secondary" type="button">Пройти заново</button>';
+  html+='<div class="pilot-score"><strong>'+r.first+' / '+r.total+'</strong><span>верно с первой попытки без словаря</span></div><p>Решено: '+r.solved+' из '+r.total+' · С просмотром образца: '+r.help+'.</p><p>'+ (r.first===r.total?'Все письменные задания выполнены с первой попытки без словаря.':'Повторите задания, в которых потребовались исправления, словарь или образцы.')+'</p><div class="pilot-tip"><strong>Закрепите устно</strong><p>Закройте ответы. Представьте Sam и Lina: имя, страна, занятие. Запишите себя на диктофон и сравните с изученными моделями. Это самостоятельная репетиция; качество речи автоматически не оценено.</p><label><input type="checkbox" id="spoken" '+(state.spoken?'checked':'')+'> Я произнёс(ла) шесть фраз вслух</label></div><p class="muted">Завтра повторите три трудных пункта; через 3–7 дней представьте других людей.</p><button id="restart-pilot" class="btn secondary" type="button">Пройти заново</button>';
  }
  html+='</section>';
  const unlocked=isTheory||finished||state.records[step-theory.length]?.solved||state.records[step-theory.length]?.revealed;
@@ -50,12 +50,13 @@ function render(focus=false){
  const next=host.querySelector('#next-step');if(next)next.onclick=()=>{if(unlocked)move(step+1);};
  if(!isTheory&&!finished){
   const i=step-theory.length,q=questions[i];
-  const submit=value=>{if(!String(value).trim())return;const old=state.records[i]||{};if(old.solved||old.revealed)return;const ok=correct(q,value);state.records[i]={value,tries:(old.tries||0)+1,first:old.tries?old.first===true:ok,solved:ok,revealed:false};save();syncDraft();render();const f=host.querySelector('.feedback');if(f){f.tabIndex=-1;f.focus({preventScroll:true});}};
+  const submit=value=>{if(!String(value).trim())return;const old=state.records[i]||{};if(old.solved||old.revealed)return;const ok=correct(q,value);state.records[i]={value,tries:(old.tries||0)+1,first:old.tries?old.first===true:ok&&!old.hinted,solved:ok,revealed:false};save();syncDraft();render();const f=host.querySelector('.feedback');if(f){f.tabIndex=-1;f.focus({preventScroll:true});}};
   host.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>submit(b.dataset.choice));
   const form=host.querySelector('#answer-form');if(form)form.onsubmit=e=>{e.preventDefault();submit(form.querySelector('input').value);};
+  const help=host.querySelector('.vocab-help');if(help)help.addEventListener('toggle',()=>{if(help.open){state.records[i]={...state.records[i],hinted:true};save();}});
   const reveal=host.querySelector('#reveal');if(reveal)reveal.onclick=()=>{state.records[i]={...state.records[i],revealed:true};save();render();};
  }
- if(finished){const r=result(state.records);setJournal(r.first===r.total?'done':r.help?'help':'repeat');const spoken=host.querySelector('#spoken');spoken.onchange=()=>{state.spoken=spoken.checked;save();};host.querySelector('#restart-pilot').onclick=()=>{if(confirm('Начать заново? Результаты этого занятия будут сброшены, заметки сохранятся.')){state={step:0,records:{},spoken:false};save();syncDraft();setJournal('');render(true);}};}
+ if(finished){const r=result(state.records);const journal=()=>setJournal(!state.spoken?'unchecked':r.first===r.total?'done':r.help?'help':'repeat');journal();const spoken=host.querySelector('#spoken');spoken.onchange=()=>{state.spoken=spoken.checked;save();journal();};host.querySelector('#restart-pilot').onclick=()=>{if(confirm('Начать заново? Результаты этого занятия будут сброшены, заметки сохранятся.')){state={step:0,records:{},spoken:false};save();syncDraft();setJournal('');render(true);}};}
 }
 render();
 }

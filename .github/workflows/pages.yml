@@ -28,6 +28,12 @@ jobs:
           node-version: '24'
       - run: npm test
       - run: npm run build
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test interactive lesson on mobile viewport
+        run: python scripts/browser-textbook-pilot.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
