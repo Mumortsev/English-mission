@@ -1,0 +1,48 @@
+CTY-01|hotel~bank|S@G14.where@1@Where is the hotel?~Where is the bank?^L@G45.next@1@Next to the station.~Next to the hotel.^A@@1@hotel~bank
+CTY-02|left~right|L@G45.directions@1@Turn left.~Turn right.^A@@1@left~right
+CTY-03|bank~hotel;next to bank~next to hotel;repeat~repeat|L@G45.next@1,2@Next to the bank.~Next to the hotel.^S@G31.repeat@3@Can you repeat that, please?~Can you repeat that, please?^L@G45.next@1,2@Next to the bank.~Next to the hotel.^A@@1,2@next to bank~next to hotel
+CTY-04|left~right;bank~hotel|S@G45.directions,G45.next@1,2@Turn left. Next to the bank.~Turn right. Next to the hotel.^A@@1,2@left; bank~right; hotel
+CTY-05|bus~train;station~airport|L@G45.by,G34.positive@1,2@By bus. Get off at the station.~By train. Get off at the airport.^A@@1,2@bus; station~train; airport
+CTY-06|10:30~8:45;bus~train|R@G42.digital@1,2@Bus: 10:30. Train: 8:45.~Train: 8:45. Bus: 10:30.^A@@1,2@10:30; bus~8:45; train
+CTY-07|street~road;across street~along road|L@G21.pred@1@The street is closed.~The road is closed.^S@G81.chunk@2@Excuse me. Where is the hotel?~Excuse me. Where is the bank?^L@G45.across,G45.along@2@Go across the street.~Go along the road.^A@@2@across street~along road
+CTY-08|bank~hotel;6~8;yes~yes|S@G58.plan,G42.at,G45.tofrom@1,2@I'm going to the bank at six.~I'm going to the hotel at eight.^L@G42.at@1,2@At the bank at six?~At the hotel at eight?^S@F02.yesno@3@Yes.~Yes.
+SHP-01|coat~jacket;small~large|R@G21.attr@1,2@Small coat. Large coat.~Small jacket. Large jacket.^A@@1,2@small coat~large jacket
+SHP-02|red~blue;20~35|R@G21.attr,G41.currency@1,2@Red coat: twenty dollars. Blue coat: thirty-five dollars.~Blue coat: thirty-five dollars. Red coat: twenty dollars.^A@@1,2@red; 20~blue; 35
+SHP-03|coat~jacket;try on~try on|S@G31.permission@1,2@Can I try on this coat?~Can I try on this jacket?^L@F02.yesno@2@Yes.~Yes.
+SHP-04|20~35;card~cash|L@G41.currency@1@Twenty dollars.~Thirty-five dollars.^S@G31.pay@2@Can I pay by card?~Can I pay in cash?^L@F02.yesno@2@Yes.~Yes.^A@@1,2@20; card~35; cash
+SHP-05|red one~blue one;red~blue|S@G69.one@1,2@The red one, please.~The blue one, please.^L@F02.yesno@1@Yes.~Yes.
+SHP-06|apples and water~bananas and milk;2 apples and 1 bottle~3 bananas and 1 bottle|S@G31.have,F05.say,G16.s,G39.unit@1,2@Can I have two apples and a bottle of water?~Can I have three bananas and a bottle of milk?^L@F02.yesno@2@Yes.~Yes.
+SHP-07|too small~too big;large coat~small jacket|S@G51.too@1@It's too small.~It's too big.^S@G31.have,G21.attr@2@Can I have a large coat?~Can I have a small jacket?^L@F02.yesno@2@Yes.~Yes.
+SHP-08|bag~coat;too small~too big|S@G55.buy,G51.too@1,2@I bought a bag. It's too small.~I bought a coat. It's too big.^S@G61.you@2@Could you help me?~Could you help me?
+MED-01|headache~sore throat|S@G09.have@1@I have a headache.~I have a sore throat.
+MED-02|help~help;headache~sore throat|S@G31.request@1@Can you help?~Can you help?^L@G26.question@2@Do you have a headache?~Do you have a sore throat?^S@G26.short@2@Yes, I do.~Yes, I do.
+MED-03|ask pharmacist~read label|R@@1@Ask a pharmacist.~Read the label.^A@@1@ask pharmacist~read label
+MED-04|20~35;dollars~dollars|S@G41.is@1,2@How much is it?~How much is it?^L@G41.currency@1,2@Twenty dollars.~Thirty-five dollars.^A@@1,2@20 dollars~35 dollars
+MED-05|ask pharmacist~read label;repeat~repeat|L@@1@Ask a pharmacist.~Read the label.^S@G31.repeat@2@Can you repeat that, please?~Can you repeat that, please?^L@@1@Ask a pharmacist.~Read the label.^A@@1@ask pharmacist~read label
+MED-06|wait~stop;enter~smoke;read label~ask pharmacist|L@G63.must@1@You must wait.~You must stop.^L@G63.mustnt@2@You mustn't enter.~You mustn't smoke.^L@G64.should@3@You should read the label.~You should ask a pharmacist.^A@@1,2,3@must wait; mustn't enter; should read label~must stop; mustn't smoke; should ask pharmacist
+MED-07|explain~explain;wait~stop;obligation~obligation|S@G61.you@1@Could you explain?~Could you explain?^S@G62.q@3@Do I have to wait?~Do I have to stop?^L@G62.have@2,3@You have to wait.~You have to stop.^A@@2,3@wait; required~stop; required
+MED-08|headache~sore throat;cold yesterday to headache today~cough yesterday to sore throat today;help~help|S@G55.have,G09.have@1,2@I had a cold yesterday. I have a headache today.~I had a cough yesterday. I have a sore throat today.^S@G61.you@3@Could you help me?~Could you help me?
+SOC-01|hello~hi;Alex~Sam;bye~bye|L@F01.hello@1@Hello!~Hi!^S@F01.hello@1@Hi!~Hello!^L@G13.what@2@What's your name?~What's your name?^S@G13.name@2@My name is Alex. What's your name?~My name is Sam. What's your name?^L@G13.name@2@My name is Anna.~My name is Ben.^S@F01.bye@3@Bye!~Bye!
+SOC-02|Anna~Ben;her bag~his phone|S@G04.she,G04.he,G19.her,G19.his@1,2@She is Anna. Her bag.~He is Ben. His phone.
+SOC-03|ready~ready;yes~no|S@G11.are@1@Are you ready?~Are you ready?^L@G11.yes,G12.noam@2@Yes, I am.~No, I'm not.^A@@2@yes~no
+SOC-04|York~Bath;office~school|S@G22.base,G15.in,G15.at@1,2@I live in York. I work at the office.~I live in Bath. I work at the school.
+SOC-05|walk~read;waiting~working|S@G44.verb,G46.ing,G48.contrast@1,2@I usually walk. I'm waiting now.~I usually read. I'm working now.
+SOC-06|walking~reading;reading~walking|S@G67.ing@1@I like walking.~I like reading.^S@G26.question,G28.what@2@What do you like?~What do you like?^L@G67.enjoy@2@I enjoy reading.~I enjoy walking.^A@@2@reading~walking
+SOC-07|meet~meet;bank~hotel;6~8;yes~yes|S@G31.request,G42.at,G15.at@1,2,3@Can we meet at the bank at six?~Can we meet at the hotel at eight?^L@F02.yesno@4@Yes.~Yes.
+SOC-08|6~8;8~6;yes~yes|L@G42.at@1@At six?~At eight?^S@F02.yesno,G42.at@2@No. At eight, please.~No. At six, please.^L@G42.at@2@At eight?~At six?^S@F02.yesno@3@Yes.~Yes.
+HOM-01|chair~bed;next to table~next to window|S@G06.this,G15.clause,G45.next@1,2@This is a chair. The chair is next to the table.~This is a bed. The bed is next to the window.
+HOM-02|chair~bed;yes~no|S@G36.isq@1@Is there a chair?~Is there a bed?^L@F02.yesno@2@Yes.~No.^A@@2@yes~no
+HOM-03|cold room~dirty room;blanket~towel|S@G21.pred,G31.have@1,2@The room is cold. Can I have a blanket?~The room is dirty. Can I have a towel?^L@F02.yesno@2@Yes.~Yes.
+HOM-04|chair~table;smaller~cheaper|S@G49.er,G69.one@1,2@This chair is smaller. The smaller one, please.~This table is cheaper. The cheaper one, please.^L@F02.yesno@1@Yes.~Yes.
+HOM-05|too expensive~too small;cheaper flat~larger flat|S@G51.too,G49.er,G31.have@1,2@The flat is too expensive. Can I have a cheaper flat?~The flat is too small. Can I have a larger flat?^L@F02.yesno@2@Yes.~Yes.
+HOM-06|deposit~rent;required~not required|S@G62.q@1,2@Do I have to pay the deposit?~Do I have to pay the rent?^L@G62.have,G62.dont@2@You have to pay the deposit.~You don't have to pay the rent.^A@@1,2@deposit; required~rent; not required
+HOM-07|broken door~broken window;6~8;yes~yes|S@G21.pred,G61.you@1@The door is broken. Could you fix it?~The window is broken. Could you fix it?^L@G60.will,G42.at@2@I'll call at six.~I'll call at eight.^S@F02.yesno@3@Yes.~Yes.
+HOM-08|broken door~broken window;fix~fix|S@G21.pred,G65.need,G33.it@1,2@The door is broken. I need to fix it.~The window is broken. I need to fix it.^S@G61.you@2@Could you help me?~Could you help me?
+WRK-01|Alex~Sam;office~school|S@G03.am,G22.base,G15.at@1,2@I am Alex. I work at the office.~I am Sam. I work at the school.
+WRK-02|10:30~8:45|L@G42.at,G42.digital@1@At ten thirty.~At eight forty-five.^A@@1@10:30~8:45
+WRK-03|open~close;door~window|L@G34.positive@1,2@Open the door.~Close the window.^A@@1,2@open door~close window
+WRK-04|help~help;wait~call|S@G31.request@1@Can you help?~Can you help?^L@G34.positive@2@Wait here.~Call me.^S@G31.repeat@2@Can you repeat that, please?~Can you repeat that, please?^L@G34.positive,G33.me@2@Wait here.~Call me.^A@@2@wait~call
+WRK-05|working~reading|S@G46.ing@1@I'm working now.~I'm reading now.
+WRK-06|6~8;yes~yes|S@G58.plan,G42.at@1@I'm going to work at six.~I'm going to work at eight.^L@G42.at@1@At six?~At eight?^S@F02.yesno@2@Yes.~Yes.
+WRK-07|wait~call;required~not required;clarification~clarification|S@G62.q@1,3@Do I have to wait?~Do I have to call?^L@G62.have,G62.dont@2@You have to wait.~You don't have to call.^A@@1,2@wait; required~call; not required
+WRK-08|late~late;bus~train;call~call|S@G52.was,G72.because@1,2@I was late because the bus was late.~I was late because the train was late.^S@G60.will@3@I'll call.~I'll call.
