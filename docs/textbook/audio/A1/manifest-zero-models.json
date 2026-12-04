@@ -1,0 +1,552 @@
+{
+  "Z01-LETTERS-1": [
+    {
+      "text": "Letter A.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter B.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter C.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter D.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter E.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter F.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter G.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z01-LETTERS-2": [
+    {
+      "text": "Letter H.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter I.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter J.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter K.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter L.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter M.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter N.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z01-LETTERS-3": [
+    {
+      "text": "Letter O.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter P.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter Q.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter R.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter S.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter T.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter U.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z01-LETTERS-4": [
+    {
+      "text": "Letter V.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter W.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter X.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter Y.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Letter Z.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z01-LETTERS-PRACTICE": [
+    {
+      "text": "Letter G.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter B.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter I.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter E.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter J.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter Y.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter H.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    },
+    {
+      "text": "Letter R.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.7
+    }
+  ],
+  "Z02-TRANSFER": [
+    {
+      "text": "mat",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "ten",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "fit",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "hop",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "cut",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z03-NUMBERS-MODEL": [
+    {
+      "text": "zero",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "one",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "two",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "three",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "four",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "five",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "six",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "seven",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "eight",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "nine",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "ten",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "eleven",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "twelve",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "thirteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "fourteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "fifteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "sixteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "seventeen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "eighteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "nineteen",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "twenty",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z03-COMMANDS-MODEL": [
+    {
+      "text": "Listen.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Read.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Write.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Look.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Wait.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Come in.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Sit down.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Please repeat.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    },
+    {
+      "text": "Thank you.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 1.1
+    }
+  ],
+  "Z04-DIALOG-MODEL": [
+    {
+      "text": "Hello. My name is Ben. What's your name?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "Hi. I'm Lina.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "Where are you from?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "I'm from Latvia. And you?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "I'm from England.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "Nice to meet you.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    },
+    {
+      "text": "Nice to meet you, too.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.88,
+      "pause": 0.6
+    }
+  ]
+}
