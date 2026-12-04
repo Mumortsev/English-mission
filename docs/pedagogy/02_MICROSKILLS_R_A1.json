@@ -1,7 +1,7 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "scope": "R and A1",
-  "status": "author_revision_checked_structure",
+  "status": "author_project_specification_complete",
   "micros": [
     {
       "id": "F01.hello",
@@ -948,7 +948,7 @@
       "goal": "Сокращения I'm/you're",
       "example": "I'm Alex.",
       "error": "I'am Alex.",
-      "explanation": "Апостроф заменяет пропущенную букву.",
+      "explanation": "I'm = I am; you're = you are. Апостроф показывает пропущенную букву/буквы; каждый вариант и письменная форма оцениваются отдельно.",
       "transferPrompt": "Представиться как Ben сокращённо.",
       "transferModel": "I'm Ben.",
       "sourceCategory": "basic_reference",
@@ -3348,7 +3348,7 @@
       "goal": "Согласная + y → -ies",
       "example": "She studies.",
       "error": "She studys.",
-      "explanation": "Study → studies, но play → plays.",
+      "explanation": "В написании согласная + y обычно меняется на -ies (study → studies); гласная + y сохраняется (play → plays). Это не отдельное свидетельство произношения.",
       "transferPrompt": "Сообщить, что он пытается (try изучено).",
       "transferModel": "He tries.",
       "sourceCategory": "basic_reference",
@@ -7153,7 +7153,7 @@
       "goal": "Who is + subject?",
       "example": "Who is that?",
       "error": "Who that is? (прямой вопрос)",
-      "explanation": "В прямом вопросе be перед подлежащим.",
+      "explanation": "В вопросе Who is that? who запрашивает личность, is стоит перед that. В вопросе к подлежащему (Who is here?) обычная перестановка не нужна; это отдельный тип.",
       "transferPrompt": "Спросить, кто этот человек.",
       "transferModel": "Who is this?",
       "sourceCategory": "basic_reference",
@@ -7539,7 +7539,7 @@
       "goal": "Нулевой артикль для массы в общем значении",
       "example": "I like tea.",
       "error": "I like the tea. (чай вообще)",
-      "explanation": "The указывает на конкретный чай; общее значение без артикля.",
+      "explanation": "Для вещества в общем значении артикль обычно не нужен; the относится к определённому экземпляру/количеству. Не переносить это на все употребления существительного.",
       "transferPrompt": "Сообщить, что любишь кофе вообще.",
       "transferModel": "I like coffee.",
       "sourceCategory": "basic_reference",
@@ -7753,8 +7753,8 @@
       ],
       "goal": "Any + plural в вопросе",
       "example": "Do you have any tickets?",
-      "error": "Do you have any ticket? (обычный вопрос о нескольких)",
-      "explanation": "Для нескольких предметов plural.",
+      "error": "Do you have any ticketses?",
+      "explanation": "После any во множественной модели нужна форма tickets. Any ticket в контексте «любой отдельный билет» не следует запрещать; здесь проверяем целевое множественное число.",
       "transferPrompt": "Спросить, есть ли яблоки.",
       "transferModel": "Do you have any apples?",
       "sourceCategory": "basic_reference",
@@ -7942,7 +7942,7 @@
       "goal": "To + место назначения",
       "example": "I go to the hotel.",
       "error": "I go from the hotel. (цель отель)",
-      "explanation": "To обозначает направление, from — источник; from обучается отдельно.",
+      "explanation": "To обозначает направление к цели. From — исходная точка, проверяется отдельно (G45.from).",
       "transferPrompt": "Сообщить, что едешь к банку.",
       "transferModel": "I go to the bank.",
       "sourceCategory": "basic_reference",
@@ -8999,5 +8999,7 @@
     "EGP_METHOD": "https://www.cambridge.org/elt/blog/2021/06/23/using-cefr-criterial-features-for-grammar-instruction/",
     "CAM": "https://dictionary.cambridge.org/uk/grammar/british-grammar/"
   },
-  "dependencySemantics": "requiresAll is prerequisite knowledge for the target teaching objective, not exhaustive dependencies of examples; optional formulas and new lexical slots do not certify component grammar"
+  "dependencySemantics": "requiresAll is prerequisite knowledge for the target teaching objective, not exhaustive dependencies of examples; optional formulas and new lexical slots do not certify component grammar",
+  "levelReviewFile": "02_GRAMMAR_LEVEL_REVIEW.json",
+  "levelPolicy": "author_project_band; source family reference and placement rationale in review, no individual EGP claim"
 }
