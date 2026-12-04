@@ -1,0 +1,36 @@
+{
+  "status": "draft_structure_only",
+  "passed": 15,
+  "total": 15,
+  "checks": [
+    "25_missing_outcomes_75_drafts",
+    "no_baseline_or_unknown_outcome",
+    "unique_item_ids",
+    "unique_fact_ids",
+    "three_distinct_contexts_per_outcome",
+    "chapter_matches_07",
+    "exact_required_pairs",
+    "critical_slots_and_repair_preserved",
+    "concrete_nonempty_roles_stimuli_keys",
+    "eight_diagnostic_axes_24_probes",
+    "diagnostics_baseline_only",
+    "fifteen_exact_phonology_targets",
+    "phonology_blind_keys_no_credit",
+    "no_draft_approved",
+    "official_gate_remains_closed"
+  ],
+  "scenarioDrafts": 75,
+  "scenarioFamilies": 25,
+  "observations": 240,
+  "diagnosticDrafts": 24,
+  "phonologyDrafts": 15,
+  "approvedIndependentTasks": 0,
+  "stageAccepted": false,
+  "negativeChecks": [
+    "missing_pair",
+    "duplicate_id",
+    "unearned_approval",
+    "diagnostic_mastery",
+    "missing_phonology"
+  ]
+}
