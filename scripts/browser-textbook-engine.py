@@ -21,13 +21,19 @@ try:
         page.goto(base+"/course/A1/A1-V001-1.html")
         expect(page.locator("#learning-engine")).to_be_visible()
         expect(page.locator("#engine-original")).to_be_hidden()
-        expect(page.locator("#learning-engine audio")).to_have_count(1)
+        expect(page.locator("#engine-title")).to_have_text("Первые слова: я, ты, он, она")
+        expect(page.locator("#learning-engine audio")).to_have_count(0)
+        expect(page.locator("#learning-engine")).to_contain_text("8 слов для знакомства")
         data=page.locator("#learning-data").text_content()
         import json
         lesson=json.loads(data)
         assert lesson["template"]=="vocabulary"
         assert lesson["lexical"]==8
         while page.locator("#engine-answer").count()==0:
+            if page.locator(".word-card").count():
+                expect(page.locator(".example-translation")).to_be_visible()
+            if page.locator("#learning-engine audio").count():
+                expect(page.locator(".listen-word-list>div")).to_have_count(8)
             page.locator("#engine-next").click()
         expect(page.locator("#engine-next")).to_be_disabled()
         page.locator("#engine-value").fill("wrong")

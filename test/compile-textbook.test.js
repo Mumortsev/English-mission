@@ -4,7 +4,7 @@ import {compileLesson,closedGrammar,splitSource,templateFor} from '../scripts/co
 test('lexical lesson has cards, recall and original transfer; no invented translation',()=>{
  const source='# A1-V001-1. Words\n\n[Слушать](a.mp3)\n\n| Единица | Значение | Модель |\n|---|---|---|\n| pen | ручка | a pen |\n\n### Новый контекст\nНапишите пример.\n\n<details>\n<summary>Ответ</summary>\nA pen.\n</details>';
  const x=compileLesson({id:'A1-V001-1',category:'лексика',source,resolve:x=>x});
- assert.equal(x.lexical,1);assert.equal(x.automatic,1);assert.equal(x.steps.find(s=>s.kind==='recall').answers[0],'pen');assert.ok(x.steps.some(s=>s.html?.includes('Напишите пример.')));assert.ok(x.steps.some(s=>s.html?.includes('<audio controls')));
+ assert.equal(x.lexical,1);assert.equal(x.automatic,1);assert.equal(x.steps.find(s=>s.kind==='recall').answers[0],'pen');assert.ok(x.steps.some(s=>s.html?.includes('Напишите пример.')));assert.equal(x.steps[0].kind,'intro');assert.ok(x.steps.findIndex(s=>s.kind==='word')<x.steps.findIndex(s=>s.kind==='listenWords'));assert.equal(x.steps.find(s=>s.kind==='listenWords').audio,'a.mp3');
 });
 test('headings inside hidden answer blocks do not become visible steps',()=>{
  const source='# Test\n\n### Вопросы\n1. Test?\n<details>\n<summary>Ключ</summary>\n### Secret\nanswer\n</details>\n### Перенос\nNew task';

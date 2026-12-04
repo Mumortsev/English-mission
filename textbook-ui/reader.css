@@ -13,3 +13,5 @@
 .quiz-passage{white-space:normal;background:#132725;border:1px solid #45655a;border-radius:12px;padding:15px;line-height:1.75;margin:16px 0}.quiz-item{margin:18px 0;padding-bottom:14px;border-bottom:1px solid var(--line)}.quiz-item label{font-size:16px;color:var(--text);line-height:1.5}.quiz-item input,.quiz-item select{font-size:17px}.quiz-item .feedback{margin:8px 0}.quiz-item input:disabled,.quiz-item select:disabled{opacity:.9}#quiz-retry{margin:8px 0}
 
 #quiz-form button:disabled{opacity:.5;cursor:not-allowed}#quiz-skip{margin-bottom:10px}
+
+.listen-word-list{display:grid;gap:8px}.listen-word-list>div{border:1px solid var(--line);border-radius:11px;padding:12px;display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 8px}.listen-word-list>div strong{color:var(--green);font-size:20px}.listen-word-list>div>span:nth-child(3),.listen-word-list p{grid-column:2;margin:0}.example-translation{font-size:16px!important;color:var(--muted)}

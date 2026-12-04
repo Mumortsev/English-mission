@@ -67,6 +67,7 @@ for(const [p,source] of contents){
   }
   if(lesson&&id!=='A1-001'){
     const data=compileLesson({id,category:categories.get(id),source,resolve:url=>resolve(p,url)});
+    if(data.steps[0].kind!=='intro')throw Error('Missing learning goal '+id);
     compiled.push({id,template:data.template,steps:data.steps.length,lexical:data.lexical,automatic:data.automatic});
     const next=i<seq.length-1?relative(out,page('course/'+seq[i+1].path)):home;
     const serialized=JSON.stringify(data).replace(/</g,'\\u003c');

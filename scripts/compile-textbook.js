@@ -1,6 +1,6 @@
 import {skillQuiz,quizTarget} from './skill-quizzes.js';
 // Compile canonical Markdown into ordered learning steps without inventing answer keys.
-import {renderMarkdown} from './textbook-markdown.js';
+import {renderMarkdown,esc} from './textbook-markdown.js';
 export const normalize=s=>String(s??'').normalize('NFC').trim().toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ');
 export const templateFor=category=>({'лексика':'vocabulary','языковая форма':'grammar','грамматическая практика':'practice','произношение':'pronunciation','интеграция навыков':'integrated','говорение':'speaking','письмо':'writing','углубление формы':'grammar','чтение':'reading','аудирование':'listening','повторение':'review','контроль':'assessment','комплексная практика':'integrated','итоговый контроль':'assessment'})[category]||'study';
 export function lexicalRows(source){
@@ -60,35 +60,67 @@ export function closedGrammar(source,core=false){
   return [{prompt,answer,why,number:n}];
  });
 }
+const guides={
+ vocabulary:['Выучите новые слова','Сначала разберитесь в значениях. Затем слушайте запись, глядя на слова, и повторяйте. В конце попробуйте вспомнить английские слова без подсказки.'],
+ grammar:['Разберитесь в правиле','Прочитайте объяснение и примеры. Затем выполните короткие задания и попробуйте использовать правило в новой ситуации.'],
+ practice:['Закрепите знакомое правило','Вспомните правило по примерам, выполните задания, затем сравните свои ответы с образцом.'],
+ pronunciation:['Научитесь различать звуки','Сначала прочитайте объяснение и послушайте образец. Затем выполните слуховое задание и повторите фразы вслух.'],
+ reading:['Поймите английский текст','Прочитайте текст, найдите нужные сведения и ответьте на вопросы. Не обязательно переводить каждое слово.'],
+ listening:['Поймите сообщение на слух','Сначала узнайте ситуацию и прочитайте вопросы. Затем послушайте запись и ответьте. Текст записи открывайте только после попытки.'],
+ speaking:['Потренируйтесь говорить','Прочитайте свою роль, подготовьтесь и отвечайте вслух. Сравните смысл своего ответа с образцом после попытки.'],
+ writing:['Напишите свой текст','Посмотрите на пример, разберите полезные выражения и напишите собственный ответ. Сравните его с критериями и образцом.'],
+ integrated:['Примените английский в ситуации','Прочитайте условие, выполните задания на понимание, затем попробуйте самостоятельно сказать или написать ответ.'],
+ review:['Вспомните изученное','Попробуйте выполнить задания без подсказок. Отметьте то, что забыли, и вернитесь к соответствующему материалу.'],
+ assessment:['Проверьте свои знания','Выполните задания без просмотра ответов. Ключи и критерии открывайте после попытки. Свободная речь и письмо требуют отдельной оценки.'],
+ study:['Разберите тему','Прочитайте цель и примеры, затем выполните задания по порядку.']
+};
+const firstExamples={"student":"Я студент(ка).","be":"Я здесь. Она здесь.","I":"Я здесь.","you":"Ты здесь. / Вы здесь.","he":"Он студент.","she":"Она студентка.","it":"Холодно.","we":"Мы здесь."};
+function cleanLearnerText(body){
+ return body.replace(/\s+— (?:используйте после проверки звучания|после проверки записи|после проверки звучания)\.?/gi,'')
+ .replace(/Не требуйте продуктивного владения ещё не введённой конструкцией\./g,'Пока не нужно самостоятельно строить такие предложения.')
+ .replace(/Закройте таблицу\./g,'Попробуйте вспомнить слова без подсказки.')
+ .replace(/Восстановите единицу по значению/g,'Вспомните английское слово по его переводу')
+ .replace(/английская единица/g,'английское слово')
+ .replace(/Для служебных слов используйте их только в целевой конструкции\./g,'Служебные слова повторяйте в изученных сочетаниях.')
+ .replace(/Источник упражнений: [^\n]+/g,'');
+}
 export function compileLesson({id,category,source,resolve}){
  const template=templateFor(category),sections=splitSource(source),steps=[];
+ const [headline,lead]=guides[template]||guides.study;
+ const topic=(source.match(/^# (.+)$/m)?.[1]||id).replace(/^A1-[A-Z0-9-]+\.\s*/,'');
+ const goal=sections.find(s=>/^(Цель|Результат)$/.test(s.title))?.body;
+ steps.push({kind:'intro',title:topic,headline,lead,html:goal?renderMarkdown(cleanLearnerText(goal),resolve):''});
+ let rows=[];
  if(template==='vocabulary'){
-  const rows=lexicalRows(source);
+  rows=lexicalRows(source);
   if(!rows.length)throw Error('Missing lexical table '+id);
+  const preparation=sections.filter(s=>/^Слова и формулы$/.test(s.title)).map(s=>s.body.split('\n').filter(l=>!l.trim().startsWith('|')).join('\n').trim()).filter(Boolean).join('\n\n');
+  if(id==='A1-V001-1')steps[0]={...steps[0],title:'Первые слова: я, ты, он, она',headline:'8 слов для знакомства',lead:'Вы научитесь узнавать и вспоминать восемь английских слов. Не нужно знать грамматику: сейчас достаточно понимать слова и готовые короткие фразы.',html:'<p>Если английские буквы пока незнакомы, начните с <a href="../../START_FROM_ZERO.html">подготовки с нуля</a>. Если можете читать латиницу, продолжайте.</p>'};
+  if(preparation)steps.push({kind:'study',title:'Как читать примеры',html:renderMarkdown(cleanLearnerText(preparation),resolve)});
+  for(const row of rows)steps.push({kind:'word',title:'Изучите слово',...row,translation:id==='A1-V001-1'?firstExamples[row.word]:undefined});
   const links=[...source.matchAll(/\[[^\]\n]+\]\(([^)]+\.mp3)\)/g)].map(m=>resolve(m[1])).filter(Boolean);
-  if(links.length)steps.push({kind:'study',title:'Послушайте слова и примеры',html:renderMarkdown(sections.flatMap(s=>s.body.split('\n').filter(l=>/\.mp3\)/.test(l))).join('\n'),resolve)});
-  for(const row of rows)steps.push({kind:'word',title:'Новое слово',...row});
-  for(const row of rows)steps.push({kind:'recall',title:'Вспомните английское слово',...row,answers:rows.filter(r=>r.meaning===row.meaning).map(r=>r.word)});
+  if(links.length)steps.push({kind:'listenWords',title:'Послушайте и повторите',audio:links[0],rows:rows.map(r=>({...r,translation:id==='A1-V001-1'?firstExamples[r.word]:undefined}))});
+  for(const row of rows)steps.push({kind:'recall',title:'Вспомните слово',...row,answers:rows.filter(r=>r.meaning===row.meaning).map(r=>r.word)});
  }
  const strict=template==='practice'||template==='grammar'?closedGrammar(source,template==='grammar'):[];
  const listenLinks=template==='listening'?[...source.matchAll(/^.*\.mp3\).*$/gm)]:[];
  const quiz=skillQuiz(id,source,resolve);let quizAdded=false;
  let lastReading='';
  for(const section of sections){
-  let body=section.body;
+  let body=cleanLearnerText(section.body);
+  if(/^(Цель|Результат)$/.test(section.title)&&section.body===goal)continue;
   if(template==='vocabulary'){
-   // The table and audio are shown in dedicated steps; retain every original practice and transfer.
+   if(/^Слова и формулы$/.test(section.title))continue;
    body=body.split('\n').filter(l=>!l.trim().startsWith('|')&&!/\.mp3\)/.test(l)).join('\n').trim();
   }
+  if(template==='listening'&&section.title==='Перед началом')body=body.split('\n').filter(l=>!/\.mp3\)/.test(l)).join('\n').trim();
   if(!body)continue;
   if(quiz&&quizTarget(id,section.title)){
    if(!quizAdded){steps.push(quiz);quizAdded=true;}
-   // Keep the source block as a follow-up reference, including its original explanations and keys.
    steps.push({kind:'check',title:'Разбор задания',html:renderMarkdown(body,resolve)});continue;
   }
   const target=(template==='practice'&&/^Проверка/.test(section.title))||(template==='grammar'&&/^Тренировка$/.test(section.title));
   if(target&&strict.length){
-   // Do not ask a learner to answer the same closed exercise twice.
    const nums=new Set(strict.map(q=>q.number));
    body=body.split('\n').filter(l=>{const m=/^(\d+)\.\s/.exec(l);return !m||!nums.has(m[1]);}).join('\n').trim();
   }
@@ -99,6 +131,6 @@ export function compileLesson({id,category,source,resolve}){
   if(target)for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
  }
  if(quiz&&!quizAdded)throw Error('Quiz not placed '+id);
- if(!steps.length)throw Error('Empty lesson '+id);
- return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.reduce((n,s)=>n+(['recall','closed'].includes(s.kind)?1:s.kind==='quiz'?s.items.length:0),0)};
+ if(steps.length<2)throw Error('Empty lesson '+id);
+ return {id,template,category,topic,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.reduce((n,s)=>n+(['recall','closed'].includes(s.kind)?1:s.kind==='quiz'?s.items.length:0),0)};
 }
