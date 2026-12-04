@@ -1605,7 +1605,11 @@
         "L-U06-026",
         "L-U06-027",
         "L-U06-028",
-        "L-U06-029"
+        "L-U06-029",
+        "L-U06-030",
+        "L-U06-031",
+        "L-U06-032",
+        "L-U06-033"
       ]
     }
   ],
@@ -18620,12 +18624,12 @@
       "expression": "for",
       "meaningRu": "в течение",
       "kind": "duration",
-      "band": "B1",
+      "band": "A1",
       "group": "B01",
-      "firstContext": "optional",
+      "firstContext": "cross-time",
       "targetMode": "production",
       "forms": [],
-      "example": "I've lived here for two months.",
+      "example": "I'm here for two days.",
       "source": "author_selection",
       "grammarLinks": [
         "G82"
@@ -18634,20 +18638,21 @@
       "reviewContexts": [
         "optional-transfer"
       ],
-      "exampleRu": "Я живу здесь уже два месяца.",
+      "exampleRu": "Я здесь на два дня.",
       "exampleStatus": "author_context_model_not_independent_task",
       "usagePattern": "Длительность или начало периода в указанной конструкции.",
       "reviewPolicy": "Изучить значение и форму, извлечь без ключа в новом контексте, затем отложенная проверка. Непроверенные каналы не засчитывать.",
       "contextUse": {
-        "example": "I've lived here for two months.",
-        "translation": "Я живу здесь уже два месяца.",
+        "example": "I'm here for two days.",
+        "translation": "Я здесь на два дня.",
         "role": "model_context_and_collocation_not_exhaustive"
       },
       "morphology": {
         "listedVariants": [],
         "policy": "form/variant list, not automatic productivity"
       },
-      "curriculumScope": "optional_extension"
+      "curriculumScope": "core_candidate",
+      "usageNote": "A1: длительность по существительному; Present Perfect с for — расширение B1 по G82.for."
     },
     {
       "id": "L-B01-002",
@@ -40743,7 +40748,8 @@
         ],
         "countability": "count"
       },
-      "curriculumScope": "core_candidate"
+      "curriculumScope": "core_candidate",
+      "usageNote": "Отдельное значение room как гостиничный номер; помещение — L-K04-005."
     },
     {
       "id": "L-U06-018",
@@ -41204,6 +41210,178 @@
         "policy": "form/variant list, not automatic productivity"
       },
       "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-030",
+      "expression": "it",
+      "meaningRu": "формальное подлежащее в обозначении времени",
+      "kind": "grammar",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "What time is it?",
+      "exampleRu": "Который час?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact grammatical function separate from lexical use",
+      "usagePattern": "Служебная функция в указанной конструкции; не обобщать на другие значения.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "What time is it?",
+        "translation": "Который час?",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [],
+        "policy": "forms by specific grammatical function"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-031",
+      "expression": "have",
+      "meaningRu": "вспомогательный have в Present Perfect",
+      "kind": "aux",
+      "band": "A2",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "has",
+        "have",
+        "had"
+      ],
+      "example": "Have you lost your key?",
+      "exampleRu": "Вы потеряли ключ?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact grammatical function separate from lexical use",
+      "usagePattern": "Служебная функция в указанной конструкции; не обобщать на другие значения.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "Have you lost your key?",
+        "translation": "Вы потеряли ключ?",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [
+          "has",
+          "have",
+          "had"
+        ],
+        "policy": "forms by specific grammatical function"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-032",
+      "expression": "be",
+      "meaningRu": "вспомогательный be в Continuous",
+      "kind": "aux",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "am",
+        "is",
+        "are",
+        "was",
+        "were",
+        "being"
+      ],
+      "example": "I am waiting.",
+      "exampleRu": "Я жду.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact grammatical function separate from lexical use",
+      "usagePattern": "Служебная функция в указанной конструкции; не обобщать на другие значения.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "I am waiting.",
+        "translation": "Я жду.",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [
+          "am",
+          "is",
+          "are",
+          "was",
+          "were",
+          "being"
+        ],
+        "policy": "forms by specific grammatical function"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-033",
+      "expression": "be",
+      "meaningRu": "вспомогательный be в пассиве",
+      "kind": "aux",
+      "band": "B1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "am",
+        "is",
+        "are",
+        "was",
+        "were",
+        "been"
+      ],
+      "example": "The room was cleaned.",
+      "exampleRu": "Номер убрали.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact grammatical function separate from lexical use",
+      "usagePattern": "Служебная функция в указанной конструкции; не обобщать на другие значения.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "The room was cleaned.",
+        "translation": "Номер убрали.",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [
+          "am",
+          "is",
+          "are",
+          "was",
+          "were",
+          "been"
+        ],
+        "policy": "forms by specific grammatical function"
+      },
+      "curriculumScope": "optional_extension"
     }
   ],
   "grammarBindings": [
