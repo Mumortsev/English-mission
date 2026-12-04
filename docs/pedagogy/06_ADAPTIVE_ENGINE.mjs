@@ -3,6 +3,8 @@ export const DAY=86400000;
 export function makeModel(spec){
  const T=spec.thresholds, M=new Map(spec.microProfiles.map(x=>[x.id,x])), L=new Map(spec.lexicalProfiles.map(x=>[x.id,x])), O=new Map(spec.outcomes.map(x=>[x.id,x])), E=new Map(spec.exits.map(x=>[x.id,x]));
  const canonical=id=>L.get(id)?.key??id;
+ const overlayCase=(path,id)=>spec.overlayCases[path]?.find(x=>x.id===id);
+ const knownOverlay=(path,id,version)=>version==="2.1-audit"&&!!overlayCase(path,id);
  const key=(id,modality,form="")=>[canonical(id),modality,form].join("|");
  const knownState=(s,now)=>s&&["independent","retained"].includes(s.status)&&s.dueAt>now;
  const state=(p,id,ch,form="")=>p[key(id,ch,form)];
@@ -86,7 +88,7 @@ export function makeModel(spec){
    if(!task.authorValidated||!task.fresh||!task.exactDependenciesComplete||!task.factKey||!task.contextKey)return false;
    if(task.target&&(!validModality(task.target.id,task.target.modality)||M.get(task.target.id)?.supportOnly))return false;
    if(task.target){const s=state(profile.skills,task.target.id,task.target.modality,task.target.form);if(s?.samples.some(x=>x.itemId===task.id||x.factKey===task.factKey))return false;}
-   if(spec.mandatoryOverlayPaths.includes(task.pathId)&&(!task.overlayCaseId||task.overlayVersion!=="2.1-audit"))return false;
+   if(spec.mandatoryOverlayPaths.includes(task.pathId)&&!knownOverlay(task.pathId,task.overlayCaseId,task.overlayVersion))return false;
    if(task.pathId==="S-TKT-01"&&task.copyPhase)return false;
    return task.dependencies.every(x=>dependencyReady(x,profile,now));
   }
@@ -108,11 +110,11 @@ export function makeModel(spec){
   const o=O.get(run.outcomeId);if(!o||o.credit!=="independent")return {status:"baseline_only",missing:[]};
   const missing=[],bad=[];
   if(!run.authorValidated||!run.fresh||!run.itemId||!run.contextKey||!run.factKey||!Number.isFinite(run.at)||run.diagnostic||run.answerLeak)return {status:"not_eligible",missing:[]};
-  if(spec.mandatoryOverlayPaths.includes(o.id)&&(run.overlayVersion!=="2.1-audit"||!run.overlayCaseId))return {status:"not_eligible",missing:[]};
+  if(spec.mandatoryOverlayPaths.includes(o.id)&&(!knownOverlay(o.id,run.overlayCaseId,run.overlayVersion)||overlayCase(o.id,run.overlayCaseId)?.branch!==run.branch))return {status:"not_eligible",missing:[]};
   if(run.outcomeId==="A201"&&run.branch!=="mismatch")return {status:"incomplete",missing:["I-oral:repair"],bad:[]};
   if(run.outcomeId==="A203"&&run.branch==="replacement_unavailable")return {status:"incomplete",missing:["L:bill"],bad:[]};
   if(run.outcomeId==="A203"&&!["clear","replacement_clear"].includes(run.branch))bad.push("unknown_branch");
-  if(o.requiresRepair&&!(run.repairObserved&&run.repairResolved))bad.push("repair_not_resolved");
+  if(o.requiresRepair&&!(run.repairObserved&&run.repairResolved)){if(run.repairTechnicalFailure)return {status:"incomplete",missing:["repair_unverified"],bad:[]};bad.push("repair_not_resolved");}
   for(const [ch,slots] of Object.entries(o.requirements))for(const slot of slots){
    const evidence=(run.observations??[]).filter(x=>x.modality===ch&&x.slot===slot);
    if(evidence.some(x=>x.semantic==="incorrect"&&classify({...x,targetId:"",fresh:true,itemId:run.itemId,contextKey:run.contextKey,factKey:run.factKey})==="incorrect")){bad.push(ch+":"+slot);continue;}
@@ -133,5 +135,29 @@ export function makeModel(spec){
   return now-accepted.at(-1).at>=T.reviewIntervalsDays[4]*DAY?"review_due":"retained";
  }
  function exitStatus(runs,now){const exits=Object.fromEntries([...E].map(([id,e])=>[id,outcomeStatus(e.outcomeId,runs,now)]));return {exits,allPassed:Object.values(exits).every(x=>x==="retained")};}
- return {canonical,key,profileAt,classify,dependencyReady,taskReady,nextTask,channelAvailable,diagnosticNext,gradeRun,outcomeStatus,exitStatus};
+ function technicalRoute(failures,cap,ch){if(!channelAvailable(ch,cap))return "offer_supported_story_or_other_channel";return failures>=T.maxTechnicalRetries?"offer_supported_story_or_voluntary_retry":"retry_with_neutral_feedback";}
+ function channelSummary(profile,id,ch,form=""){const s=state(profile.skills,id,ch,form);return {status:s?.status??"unseen",firstPass:s?.samples.filter(x=>x.firstPass).length??0,afterNaturalRepeat:s?.samples.filter(x=>!x.firstPass).length??0,unverified:s?.unverified??0};}
+ function skillStatus(id,componentContracts,observations,now){
+  const skill=spec.skills.find(x=>x.id===id);if(!skill)return {status:"unknown",components:{}};
+  const components={};
+  for(const c of skill.components){
+   const contract=componentContracts.find(x=>x.slot===c.slot&&x.authorValidated);
+   if(!contract||!contract.requiredModalities?.length||!contract.requiredModalities.every(x=>spec.modalities.includes(x))){components[c.slot]="unverified";continue;}
+   const channels=contract.requiredModalities.map(ch=>{
+    const candidates=observations.filter(x=>x.componentSlot===c.slot&&x.modality===ch&&x.at<=now&&c.evidencePaths.some(r=>r.pathId===x.pathId&&r.slot===x.sourceSlot)&&(!spec.mandatoryOverlayPaths.includes(x.pathId)||knownOverlay(x.pathId,x.overlayCaseId,x.overlayVersion))).sort((a,b)=>a.at-b.at);
+    let valid=[],failed=false;for(const x of candidates){const r=classify({...x,targetId:""});if(r==="incorrect"){valid=[];failed=true;}if(r==="correct"&&!valid.some(z=>z.itemId===x.itemId||z.factKey===x.factKey)){valid.push(x);failed=false;}}
+    if(!valid.length)return failed?"needs_repair":"unverified";
+    const delayed=valid.some((r,i)=>valid.slice(0,i).some(z=>r.at-z.at>=DAY*T.retentionMinDays&&r.contextKey!==z.contextKey));
+    return delayed?(now-valid.at(-1).at>=T.reviewIntervalsDays[4]*DAY?"review_due":"retained"):"provisional";
+   });
+   components[c.slot]=channels.every(x=>x==="retained")?"retained":channels.includes("needs_repair")?"needs_repair":channels.includes("review_due")?"review_due":channels.includes("unverified")?"unverified":"provisional";
+  }
+  const values=Object.values(components);return {components,status:values.every(x=>x==="retained")?"retained":values.includes("needs_repair")?"needs_repair":values.includes("review_due")?"review_due":values.includes("unverified")?"unverified":"provisional"};
+ }
+ function gateStatus(id,tasks,p,now,cap){
+  const gate=spec.gates.find(x=>x.id===id);if(!gate)return {story:false,independentTasks:[],reason:"unknown_gate"};
+  const independentTasks=tasks.filter(t=>gate.scopedPaths.includes(t.pathId)&&["independent","review"].includes(t.phase)&&["R","A1","A2","B1"].indexOf(t.band)<=["R","A1","A2","B1"].indexOf(gate.maxBand)&&taskReady(t,p,now,cap)).map(t=>t.id);
+  return {story:true,independentTasks,reason:independentTasks.length?"exact_ready_tasks":"supported_story_only"};
+ }
+ return {canonical,key,profileAt,classify,dependencyReady,taskReady,nextTask,channelAvailable,diagnosticNext,gradeRun,outcomeStatus,exitStatus,technicalRoute,channelSummary,skillStatus,gateStatus};
 }

@@ -63,7 +63,12 @@
     "pronunciation": "P is intelligibility of sampled material; can use shown text. Does not count as S; no accent penalty. Independent P requires calibrated blind intelligibility assessment.",
     "form": "Meaning can pass despite noncritical grammar error; grammar target itself requires correct target form. Wrong number, polarity, ingredient, identity, route or unresolved clarification cannot pass semantic slot.",
     "dependencies": "All required and one complete requiresAny route; recommended edges not gates. Use exact lexical meaning/form + evidence channel; parent graph not a gate. Introduction may expose future targets with support, independent assessment never before exact dependencies taught/verified. Diagnostics may probe target without teaching but never unlock dependent independent tasks without confirmed exact prerequisite.",
-    "coverage": "Stage07 must populate all required target/modality/context/slot/variant contracts; current reference examples not final playable tasks."
+    "coverage": "Stage07 must populate all required target/modality/context/slot/variant contracts; current reference examples not final playable tasks.",
+    "adapter": "Stage07 compiles immutable authored task contracts with exact source observations, channel, allowed H1, fact/context identity, expected semantic slots, alternatives and dependencies. Stage09 trusted adapter creates evidence from actual observed responses; never trust learner-supplied flags, provider confidence, or task completion alone. Reference model tests use fixtures, not a deployed verifier. New overlay variants require a revised validated registry, not arbitrary IDs.",
+    "skill": "Skill components are assessed separately per explicitly selected modality using source path+slot references. A component with no authored modality contract stays unverified. All required components and channels must be independently evidenced; no automatic skill status from outcome or story progress.",
+    "routing": "Prioritize due review and repair, then fresh verification, new lesson and story; max 3 reviews consecutively if other eligible work exists. After two technical failures offer switch to supported story/text or retry voluntarily; never treat failure as language error. An absent authored task is a stage07 coverage blocker, not automatic success.",
+    "exitH1": "H1 permitted only in an explicitly authored contract for a natural user-initiated clarification. A204/A205 permit this for required L; separate first-pass observations. A201 matching and A203 cancel are incomplete, not incorrect. For full outcome success require each required pair in same fresh run; no mixing facts across incompatible variants.",
+    "migration": "Existing PWA progress is not evidence in the new model; user may keep old story progress separately. Recompute new profile from versioned event ledger; don't silently map legacy XP to knowledge. Unknown schema version requires migration or quarantine."
   },
   "diagnostics": [
     {
@@ -31206,6 +31211,128 @@
       "Council of Europe CEFR Companion Volume 2020, stage01 source registry",
       "Dunlosky et al. 2013 Improving Students' Learning With Effective Learning Techniques (practice testing and distributed practice; exact intervals not derived)",
       "Cepeda et al. 2006 Distributed practice in verbal recall tasks (spacing principle; exact intervals not derived)"
+    ]
+  },
+  "overlayCases": {
+    "A201": [
+      {
+        "id": "A-match",
+        "visibleKey": "A",
+        "branch": "match"
+      },
+      {
+        "id": "A-mismatch",
+        "visibleKey": "A",
+        "branch": "mismatch"
+      },
+      {
+        "id": "B-match",
+        "visibleKey": "B",
+        "branch": "match"
+      },
+      {
+        "id": "B-mismatch",
+        "visibleKey": "B",
+        "branch": "mismatch"
+      }
+    ],
+    "A203": [
+      {
+        "id": "A-clear",
+        "visibleKey": "A",
+        "branch": "clear"
+      },
+      {
+        "id": "A-replacement_clear",
+        "visibleKey": "A",
+        "branch": "replacement_clear"
+      },
+      {
+        "id": "A-replacement_unavailable",
+        "visibleKey": "A",
+        "branch": "replacement_unavailable"
+      },
+      {
+        "id": "B-clear",
+        "visibleKey": "B",
+        "branch": "clear"
+      },
+      {
+        "id": "B-replacement_clear",
+        "visibleKey": "B",
+        "branch": "replacement_clear"
+      },
+      {
+        "id": "B-replacement_unavailable",
+        "visibleKey": "B",
+        "branch": "replacement_unavailable"
+      }
+    ],
+    "S-HOM-06": [
+      {
+        "id": "A-required",
+        "visibleKey": "A",
+        "branch": "required"
+      },
+      {
+        "id": "A-optional",
+        "visibleKey": "A",
+        "branch": "not_required"
+      },
+      {
+        "id": "B-required",
+        "visibleKey": "B",
+        "branch": "required"
+      },
+      {
+        "id": "B-optional",
+        "visibleKey": "B",
+        "branch": "not_required"
+      }
+    ],
+    "S-WRK-07": [
+      {
+        "id": "A-required",
+        "visibleKey": "A",
+        "branch": "required"
+      },
+      {
+        "id": "A-optional",
+        "visibleKey": "A",
+        "branch": "not_required"
+      },
+      {
+        "id": "B-required",
+        "visibleKey": "B",
+        "branch": "required"
+      },
+      {
+        "id": "B-optional",
+        "visibleKey": "B",
+        "branch": "not_required"
+      }
+    ],
+    "S-IND-06": [
+      {
+        "id": "A-required",
+        "visibleKey": "A",
+        "branch": "required"
+      },
+      {
+        "id": "A-optional",
+        "visibleKey": "A",
+        "branch": "not_required"
+      },
+      {
+        "id": "B-required",
+        "visibleKey": "B",
+        "branch": "required"
+      },
+      {
+        "id": "B-optional",
+        "visibleKey": "B",
+        "branch": "not_required"
+      }
     ]
   }
 }

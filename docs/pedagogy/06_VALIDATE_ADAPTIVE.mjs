@@ -12,7 +12,7 @@ const checks={
  skills:spec.skills.length===53&&spec.skills.every(x=>{const y=e.skills.find(z=>z.id===x.id);return y&&eq(x.components,y.components)&&eq(x.criticalSlots,y.criticalSlots)}),
  exits:spec.exits.length===5&&spec.exits.every(x=>e.exits.some(y=>x.id===y.id&&eq(x.criticalSlots,y.criticalSlots)&&eq(x.requiredModalities,y.requiredModalities))),
  gates:eq(spec.gates,e.gates)&&spec.gates.length===10,
- overlay:eq(spec.mandatoryOverlayPaths,a.families.map(x=>x.pathId))&&eq(spec.aliases,a.lexicalAliases),
+ overlay:eq(spec.mandatoryOverlayPaths,a.families.map(x=>x.pathId))&&eq(spec.aliases,a.lexicalAliases)&&a.families.every(f=>eq(spec.overlayCases[f.pathId].map(c=>c.id),f.cases.map(c=>c.id))),
  modalities:eq(spec.modalities,o.policy.modalities), baseline:spec.outcomes.filter(x=>x.credit==="baseline_only").length===2, optionalB1:spec.outcomes.filter(x=>x.band==="B1").every(x=>x.scope==="optional")
 };
 const tests=runTests(spec,makeModel,DAY), report={checks,tests,passed:[...Object.values(checks),...Object.values(tests)].every(Boolean),counts:{structural:Object.keys(checks).length,behavioral:Object.keys(tests).length},externalValidation:false};

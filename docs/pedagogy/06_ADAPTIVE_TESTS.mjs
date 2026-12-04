@@ -6,7 +6,7 @@ export function runTests(spec,makeModel,DAY){
  const status=(es,t,id="F01.hello",ch="S",form="")=>prof(es,t).skills[model.key(id,ch,form)]?.status;
  const lexev=(n,over={})=>ev(n,{targetId:"L-Z02-010",form:"better",modality:"W",actualMode:"authored_text",...over});
  const obs=(ch,slot,over={})=>({modality:ch,slot,support:"H0",verification:"verified",trustedAdapter:true,semantic:"correct",targetForm:"not_targeted",actualMode:ch==="L"?"audio_observation":ch==="R"?"reading_observation":ch==="W"?"authored_text":ch==="I-text"?"text_exchange":"recorded_speech",audioPlayed:true,answerHidden:true,calibratedVerifier:true,blindIntelligibility:true,consequentialExchange:true,...over});
- const run=(id,n,over={})=>{const o=spec.outcomes.find(x=>x.id===id);return {outcomeId:id,at:now+n*DAY,authorValidated:true,fresh:true,itemId:id+"i"+n,contextKey:id+"c"+n,factKey:id+"f"+n,repairObserved:true,repairResolved:true,overlayVersion:"2.1-audit",overlayCaseId:"fixture",branch:id==="A201"?"mismatch":"clear",observations:Object.entries(o.requirements).flatMap(([ch,ss])=>ss.map(s=>obs(ch,s,{actualMode:ch==="W"&&o.writingScope==="constrained_form_fill"?"constrained_form_fill":obs(ch,s).actualMode}))),...over};};
+ const run=(id,n,over={})=>{const o=spec.outcomes.find(x=>x.id===id);return {outcomeId:id,at:now+n*DAY,authorValidated:true,fresh:true,itemId:id+"i"+n,contextKey:id+"c"+n,factKey:id+"f"+n,repairObserved:true,repairResolved:true,overlayVersion:"2.1-audit",overlayCaseId:id==="A201"?"A-mismatch":id==="A203"?"A-clear":null,branch:id==="A201"?"mismatch":"clear",observations:Object.entries(o.requirements).flatMap(([ch,ss])=>ss.map(s=>obs(ch,s,{actualMode:ch==="W"&&o.writingScope==="constrained_form_fill"?"constrained_form_fill":obs(ch,s).actualMode}))),...over};};
  const baseTask={id:"t1",phase:"independent",band:"R",channels:["S"],dependencies:[],authorValidated:true,fresh:true,exactDependenciesComplete:true,contextKey:"new",factKey:"new",target:{id:"F01.hello",modality:"S"}};
  test("one_answer_provisional",()=>status([ev(1)])==="provisional");
  test("two_contexts_independent",()=>status([ev(1),ev(2)])==="independent");
@@ -64,8 +64,8 @@ export function runTests(spec,makeModel,DAY){
  test("missing_slot",()=>{const r=run("A201",1);r.observations=r.observations.filter(x=>x.slot!=="payment");return model.gradeRun(r).status==="incomplete"});
  test("wrong_slot",()=>{const r=run("A201",1);r.observations[0].semantic="incorrect";return model.gradeRun(r).status==="failed"});
  test("no_exit_from_text",()=>{const r=run("A201",1);r.observations.filter(x=>x.modality==="S").forEach(x=>x.actualMode="authored_text");return model.gradeRun(r).status==="incomplete"});
- test("taxi_match_partial",()=>model.gradeRun(run("A201",1,{branch:"match"})).status==="incomplete");
- test("food_cancel_partial",()=>model.gradeRun(run("A203",1,{branch:"replacement_unavailable"})).status==="incomplete");
+ test("taxi_match_partial",()=>model.gradeRun(run("A201",1,{branch:"match",overlayCaseId:"A-match"})).status==="incomplete");
+ test("food_cancel_partial",()=>model.gradeRun(run("A203",1,{branch:"replacement_unavailable",overlayCaseId:"A-replacement_unavailable"})).status==="incomplete");
  test("repair_unresolved",()=>model.gradeRun(run("A204",1,{repairResolved:false})).status==="failed");
  test("pronunciation_not_speech",()=>{const r=run("A110",1);r.observations[0].blindIntelligibility=false;return model.gradeRun(r).status==="incomplete"});
  test("pronunciation_sample_shown",()=>{const r=run("A110",1);r.observations[0].answerHidden=false;r.observations[0].imitation=true;return model.gradeRun(r).status==="complete"});
@@ -77,5 +77,15 @@ export function runTests(spec,makeModel,DAY){
  test("five_exits_non_compensatory",()=>!model.exitStatus([run("A201",1),run("A201",2)],now+3*DAY).allPassed);
  test("all_exits",()=>model.exitStatus(spec.exits.flatMap(x=>[run(x.outcomeId,1),run(x.outcomeId,2)]),now+3*DAY).allPassed);
  test("old_exit_due",()=>model.outcomeStatus("A201",[run("A201",1),run("A201",2)],now+40*DAY)==="review_due");
+ test("unknown_overlay_case_blocked",()=>!model.taskReady({...baseTask,pathId:"A201",overlayVersion:"2.1-audit",overlayCaseId:"invented"},prof([]),now,cap));
+ test("overlay_branch_mismatch",()=>model.gradeRun(run("A201",1,{overlayCaseId:"A-match"})).status==="not_eligible");
+ test("technical_repair_not_error",()=>model.gradeRun(run("A204",1,{repairResolved:false,repairTechnicalFailure:true})).status==="incomplete");
+ test("retry_limit",()=>model.technicalRoute(2,cap,"S")==="offer_supported_story_or_voluntary_retry");
+ test("no_audio_fallback",()=>model.technicalRoute(0,{...cap,audio:false},"L")==="offer_supported_story_or_other_channel");
+ test("first_pass_separate",()=>{const x=model.channelSummary(prof([ev(1),ev(2,{support:"H1",h1Allowed:true,naturalRepair:true,userInitiatedRepair:true,audibleFollowup:true})]),"F01.hello","S");return x.firstPass===1&&x.afterNaturalRepeat===1;});
+ test("skill_components_missing",()=>model.skillStatus("C001",[],[],now).status==="unverified");
+ test("skill_component_specific_source",()=>{const c=[{slot:"greeting",authorValidated:true,requiredModalities:["S"]},{slot:"farewell",authorValidated:true,requiredModalities:["S"]}];const es=[ev(1,{componentSlot:"greeting",sourceSlot:"greeting_thanks_farewell",pathId:"C001"}),ev(2,{at:now+2*DAY,componentSlot:"greeting",sourceSlot:"greeting_thanks_farewell",pathId:"C001"})];const s=model.skillStatus("C001",c,es,now+2*DAY);return s.components.greeting==="retained"&&s.components.farewell==="unverified";});
+ test("gate_story_not_mastery",()=>model.gateStatus("M0-TICKET",[],prof([]),now,cap).reason==="supported_story_only");
+ test("gate_scoped_task",()=>model.gateStatus("M0-TICKET",[{...baseTask,pathId:"S-TKT-01"}],prof([]),now,cap).independentTasks.length===1);
  return check;
 }
