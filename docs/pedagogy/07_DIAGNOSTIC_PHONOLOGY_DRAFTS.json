@@ -1,0 +1,827 @@
+{
+  "version": "0.8-draft",
+  "status": "diagnostic_and_phonology_probe_drafts",
+  "policy": {
+    "diagnostics": "Maximum 3 per axis, stop/advance by 06 thresholds; D08 only if D02,D03,D04,D06 exact baseline; unavailable channel = unverified/skip; no mastery credit. Exact dependencies and choice sets must be reviewed before deployment.",
+    "phonology": "Role/prompt learner-visible; targetForm and blindListenerKey evaluator-only; no accent penalty; no recording/reviewer = unverified; separate segment/form and meaning. Calibration and fresh retention samples remain open.",
+    "privacy": "All data fictional. No production ASR or audio claimed."
+  },
+  "axes": [
+    {
+      "axisId": "D01",
+      "order": 1,
+      "prerequisite": "none",
+      "routing": "Ошибки или «не знаю» → обучение буквам, сопоставление регистров, чтение/ввод имени; новый пример. Чтение и письмо разделять.",
+      "target": [
+        "R01",
+        "R04"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D01-1",
+          "factId": "DGFACT-D01-1",
+          "modality": "R",
+          "prompt": "Покажи строчные соответствия A, B, M, N, T, S.",
+          "stimulus": "a, n, s, b, t, m",
+          "hiddenKey": "a,b,m,n,t,s",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D01-2",
+          "factId": "DGFACT-D01-2",
+          "modality": "W",
+          "prompt": "Введи имя с пропуска, не исправляя написание.",
+          "stimulus": "LINA",
+          "hiddenKey": "LINA",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D01-3",
+          "factId": "DGFACT-D01-3",
+          "modality": "R",
+          "prompt": "Соотнеси m, t, a, s, n, b с прописными буквами.",
+          "stimulus": "T, N, A, M, B, S",
+          "hiddenKey": "M,T,A,S,N,B",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D02",
+      "order": 2,
+      "prerequisite": "none",
+      "routing": "Нет знания → ввод значения и формы; успешное узнавание не повышает продукцию.",
+      "target": [
+        "R02",
+        "A104"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D02-1",
+          "factId": "DGFACT-D02-1",
+          "modality": "R",
+          "prompt": "Выбери картинку, соответствующую надписи.",
+          "stimulus": "ticket",
+          "hiddenKey": "ticket (билет), а не паспорт или ключ",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D02-2",
+          "factId": "DGFACT-D02-2",
+          "modality": "R",
+          "prompt": "Выбери картинку, соответствующую надписи.",
+          "stimulus": "bag",
+          "hiddenKey": "bag (сумка), а не билет или телефон",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D02-3",
+          "factId": "DGFACT-D02-3",
+          "modality": "R",
+          "prompt": "Найди поле, соответствующее ярлыку.",
+          "stimulus": "city",
+          "hiddenKey": "поле города, а не даты или имени",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D03",
+      "order": 3,
+      "prerequisite": "none",
+      "routing": "Ошибки → слуховой контраст и повтор; без звука unverified.",
+      "target": [
+        "R02",
+        "A103"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D03-1",
+          "factId": "DGFACT-D03-1",
+          "modality": "L",
+          "prompt": "Выбери услышанный предмет из картинок: сумка, ключ, билет.",
+          "stimulus": "key",
+          "hiddenKey": "ключ",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D03-2",
+          "factId": "DGFACT-D03-2",
+          "modality": "L",
+          "prompt": "Выбери число из 13, 30, 3.",
+          "stimulus": "thirteen",
+          "hiddenKey": "13",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D03-3",
+          "factId": "DGFACT-D03-3",
+          "modality": "L",
+          "prompt": "Выбери предмет из картинок: вода, чай, хлеб.",
+          "stimulus": "tea",
+          "hiddenKey": "чай",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D04",
+      "order": 4,
+      "prerequisite": "none",
+      "routing": "Нет ответа → обучение местоимениям/форме; корректность формы и смысла раздельно.",
+      "target": [
+        "A102",
+        "A109"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D04-1",
+          "factId": "DGFACT-D04-1",
+          "modality": "W",
+          "prompt": "По карточке напиши, что сумка твоя.",
+          "stimulus": "Изображение собственной сумки, без английского образца.",
+          "hiddenKey": "my bag / This is my bag",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D04-2",
+          "factId": "DGFACT-D04-2",
+          "modality": "W",
+          "prompt": "Напиши, что билет принадлежит мужчине.",
+          "stimulus": "Изображение мужчины с билетом.",
+          "hiddenKey": "his ticket / It is his ticket",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D04-3",
+          "factId": "DGFACT-D04-3",
+          "modality": "W",
+          "prompt": "Напиши, что тебе нужна вода.",
+          "stimulus": "Смысловая карточка потребности в воде.",
+          "hiddenKey": "I need water / I want water (смысл); need отдельно для формы",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D05",
+      "order": 5,
+      "prerequisite": "none",
+      "routing": "Уверенная проверка → предварительное свидетельство; неоднозначность ASR → новая попытка/не проверено, не ошибка.",
+      "target": [
+        "R03",
+        "A102",
+        "A105"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D05-1",
+          "factId": "DGFACT-D05-1",
+          "modality": "S",
+          "prompt": "Представься по карточке.",
+          "stimulus": "Имя Luca, английского образца нет.",
+          "hiddenKey": "Luca; самостоятельная реплика представления",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D05-2",
+          "factId": "DGFACT-D05-2",
+          "modality": "S",
+          "prompt": "Скажи, что тебе нужен билет.",
+          "stimulus": "Изображение билета и потребности.",
+          "hiddenKey": "ticket request",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D05-3",
+          "factId": "DGFACT-D05-3",
+          "modality": "S",
+          "prompt": "Назови, где живёшь по роли.",
+          "stimulus": "Герой живёт в York.",
+          "hiddenKey": "York; личный факт",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D06",
+      "order": 6,
+      "prerequisite": "none",
+      "routing": "Нет понимания → короткое обучение и новый вопрос; не переносить результат текстового диалога в устный.",
+      "target": [
+        "A101",
+        "A107"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D06-1",
+          "factId": "DGFACT-D06-1",
+          "modality": "I-oral",
+          "prompt": "Ответь собеседнику по карточке (имя Erin, номер 21).",
+          "stimulus": "What's your name?",
+          "hiddenKey": "Erin; релевантный устный ответ",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D06-2",
+          "factId": "DGFACT-D06-2",
+          "modality": "I-oral",
+          "prompt": "Карточка: имя Rob, номер 36. Ответь на вопрос.",
+          "stimulus": "What's your number?",
+          "hiddenKey": "36; релевантный устный ответ",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D06-3",
+          "factId": "DGFACT-D06-3",
+          "modality": "I-oral",
+          "prompt": "В реплике NPC неразборчивое слово. Покажи, что не понял, дождись повтора.",
+          "stimulus": "[masked speech] → after learner request: Your ticket, please.",
+          "hiddenKey": "инициативный переспрос, затем реакция; не повторять автоматически",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D07",
+      "order": 7,
+      "prerequisite": "none",
+      "routing": "Маршрут по ошибочным полям, не общий возврат к началу.",
+      "target": [
+        "A104",
+        "A108"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D07-1",
+          "factId": "DGFACT-D07-1",
+          "modality": "R",
+          "prompt": "Найди время отправления.",
+          "stimulus": "York / 10:20 / Gate 3",
+          "hiddenKey": "10:20",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D07-2",
+          "factId": "DGFACT-D07-2",
+          "modality": "W",
+          "prompt": "Заполни два поля по вымышленной карточке.",
+          "stimulus": "Карточка: Nia Reed, 4 May; поля Name / Date",
+          "hiddenKey": "Nia Reed; 4 May",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D07-3",
+          "factId": "DGFACT-D07-3",
+          "modality": "R",
+          "prompt": "Найди пункт назначения.",
+          "stimulus": "Bath / 8:10 / Gate 5",
+          "hiddenKey": "Bath",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    },
+    {
+      "axisId": "D08",
+      "order": 8,
+      "prerequisite": "D02,D03,D04,D06 exact baseline; unavailable channel means skip D08, not fail",
+      "routing": "Только предварительная карта сильных навыков; освобождение от практики по точным зависимостям и повторной пробе, не объявлять весь A2.",
+      "target": [
+        "A201",
+        "A213",
+        "A214",
+        "A216"
+      ],
+      "probes": [
+        {
+          "id": "DG07-D08-1",
+          "factId": "DGFACT-D08-1",
+          "modality": "I-oral",
+          "prompt": "Попроси изменить назначенную встречу, выслушай альтернативу и подтверди.",
+          "stimulus": "Карточка: не можешь в 9. NPC после просьбы: How about eleven?",
+          "hiddenKey": "запрос переноса; 11; согласование",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D08-2",
+          "factId": "DGFACT-D08-2",
+          "modality": "R",
+          "prompt": "Прочитай сообщение, определи суть и время.",
+          "stimulus": "The shop is closed this morning. It opens at two.",
+          "hiddenKey": "закрыто утром; 14:00",
+          "credit": "baseline_only",
+          "authorValidated": false
+        },
+        {
+          "id": "DG07-D08-3",
+          "factId": "DGFACT-D08-3",
+          "modality": "W",
+          "prompt": "Напиши короткое сообщение по карточке.",
+          "stimulus": "Встреча в кафе отменена, предложи завтра в 5.",
+          "hiddenKey": "отмена; завтра 17:00; новое предложение",
+          "credit": "baseline_only",
+          "authorValidated": false
+        }
+      ]
+    }
+  ],
+  "phonology": [
+    {
+      "id": "PG07-P-W-V",
+      "targetId": "P-W-V",
+      "band": "A1",
+      "prompt": "Картинка воды; попроси воду.",
+      "targetForm": "water",
+      "blindListenerKey": "вода, не иной предмет",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-K05-001",
+          "form": "water",
+          "cue": "/w/"
+        },
+        {
+          "lexicalId": "L-K11-005",
+          "form": "very",
+          "cue": "/v/"
+        },
+        {
+          "lexicalId": "L-K02-021",
+          "form": "wait",
+          "cue": "/w/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-TH-UNVOICED",
+      "targetId": "P-TH-UNVOICED",
+      "band": "A1",
+      "prompt": "Карточка с тремя билетами; запроси это количество.",
+      "targetForm": "three",
+      "blindListenerKey": "3",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-P10-004",
+          "form": "three",
+          "cue": "/θ/"
+        },
+        {
+          "lexicalId": "L-K12-025",
+          "form": "tree",
+          "cue": "/t/"
+        },
+        {
+          "lexicalId": "L-H01-013",
+          "form": "free",
+          "cue": "/f/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-TH-VOICED",
+      "targetId": "P-TH-VOICED",
+      "band": "A1",
+      "prompt": "Укажи на ближайший предмет на сцене.",
+      "targetForm": "this",
+      "blindListenerKey": "ближний указанный предмет",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-A01-006",
+          "form": "they",
+          "cue": "/ð/"
+        },
+        {
+          "lexicalId": "L-C03-027",
+          "form": "day",
+          "cue": "/d/"
+        },
+        {
+          "lexicalId": "L-A02-001",
+          "form": "this",
+          "cue": "/ð/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-I-VOWELS",
+      "targetId": "P-I-VOWELS",
+      "band": "A1",
+      "prompt": "Карточка: место у окна; попроси его.",
+      "targetForm": "window seat",
+      "blindListenerKey": "место у окна",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-Z02-006",
+          "form": "live",
+          "cue": "/lɪv/"
+        },
+        {
+          "lexicalId": "L-K09-021",
+          "form": "leave",
+          "cue": "/liv/"
+        },
+        {
+          "lexicalId": "L-U01-001",
+          "form": "sit",
+          "cue": "/sɪt/"
+        },
+        {
+          "lexicalId": "L-A04-005",
+          "form": "seat",
+          "cue": "/sit/"
+        },
+        {
+          "lexicalId": "L-A04-006",
+          "form": "window seat",
+          "cue": "слово seat с /i/"
+        },
+        {
+          "lexicalId": "L-A04-007",
+          "form": "aisle seat",
+          "cue": "слово seat с /i/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-AE-E",
+      "targetId": "P-AE-E",
+      "band": "A1",
+      "prompt": "Изображение кровати в комнате; назови предмет.",
+      "targetForm": "bed",
+      "blindListenerKey": "кровать",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-K08-019",
+          "form": "bad",
+          "cue": "/bæd/"
+        },
+        {
+          "lexicalId": "L-K04-010",
+          "form": "bed",
+          "cue": "/bɛd/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bag",
+          "cue": "/bæɡ/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-FINAL-VOICING",
+      "targetId": "P-FINAL-VOICING",
+      "band": "A1",
+      "prompt": "Изображение сумки; назови предмет.",
+      "targetForm": "bag",
+      "blindListenerKey": "сумка",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-Z01-003",
+          "form": "back",
+          "cue": "/bæk/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bag",
+          "cue": "/bæɡ/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-CLUSTERS",
+      "targetId": "P-CLUSTERS",
+      "band": "A1",
+      "prompt": "Сцена: поворот налево; дай указание.",
+      "targetForm": "left",
+      "blindListenerKey": "налево",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-K07-007",
+          "form": "street",
+          "cue": "/str/"
+        },
+        {
+          "lexicalId": "L-K07-020",
+          "form": "straight",
+          "cue": "/str/"
+        },
+        {
+          "lexicalId": "L-K07-019",
+          "form": "left",
+          "cue": "/ft/"
+        }
+      ],
+      "sourceMicroIds": [
+        "G45.straight",
+        "G45.directions"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-TEEN-TENS",
+      "targetId": "P-TEEN-TENS",
+      "band": "R",
+      "prompt": "Цифровая карточка 40; продиктуй число.",
+      "targetForm": "forty",
+      "blindListenerKey": "40",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-P11-003",
+          "form": "thirteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-001",
+          "form": "thirty",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-P11-004",
+          "form": "fourteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-002",
+          "form": "forty",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-P11-005",
+          "form": "fifteen",
+          "cue": "последний слог с /n/"
+        },
+        {
+          "lexicalId": "L-P12-003",
+          "form": "fifty",
+          "cue": "первый слог"
+        }
+      ],
+      "sourceMicroIds": [
+        "F05.teens",
+        "F06.tens"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-PLURAL",
+      "targetId": "P-PLURAL",
+      "band": "A1",
+      "prompt": "Изображение двух сумок; назови предметы.",
+      "targetForm": "bags",
+      "blindListenerKey": "сумки во множественном числе",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-P01-003",
+          "form": "tickets",
+          "cue": "/s/"
+        },
+        {
+          "lexicalId": "L-P04-002",
+          "form": "bags",
+          "cue": "/z/"
+        },
+        {
+          "lexicalId": "L-K05-018",
+          "form": "sandwiches",
+          "cue": "/ɪz/"
+        }
+      ],
+      "sourceMicroIds": [
+        "G16.s",
+        "G16.es"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-WORD-STRESS",
+      "targetId": "P-WORD-STRESS",
+      "band": "A1",
+      "prompt": "Карточка с бронью; сообщи о ней.",
+      "targetForm": "I have a reservation",
+      "blindListenerKey": "есть бронь",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-P01-003",
+          "form": "ticket",
+          "cue": "первый слог"
+        },
+        {
+          "lexicalId": "L-K07-014",
+          "form": "hotel",
+          "cue": "второй слог"
+        },
+        {
+          "lexicalId": "L-H01-001",
+          "form": "reservation",
+          "cue": "слог с /veɪ/"
+        },
+        {
+          "lexicalId": "L-H01-017",
+          "form": "I have a reservation",
+          "cue": "в reservation ударный слог с /veɪ/"
+        }
+      ],
+      "sourceMicroIds": [],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-WEAK-FORMS",
+      "targetId": "P-WEAK-FORMS",
+      "band": "A1",
+      "prompt": "Изображение ключа; попроси его, не показывать английский текст.",
+      "targetForm": "key",
+      "blindListenerKey": "ключ",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-A08-003",
+          "form": "can",
+          "cue": "в нейтральной просьбе возможна слабая /kən/"
+        },
+        {
+          "lexicalId": "L-A02-005",
+          "form": "a",
+          "cue": "в нейтральной просьбе /ə/"
+        },
+        {
+          "lexicalId": "L-P04-004",
+          "form": "key",
+          "cue": "вершина фразы при запросе ключа"
+        },
+        {
+          "lexicalId": "L-P01-003",
+          "form": "ticket",
+          "cue": "вершина фразы при запросе билета"
+        }
+      ],
+      "sourceMicroIds": [
+        "G31.have"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-FACT-PROMINENCE",
+      "targetId": "P-FACT-PROMINENCE",
+      "band": "A1",
+      "prompt": "Карточка правильного номера 30, NPC ошибочно называет 20; исправь номер.",
+      "targetForm": "thirty",
+      "blindListenerKey": "30, не 20",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-P11-010",
+          "form": "twenty",
+          "cue": "часть исправленного числа"
+        },
+        {
+          "lexicalId": "L-P12-001",
+          "form": "thirty",
+          "cue": "часть исправленного числа"
+        },
+        {
+          "lexicalId": "L-K07-007",
+          "form": "street",
+          "cue": "контекст адреса"
+        }
+      ],
+      "sourceMicroIds": [
+        "F06.compound"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-NEGATION",
+      "targetId": "P-NEGATION",
+      "band": "A1",
+      "prompt": "Карточка: позвонить нельзя; сообщи это.",
+      "targetForm": "can't",
+      "blindListenerKey": "отрицательная возможность звонка",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-A08-003",
+          "form": "can",
+          "cue": "варианты с сильной и слабой формой"
+        },
+        {
+          "lexicalId": "L-A08-002",
+          "form": "can't",
+          "cue": "слово с отрицанием, выпуск /t/ зависит от контекста"
+        },
+        {
+          "lexicalId": "L-K02-031",
+          "form": "call",
+          "cue": "известное действие"
+        }
+      ],
+      "sourceMicroIds": [
+        "G30.cant"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-PHRASING",
+      "targetId": "P-PHRASING",
+      "band": "A1",
+      "prompt": "На новой карте сначала поворот налево, затем прямо; дай два указания.",
+      "targetForm": "left / straight",
+      "blindListenerKey": "налево, затем прямо",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-D01-005",
+          "form": "turn",
+          "cue": "начало команды"
+        },
+        {
+          "lexicalId": "L-K07-019",
+          "form": "left",
+          "cue": "существенное направление"
+        },
+        {
+          "lexicalId": "L-K07-020",
+          "form": "straight",
+          "cue": "существенное направление"
+        }
+      ],
+      "sourceMicroIds": [
+        "G45.directions",
+        "G45.straight"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    },
+    {
+      "id": "PG07-P-PAST-ED",
+      "targetId": "P-PAST-ED",
+      "band": "A2",
+      "prompt": "Карточка: вчера ждал автобус; сообщи о завершённом действии.",
+      "targetForm": "waited",
+      "blindListenerKey": "ждал; прошедшее действие",
+      "sourceExamples": [
+        {
+          "lexicalId": "L-E01-001",
+          "form": "booked",
+          "cue": "/t/"
+        },
+        {
+          "lexicalId": "L-K02-031",
+          "form": "called",
+          "cue": "/d/"
+        },
+        {
+          "lexicalId": "L-K02-021",
+          "form": "waited",
+          "cue": "/ɪd/"
+        }
+      ],
+      "sourceMicroIds": [
+        "G54.ed"
+      ],
+      "credit": "none_pending_calibration_and_dependencies",
+      "authorValidated": false
+    }
+  ]
+}
