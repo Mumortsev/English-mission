@@ -5,7 +5,7 @@
 | Этап | Документ | Статус |
 |---|---|---|
 | 01 | [Педагогическая архитектура v2.0](01_PEDAGOGICAL_ARCHITECTURE.md) · [34 цели](01_OUTCOME_CONTRACT.json) · [Приёмка](01_ARCHITECTURE_VALIDATION.md) | Принят владельцем 2026-12-04; 16/16 структурных проверок; внешняя валидация предстоит |
-| 02 | [Граф v2.0](02_GRAMMAR_DEPENDENCIES.md) · [354 микронавыка](02_GRAMMAR_MICROSKILLS.md) · [JSON](02_GRAMMAR_GRAPH.json) · [34 цели](02_GRAMMAR_CROSSWALK.json) · [проверка](02_GRAMMAR_VALIDATION.json) · [сверка источников](02_GRAMMAR_SOURCE_REVIEW.md) | Авторская спецификация готова, 50/50 проверок; построчная EGP-сверка не завершена |
+| 02 | [Граф v2.1](02_GRAMMAR_DEPENDENCIES.md) · [354 микронавыка](02_GRAMMAR_MICROSKILLS.md) · [JSON](02_GRAMMAR_GRAPH.json) · [34 цели](02_GRAMMAR_CROSSWALK.json) · [проверка](02_GRAMMAR_VALIDATION.json) · [матрица источников](02_GRAMMAR_LEVEL_REVIEW.json) | Авторская проектная спецификация завершена, 62/62 проверок; EGP не заявляется, внешний методист и пилот предстоят |
 | 03 | [Лексическая карта](03_LEXICAL_MAP.md) · [JSON](03_LEXICAL_MAP.json) · [проверка](03_LEXICAL_VALIDATION.json) | Проект, структурная проверка пройдена |
 | 04 | [Карта коммуникативных навыков](04_COMMUNICATIVE_MAP.md) · [JSON](04_COMMUNICATIVE_MAP.json) · [проверка](04_COMMUNICATIVE_VALIDATION.json)  · [Банк ситуаций](04_SITUATION_PORTFOLIO.md) | Проект и расширенный банк, структурная проверка пройдена |
 | 05 | [Методика аудирования и говорения](05_LISTENING_SPEAKING.md) · [Карта](05_ORAL_SKILL_MAP.json) · [Проверка](05_ORAL_VALIDATION.json) | Проект и структурное покрытие, без педагогической валидации |
