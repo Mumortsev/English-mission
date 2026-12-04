@@ -1,0 +1,3524 @@
+{
+  "version": "0.9-A1-author-source",
+  "status": "author_cues_and_answers_pending_exact_binding_validation",
+  "policy": "Actual authored roles and answers; rows in groups of three follow stage02 evidenceChannels order. No automatic independent credit; all line dependencies, semantic freshness, exact alternatives and delivery need review. Data includes evaluator answers; not directly served to learner.",
+  "counts": {
+    "microtargets": 68,
+    "channelObligations": 137,
+    "rows": 411
+  },
+  "targets": {
+    "G03.am": [
+      {
+        "context": "Сборы",
+        "role": "Представь себя полной формой. Имя на карточке: Ivy.",
+        "answer": "I am Ivy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Представь себя полной формой. Имя на карточке: Noah.",
+        "answer": "I am Noah.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Представь себя полной формой. Имя на карточке: Luca.",
+        "answer": "I am Luca.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Представь себя полной формой. Имя на карточке: Maya.",
+        "answer": "I am Maya.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Представь себя полной формой. Имя на карточке: Owen.",
+        "answer": "I am Owen.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Представь себя полной формой. Имя на карточке: Nina.",
+        "answer": "I am Nina.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G03.are": [
+      {
+        "context": "Сборы",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Milo.",
+        "answer": "You are Milo.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Liam.",
+        "answer": "You are Liam.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Eva.",
+        "answer": "You are Eva.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Zoe.",
+        "answer": "You are Zoe.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Theo.",
+        "answer": "You are Theo.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Подтверди личность собеседника, обращаясь к нему полной формой. Имя на карточке: Ella.",
+        "answer": "You are Ella.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G03.short": [
+      {
+        "context": "Сборы",
+        "role": "Представь себя сокращенной формой; имя Dana.",
+        "answer": "I'm Dana.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Подтверди личность собеседника сокращенной формой; имя Erin.",
+        "answer": "You're Erin.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Представь себя сокращенной формой; имя Lina.",
+        "answer": "I'm Lina.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Подтверди личность собеседника сокращенной формой; имя Max.",
+        "answer": "You're Max.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Представь себя сокращенной формой; имя Ava.",
+        "answer": "I'm Ava.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Подтверди личность собеседника сокращенной формой; имя Lea.",
+        "answer": "You're Lea.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G04.he": [
+      {
+        "context": "Сборы",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Rob.",
+        "answer": "He is Rob.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Ben.",
+        "answer": "He is Ben.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Tom.",
+        "answer": "He is Tom.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Liam.",
+        "answer": "He is Liam.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Noah.",
+        "answer": "He is Noah.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке мужчина. Назови его имя, говоря о нем. Имя на карточке: Max.",
+        "answer": "He is Max.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G04.she": [
+      {
+        "context": "Сборы",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Zoe.",
+        "answer": "She is Zoe.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Nina.",
+        "answer": "She is Nina.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Eva.",
+        "answer": "She is Eva.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Maya.",
+        "answer": "She is Maya.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Ella.",
+        "answer": "She is Ella.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке женщина. Назови ее имя, говоря о ней. Имя на карточке: Ava.",
+        "answer": "She is Ava.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G04.it": [
+      {
+        "context": "Остановка",
+        "role": "По карточке на улице холодно. Опиши погоду.",
+        "answer": "It is cold.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Улица",
+        "role": "По карточке на улице тепло. Опиши погоду.",
+        "answer": "It is warm.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Поездка",
+        "role": "По карточке на улице холодно. Опиши погоду.",
+        "answer": "It is cold.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письмо из города",
+        "role": "По карточке на улице тепло. Опиши погоду.",
+        "answer": "It is warm.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Дневник погоды",
+        "role": "По карточке на улице холодно. Опиши погоду.",
+        "answer": "It is cold.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение о поездке",
+        "role": "По карточке на улице тепло. Опиши погоду.",
+        "answer": "It is warm.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G05.we": [
+      {
+        "context": "Сборы",
+        "role": "Ты и друг: состояние «готов». Сообщи его.",
+        "answer": "We are ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Ты и друг: состояние «здесь». Сообщи его.",
+        "answer": "We are here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Ты и друг: состояние «устал». Сообщи его.",
+        "answer": "We are tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Ты и друг: состояние «занят». Сообщи его.",
+        "answer": "We are busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Ты и друг: состояние «голоден». Сообщи его.",
+        "answer": "We are hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Ты и друг: состояние «готов к новой встрече». Сообщи его.",
+        "answer": "We are ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G05.they": [
+      {
+        "context": "Сборы",
+        "role": "Двое других людей: состояние «готов». Сообщи его.",
+        "answer": "They are ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Двое других людей: состояние «здесь». Сообщи его.",
+        "answer": "They are here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Двое других людей: состояние «устал». Сообщи его.",
+        "answer": "They are tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Двое других людей: состояние «занят». Сообщи его.",
+        "answer": "They are busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Двое других людей: состояние «голоден». Сообщи его.",
+        "answer": "They are hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Двое других людей: состояние «готов к новой встрече». Сообщи его.",
+        "answer": "They are ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G06.this": [
+      {
+        "context": "Сборы",
+        "role": "Вещь рядом и принадлежит тебе: ключ. Укажи ее.",
+        "answer": "This is my key.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Вещь рядом и принадлежит тебе: книга. Укажи ее.",
+        "answer": "This is my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Вещь рядом и принадлежит тебе: паспорт. Укажи ее.",
+        "answer": "This is my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Вещь рядом и принадлежит тебе: кошелек. Укажи ее.",
+        "answer": "This is my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Вещь рядом и принадлежит тебе: чемодан. Укажи ее.",
+        "answer": "This is my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Вещь рядом и принадлежит тебе: рубашка. Укажи ее.",
+        "answer": "This is my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G06.that": [
+      {
+        "context": "Сборы",
+        "role": "Вещь далеко и принадлежит собеседнику: чемодан. Укажи ее.",
+        "answer": "That is your suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Вещь далеко и принадлежит собеседнику: рубашка. Укажи ее.",
+        "answer": "That is your shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Вещь далеко и принадлежит собеседнику: билет. Укажи ее.",
+        "answer": "That is your ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Вещь далеко и принадлежит собеседнику: сумка. Укажи ее.",
+        "answer": "That is your bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Вещь далеко и принадлежит собеседнику: телефон. Укажи ее.",
+        "answer": "That is your phone.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Вещь далеко и принадлежит собеседнику: зонт. Укажи ее.",
+        "answer": "That is your umbrella.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G07.a": [
+      {
+        "context": "Сборы",
+        "role": "Впервые называешь один неопределенный предмет: ключ. Назови с подходящим артиклем.",
+        "answer": "A key.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Впервые называешь один неопределенный предмет: книга. Назови с подходящим артиклем.",
+        "answer": "A book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Впервые называешь один неопределенный предмет: паспорт. Назови с подходящим артиклем.",
+        "answer": "A passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Впервые называешь один неопределенный предмет: кошелек. Назови с подходящим артиклем.",
+        "answer": "A wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Впервые называешь один неопределенный предмет: чемодан. Назови с подходящим артиклем.",
+        "answer": "A suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Впервые называешь один неопределенный предмет: рубашка. Назови с подходящим артиклем.",
+        "answer": "A shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G07.an": [
+      {
+        "context": "Сборы",
+        "role": "Впервые называешь одну единицу: яблоко. Назови с подходящим артиклем.",
+        "answer": "An apple.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Впервые называешь одну единицу: зонт. Назови с подходящим артиклем.",
+        "answer": "An umbrella.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Впервые называешь одну единицу: апельсин. Назови с подходящим артиклем.",
+        "answer": "An orange.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Впервые называешь одну единицу: яйцо. Назови с подходящим артиклем.",
+        "answer": "An egg.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Впервые называешь одну единицу: час. Назови с подходящим артиклем.",
+        "answer": "An hour.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Впервые называешь одну единицу: аэропорт. Назови с подходящим артиклем.",
+        "answer": "An airport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G08.need": [
+      {
+        "context": "Сборы",
+        "role": "По карточке тебе нужна твоя вещь (ключ). Сообщи это.",
+        "answer": "I need my key.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке тебе нужна твоя вещь (книга). Сообщи это.",
+        "answer": "I need my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке тебе нужна твоя вещь (паспорт). Сообщи это.",
+        "answer": "I need my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке тебе нужна твоя вещь (кошелек). Сообщи это.",
+        "answer": "I need my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке тебе нужна твоя вещь (чемодан). Сообщи это.",
+        "answer": "I need my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке тебе нужна твоя вещь (рубашка). Сообщи это.",
+        "answer": "I need my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G08.have": [
+      {
+        "context": "Сборы",
+        "role": "По карточке у тебя уже есть твоя вещь (книга). Сообщи это.",
+        "answer": "I have my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке у тебя уже есть твоя вещь (паспорт). Сообщи это.",
+        "answer": "I have my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке у тебя уже есть твоя вещь (кошелек). Сообщи это.",
+        "answer": "I have my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке у тебя уже есть твоя вещь (чемодан). Сообщи это.",
+        "answer": "I have my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке у тебя уже есть твоя вещь (рубашка). Сообщи это.",
+        "answer": "I have my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке у тебя уже есть твоя вещь (билет). Сообщи это.",
+        "answer": "I have my ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G08.want": [
+      {
+        "context": "Сборы",
+        "role": "По карточке ты хочешь получить твоя вещь (паспорт). Сообщи это.",
+        "answer": "I want my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке ты хочешь получить твоя вещь (кошелек). Сообщи это.",
+        "answer": "I want my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке ты хочешь получить твоя вещь (чемодан). Сообщи это.",
+        "answer": "I want my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке ты хочешь получить твоя вещь (рубашка). Сообщи это.",
+        "answer": "I want my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке ты хочешь получить твоя вещь (билет). Сообщи это.",
+        "answer": "I want my ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке ты хочешь получить твоя вещь (сумка). Сообщи это.",
+        "answer": "I want my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G09.need": [
+      {
+        "context": "Сборы",
+        "role": "По карточке герой нужен один предмет (книга), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке герой нужен один предмет (паспорт), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке герой нужен один предмет (кошелек), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке герой нужен один предмет (чемодан), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке герой нужен один предмет (рубашка), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке герой нужен один предмет (билет), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I need a ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G09.have": [
+      {
+        "context": "Сборы",
+        "role": "По карточке герой имеешь один предмет (паспорт), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке герой имеешь один предмет (кошелек), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке герой имеешь один предмет (чемодан), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке герой имеешь один предмет (рубашка), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке герой имеешь один предмет (билет), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке герой имеешь один предмет (сумка), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I have a bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G09.want": [
+      {
+        "context": "Сборы",
+        "role": "По карточке герой хочешь один предмет (кошелек), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке герой хочешь один предмет (чемодан), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке герой хочешь один предмет (рубашка), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке герой хочешь один предмет (билет), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке герой хочешь один предмет (сумка), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке герой хочешь один предмет (телефон), не конкретную уже известную вещь. Сообщи факт.",
+        "answer": "I want a phone.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G10.am": [
+      {
+        "context": "Сборы",
+        "role": "Сообщи о себе отрицательный факт: состояние «готов» не соответствует карточке.",
+        "answer": "I am not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Сообщи о себе отрицательный факт: состояние «здесь» не соответствует карточке.",
+        "answer": "I am not here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Сообщи о себе отрицательный факт: состояние «устал» не соответствует карточке.",
+        "answer": "I am not tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Сообщи о себе отрицательный факт: состояние «занят» не соответствует карточке.",
+        "answer": "I am not busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Сообщи о себе отрицательный факт: состояние «голоден» не соответствует карточке.",
+        "answer": "I am not hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Сообщи о себе отрицательный факт: состояние «готов к новой встрече» не соответствует карточке.",
+        "answer": "I am not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G10.is": [
+      {
+        "context": "Сборы",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «готов» не соответствует карточке.",
+        "answer": "He is not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «здесь» не соответствует карточке.",
+        "answer": "He is not here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «устал» не соответствует карточке.",
+        "answer": "He is not tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «занят» не соответствует карточке.",
+        "answer": "He is not busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «голоден» не соответствует карточке.",
+        "answer": "He is not hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Сообщи о мужчине отрицательный факт: состояние «готов к новой встрече» не соответствует карточке.",
+        "answer": "He is not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G10.are": [
+      {
+        "context": "Сборы",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «готов» не соответствует карточке.",
+        "answer": "You are not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «здесь» не соответствует карточке.",
+        "answer": "You are not here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «устал» не соответствует карточке.",
+        "answer": "You are not tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «занят» не соответствует карточке.",
+        "answer": "You are not busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «голоден» не соответствует карточке.",
+        "answer": "You are not hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Сообщи о собеседнике отрицательный факт: состояние «готов к новой встрече» не соответствует карточке.",
+        "answer": "You are not ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G11.am": [
+      {
+        "context": "Сборы",
+        "role": "Не знаешь, относится ли состояние «готов» к себе. Задай общий вопрос.",
+        "answer": "Am I ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Не знаешь, относится ли состояние «здесь» к себе. Задай общий вопрос.",
+        "answer": "Am I here?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Не знаешь, относится ли состояние «устал» к себе. Задай общий вопрос.",
+        "answer": "Am I tired?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Не знаешь, относится ли состояние «занят» к себе. Задай общий вопрос.",
+        "answer": "Am I busy?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Не знаешь, относится ли состояние «голоден» к себе. Задай общий вопрос.",
+        "answer": "Am I hungry?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Не знаешь, относится ли состояние «готов к новой встрече» к себе. Задай общий вопрос.",
+        "answer": "Am I ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G11.is": [
+      {
+        "context": "Сборы",
+        "role": "Не знаешь, относится ли состояние «готов» к мужчине. Задай общий вопрос.",
+        "answer": "Is he ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Не знаешь, относится ли состояние «здесь» к мужчине. Задай общий вопрос.",
+        "answer": "Is he here?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Не знаешь, относится ли состояние «устал» к мужчине. Задай общий вопрос.",
+        "answer": "Is he tired?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Не знаешь, относится ли состояние «занят» к мужчине. Задай общий вопрос.",
+        "answer": "Is he busy?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Не знаешь, относится ли состояние «голоден» к мужчине. Задай общий вопрос.",
+        "answer": "Is he hungry?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Не знаешь, относится ли состояние «готов к новой встрече» к мужчине. Задай общий вопрос.",
+        "answer": "Is he ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G11.are": [
+      {
+        "context": "Сборы",
+        "role": "Не знаешь, относится ли состояние «готов» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Не знаешь, относится ли состояние «здесь» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you here?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Не знаешь, относится ли состояние «устал» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you tired?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Не знаешь, относится ли состояние «занят» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you busy?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Не знаешь, относится ли состояние «голоден» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you hungry?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Не знаешь, относится ли состояние «готов к новой встрече» к собеседнике. Задай общий вопрос.",
+        "answer": "Are you ready?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G11.yes": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, I am.",
+        "stimulus": "Are you ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      }
+    ],
+    "G12.noam": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, I am not.",
+        "stimulus": "Are you ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      }
+    ],
+    "G12.nois": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, he isn't.",
+        "stimulus": "Is he ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      }
+    ],
+    "G12.noare": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, you aren't.",
+        "stimulus": "Am I ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.am"
+        ]
+      }
+    ],
+    "G11.yesis": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, she is.",
+        "stimulus": "Is she ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.is"
+        ]
+      }
+    ],
+    "G11.yesare": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» подтверждено. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "Yes, they are.",
+        "stimulus": "Are they ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      }
+    ],
+    "G12.nothey": [
+      {
+        "context": "Сборы",
+        "role": "По карточке состояние «готов» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По карточке состояние «здесь» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they here?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Встреча",
+        "role": "По карточке состояние «устал» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they tired?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По карточке состояние «занят» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they busy?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Записка",
+        "role": "По карточке состояние «голоден» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they hungry?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      },
+      {
+        "context": "Сообщение",
+        "role": "По карточке состояние «готов к новой встрече» отрицается. Дай короткий ответ со связкой, а не только да/нет.",
+        "answer": "No, they aren't.",
+        "stimulus": "Are they ready?",
+        "meaningKey": null,
+        "extraGrammar": [
+          "G11.are"
+        ]
+      }
+    ],
+    "G13.what": [
+      {
+        "context": "Сборы",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Не знаешь имени человека напротив. Спроси его имя.",
+        "answer": "What is your name?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G13.name": [
+      {
+        "context": "Сборы",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Dana.",
+        "answer": "My name is Dana.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Erin.",
+        "answer": "My name is Erin.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Milo.",
+        "answer": "My name is Milo.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Nia.",
+        "answer": "My name is Nia.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Rob.",
+        "answer": "My name is Rob.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Назови имя героя формулой «моё имя». Имя на карточке: Lea.",
+        "answer": "My name is Lea.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G14.where": [
+      {
+        "context": "Сборы",
+        "role": "Не можешь найти свою вещь (паспорт). Спроси, где она.",
+        "answer": "Where is my passport?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Не можешь найти свою вещь (кошелек). Спроси, где она.",
+        "answer": "Where is my wallet?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Не можешь найти свою вещь (чемодан). Спроси, где она.",
+        "answer": "Where is my suitcase?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Не можешь найти свою вещь (рубашка). Спроси, где она.",
+        "answer": "Where is my shirt?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Не можешь найти свою вещь (билет). Спроси, где она.",
+        "answer": "Where is my ticket?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Не можешь найти свою вещь (сумка). Спроси, где она.",
+        "answer": "Where is my bag?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G15.in": [
+      {
+        "context": "Сборы",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (сумка). Назови местоположение.",
+        "answer": "In my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (чемодан). Назови местоположение.",
+        "answer": "In my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (паспорт). Назови местоположение.",
+        "answer": "In my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (рубашка). Назови местоположение.",
+        "answer": "In my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (кошелек). Назови местоположение.",
+        "answer": "In my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На рисунке нужная вещь находится внутри твоего предмета (книга). Назови местоположение.",
+        "answer": "In my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G15.on": [
+      {
+        "context": "Сборы",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (сумка). Назови местоположение.",
+        "answer": "On my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (чемодан). Назови местоположение.",
+        "answer": "On my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (паспорт). Назови местоположение.",
+        "answer": "On my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (рубашка). Назови местоположение.",
+        "answer": "On my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (кошелек). Назови местоположение.",
+        "answer": "On my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На рисунке нужная вещь находится на поверхности твоего предмета (книга). Назови местоположение.",
+        "answer": "On my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G15.under": [
+      {
+        "context": "Сборы",
+        "role": "На рисунке нужная вещь находится под твоего предмета (сумка). Назови местоположение.",
+        "answer": "Under my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На рисунке нужная вещь находится под твоего предмета (чемодан). Назови местоположение.",
+        "answer": "Under my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На рисунке нужная вещь находится под твоего предмета (паспорт). Назови местоположение.",
+        "answer": "Under my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На рисунке нужная вещь находится под твоего предмета (рубашка). Назови местоположение.",
+        "answer": "Under my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На рисунке нужная вещь находится под твоего предмета (кошелек). Назови местоположение.",
+        "answer": "Under my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На рисунке нужная вещь находится под твоего предмета (книга). Назови местоположение.",
+        "answer": "Under my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G15.at": [
+      {
+        "context": "Сборы",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке герой находится у себя дома, не в движении. Назови местоположение.",
+        "answer": "At home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G15.clause": [
+      {
+        "context": "Сборы",
+        "role": "Твой ключ находится в твоей сумке.",
+        "answer": "My key is in my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Комната",
+        "role": "Твой телефон находится на твоей книге.",
+        "answer": "My phone is on my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": [
+          "G15.on"
+        ]
+      },
+      {
+        "context": "Камера хранения",
+        "role": "Твой паспорт находится внутри твоего чемодана.",
+        "answer": "My passport is in my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Твоя книга находится в твоей сумке.",
+        "answer": "My book is in my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Список вещей",
+        "role": "Твой кошелек находится под твоей сумкой.",
+        "answer": "My wallet is under my bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": [
+          "G15.under"
+        ]
+      },
+      {
+        "context": "Сборы дома",
+        "role": "Твой билет находится внутри твоего кошелька.",
+        "answer": "My ticket is in my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.s": [
+      {
+        "context": "Сборы",
+        "role": "Назови несколько предметов: телефоны.",
+        "answer": "phones.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Назови несколько предметов: книги.",
+        "answer": "books.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Назови несколько предметов: билеты.",
+        "answer": "tickets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Назови несколько предметов: кошельки.",
+        "answer": "wallets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Назови несколько предметов: рубашки.",
+        "answer": "shirts.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Назови несколько предметов: паспорта.",
+        "answer": "passports.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.es": [
+      {
+        "context": "Сборы",
+        "role": "Назови несколько предметов: автобусы.",
+        "answer": "buses.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Назови несколько предметов: стаканы.",
+        "answer": "glasses.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Назови несколько предметов: коробки.",
+        "answer": "boxes.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Назови несколько предметов: адреса.",
+        "answer": "addresses.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Назови несколько предметов: занятия.",
+        "answer": "classes.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Назови несколько предметов: автобусы.",
+        "answer": "buses.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.irreg": [
+      {
+        "context": "Сборы",
+        "role": "На картинке 3 ребенка/детей. Назови количество и группу людей.",
+        "answer": "three children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На картинке 4 ребенка/детей. Назови количество и группу людей.",
+        "answer": "four children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На картинке 5 ребенка/детей. Назови количество и группу людей.",
+        "answer": "five children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На картинке 6 ребенка/детей. Назови количество и группу людей.",
+        "answer": "six children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На картинке 7 ребенка/детей. Назови количество и группу людей.",
+        "answer": "seven children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На картинке 8 ребенка/детей. Назови количество и группу людей.",
+        "answer": "eight children.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G17.these": [
+      {
+        "context": "Сборы",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: телефоны.",
+        "answer": "These are my phones.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: книги.",
+        "answer": "These are my books.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: билеты.",
+        "answer": "These are my tickets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: кошельки.",
+        "answer": "These are my wallets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: рубашки.",
+        "answer": "These are my shirts.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Укажи близкие к тебе и принадлежащие тебе предметы: паспорта.",
+        "answer": "These are my passports.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G17.those": [
+      {
+        "context": "Сборы",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: книги.",
+        "answer": "Those are your books.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: билеты.",
+        "answer": "Those are your tickets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: кошельки.",
+        "answer": "Those are your wallets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: рубашки.",
+        "answer": "Those are your shirts.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: паспорта.",
+        "answer": "Those are your passports.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Укажи дальние предметы, принадлежащие собеседнику: чемоданы.",
+        "answer": "Those are your suitcases.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G18.the": [
+      {
+        "context": "Сборы",
+        "role": "Собеседники уже говорили об одном конкретном предмете (кошелек). Назови именно его с нужным артиклем.",
+        "answer": "The wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Собеседники уже говорили об одном конкретном предмете (чемодан). Назови именно его с нужным артиклем.",
+        "answer": "The suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Собеседники уже говорили об одном конкретном предмете (рубашка). Назови именно его с нужным артиклем.",
+        "answer": "The shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Собеседники уже говорили об одном конкретном предмете (билет). Назови именно его с нужным артиклем.",
+        "answer": "The ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Собеседники уже говорили об одном конкретном предмете (сумка). Назови именно его с нужным артиклем.",
+        "answer": "The bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Собеседники уже говорили об одном конкретном предмете (телефон). Назови именно его с нужным артиклем.",
+        "answer": "The phone.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G19.his": [
+      {
+        "context": "Сборы",
+        "role": "Предмет (ключ) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His key.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Предмет (книга) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Предмет (паспорт) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Предмет (кошелек) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Предмет (чемодан) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Предмет (рубашка) принадлежит одному мужчине. Назови принадлежность и предмет.",
+        "answer": "His shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G19.her": [
+      {
+        "context": "Сборы",
+        "role": "Предмет (книга) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Предмет (паспорт) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Предмет (кошелек) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Предмет (чемодан) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Предмет (рубашка) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Предмет (билет) принадлежит одной женщине. Назови принадлежность и предмет.",
+        "answer": "Her ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G19.our": [
+      {
+        "context": "Сборы",
+        "role": "Предмет (паспорт) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Предмет (кошелек) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Предмет (чемодан) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Предмет (рубашка) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Предмет (билет) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Предмет (сумка) принадлежит тебе и твоему другу вместе. Назови принадлежность и предмет.",
+        "answer": "Our bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G19.their": [
+      {
+        "context": "Сборы",
+        "role": "Предмет (кошелек) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Предмет (чемодан) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Предмет (рубашка) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Предмет (билет) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Предмет (сумка) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Предмет (телефон) принадлежит двум другим людям. Назови принадлежность и предмет.",
+        "answer": "Their phone.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G19.its": [
+      {
+        "context": "Автобус",
+        "role": "Укажи дверь автобуса как принадлежащую транспортному средству.",
+        "answer": "Its door.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Комната",
+        "role": "Укажи окно комнаты.",
+        "answer": "Its window.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Отель",
+        "role": "Укажи дверь здания.",
+        "answer": "Its door.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "План дома",
+        "role": "Укажи окно здания.",
+        "answer": "Its window.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Транспорт",
+        "role": "Укажи дверь поезда.",
+        "answer": "Its door.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Чертеж",
+        "role": "Укажи окно автобуса.",
+        "answer": "Its window.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G20.s": [
+      {
+        "context": "Сборы",
+        "role": "На карточке предмет (ключ) принадлежит Ivy. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Ivy's key.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке предмет (книга) принадлежит Noah. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Noah's book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке предмет (паспорт) принадлежит Luca. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Luca's passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке предмет (кошелек) принадлежит Maya. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Maya's wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке предмет (чемодан) принадлежит Owen. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Owen's suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке предмет (рубашка) принадлежит Nina. Назови имя владельца с притяжательной формой и предмет.",
+        "answer": "Nina's shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G21.pred": [
+      {
+        "context": "Сборы",
+        "role": "Уже известный предмет (ключ) большой. Опиши его полным предложением.",
+        "answer": "The key is big.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Уже известный предмет (книга) маленький. Опиши его полным предложением.",
+        "answer": "The book is small.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Уже известный предмет (паспорт) большой. Опиши его полным предложением.",
+        "answer": "The passport is big.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Уже известный предмет (кошелек) маленький. Опиши его полным предложением.",
+        "answer": "The wallet is small.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Уже известный предмет (чемодан) большой. Опиши его полным предложением.",
+        "answer": "The suitcase is big.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Уже известный предмет (рубашка) маленький. Опиши его полным предложением.",
+        "answer": "The shirt is small.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G21.attr": [
+      {
+        "context": "Сборы",
+        "role": "Впервые называешь один маленький предмет (кошелек). Назови с признаком перед существительным.",
+        "answer": "A small wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Впервые называешь один большой предмет (чемодан). Назови с признаком перед существительным.",
+        "answer": "A big suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Впервые называешь один маленький предмет (рубашка). Назови с признаком перед существительным.",
+        "answer": "A small shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Впервые называешь один большой предмет (билет). Назови с признаком перед существительным.",
+        "answer": "A big ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Впервые называешь один маленький предмет (сумка). Назови с признаком перед существительным.",
+        "answer": "A small bag.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Впервые называешь один большой предмет (телефон). Назови с признаком перед существительным.",
+        "answer": "A big phone.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G03.origin": [
+      {
+        "context": "Сборы",
+        "role": "По роли ты родом из Paris; сообщи происхождение.",
+        "answer": "I'm from Paris.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "По роли ты родом из London; сообщи происхождение.",
+        "answer": "I'm from London.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "По роли ты родом из Berlin; сообщи происхождение.",
+        "answer": "I'm from Berlin.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "По роли ты родом из Rome; сообщи происхождение.",
+        "answer": "I'm from Rome.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "По роли ты родом из Dublin; сообщи происхождение.",
+        "answer": "I'm from Dublin.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "По роли ты родом из Oslo; сообщи происхождение.",
+        "answer": "I'm from Oslo.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G04.itref": [
+      {
+        "context": "Сборы",
+        "role": "Собеседник указывает на уже упомянутый предмет (книга), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my book.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Собеседник указывает на уже упомянутый предмет (паспорт), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my passport.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Собеседник указывает на уже упомянутый предмет (кошелек), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my wallet.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Собеседник указывает на уже упомянутый предмет (чемодан), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my suitcase.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Собеседник указывает на уже упомянутый предмет (рубашка), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my shirt.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Собеседник указывает на уже упомянутый предмет (билет), который принадлежит тебе. Сообщи это.",
+        "answer": "It is my ticket.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G05.short": [
+      {
+        "context": "Сборы",
+        "role": "Карточка: ты вместе с другом в состоянии «готов». Скажи сокращенно.",
+        "answer": "We're ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Карточка: двое других людей в состоянии «здесь». Скажи сокращенно.",
+        "answer": "They're here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Карточка: ты вместе с другом в состоянии «устал». Скажи сокращенно.",
+        "answer": "We're tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Карточка: двое других людей в состоянии «занят». Скажи сокращенно.",
+        "answer": "They're busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Карточка: ты вместе с другом в состоянии «голоден». Скажи сокращенно.",
+        "answer": "We're hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Карточка: двое других людей в состоянии «готов к новой встрече». Скажи сокращенно.",
+        "answer": "They're ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G04.short": [
+      {
+        "context": "Сборы",
+        "role": "На карточке мужчина в состоянии «готов». Скажи сокращенно.",
+        "answer": "He's ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке женщина в состоянии «здесь». Скажи сокращенно.",
+        "answer": "She's here.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке мужчина в состоянии «устал». Скажи сокращенно.",
+        "answer": "He's tired.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке женщина в состоянии «занят». Скажи сокращенно.",
+        "answer": "She's busy.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке мужчина в состоянии «голоден». Скажи сокращенно.",
+        "answer": "He's hungry.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке женщина в состоянии «готов к новой встрече». Скажи сокращенно.",
+        "answer": "She's ready.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G14.plural": [
+      {
+        "context": "Сборы",
+        "role": "Спроси, где твои телефоны.",
+        "answer": "Where are my phones.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Спроси, где твои книги.",
+        "answer": "Where are my books.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Спроси, где твои билеты.",
+        "answer": "Where are my tickets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Спроси, где твои кошельки.",
+        "answer": "Where are my wallets.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Спроси, где твои рубашки.",
+        "answer": "Where are my shirts.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Спроси, где твои паспорта.",
+        "answer": "Where are my passports.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G13.who": [
+      {
+        "context": "Сборы",
+        "role": "Видишь незнакомца рядом. Спроси, кто это.",
+        "answer": "Who is this?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Видишь незнакомца далеко. Спроси, кто это.",
+        "answer": "Who is that?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Видишь незнакомца рядом. Спроси, кто это.",
+        "answer": "Who is this?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Видишь незнакомца далеко. Спроси, кто это.",
+        "answer": "Who is that?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Видишь незнакомца рядом. Спроси, кто это.",
+        "answer": "Who is this?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Видишь незнакомца далеко. Спроси, кто это.",
+        "answer": "Who is that?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.y": [
+      {
+        "context": "Карта",
+        "role": "На карте несколько городов. Напиши слово во множественном числе.",
+        "answer": "Cities.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Анкета",
+        "role": "В таблице несколько семей. Напиши слово во множественном числе.",
+        "answer": "Families.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "План поездки",
+        "role": "В списке пять городов. Напиши количество и предмет.",
+        "answer": "Five cities.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.men": [
+      {
+        "context": "Сборы",
+        "role": "На карточке 2 мужчин. Назови количество и группу.",
+        "answer": "two men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке 3 мужчин. Назови количество и группу.",
+        "answer": "three men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке 4 мужчин. Назови количество и группу.",
+        "answer": "four men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке 5 мужчин. Назови количество и группу.",
+        "answer": "five men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке 6 мужчин. Назови количество и группу.",
+        "answer": "six men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке 7 мужчин. Назови количество и группу.",
+        "answer": "seven men.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G16.women": [
+      {
+        "context": "Сборы",
+        "role": "На карточке 2 женщин. Назови количество и группу.",
+        "answer": "two women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "На карточке 3 женщин. Назови количество и группу.",
+        "answer": "three women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "На карточке 4 женщин. Назови количество и группу.",
+        "answer": "four women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "На карточке 5 женщин. Назови количество и группу.",
+        "answer": "five women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "На карточке 6 женщин. Назови количество и группу.",
+        "answer": "six women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "На карточке 7 женщин. Назови количество и группу.",
+        "answer": "seven women.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G18.zero": [
+      {
+        "context": "Сборы",
+        "role": "Говоришь в общем, что тебе нравится вода, не конкретная порция.",
+        "answer": "I like water.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Говоришь в общем, что тебе нравится молоко, не конкретная порция.",
+        "answer": "I like milk.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Говоришь в общем, что тебе нравится хлеб, не конкретная порция.",
+        "answer": "I like bread.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Говоришь в общем, что тебе нравится чай как напиток, не конкретная порция.",
+        "answer": "I like tea.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Говоришь в общем, что тебе нравится кофе как напиток, не конкретная порция.",
+        "answer": "I like coffee.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Говоришь в общем, что тебе нравится вода, не конкретная порция.",
+        "answer": "I like water.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G18.zeroplural": [
+      {
+        "context": "Сборы",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: яблоки.",
+        "answer": "I like apples.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: бананы.",
+        "answer": "I like bananas.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: апельсины.",
+        "answer": "I like oranges.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: яйца.",
+        "answer": "I like eggs.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: книги.",
+        "answer": "I like books.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Сообщи об общем предпочтении, а не о конкретных предметах: зонты.",
+        "answer": "I like umbrellas.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G18.places": [
+      {
+        "context": "После клуба",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "После работы",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "После прогулки",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Дневник",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "План дня",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сосед у двери",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Коллега на выходе",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Друг на улице",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Чат клуба",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Чат работы",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Чат поездки",
+        "role": "Покидаешь место и направляешься домой. Сообщи, куда идешь.",
+        "answer": "I go home.",
+        "stimulus": "Where?",
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G13.when": [
+      {
+        "context": "Сборы",
+        "role": "Уточняешь время события (рейс). Спроси, когда оно.",
+        "answer": "When is the flight?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Уточняешь время события (встреча). Спроси, когда оно.",
+        "answer": "When is the meeting?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Уточняешь время события (занятие). Спроси, когда оно.",
+        "answer": "When is the class?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Уточняешь время события (запись). Спроси, когда оно.",
+        "answer": "When is the appointment?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Уточняешь время события (рейс). Спроси, когда оно.",
+        "answer": "When is the flight?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Уточняешь время события (встреча). Спроси, когда оно.",
+        "answer": "When is the meeting?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G13.which": [
+      {
+        "context": "Сборы",
+        "role": "Есть два известных варианта (билет). Уточни, какой именно.",
+        "answer": "Which ticket?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Стойка регистрации",
+        "role": "Есть два известных варианта (автобус). Уточни, какой именно.",
+        "answer": "Which bus?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Встреча",
+        "role": "Есть два известных варианта (сумка). Уточни, какой именно.",
+        "answer": "Which bag?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Письменная карточка",
+        "role": "Есть два известных варианта (телефон). Уточни, какой именно.",
+        "answer": "Which phone?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Записка",
+        "role": "Есть два известных варианта (книга). Уточни, какой именно.",
+        "answer": "Which book?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      },
+      {
+        "context": "Сообщение",
+        "role": "Есть два известных варианта (комната). Уточни, какой именно.",
+        "answer": "Which room?",
+        "stimulus": null,
+        "meaningKey": null,
+        "extraGrammar": []
+      }
+    ],
+    "G08.havegot": [
+      {
+        "context": "Билет",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "I've got a bag.",
+        "stimulus": "I've got a bag.",
+        "meaningKey": "у говорящего есть сумка",
+        "extraGrammar": []
+      },
+      {
+        "context": "Ключи",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "She's got a key.",
+        "stimulus": "She's got a key.",
+        "meaningKey": "у женщины есть ключ",
+        "extraGrammar": []
+      },
+      {
+        "context": "Пропуск",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "We've got a ticket.",
+        "stimulus": "We've got a ticket.",
+        "meaningKey": "у группы есть билет",
+        "extraGrammar": []
+      },
+      {
+        "context": "Книга",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "He's got a book.",
+        "stimulus": "He's got a book.",
+        "meaningKey": "у мужчины есть книга",
+        "extraGrammar": []
+      },
+      {
+        "context": "Телефон",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "They've got a phone.",
+        "stimulus": "They've got a phone.",
+        "meaningKey": "у группы есть телефон",
+        "extraGrammar": []
+      },
+      {
+        "context": "Сборы",
+        "role": "Определи смысл сообщения об обладании.",
+        "answer": "I've got a passport.",
+        "stimulus": "I've got a passport.",
+        "meaningKey": "у говорящего есть паспорт",
+        "extraGrammar": []
+      }
+    ]
+  }
+}
