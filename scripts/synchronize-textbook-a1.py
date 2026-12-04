@@ -54,7 +54,7 @@ def check_extra(path):
         if target.endswith((".md",".mp3")) and not (path.parent/target).is_file():
             report["missing_audio_links" if target.endswith(".mp3") else "missing_markdown_links"].append([path.stem,target])
 extra=[p for p in (COURSE/"A1").glob("*.md") if p.stem not in ids]
-extra += [COURSE/"A1.md",COURSE/"A1_ASSESSMENT_GUIDE.md",COURSE/"A1_ACCEPTANCE.md",ROOT/"docs/textbook/START_FROM_ZERO.md",ROOT/"docs/textbook/audio/A1/README.md"]
+extra += [COURSE/"A1.md",COURSE/"A1_ASSESSMENT_GUIDE.md",COURSE/"A1_ACCEPTANCE.md",COURSE/"A1_SELF_STUDY.md",ROOT/"docs/textbook/START_FROM_ZERO.md",ROOT/"docs/textbook/audio/A1/README.md"]
 for path in extra: check_extra(path)
 report["extra_files_checked"]=len(extra)
 # Check planned audio against the same source collection used by generation.
@@ -63,7 +63,10 @@ audio_dir=ROOT/"docs/textbook/audio/A1"
 expected=runpy.run_path(str(ROOT/"scripts/generate-textbook-a1-audio.py"))["collect"]()
 audio_report=json.loads((audio_dir/"render-report.json").read_text(encoding="utf-8"))
 report["expected_audio"]=len(expected)
-report["published_audio"]=len(list(audio_dir.glob("*.mp3")))
+published={p.stem for p in audio_dir.glob("*.mp3")}
+report["published_audio"]=len(published)
+report["unexpected_audio"]=sorted(published-set(expected))
+report["unexpected_audio_report_entries"]=sorted(set(audio_report)-set(expected))
 report["missing_planned_audio"]=[]
 report["stale_or_invalid_audio"]=[]
 report["human_listening_pending"]=[]
@@ -78,7 +81,7 @@ for key,parts in sorted(expected.items()):
         report["stale_or_invalid_audio"].append(key)
     if rec.get("listening_review") != "approved":
         report["human_listening_pending"].append(key)
-report["technical_pass"]=not any(report[k] for k in ("missing_markdown_links","unbalanced_details","missing_audio_links","missing_planned_audio","stale_or_invalid_audio"))
+report["technical_pass"]=not any(report[k] for k in ("missing_markdown_links","unbalanced_details","missing_audio_links","missing_planned_audio","stale_or_invalid_audio","unexpected_audio","unexpected_audio_report_entries"))
 report["release_ready"]=False
 (COURSE/"A1_TECHNICAL_REPORT.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 print(json.dumps(report,ensure_ascii=False))

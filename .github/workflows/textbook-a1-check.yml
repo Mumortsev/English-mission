@@ -1,12 +1,16 @@
 name: Validate and synchronize A1 textbook
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Render textbook A1 audio']
+    types: [completed]
   push:
     branches: [main]
     paths:
       - 'scripts/synchronize-textbook-a1.py'
       - 'docs/textbook/course/A1_SEQUENCE.json'
       - 'docs/textbook/course/A1.md'
+      - 'docs/textbook/course/A1_*'
       - 'docs/textbook/course/A1/**'
       - 'docs/textbook/START_FROM_ZERO.md'
       - 'docs/textbook/audio/A1/**'
@@ -19,6 +23,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   verify:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
