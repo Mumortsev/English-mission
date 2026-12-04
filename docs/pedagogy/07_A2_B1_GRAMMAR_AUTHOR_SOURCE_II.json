@@ -676,27 +676,27 @@
     ],
     "G21.ed": [
       {
-        "role": "Опиши состояние человека: он скучает.",
+        "role": "Опиши собственное состояние по роли: ты скучает.",
         "answer": "I'm bored."
       },
       {
-        "role": "Опиши состояние человека: он заинтересован.",
+        "role": "Опиши собственное состояние по роли: ты заинтересован.",
         "answer": "I'm interested."
       },
       {
-        "role": "Опиши состояние человека: он устал.",
+        "role": "Опиши собственное состояние по роли: ты устал.",
         "answer": "I'm tired."
       },
       {
-        "role": "Опиши состояние человека: он взволнован.",
+        "role": "Опиши собственное состояние по роли: ты взволнован.",
         "answer": "I'm excited."
       },
       {
-        "role": "Опиши состояние человека: он обеспокоен.",
+        "role": "Опиши собственное состояние по роли: ты обеспокоен.",
         "answer": "I'm worried."
       },
       {
-        "role": "Опиши состояние человека: он удивлён.",
+        "role": "Опиши собственное состояние по роли: ты удивлён.",
         "answer": "I'm surprised."
       }
     ],
@@ -1730,51 +1730,51 @@
         "stimulus": "nineteen"
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 50. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say fifty?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "fifty"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "fifty"
         }
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 60. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say sixty?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "sixty"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "sixty"
         }
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 70. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say seventy?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "seventy"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "seventy"
         }
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 80. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say eighty?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "eighty"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "eighty"
         }
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 90. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say ninety?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "ninety"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "ninety"
         }
       },
       {
-        "role": "Сотрудник назвал число, которое ты услышал как 12. Уточни, верно ли расслышал.",
+        "role": "Выслушай или прочитай реплику NPC в требуемой модальности. Уточни число переспросом, не утверждая его как уже подтверждённый факт.",
         "answer": "Did you say twelve?",
         "stimulus": {
-          "event": "NPC gives potentially ambiguous number; clarifies only after learner question",
-          "audioScript": "twelve"
+          "event": "NPC gives a number; responds to clarification only after question",
+          "numberScript": "twelve"
         }
       }
     ],
