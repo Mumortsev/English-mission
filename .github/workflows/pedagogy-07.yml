@@ -27,3 +27,4 @@ jobs:
       - run: node docs/pedagogy/07_BUILD_REPAIR_EXITS.mjs
       - run: node docs/pedagogy/07_ACCEPTANCE_GATE.mjs
       - run: node docs/pedagogy/07_VALIDATE_DRAFTS.mjs
+      - run: node docs/pedagogy/07_VALIDATE_GRAMMAR_READINESS.mjs
