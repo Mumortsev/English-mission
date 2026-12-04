@@ -1,0 +1,7 @@
+C002|yes~no;repeat~repeat|L@@1@Phone?~Passport?^S@F02.yesno@1@Yes.~No.^L@F05.digits@2@Seven.~Five.^S@F02.repair@2@Sorry?~Sorry?^L@F05.digits@2@Seven.~Five.^A@@2@7~5
+C008|24~35;702~509;200~300|L@F06.compound@1@Twenty-four.~Thirty-five.^A@@1@24~35^S@F07.phone@2@Seven, zero, two.~Five, zero, nine.^S@F07.hundreds@3@Two hundred.~Three hundred.
+C020|taxi~ticket;York~Bath|L@G28.what@1@What do you need?~What do you need?^S@G09.need@1@I need a taxi.~I need a ticket.^S@G28.where@2@Where do you live?~Where do you live?^L@G22.base,G15.in@2@I live in York.~I live in Bath.^A@@2@York~Bath
+C035|coat~jacket;smaller~cheaper|S@G49.er,G21.pred@1,2@The coat is smaller than the jacket.~The jacket is cheaper than the coat.^A@@1,2@coat~jacket
+C040|do not open door~do not close window;call speaker~help speakers|L@G34.negative@1@Don't open the door.~Don't close the window.^L@G34.positive,G33.me~G34.positive,G33.us@2@Call me.~Help us.^A@@1,2@do not open door; call speaker~do not close window; help speakers^S@G34.positive,G33.me~G34.positive,G33.us@2@Help me.~Call us.
+C042|lost key~lost phone;call time~destination|S@G55.lose@1@I lost my key.~I lost my phone.^S@G57.when~G57.where@2@When did you call?~Where did you go?^L@G54.ed,G42.at~G55.go@2@I called at six.~I went to the hotel.^A@@2@6~hotel
+C049|went hotel then called~went station then called;booked room~booked ticket|S@G73.order,G55.go,G54.ed,G76.regular@1,2@First I went to the hotel. Then I called. I've booked a room.~First I went to the station. Then I called. I've booked a ticket.
