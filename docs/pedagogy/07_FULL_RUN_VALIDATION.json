@@ -1,0 +1,91 @@
+{
+  "status": "structural_full_run_candidate_validation_only",
+  "checks": [
+    {
+      "id": "24_unique_full_run_candidates",
+      "passed": true
+    },
+    {
+      "id": "component_referenced_once",
+      "passed": true
+    },
+    {
+      "id": "all_required_pairs_exact",
+      "passed": true
+    },
+    {
+      "id": "all_critical_facts_present",
+      "passed": true
+    },
+    {
+      "id": "observation_refs_resolve",
+      "passed": true
+    },
+    {
+      "id": "all_steps_unique_and_edges_valid",
+      "passed": true
+    },
+    {
+      "id": "listening_has_audio_before_action",
+      "passed": true
+    },
+    {
+      "id": "speaking_not_button",
+      "passed": true
+    },
+    {
+      "id": "interaction_has_npc_and_speech",
+      "passed": true
+    },
+    {
+      "id": "lexical_exact []",
+      "passed": true
+    },
+    {
+      "id": "grammar_known",
+      "passed": true
+    },
+    {
+      "id": "grammar_chapter_due",
+      "passed": true
+    },
+    {
+      "id": "lexical_chapter_due",
+      "passed": true
+    },
+    {
+      "id": "unique_actual_full_facts",
+      "passed": true
+    },
+    {
+      "id": "3_contexts_per_outcome",
+      "passed": true
+    },
+    {
+      "id": "no_automatic_credit",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "total": 16,
+  "runs": 24,
+  "outcomes": [
+    {
+      "id": "A202",
+      "runs": 6,
+      "contexts": 3
+    },
+    {
+      "id": "A209",
+      "runs": 12,
+      "contexts": 3
+    },
+    {
+      "id": "B101",
+      "runs": 6,
+      "contexts": 3
+    }
+  ],
+  "approvedIndependentRuns": 0,
+  "stageAccepted": false
+}
