@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "status": "design_draft_structural_checks_passed",
+  "version": "1.1",
+  "status": "legacy_catalog_under_revision",
   "foundation": "01_PEDAGOGICAL_ARCHITECTURE.md",
   "grammar": "02_GRAMMAR_GRAPH.json",
   "lexicon": "03_LEXICAL_MAP.json",
@@ -2177,22 +2177,21 @@
       ],
       "grammarIds": [
         "G78",
-        "G79",
-        "G81"
+        "G81",
+        "G45",
+        "G28"
       ],
       "lexicalIds": [
+        "L-P09-005",
+        "L-K07-014",
+        "L-K07-011",
+        "L-A03-002",
         "L-E09-005",
         "L-E09-017",
         "L-K09-018",
-        "L-K07-015",
-        "L-S01-018",
-        "L-Z02-007",
-        "L-E09-006",
-        "L-E09-007",
-        "L-E09-008",
-        "L-K02-016",
-        "L-K07-014",
-        "L-A03-002"
+        "L-U03-041",
+        "L-U06-008",
+        "L-K07-007"
       ],
       "modalities": [
         "I",
@@ -2200,7 +2199,7 @@
         "S"
       ],
       "title": "Уточнить маршрут или план при изменении условий",
-      "model": "Could you tell me where the hotel is?",
+      "model": "Excuse me. Where is the hotel?",
       "training": "Новая карта, непредсказуемое изменение транспорта, отдельные формы.",
       "transfer": "Другой адрес, закрытая точка, условный альтернативный маршрут.",
       "success": "Получена точная информация, выбран рабочий альтернативный путь.",
@@ -2212,7 +2211,19 @@
         "spokenEvidence": "only_if_audio_captured_and_validated",
         "fallback": "supported_story_or_text_with_unverified_modalities",
         "modelStatus": "illustrative_not_executable",
-        "newFactsRequired": true
+        "newFactsRequired": true,
+        "microTargetIds": [
+          "G81.chunk",
+          "G78.if",
+          "G45.across",
+          "G28.how"
+        ],
+        "excludedFromA2": [
+          "G81.embedded",
+          "G79.who",
+          "G79.which",
+          "G79.that"
+        ]
       }
     },
     {
@@ -2571,7 +2582,8 @@
         "destination",
         "address",
         "price",
-        "repair"
+        "repair",
+        "payment"
       ],
       "variation": "новый адрес, сумма, голос, порядок уточнений"
     },
@@ -2688,5 +2700,7 @@
       "Lexical map and grammar map have not undergone full external ELT expert or learner validation. Audio, ASR and scoring not implemented."
     ],
     "releaseReady": false
-  }
+  },
+  "componentContract": "04_COMPONENT_CONTRACT_V2.json",
+  "legacyPolicy": "Parent grammar IDs and lexical pools are compatibility metadata only. For the stage 04 revision see componentContract; no independent credit until exact turn-level dependency audit."
 }
