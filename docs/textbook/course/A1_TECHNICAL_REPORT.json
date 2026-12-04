@@ -18,81 +18,14 @@
   },
   "navigation_checked": 286,
   "missing_markdown_links": [],
-  "missing_audio_links": [
-    [
-      "A1-R01",
-      "../../audio/A1/A1-LISTEN-R01.mp3"
-    ],
-    [
-      "A1-R03",
-      "../../audio/A1/A1-LISTEN-R03.mp3"
-    ],
-    [
-      "A1-R04",
-      "../../audio/A1/A1-LISTEN-R04.mp3"
-    ],
-    [
-      "A1-R02",
-      "../../audio/A1/A1-LISTEN-R02.mp3"
-    ],
-    [
-      "A1-R05",
-      "../../audio/A1/A1-LISTEN-R05.mp3"
-    ],
-    [
-      "A1-R06",
-      "../../audio/A1/A1-LISTEN-R06.mp3"
-    ],
-    [
-      "A1-R07",
-      "../../audio/A1/A1-LISTEN-R07.mp3"
-    ],
-    [
-      "A1-R08",
-      "../../audio/A1/A1-LISTEN-R08.mp3"
-    ],
-    [
-      "A1-R09",
-      "../../audio/A1/A1-LISTEN-R09.mp3"
-    ],
-    [
-      "A1-R10",
-      "../../audio/A1/A1-LISTEN-R10.mp3"
-    ],
-    [
-      "A1-R11",
-      "../../audio/A1/A1-LISTEN-R11.mp3"
-    ],
-    [
-      "A1-R12",
-      "../../audio/A1/A1-LISTEN-R12.mp3"
-    ]
-  ],
+  "missing_audio_links": [],
   "unbalanced_details": [],
   "status": "technical checks only; independent language and audio review pending",
   "extra_files_checked": 9,
   "expected_audio": 238,
-  "published_audio": 226,
-  "missing_planned_audio": [
-    "A1-LISTEN-R01",
-    "A1-LISTEN-R02",
-    "A1-LISTEN-R03",
-    "A1-LISTEN-R04",
-    "A1-LISTEN-R05",
-    "A1-LISTEN-R06",
-    "A1-LISTEN-R07",
-    "A1-LISTEN-R08",
-    "A1-LISTEN-R09",
-    "A1-LISTEN-R10",
-    "A1-LISTEN-R11",
-    "A1-LISTEN-R12"
-  ],
-  "stale_or_invalid_audio": [
-    "A1-PH04",
-    "A1-PH04-MODEL",
-    "A1-SOUND-019",
-    "A1-SOUND-029"
-  ],
+  "published_audio": 238,
+  "missing_planned_audio": [],
+  "stale_or_invalid_audio": [],
   "human_listening_pending": [
     "A1-001-PLUS-1",
     "A1-001-PLUS-2",
@@ -333,6 +266,6 @@
     "Z03-TEST",
     "Z04-TEST"
   ],
-  "technical_pass": false,
+  "technical_pass": true,
   "release_ready": false
 }
