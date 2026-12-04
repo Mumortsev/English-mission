@@ -1,0 +1,2742 @@
+{
+  "version": "0.8-draft",
+  "foundationCommit": "0739ed7ac0a9d12c1085dd73e85281233caa7d13",
+  "status": "authored_scenario_drafts_not_independent_credit",
+  "policy": {
+    "visibility": "role is learner-facing; stimulus split by modality and reveal order before runtime; observations are hidden evaluator key; not executable; no answer shown before observation",
+    "readiness": "exact grammar/lexical dependencies and comparison with earlier facts are mandatory before registration; chapter placement alone does not grant readiness",
+    "review": "semantic review, exact dependencies, alternative answers, negative branches and trusted adapter remain open; no change to 06 or acceptance gate"
+  },
+  "cases": [
+    {
+      "id": "O07-R03-1",
+      "outcomeId": "R03",
+      "chapter": 1,
+      "contextId": "CTX07-R03-1",
+      "factId": "FACT07-R03-1",
+      "context": "Кружок рисования",
+      "role": "Ты Майя, впервые встретила участника.",
+      "stimulus": "Hello!",
+      "deliveryRule": "S: самостоятельное представление; затем NPC приветствует, I-oral: ответ в диалоге; приветствие по ситуации, не дословная копия.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "name",
+          "expectedMeaning": "Maya"
+        },
+        {
+          "modality": "S",
+          "slot": "greeting",
+          "expectedMeaning": "hello"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "greeting",
+          "expectedMeaning": "hello"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "greeting"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-R03-2",
+      "outcomeId": "R03",
+      "chapter": 1,
+      "contextId": "CTX07-R03-2",
+      "factId": "FACT07-R03-2",
+      "context": "Встреча соседей",
+      "role": "Ты Лео, встретил нового соседа.",
+      "stimulus": "Hi!",
+      "deliveryRule": "S: самостоятельное представление; затем NPC приветствует, I-oral: ответ в диалоге; приветствие по ситуации, не дословная копия.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "name",
+          "expectedMeaning": "Leo"
+        },
+        {
+          "modality": "S",
+          "slot": "greeting",
+          "expectedMeaning": "hi"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "greeting",
+          "expectedMeaning": "hi"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "greeting"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-R03-3",
+      "outcomeId": "R03",
+      "chapter": 1,
+      "contextId": "CTX07-R03-3",
+      "factId": "FACT07-R03-3",
+      "context": "Библиотека",
+      "role": "Ты Нина, подошла к стойке.",
+      "stimulus": "Good morning!",
+      "deliveryRule": "S: самостоятельное представление; затем NPC приветствует, I-oral: ответ в диалоге; приветствие по ситуации, не дословная копия.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "name",
+          "expectedMeaning": "Nina"
+        },
+        {
+          "modality": "S",
+          "slot": "greeting",
+          "expectedMeaning": "good morning"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "greeting",
+          "expectedMeaning": "good morning"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "greeting"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-R04-1",
+      "outcomeId": "R04",
+      "chapter": 0,
+      "contextId": "CTX07-R04-1",
+      "factId": "FACT07-R04-1",
+      "context": "Киоск билетов",
+      "role": "Выбери билет в одну сторону и введи имя Ava.",
+      "stimulus": "One way / Return",
+      "deliveryRule": "R: выбрать тип билета по тексту; W: ввести имя с ролевой карточки; перестановка вариантов.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "trip_type",
+          "expectedMeaning": "One way"
+        },
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Ava"
+        }
+      ],
+      "criticalSlots": [
+        "trip_type",
+        "name"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-R04-2",
+      "outcomeId": "R04",
+      "chapter": 0,
+      "contextId": "CTX07-R04-2",
+      "factId": "FACT07-R04-2",
+      "context": "Билет на автобус",
+      "role": "Выбери билет туда и обратно; имя Noah.",
+      "stimulus": "Return / One way",
+      "deliveryRule": "R: выбрать тип билета по тексту; W: ввести имя с ролевой карточки; перестановка вариантов.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "trip_type",
+          "expectedMeaning": "Return"
+        },
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Noah"
+        }
+      ],
+      "criticalSlots": [
+        "trip_type",
+        "name"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-R04-3",
+      "outcomeId": "R04",
+      "chapter": 0,
+      "contextId": "CTX07-R04-3",
+      "factId": "FACT07-R04-3",
+      "context": "Билет на поезд",
+      "role": "Нужна поездка в одну сторону; имя Mia.",
+      "stimulus": "Return / One way",
+      "deliveryRule": "R: выбрать тип билета по тексту; W: ввести имя с ролевой карточки; перестановка вариантов.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "trip_type",
+          "expectedMeaning": "One way"
+        },
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Mia"
+        }
+      ],
+      "criticalSlots": [
+        "trip_type",
+        "name"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A101-1",
+      "outcomeId": "A101",
+      "chapter": 11,
+      "contextId": "CTX07-A101-1",
+      "factId": "FACT07-A101-1",
+      "context": "Стойка регистрации",
+      "role": "Карточка героя: имя Eva, номер 24.",
+      "stimulus": "What's your name?",
+      "deliveryRule": "L: определить, какой факт запрошен, не транскрипция; I-oral: ответить на вопрос значением из карточки.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "requested_fact",
+          "expectedMeaning": "name"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "requested_fact",
+          "expectedMeaning": "Eva"
+        }
+      ],
+      "criticalSlots": [
+        "requested_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A101-2",
+      "outcomeId": "A101",
+      "chapter": 11,
+      "contextId": "CTX07-A101-2",
+      "factId": "FACT07-A101-2",
+      "context": "Гардероб",
+      "role": "Карточка: имя Ben, номер 37.",
+      "stimulus": "What's your number?",
+      "deliveryRule": "L: определить, какой факт запрошен, не транскрипция; I-oral: ответить на вопрос значением из карточки.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "requested_fact",
+          "expectedMeaning": "number"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "requested_fact",
+          "expectedMeaning": "37"
+        }
+      ],
+      "criticalSlots": [
+        "requested_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A101-3",
+      "outcomeId": "A101",
+      "chapter": 11,
+      "contextId": "CTX07-A101-3",
+      "factId": "FACT07-A101-3",
+      "context": "Кафе",
+      "role": "Карточка: живёшь в Bristol, зовут Sam.",
+      "stimulus": "Where do you live?",
+      "deliveryRule": "L: определить, какой факт запрошен, не транскрипция; I-oral: ответить на вопрос значением из карточки.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "requested_fact",
+          "expectedMeaning": "place"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "requested_fact",
+          "expectedMeaning": "Bristol"
+        }
+      ],
+      "criticalSlots": [
+        "requested_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A102-1",
+      "outcomeId": "A102",
+      "chapter": 9,
+      "contextId": "CTX07-A102-1",
+      "factId": "FACT07-A102-1",
+      "context": "Соседка",
+      "role": "Карточка: Lina; её сумка зелёная.",
+      "stimulus": "Представь человека и скажи, кому принадлежит сумка.",
+      "deliveryRule": "S: назвать личность и явно связать вещь с владельцем; допускаются эквивалентные формулировки.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "identity",
+          "expectedMeaning": "Lina"
+        },
+        {
+          "modality": "S",
+          "slot": "ownership",
+          "expectedMeaning": "her bag"
+        }
+      ],
+      "criticalSlots": [
+        "identity",
+        "ownership"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A102-2",
+      "outcomeId": "A102",
+      "chapter": 9,
+      "contextId": "CTX07-A102-2",
+      "factId": "FACT07-A102-2",
+      "context": "Вокзал",
+      "role": "Карточка: Tom; его билет в руке.",
+      "stimulus": "Назови человека и владельца билета.",
+      "deliveryRule": "S: назвать личность и явно связать вещь с владельцем; допускаются эквивалентные формулировки.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "identity",
+          "expectedMeaning": "Tom"
+        },
+        {
+          "modality": "S",
+          "slot": "ownership",
+          "expectedMeaning": "his ticket"
+        }
+      ],
+      "criticalSlots": [
+        "identity",
+        "ownership"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A102-3",
+      "outcomeId": "A102",
+      "chapter": 9,
+      "contextId": "CTX07-A102-3",
+      "factId": "FACT07-A102-3",
+      "context": "Класс",
+      "role": "Карточка: я Alex; мой телефон на столе.",
+      "stimulus": "Представься и скажи, чей телефон.",
+      "deliveryRule": "S: назвать личность и явно связать вещь с владельцем; допускаются эквивалентные формулировки.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "identity",
+          "expectedMeaning": "Alex"
+        },
+        {
+          "modality": "S",
+          "slot": "ownership",
+          "expectedMeaning": "my phone"
+        }
+      ],
+      "criticalSlots": [
+        "identity",
+        "ownership"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A103-1",
+      "outcomeId": "A103",
+      "chapter": 11,
+      "contextId": "CTX07-A103-1",
+      "factId": "FACT07-A103-1",
+      "context": "Кино",
+      "role": "После слуховых ответов откроется карточка: 19; 6:00; $8.",
+      "stimulus": "Number fourteen. At seven. Nine dollars.",
+      "deliveryRule": "L: извлечь три факта из аудио без текста; после фиксации открыть новую цифровую карточку для S; не повторять услышанное.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "number",
+          "expectedMeaning": "14"
+        },
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "7:00"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$9"
+        },
+        {
+          "modality": "S",
+          "slot": "number",
+          "expectedMeaning": "19"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "6:00"
+        },
+        {
+          "modality": "S",
+          "slot": "price",
+          "expectedMeaning": "$8"
+        }
+      ],
+      "criticalSlots": [
+        "number",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A103-2",
+      "outcomeId": "A103",
+      "chapter": 11,
+      "contextId": "CTX07-A103-2",
+      "factId": "FACT07-A103-2",
+      "context": "Гардероб",
+      "role": "После слуховых ответов откроется карточка: 25; 9:00; $6.",
+      "stimulus": "Number thirty. At eight. Five dollars.",
+      "deliveryRule": "L: извлечь три факта из аудио без текста; после фиксации открыть новую цифровую карточку для S; не повторять услышанное.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "number",
+          "expectedMeaning": "30"
+        },
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "8:00"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$5"
+        },
+        {
+          "modality": "S",
+          "slot": "number",
+          "expectedMeaning": "25"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "9:00"
+        },
+        {
+          "modality": "S",
+          "slot": "price",
+          "expectedMeaning": "$6"
+        }
+      ],
+      "criticalSlots": [
+        "number",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A103-3",
+      "outcomeId": "A103",
+      "chapter": 11,
+      "contextId": "CTX07-A103-3",
+      "factId": "FACT07-A103-3",
+      "context": "Автобус",
+      "role": "После слуховых ответов откроется карточка: 42; 4:00; $3.",
+      "stimulus": "Number seventeen. At ten. Two dollars.",
+      "deliveryRule": "L: извлечь три факта из аудио без текста; после фиксации открыть новую цифровую карточку для S; не повторять услышанное.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "number",
+          "expectedMeaning": "17"
+        },
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "10:00"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$2"
+        },
+        {
+          "modality": "S",
+          "slot": "number",
+          "expectedMeaning": "42"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "4:00"
+        },
+        {
+          "modality": "S",
+          "slot": "price",
+          "expectedMeaning": "$3"
+        }
+      ],
+      "criticalSlots": [
+        "number",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A104-1",
+      "outcomeId": "A104",
+      "chapter": 11,
+      "contextId": "CTX07-A104-1",
+      "factId": "FACT07-A104-1",
+      "context": "Автобусное табло",
+      "role": "Найди место, время, вид билета.",
+      "stimulus": "York / 11:15 / single ticket",
+      "deliveryRule": "R: извлечь три факта из видимого текста в отдельные поля, не угадывать по иллюстрации.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "place",
+          "expectedMeaning": "York"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "11:15"
+        },
+        {
+          "modality": "R",
+          "slot": "item",
+          "expectedMeaning": "single ticket"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time",
+        "item"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A104-2",
+      "outcomeId": "A104",
+      "chapter": 11,
+      "contextId": "CTX07-A104-2",
+      "factId": "FACT07-A104-2",
+      "context": "Кафе",
+      "role": "Найди место, время и товар.",
+      "stimulus": "Park Café / 8:30 / tea",
+      "deliveryRule": "R: извлечь три факта из видимого текста в отдельные поля, не угадывать по иллюстрации.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "place",
+          "expectedMeaning": "Park Café"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "8:30"
+        },
+        {
+          "modality": "R",
+          "slot": "item",
+          "expectedMeaning": "tea"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time",
+        "item"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A104-3",
+      "outcomeId": "A104",
+      "chapter": 11,
+      "contextId": "CTX07-A104-3",
+      "factId": "FACT07-A104-3",
+      "context": "Киноафиша",
+      "role": "Найди место, время и товар.",
+      "stimulus": "City Cinema / 6:45 / ticket",
+      "deliveryRule": "R: извлечь три факта из видимого текста в отдельные поля, не угадывать по иллюстрации.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "place",
+          "expectedMeaning": "City Cinema"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "6:45"
+        },
+        {
+          "modality": "R",
+          "slot": "item",
+          "expectedMeaning": "ticket"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time",
+        "item"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A105-1",
+      "outcomeId": "A105",
+      "chapter": 5,
+      "contextId": "CTX07-A105-1",
+      "factId": "FACT07-A105-1",
+      "context": "Пекарня",
+      "role": "Попроси две булочки; сначала сформулируй просьбу сам.",
+      "stimulus": "What would you like?",
+      "deliveryRule": "S: самостоятельный запрос по смысловой карточке; I-oral: тот же целевой запрос в ответ на вопрос NPC; NPC подтверждает только корректный предмет и количество.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "rolls"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "2"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "item",
+          "expectedMeaning": "rolls"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "quantity",
+          "expectedMeaning": "2"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "quantity"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A105-2",
+      "outcomeId": "A105",
+      "chapter": 5,
+      "contextId": "CTX07-A105-2",
+      "factId": "FACT07-A105-2",
+      "context": "Стойка напитков",
+      "role": "Попроси три стакана воды; сначала скажи, что нужно.",
+      "stimulus": "What would you like?",
+      "deliveryRule": "S: самостоятельный запрос по смысловой карточке; I-oral: тот же целевой запрос в ответ на вопрос NPC; NPC подтверждает только корректный предмет и количество.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "water"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "3 glasses"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "item",
+          "expectedMeaning": "water"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "quantity",
+          "expectedMeaning": "3 glasses"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "quantity"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A105-3",
+      "outcomeId": "A105",
+      "chapter": 5,
+      "contextId": "CTX07-A105-3",
+      "factId": "FACT07-A105-3",
+      "context": "Касса",
+      "role": "Попроси один билет; сначала сформулируй запрос.",
+      "stimulus": "Can I help you?",
+      "deliveryRule": "S: самостоятельный запрос по смысловой карточке; I-oral: тот же целевой запрос в ответ на вопрос NPC; NPC подтверждает только корректный предмет и количество.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "ticket"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "1"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "item",
+          "expectedMeaning": "ticket"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "quantity",
+          "expectedMeaning": "1"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "quantity"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A106-1",
+      "outcomeId": "A106",
+      "chapter": 10,
+      "contextId": "CTX07-A106-1",
+      "factId": "FACT07-A106-1",
+      "context": "Комната",
+      "role": "На сцене дверь, окно, сумка.",
+      "stimulus": "Close the door.",
+      "deliveryRule": "L: выполнить инструкцию на сцене, фиксировать объект и действие отдельно; не показывать текст.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "action",
+          "expectedMeaning": "close"
+        },
+        {
+          "modality": "L",
+          "slot": "object",
+          "expectedMeaning": "door"
+        }
+      ],
+      "criticalSlots": [
+        "action",
+        "object"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A106-2",
+      "outcomeId": "A106",
+      "chapter": 10,
+      "contextId": "CTX07-A106-2",
+      "factId": "FACT07-A106-2",
+      "context": "Стойка",
+      "role": "На сцене ключ, билет, телефон.",
+      "stimulus": "Take the ticket.",
+      "deliveryRule": "L: выполнить инструкцию на сцене, фиксировать объект и действие отдельно; не показывать текст.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "action",
+          "expectedMeaning": "take"
+        },
+        {
+          "modality": "L",
+          "slot": "object",
+          "expectedMeaning": "ticket"
+        }
+      ],
+      "criticalSlots": [
+        "action",
+        "object"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A106-3",
+      "outcomeId": "A106",
+      "chapter": 10,
+      "contextId": "CTX07-A106-3",
+      "factId": "FACT07-A106-3",
+      "context": "Зал ожидания",
+      "role": "На сцене стул, стол, сумка.",
+      "stimulus": "Put the bag on the chair.",
+      "deliveryRule": "L: выполнить инструкцию на сцене, фиксировать объект и действие отдельно; не показывать текст.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "action",
+          "expectedMeaning": "put on chair"
+        },
+        {
+          "modality": "L",
+          "slot": "object",
+          "expectedMeaning": "bag"
+        }
+      ],
+      "criticalSlots": [
+        "action",
+        "object"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A107-1",
+      "outcomeId": "A107",
+      "chapter": 11,
+      "contextId": "CTX07-A107-1",
+      "factId": "FACT07-A107-1",
+      "context": "Касса",
+      "role": "Речь сотрудника стала неразборчивой; попроси повторить.",
+      "stimulus": "[unintelligible speech]",
+      "deliveryRule": "I-oral: инициативный переспрос/сигнал непонимания, после речи NPC повторяет; не использовать реальный сбой звука.",
+      "observations": [
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "request repetition"
+        }
+      ],
+      "criticalSlots": [
+        "repair"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A107-2",
+      "outcomeId": "A107",
+      "chapter": 11,
+      "contextId": "CTX07-A107-2",
+      "factId": "FACT07-A107-2",
+      "context": "Улица",
+      "role": "Прохожий сказал непонятную фразу; обозначь непонимание.",
+      "stimulus": "[unintelligible speech]",
+      "deliveryRule": "I-oral: инициативный переспрос/сигнал непонимания, после речи NPC повторяет; не использовать реальный сбой звука.",
+      "observations": [
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "state non-understanding"
+        }
+      ],
+      "criticalSlots": [
+        "repair"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A107-3",
+      "outcomeId": "A107",
+      "chapter": 11,
+      "contextId": "CTX07-A107-3",
+      "factId": "FACT07-A107-3",
+      "context": "Ресепшен",
+      "role": "Последнее слово неразборчиво; попроси повторить.",
+      "stimulus": "[unintelligible final word]",
+      "deliveryRule": "I-oral: инициативный переспрос/сигнал непонимания, после речи NPC повторяет; не использовать реальный сбой звука.",
+      "observations": [
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "request repetition"
+        }
+      ],
+      "criticalSlots": [
+        "repair"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A108-1",
+      "outcomeId": "A108",
+      "chapter": 11,
+      "contextId": "CTX07-A108-1",
+      "factId": "FACT07-A108-1",
+      "context": "Пропуск в клуб",
+      "role": "Карточка героя: Eva Hill, 12 May, 8 King Street.",
+      "stimulus": "Name / Date / Address",
+      "deliveryRule": "W: заполнить три поля без английской модели готового ответа; проверять поля по отдельности; учебные вымышленные реквизиты.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Eva Hill"
+        },
+        {
+          "modality": "W",
+          "slot": "date",
+          "expectedMeaning": "12 May"
+        },
+        {
+          "modality": "W",
+          "slot": "address",
+          "expectedMeaning": "8 King Street"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "date",
+        "address"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A108-2",
+      "outcomeId": "A108",
+      "chapter": 11,
+      "contextId": "CTX07-A108-2",
+      "factId": "FACT07-A108-2",
+      "context": "Библиотечная анкета",
+      "role": "Карточка: Noah Lee, 3 June, 16 Park Road.",
+      "stimulus": "Address / Name / Date",
+      "deliveryRule": "W: заполнить три поля без английской модели готового ответа; проверять поля по отдельности; учебные вымышленные реквизиты.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Noah Lee"
+        },
+        {
+          "modality": "W",
+          "slot": "date",
+          "expectedMeaning": "3 June"
+        },
+        {
+          "modality": "W",
+          "slot": "address",
+          "expectedMeaning": "16 Park Road"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "date",
+        "address"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A108-3",
+      "outcomeId": "A108",
+      "chapter": 11,
+      "contextId": "CTX07-A108-3",
+      "factId": "FACT07-A108-3",
+      "context": "Форма гостиницы",
+      "role": "Карточка: Mia Fox, 21 July, 4 Green Street.",
+      "stimulus": "Date / Address / Name",
+      "deliveryRule": "W: заполнить три поля без английской модели готового ответа; проверять поля по отдельности; учебные вымышленные реквизиты.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "name",
+          "expectedMeaning": "Mia Fox"
+        },
+        {
+          "modality": "W",
+          "slot": "date",
+          "expectedMeaning": "21 July"
+        },
+        {
+          "modality": "W",
+          "slot": "address",
+          "expectedMeaning": "4 Green Street"
+        }
+      ],
+      "criticalSlots": [
+        "name",
+        "date",
+        "address"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A109-1",
+      "outcomeId": "A109",
+      "chapter": 11,
+      "contextId": "CTX07-A109-1",
+      "factId": "FACT07-A109-1",
+      "context": "Записка соседу",
+      "role": "Встреча в парке в 5 вечера.",
+      "stimulus": "Напиши место и время без образца.",
+      "deliveryRule": "W: самостоятельно сформулировать записку, место и время оба обязательны; не требовать конкретной синтаксической формы сверх уровня.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "place",
+          "expectedMeaning": "park"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "5 pm"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A109-2",
+      "outcomeId": "A109",
+      "chapter": 11,
+      "contextId": "CTX07-A109-2",
+      "factId": "FACT07-A109-2",
+      "context": "Записка другу",
+      "role": "Встреча в кафе в 10 утра.",
+      "stimulus": "Напиши короткую записку.",
+      "deliveryRule": "W: самостоятельно сформулировать записку, место и время оба обязательны; не требовать конкретной синтаксической формы сверх уровня.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "place",
+          "expectedMeaning": "café"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "10 am"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A109-3",
+      "outcomeId": "A109",
+      "chapter": 11,
+      "contextId": "CTX07-A109-3",
+      "factId": "FACT07-A109-3",
+      "context": "Записка коллеге",
+      "role": "Встреча у станции в 7 утра.",
+      "stimulus": "Оставь время и место.",
+      "deliveryRule": "W: самостоятельно сформулировать записку, место и время оба обязательны; не требовать конкретной синтаксической формы сверх уровня.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "place",
+          "expectedMeaning": "station"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "7 am"
+        }
+      ],
+      "criticalSlots": [
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A110-1",
+      "outcomeId": "A110",
+      "chapter": 11,
+      "contextId": "CTX07-A110-1",
+      "factId": "FACT07-A110-1",
+      "context": "Стойка билетов",
+      "role": "По картинке попроси билет; английский образец не показывать.",
+      "stimulus": "Запись голоса; слепой слушатель определяет запрос.",
+      "deliveryRule": "P: слепое восстановление смысла записи без эталона; акцент не ошибка; без калиброванного оценщика unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "ticket"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A110-2",
+      "outcomeId": "A110",
+      "chapter": 11,
+      "contextId": "CTX07-A110-2",
+      "factId": "FACT07-A110-2",
+      "context": "Отель",
+      "role": "По карточке попроси ключ.",
+      "stimulus": "Запись голоса; слепой слушатель определяет предмет.",
+      "deliveryRule": "P: слепое восстановление смысла записи без эталона; акцент не ошибка; без калиброванного оценщика unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "key"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A110-3",
+      "outcomeId": "A110",
+      "chapter": 11,
+      "contextId": "CTX07-A110-3",
+      "factId": "FACT07-A110-3",
+      "context": "Кафе",
+      "role": "По картинке попроси воду.",
+      "stimulus": "Запись голоса; слепой слушатель определяет напиток.",
+      "deliveryRule": "P: слепое восстановление смысла записи без эталона; акцент не ошибка; без калиброванного оценщика unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "water"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A206-1",
+      "outcomeId": "A206",
+      "chapter": 12,
+      "contextId": "CTX07-A206-1",
+      "factId": "FACT07-A206-1",
+      "context": "Железнодорожный вокзал",
+      "role": "Найди поезд в Bath 14 June и уточни цену.",
+      "stimulus": "Bath / 14 June / 09:20; audio: The ticket is eighteen dollars.",
+      "deliveryRule": "R: извлечь реквизиты до аудио; L: услышать цену; I-oral: запросить и подтвердить услышанную цену; NPC условно подтверждает.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "destination",
+          "expectedMeaning": "Bath"
+        },
+        {
+          "modality": "R",
+          "slot": "date",
+          "expectedMeaning": "14 June"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "09:20"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$18"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$18"
+        }
+      ],
+      "criticalSlots": [
+        "destination",
+        "date",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A206-2",
+      "outcomeId": "A206",
+      "chapter": 12,
+      "contextId": "CTX07-A206-2",
+      "factId": "FACT07-A206-2",
+      "context": "Междугородний автобус",
+      "role": "Найди рейс в York 8 July, уточни цену.",
+      "stimulus": "York / 8 July / 14:10; audio: That is twelve dollars.",
+      "deliveryRule": "R: извлечь реквизиты до аудио; L: услышать цену; I-oral: запросить и подтвердить услышанную цену; NPC условно подтверждает.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "destination",
+          "expectedMeaning": "York"
+        },
+        {
+          "modality": "R",
+          "slot": "date",
+          "expectedMeaning": "8 July"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "14:10"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$12"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$12"
+        }
+      ],
+      "criticalSlots": [
+        "destination",
+        "date",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A206-3",
+      "outcomeId": "A206",
+      "chapter": 12,
+      "contextId": "CTX07-A206-3",
+      "factId": "FACT07-A206-3",
+      "context": "Паром",
+      "role": "Найди рейс в Dover 23 May, проверь цену.",
+      "stimulus": "Dover / 23 May / 16:40; audio: It costs twenty-five dollars.",
+      "deliveryRule": "R: извлечь реквизиты до аудио; L: услышать цену; I-oral: запросить и подтвердить услышанную цену; NPC условно подтверждает.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "destination",
+          "expectedMeaning": "Dover"
+        },
+        {
+          "modality": "R",
+          "slot": "date",
+          "expectedMeaning": "23 May"
+        },
+        {
+          "modality": "R",
+          "slot": "time",
+          "expectedMeaning": "16:40"
+        },
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$25"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$25"
+        }
+      ],
+      "criticalSlots": [
+        "destination",
+        "date",
+        "time",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A207-1",
+      "outcomeId": "A207",
+      "chapter": 13,
+      "contextId": "CTX07-A207-1",
+      "factId": "FACT07-A207-1",
+      "context": "Магазин одежды",
+      "role": "Нужны две футболки M; после запроса спроси цену и подтвердить услышанное.",
+      "stimulus": "Yes, we have them. Ten dollars each.",
+      "deliveryRule": "S: сформулировать предмет, размер, количество; NPC сообщает наличие и цену только после запроса; L: извлечь цену; I-oral: уточнить/подтвердить цену.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$10 each"
+        },
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "T-shirts"
+        },
+        {
+          "modality": "S",
+          "slot": "size",
+          "expectedMeaning": "M"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "2"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$10 each"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "size",
+        "quantity",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A207-2",
+      "outcomeId": "A207",
+      "chapter": 13,
+      "contextId": "CTX07-A207-2",
+      "factId": "FACT07-A207-2",
+      "context": "Спортмагазин",
+      "role": "Нужна одна пара обуви размера 39.",
+      "stimulus": "Yes, they are thirty dollars.",
+      "deliveryRule": "S: сформулировать предмет, размер, количество; NPC сообщает наличие и цену только после запроса; L: извлечь цену; I-oral: уточнить/подтвердить цену.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$30"
+        },
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "shoes"
+        },
+        {
+          "modality": "S",
+          "slot": "size",
+          "expectedMeaning": "39"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "1 pair"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$30"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "size",
+        "quantity",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A207-3",
+      "outcomeId": "A207",
+      "chapter": 13,
+      "contextId": "CTX07-A207-3",
+      "factId": "FACT07-A207-3",
+      "context": "Рынок",
+      "role": "Нужны три большие сумки.",
+      "stimulus": "Yes. Eight dollars each.",
+      "deliveryRule": "S: сформулировать предмет, размер, количество; NPC сообщает наличие и цену только после запроса; L: извлечь цену; I-oral: уточнить/подтвердить цену.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "price",
+          "expectedMeaning": "$8 each"
+        },
+        {
+          "modality": "S",
+          "slot": "item",
+          "expectedMeaning": "bags"
+        },
+        {
+          "modality": "S",
+          "slot": "size",
+          "expectedMeaning": "large"
+        },
+        {
+          "modality": "S",
+          "slot": "quantity",
+          "expectedMeaning": "3"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "price",
+          "expectedMeaning": "$8 each"
+        }
+      ],
+      "criticalSlots": [
+        "item",
+        "size",
+        "quantity",
+        "price"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A208-1",
+      "outcomeId": "A208",
+      "chapter": 14,
+      "contextId": "CTX07-A208-1",
+      "factId": "FACT07-A208-1",
+      "context": "Клуб",
+      "role": "Карточка: сестра Anna, работаешь утром, любишь музыку. Выслушай собеседника и ответь по смыслу.",
+      "stimulus": "I like swimming.",
+      "deliveryRule": "S: три отдельных факта по роли; L: извлечь интерес собеседника; I-oral: содержательно отреагировать, не повторить механически.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "personal_fact",
+          "expectedMeaning": "sister Anna"
+        },
+        {
+          "modality": "S",
+          "slot": "routine",
+          "expectedMeaning": "work in the morning"
+        },
+        {
+          "modality": "S",
+          "slot": "interest",
+          "expectedMeaning": "music"
+        },
+        {
+          "modality": "L",
+          "slot": "interest",
+          "expectedMeaning": "swimming"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "interest",
+          "expectedMeaning": "respond to swimming"
+        }
+      ],
+      "criticalSlots": [
+        "personal_fact",
+        "interest",
+        "routine"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A208-2",
+      "outcomeId": "A208",
+      "chapter": 14,
+      "contextId": "CTX07-A208-2",
+      "factId": "FACT07-A208-2",
+      "context": "Соседи",
+      "role": "Карточка: брат Max, учишься вечером, любишь читать.",
+      "stimulus": "I like cooking.",
+      "deliveryRule": "S: три отдельных факта по роли; L: извлечь интерес собеседника; I-oral: содержательно отреагировать, не повторить механически.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "personal_fact",
+          "expectedMeaning": "brother Max"
+        },
+        {
+          "modality": "S",
+          "slot": "routine",
+          "expectedMeaning": "study in the evening"
+        },
+        {
+          "modality": "S",
+          "slot": "interest",
+          "expectedMeaning": "reading"
+        },
+        {
+          "modality": "L",
+          "slot": "interest",
+          "expectedMeaning": "cooking"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "interest",
+          "expectedMeaning": "respond to cooking"
+        }
+      ],
+      "criticalSlots": [
+        "personal_fact",
+        "interest",
+        "routine"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A208-3",
+      "outcomeId": "A208",
+      "chapter": 14,
+      "contextId": "CTX07-A208-3",
+      "factId": "FACT07-A208-3",
+      "context": "Перерыв",
+      "role": "Карточка: дочь Lily, гуляешь по утрам, любишь кино.",
+      "stimulus": "I like football.",
+      "deliveryRule": "S: три отдельных факта по роли; L: извлечь интерес собеседника; I-oral: содержательно отреагировать, не повторить механически.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "personal_fact",
+          "expectedMeaning": "daughter Lily"
+        },
+        {
+          "modality": "S",
+          "slot": "routine",
+          "expectedMeaning": "walk in the morning"
+        },
+        {
+          "modality": "S",
+          "slot": "interest",
+          "expectedMeaning": "films"
+        },
+        {
+          "modality": "L",
+          "slot": "interest",
+          "expectedMeaning": "football"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "interest",
+          "expectedMeaning": "respond to football"
+        }
+      ],
+      "criticalSlots": [
+        "personal_fact",
+        "interest",
+        "routine"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A210-1",
+      "outcomeId": "A210",
+      "chapter": 15,
+      "contextId": "CTX07-A210-1",
+      "factId": "FACT07-A210-1",
+      "context": "Квартира",
+      "role": "Не работает свет; адрес 12 Park Street. Договорись с диспетчером и запиши визит.",
+      "stimulus": "I can come on Monday at ten. Is that OK?",
+      "deliveryRule": "S: сообщить проблему и адрес; I-oral: согласовать предложенное время; W: записать согласованное время после обмена.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "problem",
+          "expectedMeaning": "light not working"
+        },
+        {
+          "modality": "S",
+          "slot": "address",
+          "expectedMeaning": "12 Park Street"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "Monday 10:00"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "Monday 10:00"
+        }
+      ],
+      "criticalSlots": [
+        "problem",
+        "address",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A210-2",
+      "outcomeId": "A210",
+      "chapter": 15,
+      "contextId": "CTX07-A210-2",
+      "factId": "FACT07-A210-2",
+      "context": "Дом",
+      "role": "Сломалась дверь; адрес 5 Green Road.",
+      "stimulus": "I can come on Tuesday at three.",
+      "deliveryRule": "S: сообщить проблему и адрес; I-oral: согласовать предложенное время; W: записать согласованное время после обмена.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "problem",
+          "expectedMeaning": "door broken"
+        },
+        {
+          "modality": "S",
+          "slot": "address",
+          "expectedMeaning": "5 Green Road"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "Tuesday 15:00"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "Tuesday 15:00"
+        }
+      ],
+      "criticalSlots": [
+        "problem",
+        "address",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A210-3",
+      "outcomeId": "A210",
+      "chapter": 15,
+      "contextId": "CTX07-A210-3",
+      "factId": "FACT07-A210-3",
+      "context": "Съёмная комната",
+      "role": "Нет горячей воды; адрес 9 King Street.",
+      "stimulus": "I can come on Friday at nine.",
+      "deliveryRule": "S: сообщить проблему и адрес; I-oral: согласовать предложенное время; W: записать согласованное время после обмена.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "problem",
+          "expectedMeaning": "no hot water"
+        },
+        {
+          "modality": "S",
+          "slot": "address",
+          "expectedMeaning": "9 King Street"
+        },
+        {
+          "modality": "W",
+          "slot": "time",
+          "expectedMeaning": "Friday 09:00"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "Friday 09:00"
+        }
+      ],
+      "criticalSlots": [
+        "problem",
+        "address",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A211-1",
+      "outcomeId": "A211",
+      "chapter": 16,
+      "contextId": "CTX07-A211-1",
+      "factId": "FACT07-A211-1",
+      "context": "Кино",
+      "role": "Предложи кино у City Cinema в 6. Услышь изменение и подтверди.",
+      "stimulus": "I can't come at six. How about seven?",
+      "deliveryRule": "S: предложить деятельность, место, исходное время; L: извлечь новое время из ответа NPC; I-oral: согласовать новое время.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "7 pm"
+        },
+        {
+          "modality": "S",
+          "slot": "activity",
+          "expectedMeaning": "cinema"
+        },
+        {
+          "modality": "S",
+          "slot": "place",
+          "expectedMeaning": "City Cinema"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "6 pm"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "7 pm"
+        }
+      ],
+      "criticalSlots": [
+        "activity",
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A211-2",
+      "outcomeId": "A211",
+      "chapter": 16,
+      "contextId": "CTX07-A211-2",
+      "factId": "FACT07-A211-2",
+      "context": "Кофе",
+      "role": "Предложи кофе в Park Café в 10.",
+      "stimulus": "Ten is too early. Can we meet at eleven?",
+      "deliveryRule": "S: предложить деятельность, место, исходное время; L: извлечь новое время из ответа NPC; I-oral: согласовать новое время.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "11 am"
+        },
+        {
+          "modality": "S",
+          "slot": "activity",
+          "expectedMeaning": "coffee"
+        },
+        {
+          "modality": "S",
+          "slot": "place",
+          "expectedMeaning": "Park Café"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "10 am"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "11 am"
+        }
+      ],
+      "criticalSlots": [
+        "activity",
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A211-3",
+      "outcomeId": "A211",
+      "chapter": 16,
+      "contextId": "CTX07-A211-3",
+      "factId": "FACT07-A211-3",
+      "context": "Прогулка",
+      "role": "Предложи прогулку у станции в 4.",
+      "stimulus": "I'm busy at four. Let's meet at five.",
+      "deliveryRule": "S: предложить деятельность, место, исходное время; L: извлечь новое время из ответа NPC; I-oral: согласовать новое время.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "time",
+          "expectedMeaning": "5 pm"
+        },
+        {
+          "modality": "S",
+          "slot": "activity",
+          "expectedMeaning": "walk"
+        },
+        {
+          "modality": "S",
+          "slot": "place",
+          "expectedMeaning": "station"
+        },
+        {
+          "modality": "S",
+          "slot": "time",
+          "expectedMeaning": "4 pm"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "time",
+          "expectedMeaning": "5 pm"
+        }
+      ],
+      "criticalSlots": [
+        "activity",
+        "place",
+        "time"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A212-1",
+      "outcomeId": "A212",
+      "chapter": 16,
+      "contextId": "CTX07-A212-1",
+      "factId": "FACT07-A212-1",
+      "context": "Голосовое сообщение",
+      "role": "Прослушай и выбери тему и нужную деталь.",
+      "stimulus": "The shop is closed today. It opens tomorrow at nine.",
+      "deliveryRule": "L: выбрать главную мысль и извлечь конкретную деталь без субтитров; distractors по той же теме.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "gist",
+          "expectedMeaning": "shop closure"
+        },
+        {
+          "modality": "L",
+          "slot": "detail",
+          "expectedMeaning": "tomorrow 9:00"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A212-2",
+      "outcomeId": "A212",
+      "chapter": 16,
+      "contextId": "CTX07-A212-2",
+      "factId": "FACT07-A212-2",
+      "context": "Объявление",
+      "role": "Прослушай и выдели тему и время.",
+      "stimulus": "The bus is late. It will leave at half past two.",
+      "deliveryRule": "L: выбрать главную мысль и извлечь конкретную деталь без субтитров; distractors по той же теме.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "gist",
+          "expectedMeaning": "bus delay"
+        },
+        {
+          "modality": "L",
+          "slot": "detail",
+          "expectedMeaning": "14:30"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A212-3",
+      "outcomeId": "A212",
+      "chapter": 16,
+      "contextId": "CTX07-A212-3",
+      "factId": "FACT07-A212-3",
+      "context": "Звонок",
+      "role": "Прослушай и выдели причину и новый срок.",
+      "stimulus": "I can't meet today. Let's meet on Thursday.",
+      "deliveryRule": "L: выбрать главную мысль и извлечь конкретную деталь без субтитров; distractors по той же теме.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "gist",
+          "expectedMeaning": "meeting change"
+        },
+        {
+          "modality": "L",
+          "slot": "detail",
+          "expectedMeaning": "Thursday"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A213-1",
+      "outcomeId": "A213",
+      "chapter": 16,
+      "contextId": "CTX07-A213-1",
+      "factId": "FACT07-A213-1",
+      "context": "Записка на двери",
+      "role": "Определи цель и деталь.",
+      "stimulus": "Library closed for cleaning. Open again at 12.",
+      "deliveryRule": "R: определить цель текста и конкретную деталь, отдельно.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "purpose",
+          "expectedMeaning": "temporary closure"
+        },
+        {
+          "modality": "R",
+          "slot": "detail",
+          "expectedMeaning": "12:00"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A213-2",
+      "outcomeId": "A213",
+      "chapter": 16,
+      "contextId": "CTX07-A213-2",
+      "factId": "FACT07-A213-2",
+      "context": "Письмо от хозяина",
+      "role": "Определи цель и деталь.",
+      "stimulus": "Please leave your key at reception before 10 am.",
+      "deliveryRule": "R: определить цель текста и конкретную деталь, отдельно.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "purpose",
+          "expectedMeaning": "key return request"
+        },
+        {
+          "modality": "R",
+          "slot": "detail",
+          "expectedMeaning": "before 10 am"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A213-3",
+      "outcomeId": "A213",
+      "chapter": 16,
+      "contextId": "CTX07-A213-3",
+      "factId": "FACT07-A213-3",
+      "context": "Объявление в клубе",
+      "role": "Определи цель и деталь.",
+      "stimulus": "The class on Monday is cancelled. Next class is on Wednesday.",
+      "deliveryRule": "R: определить цель текста и конкретную деталь, отдельно.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "purpose",
+          "expectedMeaning": "class cancellation"
+        },
+        {
+          "modality": "R",
+          "slot": "detail",
+          "expectedMeaning": "Wednesday"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A214-1",
+      "outcomeId": "A214",
+      "chapter": 16,
+      "contextId": "CTX07-A214-1",
+      "factId": "FACT07-A214-1",
+      "context": "Сообщение другу",
+      "role": "Отмени встречу в 6 из-за работы, попроси встретиться в 8. Затем ответь на уточнение.",
+      "stimulus": "NPC text: What time works for you?",
+      "deliveryRule": "W: сформулировать цель, факт и просьбу; NPC текстом уточняет после первой записи; I-text: ответить конкретным фактом и просьбой; новые факты раскрываются карточкой после уточнения.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "purpose",
+          "expectedMeaning": "reschedule meeting"
+        },
+        {
+          "modality": "W",
+          "slot": "detail",
+          "expectedMeaning": "work / 6 pm"
+        },
+        {
+          "modality": "W",
+          "slot": "request",
+          "expectedMeaning": "meet at 8 pm"
+        },
+        {
+          "modality": "I-text",
+          "slot": "detail",
+          "expectedMeaning": "8 pm"
+        },
+        {
+          "modality": "I-text",
+          "slot": "request",
+          "expectedMeaning": "confirm meeting at 8"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail",
+        "request"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A214-2",
+      "outcomeId": "A214",
+      "chapter": 16,
+      "contextId": "CTX07-A214-2",
+      "factId": "FACT07-A214-2",
+      "context": "Сообщение хозяину",
+      "role": "Сообщи, что ключ потерян; попроси запасной. Затем уточни получение.",
+      "stimulus": "NPC text: Where can I leave it?",
+      "deliveryRule": "W: сформулировать цель, факт и просьбу; NPC текстом уточняет после первой записи; I-text: ответить конкретным фактом и просьбой; новые факты раскрываются карточкой после уточнения.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "purpose",
+          "expectedMeaning": "lost key"
+        },
+        {
+          "modality": "W",
+          "slot": "detail",
+          "expectedMeaning": "key missing"
+        },
+        {
+          "modality": "W",
+          "slot": "request",
+          "expectedMeaning": "spare key"
+        },
+        {
+          "modality": "I-text",
+          "slot": "detail",
+          "expectedMeaning": "reception"
+        },
+        {
+          "modality": "I-text",
+          "slot": "request",
+          "expectedMeaning": "leave at reception"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail",
+        "request"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A214-3",
+      "outcomeId": "A214",
+      "chapter": 16,
+      "contextId": "CTX07-A214-3",
+      "factId": "FACT07-A214-3",
+      "context": "Сообщение коллеге",
+      "role": "Сообщи, что опаздываешь на 15 минут; попроси подождать. Затем ответь.",
+      "stimulus": "NPC text: Where shall I wait?",
+      "deliveryRule": "W: сформулировать цель, факт и просьбу; NPC текстом уточняет после первой записи; I-text: ответить конкретным фактом и просьбой; новые факты раскрываются карточкой после уточнения.",
+      "observations": [
+        {
+          "modality": "W",
+          "slot": "purpose",
+          "expectedMeaning": "delay"
+        },
+        {
+          "modality": "W",
+          "slot": "detail",
+          "expectedMeaning": "15 minutes"
+        },
+        {
+          "modality": "W",
+          "slot": "request",
+          "expectedMeaning": "wait"
+        },
+        {
+          "modality": "I-text",
+          "slot": "detail",
+          "expectedMeaning": "entrance"
+        },
+        {
+          "modality": "I-text",
+          "slot": "request",
+          "expectedMeaning": "wait at entrance"
+        }
+      ],
+      "criticalSlots": [
+        "purpose",
+        "detail",
+        "request"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A215-1",
+      "outcomeId": "A215",
+      "chapter": 16,
+      "contextId": "CTX07-A215-1",
+      "factId": "FACT07-A215-1",
+      "context": "Вчерашняя поездка",
+      "role": "Карточка событий: утром автобус; потом вокзал; вечером дом; билет $12.",
+      "stimulus": "Расскажи о поездке по порядку.",
+      "deliveryRule": "S: связный рассказ по карточкам; факт, тема и порядок фиксируются раздельно; не требовать заученный монолог.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "topic",
+          "expectedMeaning": "trip"
+        },
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "bus > station > home"
+        },
+        {
+          "modality": "S",
+          "slot": "fact",
+          "expectedMeaning": "$12"
+        }
+      ],
+      "criticalSlots": [
+        "topic",
+        "sequence",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A215-2",
+      "outcomeId": "A215",
+      "chapter": 16,
+      "contextId": "CTX07-A215-2",
+      "factId": "FACT07-A215-2",
+      "context": "Выходной",
+      "role": "Утром магазин, затем кафе, вечером кино; купил книгу.",
+      "stimulus": "Расскажи о выходном по порядку.",
+      "deliveryRule": "S: связный рассказ по карточкам; факт, тема и порядок фиксируются раздельно; не требовать заученный монолог.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "topic",
+          "expectedMeaning": "day off"
+        },
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "shop > café > cinema"
+        },
+        {
+          "modality": "S",
+          "slot": "fact",
+          "expectedMeaning": "bought a book"
+        }
+      ],
+      "criticalSlots": [
+        "topic",
+        "sequence",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A215-3",
+      "outcomeId": "A215",
+      "chapter": 16,
+      "contextId": "CTX07-A215-3",
+      "factId": "FACT07-A215-3",
+      "context": "Первый рабочий день",
+      "role": "Утром встреча, потом обед, вечером автобус; познакомился с Max.",
+      "stimulus": "Расскажи о рабочем дне по порядку.",
+      "deliveryRule": "S: связный рассказ по карточкам; факт, тема и порядок фиксируются раздельно; не требовать заученный монолог.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "topic",
+          "expectedMeaning": "work day"
+        },
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "meeting > lunch > bus"
+        },
+        {
+          "modality": "S",
+          "slot": "fact",
+          "expectedMeaning": "met Max"
+        }
+      ],
+      "criticalSlots": [
+        "topic",
+        "sequence",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A216-1",
+      "outcomeId": "A216",
+      "chapter": 16,
+      "contextId": "CTX07-A216-1",
+      "factId": "FACT07-A216-1",
+      "context": "Станция",
+      "role": "Последнее число объявления неразборчиво; переспроси, выслушай и подтверди.",
+      "stimulus": "Initial: Platform [unclear]. After request: Platform thirteen.",
+      "deliveryRule": "I-oral repair: инициативное уточнение; затем NPC раскрывает слышимый факт, L: извлечь его; I-oral confirmation: подтвердить; H1 не first-pass.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "confirmation",
+          "expectedMeaning": "13"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "request repetition"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "confirmation",
+          "expectedMeaning": "platform 13"
+        }
+      ],
+      "criticalSlots": [
+        "repair",
+        "confirmation"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A216-2",
+      "outcomeId": "A216",
+      "chapter": 16,
+      "contextId": "CTX07-A216-2",
+      "factId": "FACT07-A216-2",
+      "context": "Мастер",
+      "role": "Время визита неразборчиво; уточни и подтверди.",
+      "stimulus": "Initial: I'll come at [unclear]. After request: At four thirty.",
+      "deliveryRule": "I-oral repair: инициативное уточнение; затем NPC раскрывает слышимый факт, L: извлечь его; I-oral confirmation: подтвердить; H1 не first-pass.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "confirmation",
+          "expectedMeaning": "16:30"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "ask time again"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "confirmation",
+          "expectedMeaning": "16:30"
+        }
+      ],
+      "criticalSlots": [
+        "repair",
+        "confirmation"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A216-3",
+      "outcomeId": "A216",
+      "chapter": 16,
+      "contextId": "CTX07-A216-3",
+      "factId": "FACT07-A216-3",
+      "context": "Заказ",
+      "role": "Количество неразборчиво; уточни и подтверди.",
+      "stimulus": "Initial: We need [unclear] tickets. After request: Three tickets.",
+      "deliveryRule": "I-oral repair: инициативное уточнение; затем NPC раскрывает слышимый факт, L: извлечь его; I-oral confirmation: подтвердить; H1 не first-pass.",
+      "observations": [
+        {
+          "modality": "L",
+          "slot": "confirmation",
+          "expectedMeaning": "3"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "repair",
+          "expectedMeaning": "ask quantity again"
+        },
+        {
+          "modality": "I-oral",
+          "slot": "confirmation",
+          "expectedMeaning": "3 tickets"
+        }
+      ],
+      "criticalSlots": [
+        "repair",
+        "confirmation"
+      ],
+      "repairRequired": true,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A217-1",
+      "outcomeId": "A217",
+      "chapter": 16,
+      "contextId": "CTX07-A217-1",
+      "factId": "FACT07-A217-1",
+      "context": "Адрес доставки",
+      "role": "Продиктуй адрес по карточке: 30 Park Street.",
+      "stimulus": "Blind listener records address; no reference visible.",
+      "deliveryRule": "P: слепой слушатель фиксирует смысл и критический факт независимо; не оценивать акцент, отсутствие записи unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "30 Park Street"
+        },
+        {
+          "modality": "P",
+          "slot": "critical_fact",
+          "expectedMeaning": "30"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility",
+        "critical_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A217-2",
+      "outcomeId": "A217",
+      "chapter": 16,
+      "contextId": "CTX07-A217-2",
+      "factId": "FACT07-A217-2",
+      "context": "Заказ билетов",
+      "role": "По карточке сообщи количество 14.",
+      "stimulus": "Blind listener records the requested quantity.",
+      "deliveryRule": "P: слепой слушатель фиксирует смысл и критический факт независимо; не оценивать акцент, отсутствие записи unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "14 tickets"
+        },
+        {
+          "modality": "P",
+          "slot": "critical_fact",
+          "expectedMeaning": "14"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility",
+        "critical_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-A217-3",
+      "outcomeId": "A217",
+      "chapter": 16,
+      "contextId": "CTX07-A217-3",
+      "factId": "FACT07-A217-3",
+      "context": "Звонок",
+      "role": "По карточке сообщи: не можешь позвонить сегодня.",
+      "stimulus": "Blind listener records action and polarity.",
+      "deliveryRule": "P: слепой слушатель фиксирует смысл и критический факт независимо; не оценивать акцент, отсутствие записи unverified.",
+      "observations": [
+        {
+          "modality": "P",
+          "slot": "intelligibility",
+          "expectedMeaning": "can't call today"
+        },
+        {
+          "modality": "P",
+          "slot": "critical_fact",
+          "expectedMeaning": "negative"
+        }
+      ],
+      "criticalSlots": [
+        "intelligibility",
+        "critical_fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B102-1",
+      "outcomeId": "B102",
+      "chapter": 17,
+      "contextId": "CTX07-B102-1",
+      "factId": "FACT07-B102-1",
+      "context": "Переезд",
+      "role": "Карточка: раньше жил в маленьком городе, переехал ради работы, планируешь найти друзей. Услышь план собеседника отдельно.",
+      "stimulus": "I'm going to visit my family next month.",
+      "deliveryRule": "S: связать исходное событие, причину и будущий план; L: отдельно извлечь новый план другого человека.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "old town > moved"
+        },
+        {
+          "modality": "S",
+          "slot": "reason",
+          "expectedMeaning": "work"
+        },
+        {
+          "modality": "S",
+          "slot": "plan",
+          "expectedMeaning": "make friends"
+        },
+        {
+          "modality": "L",
+          "slot": "plan",
+          "expectedMeaning": "visit family next month"
+        }
+      ],
+      "criticalSlots": [
+        "sequence",
+        "reason",
+        "plan"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B102-2",
+      "outcomeId": "B102",
+      "chapter": 17,
+      "contextId": "CTX07-B102-2",
+      "factId": "FACT07-B102-2",
+      "context": "Новая работа",
+      "role": "Раньше работал дома, сменил работу ради общения, планируешь изучить город.",
+      "stimulus": "I'm planning to take a course in January.",
+      "deliveryRule": "S: связать исходное событие, причину и будущий план; L: отдельно извлечь новый план другого человека.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "work at home > new job"
+        },
+        {
+          "modality": "S",
+          "slot": "reason",
+          "expectedMeaning": "social contact"
+        },
+        {
+          "modality": "S",
+          "slot": "plan",
+          "expectedMeaning": "explore city"
+        },
+        {
+          "modality": "L",
+          "slot": "plan",
+          "expectedMeaning": "take course in January"
+        }
+      ],
+      "criticalSlots": [
+        "sequence",
+        "reason",
+        "plan"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B102-3",
+      "outcomeId": "B102",
+      "chapter": 17,
+      "contextId": "CTX07-B102-3",
+      "factId": "FACT07-B102-3",
+      "context": "Учёба",
+      "role": "Раньше учил английский один, записался в клуб ради практики, планируешь поездку.",
+      "stimulus": "I'm going to look for a new job in spring.",
+      "deliveryRule": "S: связать исходное событие, причину и будущий план; L: отдельно извлечь новый план другого человека.",
+      "observations": [
+        {
+          "modality": "S",
+          "slot": "sequence",
+          "expectedMeaning": "study alone > club"
+        },
+        {
+          "modality": "S",
+          "slot": "reason",
+          "expectedMeaning": "practice"
+        },
+        {
+          "modality": "S",
+          "slot": "plan",
+          "expectedMeaning": "travel"
+        },
+        {
+          "modality": "L",
+          "slot": "plan",
+          "expectedMeaning": "look for job in spring"
+        }
+      ],
+      "criticalSlots": [
+        "sequence",
+        "reason",
+        "plan"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B103-1",
+      "outcomeId": "B103",
+      "chapter": 17,
+      "contextId": "CTX07-B103-1",
+      "factId": "FACT07-B103-1",
+      "context": "Письмо от клуба",
+      "role": "Передай другу главную мысль и важную деталь своими словами.",
+      "stimulus": "The club is moving to a bigger room next week. Meetings will be on Tuesdays at 7.",
+      "deliveryRule": "R: выделить главное и факт; W: передать смысл адресату своими словами, дословная копия не самостоятельный зачёт.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "gist",
+          "expectedMeaning": "club relocation"
+        },
+        {
+          "modality": "R",
+          "slot": "fact",
+          "expectedMeaning": "Tuesday 7 pm"
+        },
+        {
+          "modality": "W",
+          "slot": "gist",
+          "expectedMeaning": "club relocation"
+        },
+        {
+          "modality": "W",
+          "slot": "fact",
+          "expectedMeaning": "Tuesday 7 pm"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B103-2",
+      "outcomeId": "B103",
+      "chapter": 17,
+      "contextId": "CTX07-B103-2",
+      "factId": "FACT07-B103-2",
+      "context": "Объявление транспорта",
+      "role": "Сообщи соседу суть и конкретную деталь.",
+      "stimulus": "Road repairs start on Friday. The bus will stop outside the library instead.",
+      "deliveryRule": "R: выделить главное и факт; W: передать смысл адресату своими словами, дословная копия не самостоятельный зачёт.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "gist",
+          "expectedMeaning": "bus stop change"
+        },
+        {
+          "modality": "R",
+          "slot": "fact",
+          "expectedMeaning": "library from Friday"
+        },
+        {
+          "modality": "W",
+          "slot": "gist",
+          "expectedMeaning": "bus stop change"
+        },
+        {
+          "modality": "W",
+          "slot": "fact",
+          "expectedMeaning": "library from Friday"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "O07-B103-3",
+      "outcomeId": "B103",
+      "chapter": 17,
+      "contextId": "CTX07-B103-3",
+      "factId": "FACT07-B103-3",
+      "context": "Письмо о квартире",
+      "role": "Передай суть и время.",
+      "stimulus": "The water will be off on Thursday morning because of repairs. It should be back by noon.",
+      "deliveryRule": "R: выделить главное и факт; W: передать смысл адресату своими словами, дословная копия не самостоятельный зачёт.",
+      "observations": [
+        {
+          "modality": "R",
+          "slot": "gist",
+          "expectedMeaning": "temporary water outage"
+        },
+        {
+          "modality": "R",
+          "slot": "fact",
+          "expectedMeaning": "Thursday until noon"
+        },
+        {
+          "modality": "W",
+          "slot": "gist",
+          "expectedMeaning": "temporary water outage"
+        },
+        {
+          "modality": "W",
+          "slot": "fact",
+          "expectedMeaning": "Thursday until noon"
+        }
+      ],
+      "criticalSlots": [
+        "gist",
+        "fact"
+      ],
+      "repairRequired": false,
+      "authorValidated": false,
+      "reviewStatus": "scenario_draft_pending_exact_dependencies_and_freshness"
+    }
+  ]
+}
