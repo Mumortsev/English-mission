@@ -43,6 +43,6 @@ CAF-02|sandwich~salad;two~three|S@G32.noun,G16.es,F05.say~G32.noun,G16.s,F05.say
 CAF-03|water~milk;yes~no|S@G38.anyq@1@Do you have any water?~Do you have any milk?^L@F02.yesno@2@Yes.~No.^A@@1,2@water; yes~milk; no
 CAF-04|to go~for here|L@@1@For here or to go?~For here or to go?^S@@1@To go, please.~For here, please.
 CAF-05|bill~bill;20~35;dollars~dollars|S@G31.bill@1@Can I have the bill, please?~Can I have the bill, please?^L@G41.currency@2,3@Twenty dollars.~Thirty-five dollars.^A@@2,3@20 dollars~35 dollars
-CAF-06|nuts~milk;no nuts~no milk|S@G24.dont@1@I don't eat nuts.~I don't drink milk.^S@G27.question@2@Does it contain nuts?~Does it contain milk?^L@F02.yesno@2@No nuts.~No milk.^A@@2@no nuts~no milk
+CAF-06|nuts~milk;no nuts~contains milk|S@G24.dont@1@I don't eat nuts.~I don't drink milk.^S@G27.question@2@Does it contain nuts?~Does it contain milk?^L@F02.yesno~G23.s@2@No nuts.~It contains milk.^A@@2@no nuts~contains milk^S@F01.thanks~F02.yesno@2@Thank you.~No, thanks.
 CAF-07|too spicy~too sweet;soup~salad|S@G51.too@1@It's too spicy.~It's too sweet.^S@G31.have@2@Can I have soup, please?~Can I have a salad, please?^L@F02.yesno@2@Yes.~Yes.
 CAF-08|coffee~tea;tea~coffee|R@G41.currency@1@Coffee: twenty dollars.~Tea: twenty dollars.^S@G54.ed@1,2@I ordered tea, not coffee.~I ordered coffee, not tea.^L@G41.currency@2@Tea: twenty dollars.~Coffee: twenty dollars.^A@@2@tea~coffee
