@@ -1,0 +1,6541 @@
+{
+  "version": "0.9-component-drafts",
+  "status": "one_authored_probe_draft_per_component_not_approved",
+  "policy": "One concrete probe per component, never automatic C or O credit. R/L need observable semantic action; S actual speech, never choice. Dialogue-dependent S still requires a genuine response; precise audio events, language dependencies, fresh facts/contexts and delayed alternatives need review. Some slots intentionally sample one of several source modalities; do not infer unsampled modality. Source reference only, no old evidence re-registered. Hidden meaning not learner-visible.",
+  "counts": {
+    "skills": 53,
+    "components": 113,
+    "matchingReferenceMode": 113,
+    "requiresModeReview": []
+  },
+  "items": [
+    {
+      "id": "C07-C001-greeting-01",
+      "skillId": "C001",
+      "slot": "greeting",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "У входа в клуб встречаешь нового участника. Поздоровайся.",
+      "stimulus": null,
+      "hiddenMeaning": "Hello / Hi",
+      "referenceEvidence": [
+        {
+          "pathId": "C001",
+          "slot": "greeting_thanks_farewell",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "S",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "S",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C001:greeting_thanks_farewell"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C001-farewell-01",
+      "skillId": "C001",
+      "slot": "farewell",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "Уходишь из библиотеки после разговора. Попрощайся.",
+      "stimulus": null,
+      "hiddenMeaning": "Bye / Goodbye",
+      "referenceEvidence": [
+        {
+          "pathId": "R03",
+          "slot": "greeting",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "R03:greeting"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C002-polarity-01",
+      "skillId": "C002",
+      "slot": "polarity",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "На карточке есть билет, но нет сумки. Ответь сотруднику.",
+      "stimulus": "Do you have a bag?",
+      "hiddenMeaning": "No",
+      "referenceEvidence": [
+        {
+          "pathId": "C002",
+          "slot": "polarity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C002:polarity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C001"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C002-repair-01",
+      "skillId": "C002",
+      "slot": "repair",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "Не разобрал номер стойки. Не угадывай, попроси повторить.",
+      "stimulus": "[masked number]; after request: Number six.",
+      "hiddenMeaning": "Sorry? / Repeat, please",
+      "referenceEvidence": [
+        {
+          "pathId": "C002",
+          "slot": "repair",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C002:repair"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C001"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C003-name-01",
+      "skillId": "C003",
+      "slot": "name",
+      "chapter": 0,
+      "band": "R",
+      "modality": "R",
+      "prompt": "В форме пропуска нажми поле имени.",
+      "stimulus": "Date / Name / City",
+      "hiddenMeaning": "Name",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TKT-01",
+          "slot": "name",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TKT-01:name"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C003-city-01",
+      "skillId": "C003",
+      "slot": "city",
+      "chapter": 0,
+      "band": "R",
+      "modality": "R",
+      "prompt": "В форме переезда нажми поле города.",
+      "stimulus": "City / Date / Name",
+      "hiddenMeaning": "City",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TKT-01",
+          "slot": "city",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TKT-01:city"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C003-date-01",
+      "skillId": "C003",
+      "slot": "date",
+      "chapter": 0,
+      "band": "R",
+      "modality": "R",
+      "prompt": "В форме брони нажми поле даты.",
+      "stimulus": "City / Name / Date",
+      "hiddenMeaning": "Date",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TKT-01",
+          "slot": "date",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "C"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TKT-01:date"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C004-trip_type-01",
+      "skillId": "C004",
+      "slot": "trip_type",
+      "chapter": 0,
+      "band": "R",
+      "modality": "R",
+      "prompt": "Покупаешь билет на автобус в оба конца. Выбери тип.",
+      "stimulus": "One way / Return ticket",
+      "hiddenMeaning": "Return ticket",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TKT-02",
+          "slot": "trip_type",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TKT-02:trip_type"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C003"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C005-object-01",
+      "skillId": "C005",
+      "slot": "object",
+      "chapter": 0,
+      "band": "R",
+      "modality": "L",
+      "prompt": "На столе картинки паспорта, сумки, ключа. Выбери услышанный предмет.",
+      "stimulus": "Key.",
+      "hiddenMeaning": "key",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-01",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-PKG-02",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-01:object",
+        "S-PKG-02:object"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C005-owner-01",
+      "skillId": "C005",
+      "slot": "owner",
+      "chapter": 0,
+      "band": "R",
+      "modality": "L",
+      "prompt": "Две сумки: твоя и говорящего. Укажи владельца по аудио.",
+      "stimulus": "My bag.",
+      "hiddenMeaning": "speaker",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-02",
+          "slot": "owner",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-02:owner"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C006-need-01",
+      "skillId": "C006",
+      "slot": "need",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Перед выходом нужен ключ, которого нет. Сообщи потребность.",
+      "stimulus": null,
+      "hiddenMeaning": "I need my key",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-03",
+          "slot": "need",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-03:need"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C006-possession-01",
+      "skillId": "C006",
+      "slot": "possession",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Ключ уже у тебя. Сообщи, что он есть.",
+      "stimulus": null,
+      "hiddenMeaning": "I have my key",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-04",
+          "slot": "possession",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-04:possession"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C006-object-01",
+      "skillId": "C006",
+      "slot": "object",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На сборы нужен билет. Скажи, какая вещь нужна.",
+      "stimulus": null,
+      "hiddenMeaning": "ticket in a need statement",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-03",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-PKG-04",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-03:object",
+        "S-PKG-04:object"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C007-number-01",
+      "skillId": "C007",
+      "slot": "number",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "Назови число на табло: 16.",
+      "stimulus": null,
+      "hiddenMeaning": "sixteen",
+      "referenceEvidence": [
+        {
+          "pathId": "R02",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TIM-01",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TIM-01:number"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C008-number-01",
+      "skillId": "C008",
+      "slot": "number",
+      "chapter": 1,
+      "band": "R",
+      "modality": "L",
+      "prompt": "Выбери услышанное число среди 15, 50, 55.",
+      "stimulus": "Fifty-five.",
+      "hiddenMeaning": "55",
+      "referenceEvidence": [
+        {
+          "pathId": "C008",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C008",
+          "slot": "hundreds",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TIM-02",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C008:number",
+        "S-TIM-02:number"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C007"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C008-sequence-01",
+      "skillId": "C008",
+      "slot": "sequence",
+      "chapter": 1,
+      "band": "R",
+      "modality": "S",
+      "prompt": "Продиктуй код камеры хранения: 836.",
+      "stimulus": null,
+      "hiddenMeaning": "eight three six",
+      "referenceEvidence": [
+        {
+          "pathId": "S-DIG-02",
+          "slot": "phone_digits",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C008",
+          "slot": "digit_sequence",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-DIG-02:phone_digits",
+        "C008:digit_sequence"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C007"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C009-date-01",
+      "skillId": "C009",
+      "slot": "date",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Отметь дату встречи в календаре.",
+      "stimulus": "June twenty-first.",
+      "hiddenMeaning": "21 June",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TIM-04",
+          "slot": "date",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TIM-04:date"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C007"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C009-time-01",
+      "skillId": "C009",
+      "slot": "time",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери время из 9:15, 9:45, 10:15.",
+      "stimulus": "Quarter past nine.",
+      "hiddenMeaning": "09:15",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TIM-03",
+          "slot": "time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "A109",
+          "slot": "time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "W"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "W"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TIM-03:time"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C007"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C010-identity-01",
+      "skillId": "C010",
+      "slot": "identity",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Ты герой по имени Zoe. Представься участнику.",
+      "stimulus": "What's your name?",
+      "hiddenMeaning": "Zoe",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-01",
+          "slot": "name",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-01:name"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C001"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C011-identity-01",
+      "skillId": "C011",
+      "slot": "identity",
+      "chapter": 9,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке мужчина по имени Daniel. Представь его.",
+      "stimulus": null,
+      "hiddenMeaning": "He is Daniel / This is Daniel",
+      "referenceEvidence": [
+        {
+          "pathId": "A102",
+          "slot": "identity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SOC-02",
+          "slot": "identity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "A102:identity",
+        "S-SOC-02:identity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C011-ownership-01",
+      "skillId": "C011",
+      "slot": "ownership",
+      "chapter": 9,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На фото женщина с принадлежащим ей телефоном. Скажи, чей он.",
+      "stimulus": null,
+      "hiddenMeaning": "her phone",
+      "referenceEvidence": [
+        {
+          "pathId": "A102",
+          "slot": "ownership",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SOC-02",
+          "slot": "ownership",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "A102:ownership",
+        "S-SOC-02:ownership"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C012-object-01",
+      "skillId": "C012",
+      "slot": "object",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На фотографии кухни виден стол. Назови предмет.",
+      "stimulus": null,
+      "hiddenMeaning": "table",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-01",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-PKG-05",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-01:object",
+        "S-PKG-05:object"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C012-number-01",
+      "skillId": "C012",
+      "slot": "number",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке четыре билета. Назови количество и предмет.",
+      "stimulus": null,
+      "hiddenMeaning": "four tickets",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-05",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-05:number"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C013-state-01",
+      "skillId": "C013",
+      "slot": "state",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Сборы завершены, ты готов к выходу. Сообщи состояние.",
+      "stimulus": null,
+      "hiddenMeaning": "I am ready",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-03",
+          "slot": "state",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-03:state"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C013-polarity-01",
+      "skillId": "C013",
+      "slot": "polarity",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Собеседник отвечает на вопрос готовности. Выбери да или нет.",
+      "stimulus": "No, I'm not ready.",
+      "hiddenMeaning": "no",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-03",
+          "slot": "polarity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-IND-01",
+          "slot": "polarity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-03:polarity",
+        "S-IND-01:polarity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C014-sign-01",
+      "skillId": "C014",
+      "slot": "sign",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "Найди указатель места получения багажа среди трех табличек.",
+      "stimulus": "Check-in / Exit / Baggage claim",
+      "hiddenMeaning": "Baggage claim",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-01",
+          "slot": "sign",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-AIR-07",
+          "slot": "zone",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-01:sign",
+        "S-AIR-07:zone"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C003"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C014-place-01",
+      "skillId": "C014",
+      "slot": "place",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "На плане аэропорта найди выход по вывеске.",
+      "stimulus": "Passport control / Exit / Check-in",
+      "hiddenMeaning": "Exit",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-01",
+          "slot": "zone",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-AIR-07",
+          "slot": "zone",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-07:zone"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C003"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C015-object-01",
+      "skillId": "C015",
+      "slot": "object",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери предмет по аудио. На сцене ключ, паспорт и билет.",
+      "stimulus": "Your passport is in the bag.",
+      "hiddenMeaning": "passport",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-06",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-06:object"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005",
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C015-location-01",
+      "skillId": "C015",
+      "slot": "location",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери место на рисунке.",
+      "stimulus": "Your key is on the table.",
+      "hiddenMeaning": "on the table",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-06",
+          "slot": "location",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOM-01",
+          "slot": "location",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-06:location"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C005",
+        "C010"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C016-item-01",
+      "skillId": "C016",
+      "slot": "item",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "У стойки нужно попросить чай.",
+      "stimulus": null,
+      "hiddenMeaning": "tea in request",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-06",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-06:item"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C002",
+        "C006"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C016-request-01",
+      "skillId": "C016",
+      "slot": "request",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Не можешь найти выход. Попроси помощи сотрудника.",
+      "stimulus": null,
+      "hiddenMeaning": "Can you help me? / Help, please",
+      "referenceEvidence": [
+        {
+          "pathId": "S-WRK-04",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-IND-02",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-WRK-04:request",
+        "S-IND-02:request"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C002",
+        "C006"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C017-repair-01",
+      "skillId": "C017",
+      "slot": "repair",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Не расслышал слово в ответе прохожего. Попроси повторить.",
+      "stimulus": "[masked word]; after request: The station.",
+      "hiddenMeaning": "request repetition",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-05",
+          "slot": "repair",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-03",
+          "slot": "repair",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "A107",
+          "slot": "repair",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-05:repair",
+        "S-CTY-03:repair",
+        "A107:repair"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C002"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C018-document-01",
+      "skillId": "C018",
+      "slot": "document",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "На стойке паспорт, билет и посадочный талон. Покажи нужный документ.",
+      "stimulus": "Your boarding pass, please.",
+      "hiddenMeaning": "boarding pass",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-02",
+          "slot": "document",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-02:document"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C010",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C018-seat-01",
+      "skillId": "C018",
+      "slot": "seat",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Хочешь сидеть у прохода, скажи это сотруднику.",
+      "stimulus": "Window or aisle?",
+      "hiddenMeaning": "aisle seat",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-03",
+          "slot": "seat_type",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-03:seat_type"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C010",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C019-gate-01",
+      "skillId": "C019",
+      "slot": "gate",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери нужный выход на табло из 13, 30, 31.",
+      "stimulus": "Gate thirty-one.",
+      "hiddenMeaning": "31",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-04",
+          "slot": "gate",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-04:gate"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C014",
+        "C015"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C019-flight-01",
+      "skillId": "C019",
+      "slot": "flight",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "Найди номер рейса в строке табло.",
+      "stimulus": "EF42 / Gate 8 / 12:20",
+      "hiddenMeaning": "EF42",
+      "referenceEvidence": [
+        {
+          "pathId": "S-AIR-04",
+          "slot": "flight",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-AIR-04:flight"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C014",
+        "C015"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C020-fact-01",
+      "skillId": "C020",
+      "slot": "fact",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке герой живет в Leeds. Ответь соседу.",
+      "stimulus": "Where do you live?",
+      "hiddenMeaning": "Leeds",
+      "referenceEvidence": [
+        {
+          "pathId": "C020",
+          "slot": "need",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C020",
+          "slot": "residence",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C020",
+          "slot": "other_need",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SOC-04",
+          "slot": "residence",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C020:need",
+        "C020:residence",
+        "C020:other_need",
+        "S-SOC-04:residence"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C013"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C020-polarity-01",
+      "skillId": "C020",
+      "slot": "polarity",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Сотрудник решил, что ты работаешь здесь, но карточка говорит обратное. Исправь.",
+      "stimulus": "You work here.",
+      "hiddenMeaning": "I don't work here",
+      "referenceEvidence": [
+        {
+          "pathId": "S-IND-03",
+          "slot": "corrected_fact",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-IND-03:corrected_fact"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C013"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C021-request-01",
+      "skillId": "C021",
+      "slot": "request",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Стоишь у вокзала с чемоданом. Попроси такси.",
+      "stimulus": null,
+      "hiddenMeaning": "taxi request",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-01",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-01:request"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C021-destination-01",
+      "skillId": "C021",
+      "slot": "destination",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Нужно попасть к гостинице. Ответь водителю.",
+      "stimulus": "Where to?",
+      "hiddenMeaning": "hotel",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-01",
+          "slot": "destination",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-01:destination"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C022-address-01",
+      "skillId": "C022",
+      "slot": "address",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке адрес 18 Hill Road. Водитель уточняет название улицы.",
+      "stimulus": "Which street?",
+      "hiddenMeaning": "Hill Road",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-02",
+          "slot": "street",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TAX-03",
+          "slot": "corrected_address",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-02:street",
+        "S-TAX-03:corrected_address"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C021"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C022-number-01",
+      "skillId": "C022",
+      "slot": "number",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке адрес 42 Hill Road. Водитель спрашивает номер дома.",
+      "stimulus": "What number?",
+      "hiddenMeaning": "42",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-02",
+          "slot": "number",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TAX-03",
+          "slot": "corrected_address",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-02:number",
+        "S-TAX-03:corrected_address"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C021"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C023-price-01",
+      "skillId": "C023",
+      "slot": "price",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери услышанную стоимость поездки среди 13, 30, 33.",
+      "stimulus": "Thirty-three dollars.",
+      "hiddenMeaning": "33",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-04",
+          "slot": "price",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-04:price"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C023-currency-01",
+      "skillId": "C023",
+      "slot": "currency",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери валюту платежа.",
+      "stimulus": "Twenty pounds.",
+      "hiddenMeaning": "pounds",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-04",
+          "slot": "currency",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-04:currency"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C008",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C024-stop-01",
+      "skillId": "C024",
+      "slot": "stop",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Такси приблизилось к нужному входу. Попроси остановиться здесь.",
+      "stimulus": null,
+      "hiddenMeaning": "Stop here, please",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-05",
+          "slot": "stop",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-05:stop"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C021",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C024-payment-01",
+      "skillId": "C024",
+      "slot": "payment",
+      "chapter": 3,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Хочешь оплатить наличными. Ответь водителю.",
+      "stimulus": "Card or cash?",
+      "hiddenMeaning": "cash",
+      "referenceEvidence": [
+        {
+          "pathId": "S-TAX-05",
+          "slot": "payment",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-TAX-05:payment"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C021",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C025-reservation-01",
+      "skillId": "C025",
+      "slot": "reservation",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "У героя есть бронь номера. Сообщи администратору.",
+      "stimulus": null,
+      "hiddenMeaning": "I have a reservation",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-01",
+          "slot": "reservation",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-01:reservation"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010",
+        "C016",
+        "C008"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C025-identity-01",
+      "skillId": "C025",
+      "slot": "identity",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Бронь на имя Dana Cole. Ответь на вопрос.",
+      "stimulus": "What's your name?",
+      "hiddenMeaning": "Dana Cole",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-01",
+          "slot": "identity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-01:identity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010",
+        "C016",
+        "C008"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C026-facility-01",
+      "skillId": "C026",
+      "slot": "facility",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Хочешь узнать, есть ли интернет в отеле. Спроси.",
+      "stimulus": null,
+      "hiddenMeaning": "Wi-Fi availability question",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-03",
+          "slot": "facility",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOM-02",
+          "slot": "equipment",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-03:facility",
+        "S-HOM-02:equipment"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C015",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C026-availability-01",
+      "skillId": "C026",
+      "slot": "availability",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Нажми доступно или недоступно по ответу сотрудника.",
+      "stimulus": "No, there isn't a lift.",
+      "hiddenMeaning": "not available",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-03",
+          "slot": "availability",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOM-02",
+          "slot": "availability",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-03:availability",
+        "S-HOM-02:availability"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C015",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C027-problem-01",
+      "skillId": "C027",
+      "slot": "problem",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "В комнате грязная кровать. Сообщи о проблеме.",
+      "stimulus": null,
+      "hiddenMeaning": "dirty bed",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-03",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-03:problem"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C027-item-01",
+      "skillId": "C027",
+      "slot": "item",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Нужен новый ключ от комнаты. Ответь администратору.",
+      "stimulus": "What do you need?",
+      "hiddenMeaning": "new key",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-03",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOT-04",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-03:request",
+        "S-HOT-04:item"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C028-checkout-01",
+      "skillId": "C028",
+      "slot": "checkout",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Собрал вещи и хочешь узнать время выезда. Спроси.",
+      "stimulus": null,
+      "hiddenMeaning": "checkout time question",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-05",
+          "slot": "checkout",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-05:checkout"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C009",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C028-time-01",
+      "skillId": "C028",
+      "slot": "time",
+      "chapter": 4,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери время выезда среди 10:15, 11:15, 11:45.",
+      "stimulus": "Check-out is at eleven fifteen.",
+      "hiddenMeaning": "11:15",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-05",
+          "slot": "time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-05:time"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C009",
+        "C025"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C029-dish-01",
+      "skillId": "C029",
+      "slot": "dish",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "По картинке закажи суп.",
+      "stimulus": null,
+      "hiddenMeaning": "soup in request",
+      "referenceEvidence": [
+        {
+          "pathId": "A104",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CAF-01",
+          "slot": "drink",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CAF-02",
+          "slot": "dish",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-01:drink",
+        "S-CAF-02:dish"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C030-item-01",
+      "skillId": "C030",
+      "slot": "item",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "В кафе хочешь заказать салат и больше ничего. Назови блюдо.",
+      "stimulus": null,
+      "hiddenMeaning": "salad",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-02",
+          "slot": "dish",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CAF-03",
+          "slot": "product",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-02:dish",
+        "S-CAF-03:product"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C029"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C030-quantity-01",
+      "skillId": "C030",
+      "slot": "quantity",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке три чашки чая. Ответь на вопрос.",
+      "stimulus": "How many?",
+      "hiddenMeaning": "three",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-02",
+          "slot": "quantity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-02:quantity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C029"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C030-availability-01",
+      "skillId": "C030",
+      "slot": "availability",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Определи наличие чая.",
+      "stimulus": "Sorry, we don't have any tea.",
+      "hiddenMeaning": "unavailable",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-03",
+          "slot": "availability",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-03:availability"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C029"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C031-bill-01",
+      "skillId": "C031",
+      "slot": "bill",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Закончил обед. Попроси счет.",
+      "stimulus": null,
+      "hiddenMeaning": "bill / check request",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-05",
+          "slot": "bill",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-05:bill"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C029",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C031-format-01",
+      "skillId": "C031",
+      "slot": "format",
+      "chapter": 5,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Хочешь забрать заказ с собой. Ответь кассиру.",
+      "stimulus": "For here or to go?",
+      "hiddenMeaning": "to go",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-04",
+          "slot": "format",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-04:format"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C029",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C032-destination-01",
+      "skillId": "C032",
+      "slot": "destination",
+      "chapter": 6,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карте нужно попасть в библиотеку. Спроси прохожего, где она.",
+      "stimulus": null,
+      "hiddenMeaning": "library location question",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-01",
+          "slot": "destination",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-01:destination"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C015",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C033-direction-01",
+      "skillId": "C033",
+      "slot": "direction",
+      "chapter": 6,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "На развилке выбери нужный поворот по аудио.",
+      "stimulus": "Go straight.",
+      "hiddenMeaning": "straight",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-02",
+          "slot": "direction",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-04",
+          "slot": "direction",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-02:direction"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C032"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C033-landmark-01",
+      "skillId": "C033",
+      "slot": "landmark",
+      "chapter": 6,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери ориентир на карте (банк, станция, библиотека).",
+      "stimulus": "Next to the library.",
+      "hiddenMeaning": "library",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-03",
+          "slot": "landmark",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-04",
+          "slot": "landmark",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-03:landmark"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C032"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C034-transport-01",
+      "skillId": "C034",
+      "slot": "transport",
+      "chapter": 6,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери транспорт по аудио.",
+      "stimulus": "Take the train.",
+      "hiddenMeaning": "train",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-05",
+          "slot": "transport",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-06",
+          "slot": "service",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-05:transport"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C033",
+        "C008"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C034-stop-01",
+      "skillId": "C034",
+      "slot": "stop",
+      "chapter": 6,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Отметь пункт, где нужно выйти.",
+      "stimulus": "Get off at the hotel.",
+      "hiddenMeaning": "hotel",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-05",
+          "slot": "stop",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-05:stop"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C033",
+        "C008"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C035-item-01",
+      "skillId": "C035",
+      "slot": "item",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "Найди карточку товара по его названию.",
+      "stimulus": "Shoes / Shirt / Bag",
+      "hiddenMeaning": "shirt (роль: нужна рубашка)",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-01",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C035",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-01:item"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C035-attribute-01",
+      "skillId": "C035",
+      "slot": "attribute",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "Выбери синий товар по подписи.",
+      "stimulus": "Red / Green / Blue",
+      "hiddenMeaning": "blue",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-01",
+          "slot": "size",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SHP-02",
+          "slot": "colour",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-01:size",
+        "S-SHP-02:colour"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C035-comparison-01",
+      "skillId": "C035",
+      "slot": "comparison",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Два билета стоят 12 и 20. Сравни цену первого со вторым.",
+      "stimulus": null,
+      "hiddenMeaning": "cheaper",
+      "referenceEvidence": [
+        {
+          "pathId": "C035",
+          "slot": "comparison",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C035:comparison"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C036-item-01",
+      "skillId": "C036",
+      "slot": "item",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Нужна новая рубашка. Сообщи продавцу, что ищешь.",
+      "stimulus": null,
+      "hiddenMeaning": "shirt",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-03",
+          "slot": "item",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-03:item"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C036-fitting-01",
+      "skillId": "C036",
+      "slot": "fitting",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Хочешь примерить вещь, которую держишь. Попроси разрешения.",
+      "stimulus": null,
+      "hiddenMeaning": "Can I try it on?",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-03",
+          "slot": "fitting",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-03:fitting"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C036-payment-01",
+      "skillId": "C036",
+      "slot": "payment",
+      "chapter": 7,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "В магазине хочешь оплатить картой. Ответь кассиру.",
+      "stimulus": "Cash or card?",
+      "hiddenMeaning": "card",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-04",
+          "slot": "payment",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-04:payment"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C023"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C037-symptom-01",
+      "skillId": "C037",
+      "slot": "symptom",
+      "chapter": 8,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Ролевая карточка вымышленного героя: болит живот. Назови симптом, не проси назначения.",
+      "stimulus": null,
+      "hiddenMeaning": "stomach ache",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-01",
+          "slot": "symptom",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-MED-02",
+          "slot": "clarification",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-01:symptom",
+        "S-MED-02:clarification"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C037-request-01",
+      "skillId": "C037",
+      "slot": "request",
+      "chapter": 8,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "Не понимаешь надпись на упаковке в учебной сцене. Попроси помощи фармацевта.",
+      "stimulus": null,
+      "hiddenMeaning": "request help",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-02",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-02:request"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C006",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C038-instruction-01",
+      "skillId": "C038",
+      "slot": "instruction",
+      "chapter": 8,
+      "band": "A1",
+      "modality": "R",
+      "prompt": "Выбери действие, указанное на вымышленной табличке аптеки.",
+      "stimulus": "Please ask the pharmacist.",
+      "hiddenMeaning": "ask pharmacist",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-03",
+          "slot": "instruction",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "R"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-03:instruction"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C037",
+        "C023",
+        "C009"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C038-price-01",
+      "skillId": "C038",
+      "slot": "price",
+      "chapter": 8,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "Выбери цену учебного товара среди 12, 20, 22.",
+      "stimulus": "Twenty-two dollars.",
+      "hiddenMeaning": "22",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-04",
+          "slot": "price",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-04:price"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C037",
+        "C023",
+        "C009"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C039-habit-01",
+      "skillId": "C039",
+      "slot": "habit",
+      "chapter": 9,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "По карточке герой читает утром каждый день. Ответь собеседнику.",
+      "stimulus": "What do you do in the morning?",
+      "hiddenMeaning": "read in the morning",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-05",
+          "slot": "habit",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-05:habit"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C039-current_action-01",
+      "skillId": "C039",
+      "slot": "current_action",
+      "chapter": 9,
+      "band": "A1",
+      "modality": "S",
+      "prompt": "На карточке герой сейчас готовит еду. Ответь собеседнику.",
+      "stimulus": "What are you doing now?",
+      "hiddenMeaning": "cooking",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-05",
+          "slot": "current_action",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-05:current_action"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C010",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C040-action-01",
+      "skillId": "C040",
+      "slot": "action",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "На сцене ящик и дверь. Выполни команду.",
+      "stimulus": "Close the box.",
+      "hiddenMeaning": "close",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-07",
+          "slot": "action",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-WRK-03",
+          "slot": "action",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C040",
+          "slot": "prohibition",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-07:action",
+        "S-WRK-03:action",
+        "C040:prohibition"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C040-object-01",
+      "skillId": "C040",
+      "slot": "object",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "На сцене окно, дверь, коробка. Выбери предмет команды.",
+      "stimulus": "Open the window.",
+      "hiddenMeaning": "window",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-07",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-WRK-03",
+          "slot": "object",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C040",
+          "slot": "prohibition",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-07:object",
+        "S-WRK-03:object",
+        "C040:prohibition"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C040-recipient-01",
+      "skillId": "C040",
+      "slot": "recipient",
+      "chapter": 2,
+      "band": "A1",
+      "modality": "L",
+      "prompt": "В сцене есть один говорящий и двое других. Укажи, кому требуется помощь.",
+      "stimulus": "Help them, please.",
+      "hiddenMeaning": "them (two others)",
+      "referenceEvidence": [
+        {
+          "pathId": "C040",
+          "slot": "recipient_and_instruction",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C040:recipient_and_instruction"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C016",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C041-problem-01",
+      "skillId": "C041",
+      "slot": "problem",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Новая обувь слишком мала. Объясни продавцу проблему.",
+      "stimulus": null,
+      "hiddenMeaning": "too small",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-06",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SHP-07",
+          "slot": "reason",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-06:problem",
+        "S-SHP-07:reason"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C027",
+        "C035"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C041-alternative-01",
+      "skillId": "C041",
+      "slot": "alternative",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Текущая комната слишком шумная. Сотрудник предлагает другую, тихую. Скажи, какой вариант тебе подходит.",
+      "stimulus": "We have a quiet room.",
+      "hiddenMeaning": "quiet room",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOT-06",
+          "slot": "alternative",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SHP-07",
+          "slot": "alternative",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOT-06:alternative",
+        "S-SHP-07:alternative"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C027",
+        "C035"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C042-event-01",
+      "skillId": "C042",
+      "slot": "event",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Карточка: вчера купил новый билет. Расскажи, что произошло.",
+      "stimulus": null,
+      "hiddenMeaning": "bought a ticket",
+      "referenceEvidence": [
+        {
+          "pathId": "C042",
+          "slot": "event",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TAX-08",
+          "slot": "trip",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C042:event",
+        "S-TAX-08:trip"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C025",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C042-detail-01",
+      "skillId": "C042",
+      "slot": "detail",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "Выбери время обещанного звонка по аудио.",
+      "stimulus": "I'll call you at nine.",
+      "hiddenMeaning": "09:00 or 21:00 if context supplied; nine",
+      "referenceEvidence": [
+        {
+          "pathId": "C042",
+          "slot": "detail",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C042:detail"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C025",
+        "C020"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C043-activity-01",
+      "skillId": "C043",
+      "slot": "activity",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Хочешь встретиться за кофе. Предложи действие другу.",
+      "stimulus": null,
+      "hiddenMeaning": "meet for coffee",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-07",
+          "slot": "activity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "A211",
+          "slot": "activity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-07:activity",
+        "A211:activity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C039"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C043-time-01",
+      "skillId": "C043",
+      "slot": "time",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Тебе удобно в 7. Друг предлагает перенести встречу на 7. Подтверди время.",
+      "stimulus": "How about seven?",
+      "hiddenMeaning": "seven",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-08",
+          "slot": "new_time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-TIM-07",
+          "slot": "time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-08:new_time",
+        "S-TIM-07:time"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C039"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C043-agreement-01",
+      "skillId": "C043",
+      "slot": "agreement",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Друг предлагает встретиться завтра, тебе подходит. Согласись.",
+      "stimulus": "Let's meet tomorrow.",
+      "hiddenMeaning": "agreement",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-08",
+          "slot": "agreement",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-08",
+          "slot": "agreement",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-08:agreement",
+        "S-CTY-08:agreement"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C039"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C044-request-01",
+      "skillId": "C044",
+      "slot": "request",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "В учебной аптеке непонятное слово. Попроси объяснить его значение.",
+      "stimulus": null,
+      "hiddenMeaning": "request explanation",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-07",
+          "slot": "request",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOM-07",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-07:request",
+        "S-HOM-07:problem"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C017",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C044-purpose-01",
+      "skillId": "C044",
+      "slot": "purpose",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Нужно договориться о встрече с мастером. Скажи, зачем звонишь.",
+      "stimulus": null,
+      "hiddenMeaning": "appointment request",
+      "referenceEvidence": [
+        {
+          "pathId": "S-DIG-06",
+          "slot": "service",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-DIG-06",
+          "slot": "time",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-DIG-06:service",
+        "S-DIG-06:time"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C017",
+        "C016"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C045-instruction-01",
+      "skillId": "C045",
+      "slot": "instruction",
+      "chapter": 14,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "В вымышленном зале ожидания выбери действие из аудио.",
+      "stimulus": "You must wait here.",
+      "hiddenMeaning": "wait",
+      "referenceEvidence": [
+        {
+          "pathId": "S-MED-06",
+          "slot": "obligation",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-MED-06",
+          "slot": "prohibition",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-MED-06",
+          "slot": "advice",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-MED-06:obligation",
+        "S-MED-06:prohibition",
+        "S-MED-06:advice"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C037",
+        "C038"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C045-force-01",
+      "skillId": "C045",
+      "slot": "force",
+      "chapter": 14,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "Определи: обязательно, необязательно или запрещено (бытовая сцена клуба).",
+      "stimulus": "You don't have to bring a bag.",
+      "hiddenMeaning": "not required, not prohibited",
+      "referenceEvidence": [
+        {
+          "pathId": "S-IND-06",
+          "slot": "force",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-MED-07",
+          "slot": "clarification",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-IND-06:force",
+        "S-MED-07:clarification"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C037",
+        "C038"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C046-interest-01",
+      "skillId": "C046",
+      "slot": "interest",
+      "chapter": 14,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "По карточке герой любит плавать. Сообщи интерес.",
+      "stimulus": null,
+      "hiddenMeaning": "like swimming",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SOC-06",
+          "slot": "own_interest",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-SOC-06",
+          "slot": "other_interest",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SOC-06:own_interest",
+        "S-SOC-06:other_interest"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C039"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C047-owner-01",
+      "skillId": "C047",
+      "slot": "owner",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "На картинке твой зонт. Собеседник уточняет, чей он. Ответь без существительного.",
+      "stimulus": "Is this your umbrella?",
+      "hiddenMeaning": "mine",
+      "referenceEvidence": [
+        {
+          "pathId": "S-PKG-08",
+          "slot": "owner",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-PKG-08:owner"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C036"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C047-item-01",
+      "skillId": "C047",
+      "slot": "item",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Две одинаковые модели, зеленая и черная. Хочешь зеленую. Ответь продавцу, не повторяя название товара.",
+      "stimulus": "Which one?",
+      "hiddenMeaning": "the green one",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-05",
+          "slot": "replacement",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-05:replacement"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C036"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C047-quantity-01",
+      "skillId": "C047",
+      "slot": "quantity",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "По карточке нужно немного воды и три яблока. Скажи количество.",
+      "stimulus": null,
+      "hiddenMeaning": "a little water; three apples",
+      "referenceEvidence": [
+        {
+          "pathId": "S-SHP-06",
+          "slot": "quantity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "C047",
+          "slot": "quantity",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-SHP-06:quantity",
+        "C047:quantity"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C035",
+        "C036"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C048-restriction-01",
+      "skillId": "C048",
+      "slot": "restriction",
+      "chapter": 13,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Ролевая карточка: герой не ест яйца. Сообщи ограничение официанту.",
+      "stimulus": null,
+      "hiddenMeaning": "no eggs",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-06",
+          "slot": "restriction",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-06:restriction"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C030",
+        "C031"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C048-confirmation-01",
+      "skillId": "C048",
+      "slot": "confirmation",
+      "chapter": 13,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "Ролевая карточка: герой не ест яйца. Выбери безопасный ответ: подходит / не подходит / неясно, исходя только из аудио NPC.",
+      "stimulus": "This sandwich contains eggs.",
+      "hiddenMeaning": "not suitable",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CAF-06",
+          "slot": "confirmation",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A",
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A",
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CAF-06:confirmation"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C030",
+        "C031"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C049-problem-01",
+      "skillId": "C049",
+      "slot": "problem",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Карточка: потерял билет. Сообщи, что произошло.",
+      "stimulus": null,
+      "hiddenMeaning": "lost ticket",
+      "referenceEvidence": [
+        {
+          "pathId": "C049",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOT-07",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C049:problem",
+        "S-HOT-07:problem"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C042",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C049-sequence-01",
+      "skillId": "C049",
+      "slot": "sequence",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Карточки событий: купил билет, затем потерял билет. Расскажи в этом порядке.",
+      "stimulus": null,
+      "hiddenMeaning": "bought then lost",
+      "referenceEvidence": [
+        {
+          "pathId": "C049",
+          "slot": "sequence",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-IND-05",
+          "slot": "sequence",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C049:sequence",
+        "S-IND-05:sequence"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C042",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C049-result-01",
+      "skillId": "C049",
+      "slot": "result",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Ключ потерян, герой не может открыть дверь. Сообщи последствие.",
+      "stimulus": null,
+      "hiddenMeaning": "cannot open door",
+      "referenceEvidence": [
+        {
+          "pathId": "C049",
+          "slot": "result",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOT-07",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "C049:result",
+        "S-HOT-07:problem"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C042",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C050-destination-01",
+      "skillId": "C050",
+      "slot": "destination",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Нужно попасть на станцию. Спроси дорогу у прохожего.",
+      "stimulus": null,
+      "hiddenMeaning": "station directions question",
+      "referenceEvidence": [
+        {
+          "pathId": "A204",
+          "slot": "destination",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-CTY-01",
+          "slot": "destination",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "A204:destination",
+        "S-CTY-01:destination"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C033",
+        "C043",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C050-change-01",
+      "skillId": "C050",
+      "slot": "change",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "На карте две улицы и мост. Отметь закрытый путь.",
+      "stimulus": "The bridge is closed.",
+      "hiddenMeaning": "bridge",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-07",
+          "slot": "blocked_route",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "A"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-07:blocked_route"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C033",
+        "C043",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C050-route-01",
+      "skillId": "C050",
+      "slot": "route",
+      "chapter": 12,
+      "band": "A2",
+      "modality": "L",
+      "prompt": "Выбери альтернативу на карте по аудио.",
+      "stimulus": "Go across the street, then turn left.",
+      "hiddenMeaning": "cross then left",
+      "referenceEvidence": [
+        {
+          "pathId": "S-CTY-07",
+          "slot": "alternate_route",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S",
+                "A"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-IND-07",
+          "slot": "route",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L",
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-CTY-07:alternate_route",
+        "S-IND-07:route"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C033",
+        "C043",
+        "C044"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C051-problem-01",
+      "skillId": "C051",
+      "slot": "problem",
+      "chapter": 15,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "В квартире сломался душ. Сообщи проблему хозяину.",
+      "stimulus": null,
+      "hiddenMeaning": "broken shower",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-07",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-HOM-08",
+          "slot": "problem",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-07:problem",
+        "S-HOM-08:problem"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C051-action-01",
+      "skillId": "C051",
+      "slot": "action",
+      "chapter": 15,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Нужно починить душ. Сформулируй просьбу хозяину.",
+      "stimulus": null,
+      "hiddenMeaning": "request repair",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-08",
+          "slot": "requested_action",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-08:requested_action"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C051-agreement-01",
+      "skillId": "C051",
+      "slot": "agreement",
+      "chapter": 15,
+      "band": "A2",
+      "modality": "S",
+      "prompt": "Мастер может прийти в среду, тебе подходит. Подтверди.",
+      "stimulus": "Wednesday is OK for me.",
+      "hiddenMeaning": "agreement to Wednesday",
+      "referenceEvidence": [
+        {
+          "pathId": "S-HOM-07",
+          "slot": "agreement",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-HOM-07:agreement"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C041",
+        "C044",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C052-duration-01",
+      "skillId": "C052",
+      "slot": "duration",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Живешь в городе четыре месяца и продолжаешь жить. Скажи, как долго.",
+      "stimulus": null,
+      "hiddenMeaning": "for four months",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-01",
+          "slot": "duration",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-01:duration"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C043",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C052-change-01",
+      "skillId": "C052",
+      "slot": "change",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Раньше ездил на автобусе, теперь ходишь пешком. Опиши перемену.",
+      "stimulus": null,
+      "hiddenMeaning": "past bus; current walking",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-03",
+          "slot": "past_habit",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-EXT-03",
+          "slot": "current_habit",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-03:past_habit",
+        "S-EXT-03:current_habit"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C043",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C052-plan-01",
+      "skillId": "C052",
+      "slot": "plan",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Друг предлагает встретиться с Nina завтра. Подтверди новый план.",
+      "stimulus": "Let's meet Nina tomorrow.",
+      "hiddenMeaning": "Nina tomorrow",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-02",
+          "slot": "new_plan",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        },
+        {
+          "pathId": "S-EXT-02",
+          "slot": "agreement",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-02:new_plan",
+        "S-EXT-02:agreement"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C043",
+        "C049"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C053-condition-01",
+      "skillId": "C053",
+      "slot": "condition",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Если будет свободное время, планируешь посетить музей. Сформулируй условие.",
+      "stimulus": null,
+      "hiddenMeaning": "if free time, visit museum",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-04",
+          "slot": "condition",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-04:condition"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C050",
+        "C051"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C053-reported_fact-01",
+      "skillId": "C053",
+      "slot": "reported_fact",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Сотрудник говорит, что он занят. Передай его слова третьему лицу.",
+      "stimulus": "I'm busy today.",
+      "hiddenMeaning": "he/she said they were busy today (meaning)",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-05",
+          "slot": "reported_fact",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [
+                "L"
+              ],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-05:reported_fact"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C050",
+        "C051"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C053-status-01",
+      "skillId": "C053",
+      "slot": "status",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Карточка: комнату уже убрали. Сообщи состояние без называния исполнителя.",
+      "stimulus": null,
+      "hiddenMeaning": "room has been cleaned / room is clean (meaning; form separate)",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-06",
+          "slot": "status",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-06:status"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C050",
+        "C051"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    },
+    {
+      "id": "C07-C053-decision-01",
+      "skillId": "C053",
+      "slot": "decision",
+      "chapter": 17,
+      "band": "B1",
+      "modality": "S",
+      "prompt": "Рейс отменен, есть вариант ждать или позвонить другу. Ты решил позвонить и объяснить отмену. Сообщи решение.",
+      "stimulus": null,
+      "hiddenMeaning": "decide to call friend because flight cancelled",
+      "referenceEvidence": [
+        {
+          "pathId": "S-EXT-08",
+          "slot": "decision",
+          "sourceObservations": [
+            {
+              "variant": "A",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            },
+            {
+              "variant": "B",
+              "inputModes": [],
+              "responseModes": [
+                "S"
+              ]
+            }
+          ]
+        }
+      ],
+      "matchingReferenceModes": [
+        "S-EXT-08:decision"
+      ],
+      "sourceModalityReview": "candidate_matches_at_least_one_reference_mode",
+      "priorSkills": [
+        "C050",
+        "C051"
+      ],
+      "authorValidated": false,
+      "credit": "none_pending_exact_dependencies_and_freshness"
+    }
+  ]
+}
