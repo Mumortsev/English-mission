@@ -55,6 +55,7 @@ function build(inputs){
   case "than":p="L-C04-001";break;
   case "may":p=/\d/.test(prev||"")?"L-C02-005":"L-B01-006";break;
   case "thanks":p="L-P09-006";break;
+  case "well":p="L-M01-013";break;
   }
   return f(p)||null;
  }
