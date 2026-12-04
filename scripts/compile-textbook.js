@@ -1,3 +1,4 @@
+import {skillQuiz,quizTarget} from './skill-quizzes.js';
 // Compile canonical Markdown into ordered learning steps without inventing answer keys.
 import {renderMarkdown} from './textbook-markdown.js';
 export const normalize=s=>String(s??'').normalize('NFC').trim().toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ');
@@ -71,6 +72,7 @@ export function compileLesson({id,category,source,resolve}){
  }
  const strict=template==='practice'||template==='grammar'?closedGrammar(source,template==='grammar'):[];
  const listenLinks=template==='listening'?[...source.matchAll(/^.*\.mp3\).*$/gm)]:[];
+ const quiz=skillQuiz(id,source,resolve);let quizAdded=false;
  let lastReading='';
  for(const section of sections){
   let body=section.body;
@@ -79,6 +81,11 @@ export function compileLesson({id,category,source,resolve}){
    body=body.split('\n').filter(l=>!l.trim().startsWith('|')&&!/\.mp3\)/.test(l)).join('\n').trim();
   }
   if(!body)continue;
+  if(quiz&&quizTarget(id,section.title)){
+   if(!quizAdded){steps.push(quiz);quizAdded=true;}
+   // Keep the source block as a follow-up reference, including its original explanations and keys.
+   steps.push({kind:'check',title:'Разбор задания',html:renderMarkdown(body,resolve)});continue;
+  }
   const target=(template==='practice'&&/^Проверка/.test(section.title))||(template==='grammar'&&/^Тренировка$/.test(section.title));
   if(target&&strict.length){
    // Do not ask a learner to answer the same closed exercise twice.
@@ -91,6 +98,7 @@ export function compileLesson({id,category,source,resolve}){
   if(body){const kind=target&&!/^\d+\.\s/m.test(body)&&!body.includes('<details>')?'study':classify(section.title,body,template);steps.push({kind,title:section.title,html:renderMarkdown(body,resolve)});}
   if(target)for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
  }
+ if(quiz&&!quizAdded)throw Error('Quiz not placed '+id);
  if(!steps.length)throw Error('Empty lesson '+id);
- return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.filter(s=>['recall','closed'].includes(s.kind)).length};
+ return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.reduce((n,s)=>n+(['recall','closed'].includes(s.kind)?1:s.kind==='quiz'?s.items.length:0),0)};
 }

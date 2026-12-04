@@ -55,6 +55,17 @@ try:
                     expect(page.locator("#engine-draft")).to_have_value("Test response")
                     break
                 page.locator("#engine-next").click()
+        page.goto(base+"/course/A1/A1-SOUND-001.html")
+        while page.locator("#quiz-form").count()==0:
+            page.locator("#engine-next").click()
+        expect(page.locator("#quiz-audio")).to_be_visible()
+        assert page.locator("#quiz-form select").count()==8
+        for n,value in enumerate(["cat","cup","hut","bag","cut","cap","hat","bug"]):
+            page.locator("#quiz-"+str(n)).select_option(value)
+        page.locator("#quiz-form button").click()
+        expect(page.locator(".feedback[role=status]")).to_contain_text("8 / 8")
+        page.reload()
+        expect(page.locator(".feedback[role=status]")).to_contain_text("8 / 8")
         assert not errors,errors
         browser.close()
         print("Shared engine tested across vocabulary, grammar, practice, dialogue, writing, phonetics, integrated work, reading, listening, review and assessment")
