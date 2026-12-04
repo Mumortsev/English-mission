@@ -29,7 +29,7 @@ function chooseSense(x, id, text, role, partIndex, parts){
  case "am":case "is":case "are":case "was":case "were":
  key=id==="G42.ampm"&&x.form==="AM"?"L-P14-004":
  /^G86\./.test(id)?"L-U06-033":
- /^G(46|47|74|75|84|83)\./.test(id)&&/^(reading|cooking|walking|writing|swimming|waiting|working|raining|meeting|playing|packing)\b/.test(after)?"L-U06-032":"L-A01-007";break;
+ (/^G47\./.test(id)||/^G(46|74|75|84|83)\./.test(id)&&/^(reading|cooking|walking|writing|swimming|waiting|working|raining|meeting|playing|packing)\b/.test(after))?"L-U06-032":"L-A01-007";break;
  case "any":key=/neg|not/.test(id)?"L-R02-004":"L-R02-003";break;
  case "at":key=id==="G42.at"?"L-C03-003":"L-A06-003";break;
  case "book":case "books":key=/^(a |the |my |your |his |her |our |their |some |any |three |two |four )?(room|ticket)\b/.test(after)&&w==="book"?"L-E01-001":"L-P04-005";break;
@@ -53,7 +53,7 @@ function chooseSense(x, id, text, role, partIndex, parts){
  case "open":key=id==="G87.say-now"?"L-U06-007":"L-K02-024";break;
  case "room":key=/\b(book|booked|booking)\b/.test(full)||/номер/.test(role)?"L-U06-017":"L-K04-005";break;
  case "some":key=id==="G39.request"?"L-R02-002":"L-R02-001";break;
- case "to":key=/^(the |this |my |your |a (hotel|station|shop|park|room)|home\b)/.test(after)?"L-U06-001":"L-U06-004";break;
+ case "to":key=/^(the |this |my |your |a (hotel|station|shop|park|room)|home\b|work\b)/.test(after)?"L-U06-001":"L-U06-004";break;
  case "when":key=id==="G75.when"?"L-E09-004":"L-A03-004";break;
  case "who":key=id==="G79.who"?"L-E09-008":"L-A03-003";break;
  case "work":key=/(^|\s)(the|my|your|his|her|our|their|all|at|before|after|finish|finishes|finished|to the)\s*$/.test(before)||/\bget to$/.test(before)?"L-U06-006":"L-K09-001";break;
@@ -119,6 +119,10 @@ function chooseSense(x, id, text, role, partIndex, parts){
  if(interaction){rowsNoInteraction++;tr.interactionReviewRows++}
  if(unbound.length||amb.length||minimum>t.chapter||repeated||interaction)issues.push({id:x.id,target:x.target,channel:x.ch,minimumPossibleChapter:minimum,unbound,ambiguous:amb,repeatedSurface:!!repeated,interactionEventMissing:interaction});
  }
+ check('all_1611_source_rows_lexically_segmented',sourceRows===1611&&rowsMissing===0);
+ check('all_explicit_bindings_are_listed_forms',formProblems.length===0);
+ check('all_ambiguous_parts_have_reviewable_candidate_sense',unresolvedSenseRows===0&&selectedAmbiguousParts>0);
+ check('no_interaction_source_missing_event',rowsNoInteraction===0);
  const targets=[...targetRows.values()].map(x=>({...x,missingForms:[...new Set(x.missingForms)].sort()}));
  return {version:"0.9-grammar-readiness-audit",status:"structural_coverage_complete_author_acceptance_blocked",policy:"Longest exact listed-form candidate segmentation (minimize unbound words first) is a triage aid, not linguistic proof. Ambiguous forms have explicit target/context rules and are recorded as CANDIDATE sense selections; unhandled forms stay unresolved. No candidate is author-approved. Earliest possible chapter is a lower bound, not permission. Repeated surface forms may be legitimate fixed formula probes but require real context/fact review. No approved task or learner evidence; stage06 and acceptance gate remain unchanged.",counts:{microtargets:354,coreAndOptionalChannelObligations:729,supportChannelObligations:2,rows:rows.length,explicitBindingRows:explicit.length,authorSourceRows:sourceRows,explicitBindingProblems:formProblems.length,sourceRowsWithUnbound:rowsMissing,sourceRowsWithAmbiguity:rowsAmbiguous,sourceRowsWithLaterLowerBound:rowsLater,sourceRowsWithRepeatedSurfaceWithinChannel:rowsRepeatedAnswer,sourceInteractionRowsMissingEvent:rowsNoInteraction,unresolvedSenseRows,selectedLaterRows,selectedAmbiguousParts,approvedIndependentRows:0},checks,explicitBindingProblems:formProblems,unboundForms:[...missing].sort().map(([form,ids])=>({form,targets:[...ids].sort()})),ambiguousForms:[...ambiguous].sort().map(([form,ids])=>({form,targets:[...ids].sort()})),targets,issues,contextualBindings,stageAccepted:false};
 }
