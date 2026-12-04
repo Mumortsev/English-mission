@@ -6631,8 +6631,17 @@
             "components": [
               {
                 "word": "spelt",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "S P EH1 L T",
+                    "ipaSegmental": "spɛlt",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -6662,8 +6671,17 @@
             "components": [
               {
                 "word": "spelt",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "S P EH1 L T",
+                    "ipaSegmental": "spɛlt",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -12636,8 +12654,17 @@
             "components": [
               {
                 "word": "tidies",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "T AY1 D IY0 Z",
+                    "ipaSegmental": "taɪdiz",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -12648,8 +12675,17 @@
             "components": [
               {
                 "word": "tidied",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "T AY1 D IY0 D",
+                    "ipaSegmental": "taɪdid",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -12660,8 +12696,17 @@
             "components": [
               {
                 "word": "tidied",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "T AY1 D IY0 D",
+                    "ipaSegmental": "taɪdid",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -12672,8 +12717,17 @@
             "components": [
               {
                 "word": "tidying",
-                "variants": [],
-                "source": "CMUdict"
+                "variants": [
+                  {
+                    "arpabet": "T AY1 D IY0 IH0 NG",
+                    "ipaSegmental": "taɪdiɪŋ",
+                    "primaryStressSyllables": [
+                      1
+                    ],
+                    "secondaryStressSyllables": []
+                  }
+                ],
+                "source": "author_regular_or_known_inflection_model_review_pending"
               }
             ]
           }
@@ -16648,5 +16702,6 @@
         ]
       }
     }
-  ]
+  ],
+  "manualSourceNote": "Spelt and regular inflections of tidy have original phonemic candidates; verify in audio QA."
 }
