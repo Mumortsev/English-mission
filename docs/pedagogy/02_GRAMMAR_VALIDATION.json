@@ -1,12 +1,14 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "date": "2026-12-04",
   "validatedBlobs": {
-    "02_MICROSKILLS_R_A1.json": "aef365635d6a0106256c4f5c9fa08c5d40e97a2e",
-    "02_MICROSKILLS_A2_B1.json": "1176aac1567bc189760ab8ea82ed66d7bf402282",
-    "02_GRAMMAR_GRAPH.json": "4b501d21d30fdbc19bf5c57e38ff880838d5b8c8",
+    "02_MICROSKILLS_R_A1.json": "26aa007dafadd3699d2e36c8b691cbd20466eef9",
+    "02_MICROSKILLS_A2_B1.json": "b99f1d50b0eefb958e9ff5fd17881cecc82b3d75",
+    "02_GRAMMAR_GRAPH.json": "af979f6a08b119ad78e39c13c086959e8d09d9de",
     "02_GRAMMAR_CROSSWALK.json": "8321dc48a3dc6be8ef856d5646a3dfb4f6414712",
-    "01_OUTCOME_CONTRACT.json": "3f7b117b171a120303f394b9cec4041346998b35"
+    "01_OUTCOME_CONTRACT.json": "3f7b117b171a120303f394b9cec4041346998b35",
+    "02_GRAMMAR_LEVEL_REVIEW.json": "0ae78e42b7f011db096c80be88641eac155d7e9e",
+    "02_GRAMMAR_MICROSKILLS.md": "30e949dea4ed58e410242f4e35c70bd00d8d81d0"
   },
   "summary": {
     "parents": 97,
@@ -89,25 +91,44 @@
   },
   "allPassed": true,
   "validator": "02_VALIDATE_GRAMMAR.mjs",
-  "execution": "Validator function executed twice on re-fetched JSON, last after semantic review patches; Node CLI entry saved for independent reproduction. CLI wrapper itself not executed in this environment.",
+  "execution": "38 structural, 12 regression and 12 source-review/catalogue contract checks actually executed in JS environment on data re-fetched from main. The Node CLI wrapper is saved for independent reproduction; app and learner tests not run.",
   "scope": "Data integrity, declared dependency rules and contract fixtures only; not exhaustive linguistic correctness or validation of app runtime.",
   "audit": {
-    "A02": "micro-decomposition and dependency contract implemented; full item-level external EGP verification not completed",
-    "A03": "G55 goal corrected; all micro examples/contrasts/explanations/transfer tasks author-written; external linguistic review pending",
-    "A09": "stage02 reproducible validator and contract tests added; global validator and external trial remain"
+    "A02": "closed for author design specification under revised independent source-family benchmark; EGP item verification not performed and not required for this commercial author curriculum",
+    "A03": "closed for author design specification; G55 corrected, all examples/contrasts/explanations/transfer tasks filled; 18 entries further reviewed in v2.1; external linguistic review belongs to stage10",
+    "A09": "stage02 validator and regression fixtures complete; cross-stage and pilot validation later"
   },
   "limitations": [
-    "Full EGP Online records unavailable through accessible source; references are topic-level guidance and original band decisions, except explicit published example G81.embedded. No EGP database copied.",
-    "Exact lexical values, pronunciations and inflections must be bound on stage03; exact dependencies of each exercise/dialogue at stage04/07/08. Examples are not executable independent assessment items.",
-    "Independent expert review and learner evidence remain for stage10; author review is not external certification.",
-    "C050 still requires correction during stage04; no edits to stage03–05 artifacts or PWA."
+    "EGP individual records were inaccessible and commercial use is restricted. Replaced original acceptance criterion with independent author sequence benchmark, not equivalent EGP verification. No EGP database incorporated.",
+    "Exact lexical forms and individual exercise dependencies are separate stages 03/04/07/08.",
+    "Independent expert and learner validation remain stage10; 62/62 checks do not prove educational efficacy.",
+    "C050 revision remains stage04. No PWA or stage03–05 content modified."
   ],
-  "stageStatus": "author_specification_complete_structure_passed_external_source_item_check_incomplete",
+  "stageStatus": "author_project_specification_accepted_by_author_checks_complete_external_validation_pending",
   "releaseReady": false,
   "fullEGPItemVerification": false,
   "catalogue": "02_GRAMMAR_MICROSKILLS.md",
-  "catalogueCharacters": 249005,
-  "architectureCharacters": 27770,
+  "catalogueCharacters": 250931,
+  "architectureCharacters": 29026,
   "sourceReview": "02_GRAMMAR_SOURCE_REVIEW.md",
-  "sourceReviewScope": "Cambridge A2 Key handbook pp.49–51, family-level comparison, not item-level EGP"
+  "sourceReviewScope": "Cambridge A2 Key pp.49–51; EAQUALS Core Inventory pp.11,38–43; British Council reference topics; 354 target entries indexed by reviewed families and author placement; not item-level external confirmation",
+  "levelReviewChecks": {
+    "allTargetsReviewed": true,
+    "allParentFamiliesReviewed": true,
+    "targetsMatchCurrentData": true,
+    "allSourceAnchorsPresent": true,
+    "evidenceGranularityExplicit": true,
+    "noImplicitEGPVerification": true,
+    "allB1Optional": true,
+    "supportedOnlyRecognized": true,
+    "exceptionsDocumented": true,
+    "catalogueMatchesJSON": true,
+    "commercialRightsDecisionRecorded": true,
+    "presentPerfectTransferTestsBoth": true
+  },
+  "levelReviewFile": "02_GRAMMAR_LEVEL_REVIEW.json",
+  "levelReviewCount": 354,
+  "projectAcceptanceChecksTotal": 62,
+  "projectAcceptanceChecksPassed": 62,
+  "projectAcceptanceScope": "100% of revised author-design criteria, not full A2 CEFR/EGP validation"
 }
