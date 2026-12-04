@@ -1,0 +1,434 @@
+{
+  "A1-DIALOG-003-T1": [
+    {
+      "text": "Hello! I'm Mr Reed. What's your name?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-003-HELP": [
+    {
+      "text": "What's your surname?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-003-T2": [
+    {
+      "text": "Nice to meet you. You're in room seven.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-003-T3": [
+    {
+      "text": "Not room eleven. Room seven.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-007-T1": [
+    {
+      "text": "Hello. Is this your blue bag?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-007-HELP": [
+    {
+      "text": "What colour is your bag?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-007-T2": [
+    {
+      "text": "There is a red bag. A book and two keys are in it.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-007-T3": [
+    {
+      "text": "This one is blue. Is your bag blue?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-011-T1": [
+    {
+      "text": "Hi! Do you work here?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-011-HELP": [
+    {
+      "text": "Where do you work?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-011-T2": [
+    {
+      "text": "I start at ten. What time do you start?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-011-T3": [
+    {
+      "text": "No, I don't. I work on Saturdays.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-014-T1": [
+    {
+      "text": "We have a class on Friday at one.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-014-HELP": [
+    {
+      "text": "Are you free before two?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-014-T2": [
+    {
+      "text": "There is another class at four, in room fourteen. It's five pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-014-T3": [
+    {
+      "text": "Fourteen, one four, not forty.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-017-T1": [
+    {
+      "text": "We have soup for four pounds and a cheese sandwich for five.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-017-HELP": [
+    {
+      "text": "Do you want the cheese sandwich?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-017-T2": [
+    {
+      "text": "No cheese in the soup. Tea is two pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-017-T3": [
+    {
+      "text": "That's six pounds. Cash or card?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-019-T1": [
+    {
+      "text": "Hello. Can I help you?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-019-HELP": [
+    {
+      "text": "The bank or the bus stop?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-019-T2": [
+    {
+      "text": "Go straight. Turn left at the café. The stop is next to the bank.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-019-T3": [
+    {
+      "text": "Yes. Not at the hotel — at the café.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-021-T1": [
+    {
+      "text": "The blue jacket is large. It's thirty-five pounds.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-021-HELP": [
+    {
+      "text": "It's thirty-five. Is that OK?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-021-T2": [
+    {
+      "text": "The green jacket is large and costs thirty pounds. The red one is small and costs twenty-five.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-021-T3": [
+    {
+      "text": "Yes. The changing room is next to the door.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-024-T1": [
+    {
+      "text": "Where did you go yesterday?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-024-HELP": [
+    {
+      "text": "To the park or the museum?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-024-T2": [
+    {
+      "text": "Did you buy a ticket? What time did you go home?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-024-T3": [
+    {
+      "text": "I went to the park at eleven.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-026-T1": [
+    {
+      "text": "Hi! Are you on the bus?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-026-HELP": [
+    {
+      "text": "What are you doing now?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-026-T2": [
+    {
+      "text": "I'm at the café next to the station.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-026-T3": [
+    {
+      "text": "Yes. I'm sitting by the door.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-029-T1": [
+    {
+      "text": "Can you play tennis?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-029-HELP": [
+    {
+      "text": "Can you play it?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-029-T2": [
+    {
+      "text": "The pool is open at eleven on Sunday. It's five pounds.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-029-T3": [
+    {
+      "text": "Five pounds. Bring a towel.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-031-T1": [
+    {
+      "text": "This blue shirt is twenty-five pounds. It's size small.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-031-HELP": [
+    {
+      "text": "Is small OK for you?",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-031-T2": [
+    {
+      "text": "Yes, size medium is twenty-five pounds, too.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-031-T3": [
+    {
+      "text": "Sorry, only cash today. There is a bank next to the shop.",
+      "voice": "bm_george",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-032-T1": [
+    {
+      "text": "Good evening. How can I help?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-032-HELP": [
+    {
+      "text": "Is there another problem?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-032-T2": [
+    {
+      "text": "We have towels at reception. A man can come at half past six.",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ],
+  "A1-DIALOG-032-T3": [
+    {
+      "text": "Sorry, did you say room twenty?",
+      "voice": "bf_emma",
+      "lang": "en-gb",
+      "speed": 0.9,
+      "pause": 0.4
+    }
+  ]
+}
