@@ -50,7 +50,8 @@
           "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «The + -est: один из группы» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G50.most",
@@ -99,7 +100,8 @@
           "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «The most + длинное прилагательное» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G50.best",
@@ -148,7 +150,8 @@
           "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «Good → the best» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G51.too",
@@ -191,7 +194,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Too + adjective: чрезмерность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G51.enough",
@@ -234,7 +238,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Adjective + enough: достаточность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G52.was",
@@ -277,7 +282,8 @@
           "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «I/he/she/it + was: прошлое состояние» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G52.were",
@@ -320,7 +326,8 @@
           "rationale": "Опора: You + are. Требуется для учебной микроцели «You/we/they + were: прошлое состояние» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G53.neg",
@@ -363,7 +370,8 @@
           "rationale": "Опора: I/he/she/it + was: прошлое состояние. Требуется для учебной микроцели «Was not / wasn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G53.negplural",
@@ -406,7 +414,8 @@
           "rationale": "Опора: You/we/they + were: прошлое состояние. Требуется для учебной микроцели «Were not / weren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G53.question",
@@ -449,7 +458,8 @@
           "rationale": "Опора: You/we/they + were: прошлое состояние. Требуется для учебной микроцели «Were + subject + complement?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G53.wasq",
@@ -492,7 +502,8 @@
           "rationale": "Опора: I/he/she/it + was: прошлое состояние. Требуется для учебной микроцели «Was + subject + complement?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G53.answer",
@@ -541,7 +552,8 @@
           "rationale": "Опора: Was not / wasn't. Требуется для учебной микроцели «Короткий ответ на вопрос о прошлом be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G54.ed",
@@ -584,7 +596,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Past Simple правильного глагола: -ed» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G54.d",
@@ -627,7 +640,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «После немого e добавляется -d» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G54.ied",
@@ -670,7 +684,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Согласная+y → -ied» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G54.double",
@@ -713,7 +728,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Удвоение согласной в изученных формах прошедшего» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.lose",
@@ -756,7 +772,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Lose → lost: завершённое прошлое» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.go",
@@ -799,7 +816,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Go → went» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.have",
@@ -842,7 +860,8 @@
           "rationale": "Опора: I/you have + предмет. Требуется для учебной микроцели «Have → had» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.buy",
@@ -885,7 +904,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Buy → bought» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G56.neg",
@@ -934,7 +954,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Didn't + base: отрицание прошлого» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G56.question",
@@ -977,7 +998,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Did + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G56.answer",
@@ -1026,7 +1048,8 @@
           "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Yes, I did / No, I didn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G57.where",
@@ -1075,7 +1098,8 @@
           "rationale": "Опора: Where + do + subject + base?. Требуется для учебной микроцели «Where + did + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G57.what",
@@ -1124,7 +1148,8 @@
           "rationale": "Опора: What + do + subject + base?. Требуется для учебной микроцели «What + did + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G58.plan",
@@ -1167,7 +1192,8 @@
           "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «I'm going to + base: намерение» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G58.other",
@@ -1216,7 +1242,8 @@
           "rationale": "Опора: He + is. Требуется для учебной микроцели «He/she is going to + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G58.plural",
@@ -1265,7 +1292,8 @@
           "rationale": "Опора: We + are. Требуется для учебной микроцели «We/they are going to + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G59.q",
@@ -1314,7 +1342,8 @@
           "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Are you going to + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G59.neg",
@@ -1363,7 +1392,8 @@
           "rationale": "Опора: I am not / I'm not. Требуется для учебной микроцели «Be not going to + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G60.will",
@@ -1398,7 +1428,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G60.wont",
@@ -1441,7 +1472,8 @@
           "rationale": "Опора: Will + base: решение/обещание. Требуется для учебной микроцели «Won't + base: отрицание» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G61.you",
@@ -1484,7 +1516,8 @@
           "kind": "recommended_preparation_not_gate",
           "rationale": "Полезная подготовка: Can you + base? просьба; допустимо обучение целевой конструкции напрямую."
         }
-      ]
+      ],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G61.i",
@@ -1527,7 +1560,8 @@
           "kind": "recommended_preparation_not_gate",
           "rationale": "Полезная подготовка: Can I + base? разрешение; допустимо обучение целевой конструкции напрямую."
         }
-      ]
+      ],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G62.have",
@@ -1570,7 +1604,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Have to + base: необходимость» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G62.dont",
@@ -1619,7 +1654,8 @@
           "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «Don't have to: нет необходимости» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G62.has",
@@ -1668,7 +1704,8 @@
           "rationale": "Опора: Have → has. Требуется для учебной микроцели «Has to + base в третьем лице» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G63.must",
@@ -1711,7 +1748,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Must + base: обязательное правило» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G63.mustnt",
@@ -1754,7 +1792,8 @@
           "rationale": "Опора: Must + base: обязательное правило. Требуется для учебной микроцели «Mustn't + base: запрет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G64.should",
@@ -1797,7 +1836,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Should + base: совет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G64.shouldnt",
@@ -1840,7 +1880,8 @@
           "rationale": "Опора: Should + base: совет. Требуется для учебной микроцели «Shouldn't + base: совет не делать» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G65.need",
@@ -1883,7 +1924,8 @@
           "rationale": "Опора: I/you need + предмет. Требуется для учебной микроцели «Need to + base: необходимое действие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G65.want",
@@ -1926,7 +1968,8 @@
           "rationale": "Опора: I/you want + предмет. Требуется для учебной микроцели «Want to + base: желаемое действие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G66.to",
@@ -1975,7 +2018,8 @@
           "rationale": "Опора: Want to + base: желаемое действие. Требуется для учебной микроцели «Would like to + base: вежливое намерение» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G67.noun",
@@ -2018,7 +2062,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Like/love + noun» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G67.ing",
@@ -2067,7 +2112,8 @@
           "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Like/love + -ing: интерес к деятельности» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G67.enjoy",
@@ -2110,7 +2156,8 @@
           "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Enjoy + noun/-ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.mine",
@@ -2159,7 +2206,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «Mine без последующего существительного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.yours",
@@ -2208,7 +2256,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «Yours без существительного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.his",
@@ -2257,7 +2306,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «His как самостоятельная форма» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.hers",
@@ -2306,7 +2356,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «Hers без существительного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.ours",
@@ -2355,7 +2406,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «Ours без существительного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G68.theirs",
@@ -2404,7 +2456,8 @@
           "rationale": "Опора: This is + именная группа. Требуется для учебной микроцели «Theirs без существительного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G69.one",
@@ -2453,7 +2506,8 @@
           "rationale": "Опора: Прилагательное перед существительным. Требуется для учебной микроцели «One вместо одного исчисляемого предмета» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G69.ones",
@@ -2502,7 +2556,8 @@
           "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Ones вместо нескольких исчисляемых предметов» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.lot",
@@ -2551,7 +2606,8 @@
           "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «A lot of + mass/plural» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.few",
@@ -2594,7 +2650,8 @@
           "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «A few + plural: некоторое количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.little",
@@ -2637,7 +2694,8 @@
           "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «A little + mass: немного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.much",
@@ -2686,7 +2744,8 @@
           "rationale": "Опора: Too + adjective: чрезмерность. Требуется для учебной микроцели «Too much + mass: чрезмерное количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.many",
@@ -2735,7 +2794,8 @@
           "rationale": "Опора: Too + adjective: чрезмерность. Требуется для учебной микроцели «Too many + plural: чрезмерное количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G71.but",
@@ -2770,7 +2830,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G72.because",
@@ -2813,7 +2874,8 @@
           "rationale": "Опора: And соединяет добавляемые факты/предметы. Требуется для учебной микроцели «Because + причина» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G72.so",
@@ -2856,7 +2918,8 @@
           "rationale": "Опора: And соединяет добавляемые факты/предметы. Требуется для учебной микроцели «So + следствие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G73.order",
@@ -2899,7 +2962,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «First / then / after that / finally: последовательность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G74.was",
@@ -2948,7 +3012,8 @@
           "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Was + -ing: действие в момент прошлого» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G74.were",
@@ -2997,7 +3062,8 @@
           "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Were + -ing: действие в момент прошлого» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G75.when",
@@ -3046,7 +3112,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Фоновое действие + when + короткое событие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.have",
@@ -3089,7 +3156,8 @@
           "rationale": "Опора: Lose → lost: завершённое прошлое. Требуется для учебной микроцели «Have + lost: актуальный результат на ограниченном наборе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.has",
@@ -3144,7 +3212,8 @@
           "rationale": "Опора: His + noun. Требуется для учебной микроцели «Has + известное причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.q",
@@ -3187,7 +3256,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «Have + subject + past participle?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.neg",
@@ -3230,7 +3300,8 @@
           "rationale": "Опора: Have + изученное регулярное причастие для актуального результата. Требуется для учебной микроцели «Haven't + причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.ever",
@@ -3279,7 +3350,8 @@
           "rationale": "Опора: Been — причастие be. Требуется для учебной микроцели «Ever в вопросе об опыте» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.never",
@@ -3328,7 +3400,8 @@
           "rationale": "Опора: Been — причастие be. Требуется для учебной микроцели «Never в Present Perfect: отсутствие опыта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.just",
@@ -3371,7 +3444,8 @@
           "rationale": "Опора: Have + изученное регулярное причастие для актуального результата. Требуется для учебной микроцели «Just: недавнее завершение» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.already",
@@ -3414,7 +3488,8 @@
           "rationale": "Опора: Have + изученное регулярное причастие для актуального результата. Требуется для учебной микроцели «Already: результат уже достигнут» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.yet",
@@ -3457,7 +3532,8 @@
           "rationale": "Опора: Haven't + причастие. Требуется для учебной микроцели «Yet в типичном отрицании/вопросе о результате» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.contrast",
@@ -3506,7 +3582,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Завершённое прошлое со временем vs актуальный результат» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G78.if",
@@ -3555,7 +3632,8 @@
           "rationale": "Опора: Will + base: решение/обещание. Требуется для учебной микроцели «If + Present Simple, will + base: возможное условие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G79.who",
@@ -3598,7 +3676,8 @@
           "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «Who в простом определении человека» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G79.which",
@@ -3641,7 +3720,8 @@
           "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «Which в простом определении предмета/места» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G79.that",
@@ -3684,7 +3764,8 @@
           "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «That в ограничительном определении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G79.receptive",
@@ -3720,7 +3801,8 @@
       "scope": "supported_reception",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G80.until",
@@ -3763,7 +3845,8 @@
           "rationale": "Опора: At + время. Требуется для учебной микроцели «Until + время: продолжать до срока» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G80.before",
@@ -3798,7 +3881,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G80.after",
@@ -3833,7 +3917,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G81.chunk",
@@ -3878,7 +3963,8 @@
           "rationale": "Опора: Where is + предмет?. Требуется для учебной микроцели «Excuse me + прямой вопрос: вежливый запрос без косвенной грамматики» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G81.embedded",
@@ -3927,7 +4013,8 @@
           "rationale": "Опора: Where is + предмет?. Требуется для учебной микроцели «Косвенный wh-вопрос: порядок подлежащее + сказуемое» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G82.for",
@@ -3970,7 +4057,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «For + период продолжающегося состояния» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G82.since",
@@ -4013,7 +4101,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «Since + начальная точка» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G83.arrangement",
@@ -4059,10 +4148,11 @@
         {
           "id": "G43.on",
           "kind": "required_component_or_contrast",
-          "rationale": "Опора: On + день или конкретная дата. Требуется для учебной микроцели «Present Continuous для договорённости» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+          "rationale": "Опора: On + день недели. Требуется для учебной микроцели «Present Continuous для договорённости» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G83.contrast",
@@ -4117,7 +4207,8 @@
           "rationale": "Опора: Will + base: решение/обещание. Требуется для учебной микроцели «Различить план, договорённость и решение сейчас» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G84.although",
@@ -4172,7 +4263,8 @@
           "rationale": "Опора: Go → went. Требуется для учебной микроцели «Although + контраст» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G84.while",
@@ -4221,7 +4313,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «While + параллельное действие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G85.hyp",
@@ -4270,7 +4363,8 @@
           "rationale": "Опора: Have → had. Требуется для учебной микроцели «If + past, would + base: гипотетическая ситуация» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G86.present",
@@ -4313,7 +4407,8 @@
           "rationale": "Опора: Have + изученное регулярное причастие для актуального результата. Требуется для учебной микроцели «Present passive: is/are + participle» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G86.past",
@@ -4362,7 +4457,8 @@
           "rationale": "Опора: I/he/she/it + was: прошлое состояние. Требуется для учебной микроцели «Past passive: was/were + participle» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G87.said",
@@ -4411,7 +4507,8 @@
           "rationale": "Опора: Say → said в прошлом. Требуется для учебной микроцели «Передать простое высказывание с said» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G88.may",
@@ -4454,7 +4551,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «May + base: возможность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G88.might",
@@ -4497,7 +4595,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Might + base: возможное событие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G88.could",
@@ -4540,7 +4639,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Could + base: возможный вариант» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G89.used",
@@ -4583,7 +4683,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Used to + base: прежняя привычка/состояние» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G90.decide",
@@ -4626,7 +4727,8 @@
           "rationale": "Опора: Want to + base: желаемое действие. Требуется для учебной микроцели «Decide + to-infinitive» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G90.finish",
@@ -4669,7 +4771,8 @@
           "rationale": "Опора: Enjoy + noun/-ing. Требуется для учебной микроцели «Finish + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G28.why",
@@ -4712,7 +4815,8 @@
           "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Why + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G29.subject",
@@ -4755,7 +4859,8 @@
           "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «Who + глагол: вопрос к подлежащему» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G20.plural",
@@ -4804,7 +4909,8 @@
           "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Притяжательный апостроф у регулярного plural» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G21.ed",
@@ -4847,7 +4953,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Прилагательное -ed описывает состояние человека» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G21.ing",
@@ -4890,7 +4997,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Прилагательное -ing обозначает вызывающее эмоцию свойство» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G21.prep",
@@ -4933,7 +5041,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Interested in + предмет: лексически закреплённый предлог» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G45.across",
@@ -4976,7 +5085,8 @@
           "rationale": "Опора: Указание с базовой формой. Требуется для учебной микроцели «Across: через, с одной стороны на другую» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G45.along",
@@ -5019,7 +5129,8 @@
           "rationale": "Опора: Указание с базовой формой. Требуется для учебной микроцели «Along: вдоль» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G46.stative",
@@ -5068,7 +5179,8 @@
           "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Обычное значение want/need/know в Simple» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G54.ed-sound",
@@ -5110,7 +5222,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Различать окончания -ed /t/, /d/, /ɪd/ в знакомых словах» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.said",
@@ -5153,7 +5266,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Say → said в прошлом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.get",
@@ -5196,7 +5310,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Get → got в прошлом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.come",
@@ -5239,7 +5354,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Come → came в прошлом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.see",
@@ -5282,7 +5398,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «See → saw в прошлом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G55.take",
@@ -5325,7 +5442,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Take → took в прошлом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G57.when",
@@ -5368,7 +5486,8 @@
           "rationale": "Опора: Did + subject + base?. Требуется для учебной микроцели «When + did + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G57.why",
@@ -5417,7 +5536,8 @@
           "rationale": "Опора: Why + do + subject + base?. Требуется для учебной микроцели «Why + did + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G60.q",
@@ -5460,7 +5580,8 @@
           "rationale": "Опора: Will + base: решение/обещание. Требуется для учебной микроцели «Will + subject + base? простой вопрос о будущем» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G62.q",
@@ -5509,7 +5630,8 @@
           "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Do I have to + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G65.purpose",
@@ -5552,7 +5674,8 @@
           "rationale": "Опора: Want to + base: желаемое действие. Требуется для учебной микроцели «To-infinitive для цели действия» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G67.like-to",
@@ -5595,7 +5718,8 @@
           "rationale": "Опора: Like/love + noun. Требуется для учебной микроцели «Like + to-infinitive в знакомой модели» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.notmuch",
@@ -5644,7 +5768,8 @@
           "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «Not much + mass: немного, малое количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G70.notmany",
@@ -5693,7 +5818,8 @@
           "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «Not many + plural: немного» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.regular",
@@ -5736,7 +5862,8 @@
           "rationale": "Опора: Past Simple правильного глагола: -ed. Требуется для учебной микроцели «Have + изученное регулярное причастие для актуального результата» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.participle",
@@ -5779,7 +5906,8 @@
           "rationale": "Опора: See → saw в прошлом. Требуется для учебной микроцели «Have + seen: различить saw и seen» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.been",
@@ -5822,7 +5950,8 @@
           "rationale": "Опора: I/he/she/it + was: прошлое состояние. Требуется для учебной микроцели «Been — причастие be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.hasq",
@@ -5865,7 +5994,8 @@
           "rationale": "Опора: Has + известное причастие. Требуется для учебной микроцели «Has + he/she + причастие?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.hasneg",
@@ -5914,7 +6044,8 @@
           "rationale": "Опора: Have + изученное регулярное причастие для актуального результата. Требуется для учебной микроцели «Hasn't + причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G80.before-clause",
@@ -5963,7 +6094,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Before + simple clause: последовательность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G80.after-clause",
@@ -6012,7 +6144,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «After + simple clause: последовательность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G87.say-now",
@@ -6061,7 +6194,8 @@
           "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Передача актуального факта без обязательного backshift» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G89.neg",
@@ -6110,7 +6244,8 @@
           "rationale": "Опора: Didn't + base: отрицание прошлого. Требуется для учебной микроцели «Didn't use to + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G13.whose",
@@ -6153,7 +6288,8 @@
           "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «Whose + noun + is this? вопрос о принадлежности» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G28.howoften",
@@ -6196,7 +6332,8 @@
           "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «How often + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G28.howlong",
@@ -6239,7 +6376,8 @@
           "rationale": "Опора: Do I have to + base?. Требуется для учебной микроцели «How long + do + subject + have to wait? длительность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G28.howfar",
@@ -6282,7 +6420,8 @@
           "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «How far is + место? расстояние» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G31.offer",
@@ -6325,7 +6464,8 @@
           "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Can I + base? предложение помощи» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G32.offer",
@@ -6362,7 +6502,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G38.anything",
@@ -6405,7 +6546,8 @@
           "rationale": "Опора: Any в нейтральном вопросе. Требуется для учебной микроцели «Anything в нейтральном вопросе о неопределённом предмете» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G38.something",
@@ -6448,7 +6590,8 @@
           "rationale": "Опора: I/you need + предмет. Требуется для учебной микроцели «Something в утверждении о неопределённом предмете» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G49.double",
@@ -6491,7 +6634,8 @@
           "rationale": "Опора: Короткое прилагательное + -er + than. Требуется для учебной микроцели «Big → bigger: удвоение согласной в сравнении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G49.ier",
@@ -6534,7 +6678,8 @@
           "rationale": "Опора: Короткое прилагательное + -er + than. Требуется для учебной микроцели «Easy → easier: согласная+y в сравнении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G49.worse",
@@ -6577,7 +6722,8 @@
           "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Bad → worse» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G50.worst",
@@ -6620,7 +6766,8 @@
           "rationale": "Опора: Bad → worse. Требуется для учебной микроцели «Bad → the worst» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G62.doesnt",
@@ -6669,7 +6816,8 @@
           "rationale": "Опора: He/she/it doesn't + base. Требуется для учебной микроцели «Doesn't have to: нет обязанности у третьего лица» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.bought",
@@ -6718,7 +6866,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «Buy → bought как причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.taken",
@@ -6767,7 +6916,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «Take → taken как причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G76.done",
@@ -6810,7 +6960,8 @@
           "rationale": "Опора: Have + lost: актуальный результат на ограниченном наборе. Требуется для учебной микроцели «Do → done как причастие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G77.gone",
@@ -6859,7 +7010,8 @@
           "rationale": "Опора: Go → went. Требуется для учебной микроцели «Has gone to: ушёл туда, сейчас отсутствует» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G31.confirm",
@@ -6896,7 +7048,8 @@
       "scope": "core_curriculum_candidate",
       "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
       "dependencyNotes": [],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     },
     {
       "id": "G57.how",
@@ -6945,7 +7098,8 @@
           "rationale": "Опора: How + do + subject + base?. Требуется для учебной микроцели «How + did + subject + base? способ прошлого действия» в выбранной модели; не для всех естественных альтернатив выражения смысла."
         }
       ],
-      "recommendedBeforeNotes": []
+      "recommendedBeforeNotes": [],
+      "assessmentGranularity": "Target form/function by modality and concrete variant; one example proves only that sampled variant. Generalization to another person, noun, irregular form, lexical meaning, or context needs its own evidence; use stage03 lexical IDs and stage06 evidence rules."
     }
   ],
   "sourceRegistry": {
