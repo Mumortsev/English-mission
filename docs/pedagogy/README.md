@@ -7,7 +7,7 @@
 | 01 | [Педагогическая архитектура](01_PEDAGOGICAL_ARCHITECTURE.md) | Зафиксированная проектная основа, без валидации |
 | 02 | [Граф грамматики](02_GRAMMAR_DEPENDENCIES.md) · [JSON](02_GRAMMAR_GRAPH.json) · [проверка](02_GRAMMAR_VALIDATION.json) | Проект, структурная проверка пройдена |
 | 03 | [Лексическая карта](03_LEXICAL_MAP.md) · [JSON](03_LEXICAL_MAP.json) · [проверка](03_LEXICAL_VALIDATION.json) | Проект, структурная проверка пройдена |
-| 04 | [Карта коммуникативных навыков](04_COMMUNICATIVE_MAP.md) · [JSON](04_COMMUNICATIVE_MAP.json) · [проверка](04_COMMUNICATIVE_VALIDATION.json) | Проект, структурная проверка пройдена |
+| 04 | [Карта коммуникативных навыков](04_COMMUNICATIVE_MAP.md) · [JSON](04_COMMUNICATIVE_MAP.json) · [проверка](04_COMMUNICATIVE_VALIDATION.json)  · [Банк ситуаций](04_SITUATION_PORTFOLIO.md) | Проект и расширенный банк, структурная проверка пройдена |
 | 05 | Методика аудирования и говорения | Следующий |
 | 06–10 | Адаптация, сюжет, пролог, техника, пилот | Предстоят |
 

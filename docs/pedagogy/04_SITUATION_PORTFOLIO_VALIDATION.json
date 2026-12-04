@@ -1,0 +1,28 @@
+{
+  "coreCandidateSituations": 120,
+  "optionalB1CandidateSituations": 8,
+  "totalCandidateSituations": 128,
+  "domains": 16,
+  "coreDomains": 15,
+  "skillsReferenced": 53,
+  "skillsTotal": 53,
+  "bands": {
+    "R": 9,
+    "A1": 67,
+    "A2": 44,
+    "B1": 8
+  },
+  "allSkillsCovered": true,
+  "allReferencesExist": true,
+  "uniqueIds": true,
+  "allGroupsHaveEightCandidates": true,
+  "authoredPlayableMissions": 0,
+  "validatedLearnerOutcomes": 0,
+  "limitations": [
+    "Не готовые миссии и не задания для автоматического зачёта.",
+    "Тематический каталог не задаёт учебный маршрут.",
+    "Пулы грамматики и словаря унаследованы из 04, не точная разметка реплик. Требуется проверка форм и расширение словаря по необходимости.",
+    "Варианты переноса не считаются отдельными полноценными миссиями.",
+    "Экспертная проверка, пилот, аудио и игровая реализация не выполнены."
+  ]
+}

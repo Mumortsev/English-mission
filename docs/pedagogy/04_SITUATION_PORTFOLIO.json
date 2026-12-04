@@ -1,0 +1,5977 @@
+{
+  "version": "1.0",
+  "sourceCommit": "21ae0f987ff728bd0697c90a20124c5f2c40eb59",
+  "source": "04_COMMUNICATIVE_MAP.json",
+  "status": "planning_catalog_not_playable",
+  "scope": {
+    "targetPriceRub": 1990,
+    "chapterRange": [
+      15,
+      20
+    ],
+    "missionRange": [
+      120,
+      160
+    ],
+    "interactionRange": [
+      1500,
+      2500
+    ],
+    "learningHoursRange": [
+      60,
+      100
+    ],
+    "status": "Предложенные ориентиры, не утверждённые обязательства или доказанная рыночная цена",
+    "decisionStage": 7,
+    "countingRules": {
+      "chapter": "Связанный сюжетный блок",
+      "mission": "Жизненная задача с подготовкой, действием, обратной связью и переносом. Вариант ответа не отдельная миссия.",
+      "interaction": "Осмысленное действие ученика с измеримой целью; не переход экрана, подсказка или декоративный клик.",
+      "hours": "Активное обучение и повторение, измеряемые пилотом."
+    }
+  },
+  "groups": [
+    {
+      "id": "TKT",
+      "title": "Билет и электронное бронирование",
+      "taskIds": [
+        "S-TKT-01",
+        "S-TKT-02",
+        "S-TKT-03",
+        "S-TKT-04",
+        "S-TKT-05",
+        "S-TKT-06",
+        "S-TKT-07",
+        "S-TKT-08"
+      ]
+    },
+    {
+      "id": "PKG",
+      "title": "Чемодан и личные вещи",
+      "taskIds": [
+        "S-PKG-01",
+        "S-PKG-02",
+        "S-PKG-03",
+        "S-PKG-04",
+        "S-PKG-05",
+        "S-PKG-06",
+        "S-PKG-07",
+        "S-PKG-08"
+      ]
+    },
+    {
+      "id": "AIR",
+      "title": "Аэропорт и перелёт",
+      "taskIds": [
+        "S-AIR-01",
+        "S-AIR-02",
+        "S-AIR-03",
+        "S-AIR-04",
+        "S-AIR-05",
+        "S-AIR-06",
+        "S-AIR-07",
+        "S-AIR-08"
+      ]
+    },
+    {
+      "id": "TAX",
+      "title": "Такси",
+      "taskIds": [
+        "S-TAX-01",
+        "S-TAX-02",
+        "S-TAX-03",
+        "S-TAX-04",
+        "S-TAX-05",
+        "S-TAX-06",
+        "S-TAX-07",
+        "S-TAX-08"
+      ]
+    },
+    {
+      "id": "HOT",
+      "title": "Гостиница",
+      "taskIds": [
+        "S-HOT-01",
+        "S-HOT-02",
+        "S-HOT-03",
+        "S-HOT-04",
+        "S-HOT-05",
+        "S-HOT-06",
+        "S-HOT-07",
+        "S-HOT-08"
+      ]
+    },
+    {
+      "id": "CAF",
+      "title": "Кафе и ресторан",
+      "taskIds": [
+        "S-CAF-01",
+        "S-CAF-02",
+        "S-CAF-03",
+        "S-CAF-04",
+        "S-CAF-05",
+        "S-CAF-06",
+        "S-CAF-07",
+        "S-CAF-08"
+      ]
+    },
+    {
+      "id": "CTY",
+      "title": "Ориентирование и транспорт",
+      "taskIds": [
+        "S-CTY-01",
+        "S-CTY-02",
+        "S-CTY-03",
+        "S-CTY-04",
+        "S-CTY-05",
+        "S-CTY-06",
+        "S-CTY-07",
+        "S-CTY-08"
+      ]
+    },
+    {
+      "id": "SHP",
+      "title": "Покупки и возвраты",
+      "taskIds": [
+        "S-SHP-01",
+        "S-SHP-02",
+        "S-SHP-03",
+        "S-SHP-04",
+        "S-SHP-05",
+        "S-SHP-06",
+        "S-SHP-07",
+        "S-SHP-08"
+      ]
+    },
+    {
+      "id": "MED",
+      "title": "Аптека и обращение за помощью",
+      "taskIds": [
+        "S-MED-01",
+        "S-MED-02",
+        "S-MED-03",
+        "S-MED-04",
+        "S-MED-05",
+        "S-MED-06",
+        "S-MED-07",
+        "S-MED-08"
+      ]
+    },
+    {
+      "id": "SOC",
+      "title": "Знакомства и соседи",
+      "taskIds": [
+        "S-SOC-01",
+        "S-SOC-02",
+        "S-SOC-03",
+        "S-SOC-04",
+        "S-SOC-05",
+        "S-SOC-06",
+        "S-SOC-07",
+        "S-SOC-08"
+      ]
+    },
+    {
+      "id": "HOM",
+      "title": "Квартира и бытовые услуги",
+      "taskIds": [
+        "S-HOM-01",
+        "S-HOM-02",
+        "S-HOM-03",
+        "S-HOM-04",
+        "S-HOM-05",
+        "S-HOM-06",
+        "S-HOM-07",
+        "S-HOM-08"
+      ]
+    },
+    {
+      "id": "WRK",
+      "title": "Работа и обязанности",
+      "taskIds": [
+        "S-WRK-01",
+        "S-WRK-02",
+        "S-WRK-03",
+        "S-WRK-04",
+        "S-WRK-05",
+        "S-WRK-06",
+        "S-WRK-07",
+        "S-WRK-08"
+      ]
+    },
+    {
+      "id": "DIG",
+      "title": "Телефон и городские сервисы",
+      "taskIds": [
+        "S-DIG-01",
+        "S-DIG-02",
+        "S-DIG-03",
+        "S-DIG-04",
+        "S-DIG-05",
+        "S-DIG-06",
+        "S-DIG-07",
+        "S-DIG-08"
+      ]
+    },
+    {
+      "id": "TIM",
+      "title": "Время, деньги и планы",
+      "taskIds": [
+        "S-TIM-01",
+        "S-TIM-02",
+        "S-TIM-03",
+        "S-TIM-04",
+        "S-TIM-05",
+        "S-TIM-06",
+        "S-TIM-07",
+        "S-TIM-08"
+      ]
+    },
+    {
+      "id": "IND",
+      "title": "Самостоятельное решение проблем",
+      "taskIds": [
+        "S-IND-01",
+        "S-IND-02",
+        "S-IND-03",
+        "S-IND-04",
+        "S-IND-05",
+        "S-IND-06",
+        "S-IND-07",
+        "S-IND-08"
+      ]
+    },
+    {
+      "id": "EXT",
+      "title": "Необязательное расширение к B1",
+      "taskIds": [
+        "S-EXT-01",
+        "S-EXT-02",
+        "S-EXT-03",
+        "S-EXT-04",
+        "S-EXT-05",
+        "S-EXT-06",
+        "S-EXT-07",
+        "S-EXT-08"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "S-TKT-01",
+      "domain": "TKT",
+      "band": "R",
+      "action": "Найти поля авиасайта",
+      "transfer": "Другой макет и вымышленные данные",
+      "success": "Имя, город и дата в верных полях",
+      "skillIds": [
+        "C003"
+      ],
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarPool": [
+        "F03"
+      ],
+      "lexicalPool": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-02",
+      "domain": "TKT",
+      "band": "R",
+      "action": "Купить билет в один конец",
+      "transfer": "Новое направление, вариант туда-обратно как отвлекающий выбор",
+      "success": "Правильный тип билета, прочие поля с опорой",
+      "skillIds": [
+        "C003",
+        "C004"
+      ],
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarPool": [
+        "F03",
+        "F04"
+      ],
+      "lexicalPool": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004",
+        "L-P02-001",
+        "L-P02-002",
+        "L-P02-003",
+        "L-P03-009",
+        "L-P03-011"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-03",
+      "domain": "TKT",
+      "band": "R",
+      "action": "Проверить подтверждение брони",
+      "transfer": "Иной дизайн подтверждения",
+      "success": "Распознаны статус и нужное поле",
+      "skillIds": [
+        "C003",
+        "C004"
+      ],
+      "modalities": [
+        "R",
+        "W"
+      ],
+      "grammarPool": [
+        "F03",
+        "F04"
+      ],
+      "lexicalPool": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004",
+        "L-P02-001",
+        "L-P02-002",
+        "L-P02-003",
+        "L-P03-009",
+        "L-P03-011"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-04",
+      "domain": "TKT",
+      "band": "A1",
+      "action": "Прочитать электронный билет",
+      "transfer": "Другой рейс и время",
+      "success": "Точные реквизиты",
+      "skillIds": [
+        "C008",
+        "C009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "F06",
+        "F07",
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002",
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-05",
+      "domain": "TKT",
+      "band": "A1",
+      "action": "Выбрать билет по времени и цене",
+      "transfer": "Более дешёвый, но более поздний вариант",
+      "success": "Выбран вариант по двум условиям",
+      "skillIds": [
+        "C009",
+        "C023"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S",
+        "I"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43",
+        "G41"
+      ],
+      "lexicalPool": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005",
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-06",
+      "domain": "TKT",
+      "band": "A1",
+      "action": "Уточнить выход рейса",
+      "transfer": "Другой номер рейса и выхода",
+      "success": "Найден правильный выход",
+      "skillIds": [
+        "C016",
+        "C019"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "grammarPool": [
+        "G07",
+        "G09",
+        "G30",
+        "G31",
+        "G14",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001",
+        "L-A04-003",
+        "L-A04-008",
+        "L-A04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-07",
+      "domain": "TKT",
+      "band": "A2",
+      "action": "Попросить другой билет",
+      "transfer": "Иное ограничение по цене или времени",
+      "success": "Причина и требуемый вариант ясны",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TKT-08",
+      "domain": "TKT",
+      "band": "A2",
+      "action": "Исправить ошибку бронирования",
+      "transfer": "Другая ошибочная дата или имя",
+      "success": "Исходные и исправленные данные переданы",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-01",
+      "domain": "PKG",
+      "band": "R",
+      "action": "Найти телефон и паспорт по названиям",
+      "transfer": "Новая раскладка вещей",
+      "success": "Выбраны нужные предметы",
+      "skillIds": [
+        "C005"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G01",
+        "G02"
+      ],
+      "lexicalPool": [
+        "L-P04-001",
+        "L-P04-002",
+        "L-P04-003",
+        "L-P04-004",
+        "L-P05-001",
+        "L-P06-003",
+        "L-P06-004"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-02",
+      "domain": "PKG",
+      "band": "R",
+      "action": "Различить свои и чужие вещи",
+      "transfer": "Вещи двух новых владельцев",
+      "success": "Верны предмет и владелец",
+      "skillIds": [
+        "C005"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G01",
+        "G02"
+      ],
+      "lexicalPool": [
+        "L-P04-001",
+        "L-P04-002",
+        "L-P04-003",
+        "L-P04-004",
+        "L-P05-001",
+        "L-P06-003",
+        "L-P06-004"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-03",
+      "domain": "PKG",
+      "band": "A1",
+      "action": "Сказать, что нужно взять",
+      "transfer": "Другой перечень изученных предметов",
+      "success": "Верная потребность и предмет",
+      "skillIds": [
+        "C006"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G08"
+      ],
+      "lexicalPool": [
+        "L-P07-001",
+        "L-P07-002",
+        "L-P04-003",
+        "L-P05-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-04",
+      "domain": "PKG",
+      "band": "A1",
+      "action": "Сообщить, какие вещи уже есть",
+      "transfer": "Часть вещей в другом кармане",
+      "success": "Наличие передано правильно",
+      "skillIds": [
+        "C006"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G08"
+      ],
+      "lexicalPool": [
+        "L-P07-001",
+        "L-P07-002",
+        "L-P04-003",
+        "L-P05-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-05",
+      "domain": "PKG",
+      "band": "A1",
+      "action": "Опознать несколько предметов",
+      "transfer": "Разное число знакомых вещей",
+      "success": "Верны число и предметы",
+      "skillIds": [
+        "C012"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G06",
+        "G07",
+        "G16",
+        "G17",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-P04-002",
+        "L-P04-004",
+        "L-Z02-001",
+        "L-Z02-002",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-06",
+      "domain": "PKG",
+      "band": "A1",
+      "action": "Найти потерявшуюся вещь",
+      "transfer": "Другая вещь и положение",
+      "success": "Получено точное местоположение",
+      "skillIds": [
+        "C015"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G14",
+        "G15"
+      ],
+      "lexicalPool": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A06-001",
+        "L-A06-002",
+        "L-A06-003",
+        "L-A06-004",
+        "L-C04-004"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-07",
+      "domain": "PKG",
+      "band": "A1",
+      "action": "Помочь собрать вещи по устной инструкции",
+      "transfer": "Другой предмет и адресат",
+      "success": "Выполнено нужное действие",
+      "skillIds": [
+        "C040"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G33",
+        "G34"
+      ],
+      "lexicalPool": [
+        "L-K02-020",
+        "L-K02-008",
+        "L-A07-001",
+        "L-A07-003",
+        "L-A07-004",
+        "L-A07-006",
+        "L-A07-007",
+        "L-A07-002",
+        "L-A07-005",
+        "L-K02-024",
+        "L-K02-025",
+        "L-P04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-PKG-08",
+      "domain": "PKG",
+      "band": "A2",
+      "action": "Разобраться с перепутанными сумками",
+      "transfer": "Похожие вещи разных владельцев",
+      "success": "Владелец и сумка определены",
+      "skillIds": [
+        "C047"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G68",
+        "G69",
+        "G70"
+      ],
+      "lexicalPool": [
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-S01-001",
+        "L-S01-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-01",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Найти стойку регистрации по вывескам",
+      "transfer": "Новая схема аэропорта",
+      "success": "Нужная зона найдена",
+      "skillIds": [
+        "C014"
+      ],
+      "modalities": [
+        "R"
+      ],
+      "grammarPool": [
+        "F03"
+      ],
+      "lexicalPool": [
+        "L-A05-001",
+        "L-A05-002",
+        "L-A05-003",
+        "L-A05-004",
+        "L-A05-005",
+        "L-A05-006",
+        "L-A04-009"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-02",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Пройти регистрацию",
+      "transfer": "Другие вымышленные данные пассажира",
+      "success": "Имя и документы совпадают",
+      "skillIds": [
+        "C010",
+        "C018"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G03",
+        "G13",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-P06-001",
+        "L-P06-004",
+        "L-A03-009",
+        "L-P04-003",
+        "L-A04-004",
+        "L-A04-005",
+        "L-A04-006",
+        "L-A04-007",
+        "L-A08-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-03",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Попросить место у окна или прохода",
+      "transfer": "Первый вариант недоступен",
+      "success": "Подтверждён нужный тип места",
+      "skillIds": [
+        "C018"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G31",
+        "G13"
+      ],
+      "lexicalPool": [
+        "L-P04-003",
+        "L-A04-004",
+        "L-A04-005",
+        "L-A04-006",
+        "L-A04-007",
+        "L-A08-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-04",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Найти выход на посадку",
+      "transfer": "Два похожих номера на табло",
+      "success": "Выбран выход своего рейса",
+      "skillIds": [
+        "C019"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "grammarPool": [
+        "G14",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-A04-003",
+        "L-A04-008",
+        "L-A04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-05",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Услышать изменение выхода и переспросить",
+      "transfer": "Новый голос и близкие номера",
+      "success": "Понято изменение",
+      "skillIds": [
+        "C017",
+        "C019"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "R"
+      ],
+      "grammarPool": [
+        "F02",
+        "G14",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010",
+        "L-A04-003",
+        "L-A04-008",
+        "L-A04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-06",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Попросить предмет у экипажа и понять указание",
+      "transfer": "Другой предмет и место",
+      "success": "Просьба и действие верны",
+      "skillIds": [
+        "C016",
+        "C040"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G07",
+        "G09",
+        "G30",
+        "G31",
+        "G33",
+        "G34"
+      ],
+      "lexicalPool": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001",
+        "L-K02-008",
+        "L-A07-001",
+        "L-A07-003",
+        "L-A07-004",
+        "L-A07-006",
+        "L-A07-007",
+        "L-A07-002",
+        "L-A07-005",
+        "L-K02-024",
+        "L-K02-025",
+        "L-P04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-07",
+      "domain": "AIR",
+      "band": "A1",
+      "action": "Получить багаж",
+      "transfer": "Новые признаки сумки",
+      "success": "Правильная зона и багаж",
+      "skillIds": [
+        "C014",
+        "C012"
+      ],
+      "modalities": [
+        "R",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "F03",
+        "G06",
+        "G07",
+        "G16",
+        "G17",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-A05-001",
+        "L-A05-002",
+        "L-A05-003",
+        "L-A05-004",
+        "L-A05-005",
+        "L-A05-006",
+        "L-A04-009",
+        "L-P04-002",
+        "L-P04-004",
+        "L-Z02-001",
+        "L-Z02-002",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-AIR-08",
+      "domain": "AIR",
+      "band": "A2",
+      "action": "Сообщить о потерянном багаже",
+      "transfer": "Другой предмет и место последнего появления",
+      "success": "Предмет, обстоятельства и запрос ясны",
+      "skillIds": [
+        "C042",
+        "C044",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G61",
+        "G65",
+        "G66",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-01",
+      "domain": "TAX",
+      "band": "A1",
+      "action": "Заказать машину к знакомому месту",
+      "transfer": "Другой пункт назначения",
+      "success": "Заказ и место верны",
+      "skillIds": [
+        "C021"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-T01-014",
+        "L-T01-001",
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-02",
+      "domain": "TAX",
+      "band": "A1",
+      "action": "Назвать адрес",
+      "transfer": "Новая улица и похожие цифры",
+      "success": "Обе части адреса точны",
+      "skillIds": [
+        "C022"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "F07",
+        "G13"
+      ],
+      "lexicalPool": [
+        "L-T01-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-03",
+      "domain": "TAX",
+      "band": "A1",
+      "action": "Исправить неверный адрес в ответе водителя",
+      "transfer": "Ошибка в улице вместо номера",
+      "success": "Подтверждён верный адрес",
+      "skillIds": [
+        "C022",
+        "C017"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "F07",
+        "G13",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-T01-005",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-04",
+      "domain": "TAX",
+      "band": "A1",
+      "action": "Узнать цену поездки",
+      "transfer": "Другая сумма и похожие числительные",
+      "success": "Понята точная цена",
+      "skillIds": [
+        "C023"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G41"
+      ],
+      "lexicalPool": [
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-05",
+      "domain": "TAX",
+      "band": "A1",
+      "action": "Попросить остановиться и оплатить",
+      "transfer": "Новая точка, наличные вместо карты",
+      "success": "Место и способ оплаты верны",
+      "skillIds": [
+        "C024"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G31",
+        "G34"
+      ],
+      "lexicalPool": [
+        "L-T01-015",
+        "L-T01-016",
+        "L-T01-017",
+        "L-T01-013"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-06",
+      "domain": "TAX",
+      "band": "A2",
+      "action": "Отказаться от неподходящего предложения",
+      "transfer": "Иное ограничение бюджета",
+      "success": "Причина и новый запрос понятны",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-07",
+      "domain": "TAX",
+      "band": "A2",
+      "action": "Изменить пункт назначения",
+      "transfer": "Прежнее место стало недоступным",
+      "success": "Согласован новый пункт",
+      "skillIds": [
+        "C043",
+        "C050"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60",
+        "G78",
+        "G79",
+        "G81"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002",
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TAX-08",
+      "domain": "TAX",
+      "band": "A2",
+      "action": "Сообщить о забытой вещи в машине",
+      "transfer": "Другой предмет и поездка",
+      "success": "Предмет, поездка и действие установлены",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-01",
+      "domain": "HOT",
+      "band": "A1",
+      "action": "Заселиться по бронированию",
+      "transfer": "Новый гость и номер",
+      "success": "Бронь и номер подтверждены",
+      "skillIds": [
+        "C025"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G13"
+      ],
+      "lexicalPool": [
+        "L-H01-001",
+        "L-H01-017",
+        "L-H01-003",
+        "L-H01-005",
+        "L-H01-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-02",
+      "domain": "HOT",
+      "band": "A1",
+      "action": "Найти свой номер",
+      "transfer": "Другая планировка",
+      "success": "Найден верный номер",
+      "skillIds": [
+        "C025",
+        "C015"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G13",
+        "G14",
+        "G15"
+      ],
+      "lexicalPool": [
+        "L-H01-001",
+        "L-H01-017",
+        "L-H01-003",
+        "L-H01-005",
+        "L-H01-006",
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A06-001",
+        "L-A06-002",
+        "L-A06-003",
+        "L-A06-004",
+        "L-C04-004"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-03",
+      "domain": "HOT",
+      "band": "A1",
+      "action": "Узнать о наличии удобства",
+      "transfer": "Другой знакомый объект",
+      "success": "Наличие услуги понято",
+      "skillIds": [
+        "C026"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G35",
+        "G36"
+      ],
+      "lexicalPool": [
+        "L-K04-010",
+        "L-K04-009",
+        "L-A08-005",
+        "L-A08-006",
+        "L-K04-016",
+        "L-H01-007",
+        "L-H01-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-04",
+      "domain": "HOT",
+      "band": "A1",
+      "action": "Попросить полотенце или другую вещь",
+      "transfer": "Другой изученный предмет",
+      "success": "Получен нужный предмет",
+      "skillIds": [
+        "C027"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G21",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-H01-010",
+        "L-H01-011",
+        "L-H01-012",
+        "L-H01-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-05",
+      "domain": "HOT",
+      "band": "A1",
+      "action": "Уточнить время выезда",
+      "transfer": "Другие дата и время",
+      "success": "Точная информация",
+      "skillIds": [
+        "C028"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-H01-020",
+        "L-H01-019"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-06",
+      "domain": "HOT",
+      "band": "A2",
+      "action": "Попросить сменить номер",
+      "transfer": "Шум вместо холода",
+      "success": "Названа проблема и выбран вариант",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-07",
+      "domain": "HOT",
+      "band": "A2",
+      "action": "Объяснить проблему с ключом",
+      "transfer": "Другие обстоятельства",
+      "success": "Причина и действие согласованы",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOT-08",
+      "domain": "HOT",
+      "band": "A2",
+      "action": "Изменить условия проживания",
+      "transfer": "Новый срок и ограничение цены",
+      "success": "Сроки и вариант подтверждены",
+      "skillIds": [
+        "C041",
+        "C043",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L",
+        "W"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G58",
+        "G59",
+        "G60",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002",
+        "L-E02-002",
+        "L-A07-001",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-01",
+      "domain": "CAF",
+      "band": "A1",
+      "action": "Заказать напиток",
+      "transfer": "Другой список напитков",
+      "success": "Верный напиток",
+      "skillIds": [
+        "C029"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "grammarPool": [
+        "G32",
+        "G37"
+      ],
+      "lexicalPool": [
+        "L-A08-004",
+        "L-R01-014",
+        "L-R01-015",
+        "L-R01-006",
+        "L-K05-015",
+        "L-K05-001",
+        "L-K05-024"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-02",
+      "domain": "CAF",
+      "band": "A1",
+      "action": "Заказать блюдо и порцию",
+      "transfer": "Иные блюдо и число порций",
+      "success": "Верны блюдо и количество",
+      "skillIds": [
+        "C029",
+        "C030"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G32",
+        "G37",
+        "G38",
+        "G39",
+        "G40"
+      ],
+      "lexicalPool": [
+        "L-A08-004",
+        "L-R01-014",
+        "L-R01-015",
+        "L-R01-006",
+        "L-K05-015",
+        "L-K05-001",
+        "L-K05-024",
+        "L-R02-001",
+        "L-R02-003",
+        "L-R02-004",
+        "L-K05-025",
+        "L-R02-005",
+        "L-R02-002",
+        "L-R02-006",
+        "L-R02-007",
+        "L-P04-002",
+        "L-R01-007",
+        "L-R02-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-03",
+      "domain": "CAF",
+      "band": "A1",
+      "action": "Уточнить наличие продукта",
+      "transfer": "Продукта нет, есть изученная замена",
+      "success": "Ответ о наличии понят",
+      "skillIds": [
+        "C030"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G38",
+        "G39",
+        "G40"
+      ],
+      "lexicalPool": [
+        "L-K05-001",
+        "L-R02-001",
+        "L-R02-003",
+        "L-R02-004",
+        "L-K05-025",
+        "L-R02-005",
+        "L-R02-002",
+        "L-R02-006",
+        "L-R02-007",
+        "L-P04-002",
+        "L-R01-007",
+        "L-R02-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-04",
+      "domain": "CAF",
+      "band": "A1",
+      "action": "Выбрать здесь или с собой",
+      "transfer": "Иное условие заказа",
+      "success": "Правильный формат",
+      "skillIds": [
+        "C031"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G41",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-R02-009",
+        "L-R02-011",
+        "L-R02-012",
+        "L-R02-013"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-05",
+      "domain": "CAF",
+      "band": "A1",
+      "action": "Попросить счёт и понять итог",
+      "transfer": "Другие цены и позиции",
+      "success": "Сумма и запрос верны",
+      "skillIds": [
+        "C031",
+        "C023"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G41",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-R02-009",
+        "L-R02-011",
+        "L-R02-012",
+        "L-R02-013",
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-06",
+      "domain": "CAF",
+      "band": "A2",
+      "action": "Уточнить состав при вымышленном пищевом ограничении",
+      "transfer": "Другой ингредиент и блюдо",
+      "success": "Ограничение и ответ поняты; реальную безопасность не оцениваем",
+      "skillIds": [
+        "C048"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G71",
+        "G72"
+      ],
+      "lexicalPool": [
+        "L-K10-001",
+        "L-K10-002",
+        "L-K10-005",
+        "L-K10-003",
+        "L-K10-004",
+        "L-K06-013",
+        "L-K07-004",
+        "L-E03-001",
+        "L-E03-002",
+        "L-E03-003",
+        "L-E03-011"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-07",
+      "domain": "CAF",
+      "band": "A2",
+      "action": "Попросить заменить неподходящее блюдо",
+      "transfer": "Другое блюдо или размер порции",
+      "success": "Ошибка и замена переданы",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CAF-08",
+      "domain": "CAF",
+      "band": "A2",
+      "action": "Объяснить ошибку в счёте",
+      "transfer": "Другая лишняя позиция",
+      "success": "Указана ошибочная позиция и подтверждено исправление",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-01",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Спросить, где нужное место",
+      "transfer": "Другой знакомый объект",
+      "success": "Получены нужные сведения",
+      "skillIds": [
+        "C032"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G14",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A02-007",
+        "L-D02-001",
+        "L-D02-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-02",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Понять устное указание поворота",
+      "transfer": "Другая карта и направление",
+      "success": "Выбран правильный поворот",
+      "skillIds": [
+        "C033"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G45"
+      ],
+      "lexicalPool": [
+        "L-K07-011",
+        "L-K07-014",
+        "L-K07-022",
+        "L-K07-019",
+        "L-Z02-009",
+        "L-K07-020",
+        "L-K07-023",
+        "L-K07-024",
+        "L-D01-005",
+        "L-D01-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-03",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Найти место по ориентиру",
+      "transfer": "Другой ориентир",
+      "success": "Найдена нужная точка",
+      "skillIds": [
+        "C033",
+        "C017"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G45",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-K07-011",
+        "L-K07-014",
+        "L-K07-022",
+        "L-K07-019",
+        "L-Z02-009",
+        "L-K07-020",
+        "L-K07-023",
+        "L-K07-024",
+        "L-D01-005",
+        "L-D01-006",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-04",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Объяснить путь прохожему",
+      "transfer": "Новая точка старта",
+      "success": "Собеседнику дан верный маршрут",
+      "skillIds": [
+        "C033"
+      ],
+      "modalities": [
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G45"
+      ],
+      "lexicalPool": [
+        "L-K07-011",
+        "L-K07-014",
+        "L-K07-022",
+        "L-K07-019",
+        "L-Z02-009",
+        "L-K07-020",
+        "L-K07-023",
+        "L-K07-024",
+        "L-D01-005",
+        "L-D01-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-05",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Выбрать общественный транспорт",
+      "transfer": "Другая линия и остановка",
+      "success": "Верный транспорт и выход",
+      "skillIds": [
+        "C034"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "grammarPool": [
+        "G34",
+        "G45"
+      ],
+      "lexicalPool": [
+        "L-D01-008",
+        "L-D01-009",
+        "L-D02-004",
+        "L-T01-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-06",
+      "domain": "CTY",
+      "band": "A1",
+      "action": "Прочитать расписание транспорта",
+      "transfer": "Другие времена отправления",
+      "success": "Найден подходящий рейс",
+      "skillIds": [
+        "C034",
+        "C009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G45",
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-D01-008",
+        "L-D01-009",
+        "L-D02-004",
+        "L-T01-005",
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-07",
+      "domain": "CTY",
+      "band": "A2",
+      "action": "Обойти закрытый маршрут",
+      "transfer": "Другая закрытая улица",
+      "success": "Подтверждён доступный путь",
+      "skillIds": [
+        "C050"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G78",
+        "G79",
+        "G81"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-CTY-08",
+      "domain": "CTY",
+      "band": "A2",
+      "action": "Согласовать место встречи",
+      "transfer": "Новая точка встречи",
+      "success": "Место и время согласованы",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G78",
+        "G79",
+        "G81",
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002",
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-01",
+      "domain": "SHP",
+      "band": "A1",
+      "action": "Выбрать подходящий размер",
+      "transfer": "Другие размеры и предмет",
+      "success": "Верный товар",
+      "skillIds": [
+        "C035"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "grammarPool": [
+        "G21",
+        "G49"
+      ],
+      "lexicalPool": [
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-02",
+      "domain": "SHP",
+      "band": "A1",
+      "action": "Выбрать цвет и цену",
+      "transfer": "Другая пара цветов и цен",
+      "success": "Выбор отвечает условию",
+      "skillIds": [
+        "C035"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S"
+      ],
+      "grammarPool": [
+        "G21",
+        "G49"
+      ],
+      "lexicalPool": [
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-03",
+      "domain": "SHP",
+      "band": "A1",
+      "action": "Попросить примерить вещь",
+      "transfer": "Другой изученный товар",
+      "success": "Получена возможность примерки",
+      "skillIds": [
+        "C036"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G31",
+        "G41"
+      ],
+      "lexicalPool": [
+        "L-S01-016",
+        "L-S01-017",
+        "L-T01-016",
+        "L-T01-017"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-04",
+      "domain": "SHP",
+      "band": "A1",
+      "action": "Оплатить покупку",
+      "transfer": "Новые цена и способ",
+      "success": "Цена и оплата верны",
+      "skillIds": [
+        "C036",
+        "C023"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G31",
+        "G41"
+      ],
+      "lexicalPool": [
+        "L-S01-016",
+        "L-S01-017",
+        "L-T01-016",
+        "L-T01-017",
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-05",
+      "domain": "SHP",
+      "band": "A2",
+      "action": "Попросить другой вариант",
+      "transfer": "Изменённый ассортимент",
+      "success": "Верно передана замена",
+      "skillIds": [
+        "C047"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G68",
+        "G69",
+        "G70"
+      ],
+      "lexicalPool": [
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-S01-001",
+        "L-S01-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-06",
+      "domain": "SHP",
+      "band": "A2",
+      "action": "Купить продукты по списку",
+      "transfer": "Другой список",
+      "success": "Продукты и количество совпадают",
+      "skillIds": [
+        "C047",
+        "C030"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G68",
+        "G69",
+        "G70",
+        "G38",
+        "G39",
+        "G40"
+      ],
+      "lexicalPool": [
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-S01-001",
+        "L-S01-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007",
+        "L-K05-001",
+        "L-R02-001",
+        "L-R02-003",
+        "L-R02-004",
+        "L-K05-025",
+        "L-R02-005",
+        "L-R02-002",
+        "L-R02-006",
+        "L-R02-007",
+        "L-R01-007",
+        "L-R02-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-07",
+      "domain": "SHP",
+      "band": "A2",
+      "action": "Объяснить, почему товар не подходит",
+      "transfer": "Другая причина",
+      "success": "Причина и нужный вариант переданы",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SHP-08",
+      "domain": "SHP",
+      "band": "A2",
+      "action": "Объяснить ошибку покупки",
+      "transfer": "Другие чек и товар",
+      "success": "Покупка и проблема определены",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-01",
+      "domain": "MED",
+      "band": "A1",
+      "action": "Сообщить вымышленный симптом",
+      "transfer": "Другой изученный симптом",
+      "success": "Передан точный факт",
+      "skillIds": [
+        "C037"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G21",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-M01-001",
+        "L-M01-003",
+        "L-M01-004",
+        "L-M01-006",
+        "L-M01-009",
+        "L-M01-016"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-02",
+      "domain": "MED",
+      "band": "A1",
+      "action": "Попросить помощи и понять уточнение",
+      "transfer": "Другой знакомый вопрос о заданном состоянии",
+      "success": "Уточнение понято или переспросено",
+      "skillIds": [
+        "C037",
+        "C017"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G21",
+        "G31",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-M01-001",
+        "L-M01-003",
+        "L-M01-004",
+        "L-M01-006",
+        "L-M01-009",
+        "L-M01-016",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-03",
+      "domain": "MED",
+      "band": "A1",
+      "action": "Прочитать простую учебную надпись",
+      "transfer": "Другая обученная надпись",
+      "success": "Верно понято требование",
+      "skillIds": [
+        "C038"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "grammarPool": [
+        "G34",
+        "G39",
+        "G42"
+      ],
+      "lexicalPool": [
+        "L-M02-001",
+        "L-M02-002",
+        "L-M02-003",
+        "L-M01-010",
+        "L-M01-009"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-04",
+      "domain": "MED",
+      "band": "A1",
+      "action": "Узнать цену вымышленной упаковки",
+      "transfer": "Новая сумма",
+      "success": "Цена точна",
+      "skillIds": [
+        "C038",
+        "C023"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G39",
+        "G42",
+        "G41"
+      ],
+      "lexicalPool": [
+        "L-M02-001",
+        "L-M02-002",
+        "L-M02-003",
+        "L-M01-010",
+        "L-M01-009",
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-05",
+      "domain": "MED",
+      "band": "A1",
+      "action": "Уточнить непонятную инструкцию",
+      "transfer": "Новая формулировка знакомого правила",
+      "success": "Получено пояснение вместо угадывания",
+      "skillIds": [
+        "C038",
+        "C017"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G34",
+        "G39",
+        "G42",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-M02-001",
+        "L-M02-002",
+        "L-M02-003",
+        "L-M01-010",
+        "L-M01-009",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-06",
+      "domain": "MED",
+      "band": "A2",
+      "action": "Различить запрет и совет",
+      "transfer": "Иная полярность бытового правила",
+      "success": "Обязательность, запрет и совет не перепутаны",
+      "skillIds": [
+        "C045"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I"
+      ],
+      "grammarPool": [
+        "G62",
+        "G63",
+        "G64",
+        "G80"
+      ],
+      "lexicalPool": [
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-07",
+      "domain": "MED",
+      "band": "A2",
+      "action": "Попросить объяснить вымышленную маркировку",
+      "transfer": "Другая маркировка",
+      "success": "Получено пояснение, без расчёта дозы",
+      "skillIds": [
+        "C044",
+        "C045"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "grammarPool": [
+        "G61",
+        "G65",
+        "G66",
+        "G62",
+        "G63",
+        "G64",
+        "G80"
+      ],
+      "lexicalPool": [
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003",
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-MED-08",
+      "domain": "MED",
+      "band": "A2",
+      "action": "Описать изменение вымышленного состояния и обратиться за помощью",
+      "transfer": "Другой симптом и события",
+      "success": "Факты и просьба переданы, диагноз не ставится",
+      "skillIds": [
+        "C037",
+        "C042",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G09",
+        "G21",
+        "G31",
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-M01-001",
+        "L-M01-003",
+        "L-M01-004",
+        "L-M01-006",
+        "L-M01-009",
+        "L-M01-016",
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-01",
+      "domain": "SOC",
+      "band": "A1",
+      "action": "Познакомиться с соседом",
+      "transfer": "Другие персонаж и имя",
+      "success": "Обмен именами и уместное завершение",
+      "skillIds": [
+        "C001",
+        "C010"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "F01",
+        "G03",
+        "G13"
+      ],
+      "lexicalPool": [
+        "L-P08-001",
+        "L-P08-002",
+        "L-P08-003",
+        "L-P08-004",
+        "L-P06-001",
+        "L-P06-004",
+        "L-A03-009"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-02",
+      "domain": "SOC",
+      "band": "A1",
+      "action": "Представить знакомого",
+      "transfer": "Другая группа людей",
+      "success": "Лица и принадлежность верны",
+      "skillIds": [
+        "C011"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G04",
+        "G05",
+        "G19",
+        "G20"
+      ],
+      "lexicalPool": [
+        "L-A01-001",
+        "L-A01-002",
+        "L-A01-005",
+        "L-A01-006",
+        "L-A06-006",
+        "L-A06-007",
+        "L-A06-008",
+        "L-A06-009",
+        "L-A06-010",
+        "L-K04-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-03",
+      "domain": "SOC",
+      "band": "A1",
+      "action": "Уточнить готовность собеседника",
+      "transfer": "Другой человек и состояние",
+      "success": "Ответ верной полярности",
+      "skillIds": [
+        "C013"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "lexicalPool": [
+        "L-K08-020",
+        "L-A01-008",
+        "L-A02-008",
+        "L-P08-005",
+        "L-P08-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-04",
+      "domain": "SOC",
+      "band": "A1",
+      "action": "Рассказать о месте проживания и работе",
+      "transfer": "Другой вымышленный профиль",
+      "success": "Факты роли переданы",
+      "skillIds": [
+        "C020"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29"
+      ],
+      "lexicalPool": [
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-05",
+      "domain": "SOC",
+      "band": "A1",
+      "action": "Обсудить распорядок дня",
+      "transfer": "Другие действия и время",
+      "success": "Привычки и текущие действия различены",
+      "skillIds": [
+        "C039"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G44",
+        "G46",
+        "G47",
+        "G48"
+      ],
+      "lexicalPool": [
+        "L-K06-015",
+        "L-K06-014",
+        "L-Z02-008",
+        "L-K09-011",
+        "L-K02-021",
+        "L-K09-001",
+        "L-K10-009"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-06",
+      "domain": "SOC",
+      "band": "A2",
+      "action": "Обсудить увлечения",
+      "transfer": "Другая пара увлечений",
+      "success": "Состоялся обмен сведениями",
+      "skillIds": [
+        "C046"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G67"
+      ],
+      "lexicalPool": [
+        "L-K02-010",
+        "L-E08-001",
+        "L-E08-002",
+        "L-K09-011",
+        "L-K09-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-07",
+      "domain": "SOC",
+      "band": "A2",
+      "action": "Пригласить знакомого на встречу",
+      "transfer": "Другие день и время",
+      "success": "План согласован",
+      "skillIds": [
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-SOC-08",
+      "domain": "SOC",
+      "band": "A2",
+      "action": "Перенести встречу",
+      "transfer": "Препятствие и другой свободный слот",
+      "success": "Новая договорённость подтверждена",
+      "skillIds": [
+        "C043",
+        "C044",
+        "C046"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60",
+        "G61",
+        "G65",
+        "G66",
+        "G67"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002",
+        "L-E02-002",
+        "L-A07-001",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003",
+        "L-K02-010",
+        "L-E08-001",
+        "L-E08-002",
+        "L-K09-011",
+        "L-K09-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-01",
+      "domain": "HOM",
+      "band": "A1",
+      "action": "Осмотреть квартиру и назвать предметы",
+      "transfer": "Другая планировка",
+      "success": "Предметы и положения верны",
+      "skillIds": [
+        "C015",
+        "C012"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G14",
+        "G15",
+        "G06",
+        "G07",
+        "G16",
+        "G17",
+        "G18"
+      ],
+      "lexicalPool": [
+        "L-A03-002",
+        "L-P04-002",
+        "L-P04-001",
+        "L-A06-001",
+        "L-A06-002",
+        "L-A06-003",
+        "L-A06-004",
+        "L-C04-004",
+        "L-P04-004",
+        "L-Z02-001",
+        "L-Z02-002",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-02",
+      "domain": "HOM",
+      "band": "A1",
+      "action": "Узнать о наличии оборудования",
+      "transfer": "Другое знакомое удобство",
+      "success": "Наличие понято",
+      "skillIds": [
+        "C026"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G35",
+        "G36"
+      ],
+      "lexicalPool": [
+        "L-K04-010",
+        "L-K04-009",
+        "L-A08-005",
+        "L-A08-006",
+        "L-K04-016",
+        "L-H01-007",
+        "L-H01-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-03",
+      "domain": "HOM",
+      "band": "A1",
+      "action": "Сообщить о простом неудобстве",
+      "transfer": "Другая проблема",
+      "success": "Состояние и просьба верны",
+      "skillIds": [
+        "C027"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G21",
+        "G31"
+      ],
+      "lexicalPool": [
+        "L-H01-010",
+        "L-H01-011",
+        "L-H01-012",
+        "L-H01-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-04",
+      "domain": "HOM",
+      "band": "A2",
+      "action": "Выбрать предмет для дома",
+      "transfer": "Другой набор предметов",
+      "success": "Выбор соответствует условию",
+      "skillIds": [
+        "C035",
+        "C047"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G21",
+        "G49",
+        "G68",
+        "G69",
+        "G70"
+      ],
+      "lexicalPool": [
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012",
+        "L-E04-008",
+        "L-E04-009",
+        "L-E04-010",
+        "L-E04-011",
+        "L-E04-012",
+        "L-E04-013",
+        "L-P04-002",
+        "L-E04-001",
+        "L-E04-002",
+        "L-E04-003",
+        "L-E04-004",
+        "L-E04-005",
+        "L-E04-006",
+        "L-E04-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-05",
+      "domain": "HOM",
+      "band": "A2",
+      "action": "Сравнить варианты жилья",
+      "transfer": "Другой бюджет или свойство",
+      "success": "Подходящий вариант и причина",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-06",
+      "domain": "HOM",
+      "band": "A2",
+      "action": "Уточнить вымышленные условия аренды",
+      "transfer": "Другие плата, залог и срок",
+      "success": "Факты поняты, не юридическая консультация",
+      "skillIds": [
+        "C051"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G51",
+        "G62",
+        "G65",
+        "G72",
+        "G76"
+      ],
+      "lexicalPool": [
+        "L-E07-001",
+        "L-E07-003",
+        "L-E07-004",
+        "L-E07-005",
+        "L-E07-006",
+        "L-E07-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-07",
+      "domain": "HOM",
+      "band": "A2",
+      "action": "Договориться о ремонте",
+      "transfer": "Другие время и неисправность",
+      "success": "Проблема и срок подтверждены",
+      "skillIds": [
+        "C051",
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "R",
+        "S",
+        "W",
+        "L"
+      ],
+      "grammarPool": [
+        "G51",
+        "G62",
+        "G65",
+        "G72",
+        "G76",
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-E07-001",
+        "L-E07-003",
+        "L-E07-004",
+        "L-E07-005",
+        "L-E07-006",
+        "L-E07-008",
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-HOM-08",
+      "domain": "HOM",
+      "band": "A2",
+      "action": "Передать проблему управляющему",
+      "transfer": "Другие обстоятельства и адресат",
+      "success": "Факты и ожидаемое действие понятны",
+      "skillIds": [
+        "C049",
+        "C051"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W",
+        "R"
+      ],
+      "grammarPool": [
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77",
+        "G51",
+        "G62",
+        "G65",
+        "G72"
+      ],
+      "lexicalPool": [
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-K02-027",
+        "L-P04-004",
+        "L-K02-002",
+        "L-K02-028",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007",
+        "L-E07-001",
+        "L-E07-003",
+        "L-E07-004",
+        "L-E07-005",
+        "L-E07-006",
+        "L-E07-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-01",
+      "domain": "WRK",
+      "band": "A1",
+      "action": "Представиться коллеге",
+      "transfer": "Другие персонаж и профессия",
+      "success": "Факты сообщены",
+      "skillIds": [
+        "C010",
+        "C020"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G03",
+        "G13",
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29"
+      ],
+      "lexicalPool": [
+        "L-P06-001",
+        "L-P06-004",
+        "L-A03-009",
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-02",
+      "domain": "WRK",
+      "band": "A1",
+      "action": "Понять рабочее расписание",
+      "transfer": "Другой график",
+      "success": "Верное время",
+      "skillIds": [
+        "C009",
+        "C020"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S",
+        "I"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43",
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29"
+      ],
+      "lexicalPool": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005",
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-03",
+      "domain": "WRK",
+      "band": "A1",
+      "action": "Выполнить простую рабочую просьбу",
+      "transfer": "Другие действие и предмет",
+      "success": "Действие выполнено",
+      "skillIds": [
+        "C040"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G33",
+        "G34"
+      ],
+      "lexicalPool": [
+        "L-K02-020",
+        "L-K02-008",
+        "L-A07-001",
+        "L-A07-003",
+        "L-A07-004",
+        "L-A07-006",
+        "L-A07-007",
+        "L-A07-002",
+        "L-A07-005",
+        "L-K02-024",
+        "L-K02-025",
+        "L-P04-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-04",
+      "domain": "WRK",
+      "band": "A1",
+      "action": "Попросить помощи у коллеги",
+      "transfer": "Другой знакомый предмет или действие",
+      "success": "Просьба и ответ поняты",
+      "skillIds": [
+        "C016",
+        "C017"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G07",
+        "G09",
+        "G30",
+        "G31",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-05",
+      "domain": "WRK",
+      "band": "A1",
+      "action": "Сообщить, чем занят сейчас",
+      "transfer": "Другая задача",
+      "success": "Текущее действие верно",
+      "skillIds": [
+        "C039"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G44",
+        "G46",
+        "G47",
+        "G48"
+      ],
+      "lexicalPool": [
+        "L-K06-015",
+        "L-K06-014",
+        "L-Z02-008",
+        "L-K09-011",
+        "L-K02-021",
+        "L-K09-001",
+        "L-K10-009"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-06",
+      "domain": "WRK",
+      "band": "A2",
+      "action": "Согласовать смену",
+      "transfer": "Другой временной слот",
+      "success": "График согласован",
+      "skillIds": [
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-07",
+      "domain": "WRK",
+      "band": "A2",
+      "action": "Уточнить простое правило работы",
+      "transfer": "Другое правило или запрет",
+      "success": "Правило понято",
+      "skillIds": [
+        "C044",
+        "C045"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "R",
+        "L"
+      ],
+      "grammarPool": [
+        "G61",
+        "G65",
+        "G66",
+        "G62",
+        "G63",
+        "G64",
+        "G80"
+      ],
+      "lexicalPool": [
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003",
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-WRK-08",
+      "domain": "WRK",
+      "band": "A2",
+      "action": "Объяснить рабочую задержку",
+      "transfer": "Другая причина",
+      "success": "Событие, причина и результат понятны",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-01",
+      "domain": "DIG",
+      "band": "R",
+      "action": "Заполнить вымышленный профиль сервиса",
+      "transfer": "Другая форма",
+      "success": "Данные в правильных полях",
+      "skillIds": [
+        "C003",
+        "C008"
+      ],
+      "modalities": [
+        "R",
+        "W",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "F03",
+        "F06",
+        "F07"
+      ],
+      "lexicalPool": [
+        "L-P01-001",
+        "L-P01-002",
+        "L-P01-003",
+        "L-P01-004",
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-02",
+      "domain": "DIG",
+      "band": "R",
+      "action": "Продиктовать и понять номер телефона",
+      "transfer": "Другой номер с повторяющимися цифрами",
+      "success": "Все цифры совпадают",
+      "skillIds": [
+        "C008"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "F06",
+        "F07"
+      ],
+      "lexicalPool": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-03",
+      "domain": "DIG",
+      "band": "A1",
+      "action": "Понять уведомление о событии",
+      "transfer": "Другое уведомление",
+      "success": "Верные дата и время",
+      "skillIds": [
+        "C009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-04",
+      "domain": "DIG",
+      "band": "A1",
+      "action": "Запросить помощь по телефону",
+      "transfer": "Другой голос и изученный предмет",
+      "success": "Просьба и ответ поняты",
+      "skillIds": [
+        "C016",
+        "C017"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G07",
+        "G09",
+        "G30",
+        "G31",
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-05",
+      "domain": "DIG",
+      "band": "A2",
+      "action": "Написать короткое сообщение о плане",
+      "transfer": "Другой план",
+      "success": "Получатель понимает действие и время",
+      "skillIds": [
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-06",
+      "domain": "DIG",
+      "band": "A2",
+      "action": "Уточнить запись на услугу",
+      "transfer": "Другая знакомая услуга",
+      "success": "Получены нужные сведения",
+      "skillIds": [
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-07",
+      "domain": "DIG",
+      "band": "A2",
+      "action": "Написать о проблеме с заказом",
+      "transfer": "Другой заказ",
+      "success": "Ключевые факты переданы письменно",
+      "skillIds": [
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-K02-027",
+        "L-P04-004",
+        "L-K02-002",
+        "L-K02-028",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-DIG-08",
+      "domain": "DIG",
+      "band": "A2",
+      "action": "Изменить запись",
+      "transfer": "Другой слот",
+      "success": "Подтверждена новая запись",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G78",
+        "G79",
+        "G81",
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002",
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-01",
+      "domain": "TIM",
+      "band": "R",
+      "action": "Назвать номер или количество предметов",
+      "transfer": "Другие числа до двадцати",
+      "success": "Числа точны",
+      "skillIds": [
+        "C007"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "F05"
+      ],
+      "lexicalPool": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-02",
+      "domain": "TIM",
+      "band": "R",
+      "action": "Различить похожие числа на слух",
+      "transfer": "Другие голос и пары чисел",
+      "success": "Нет подмены десятков",
+      "skillIds": [
+        "C008"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "F06",
+        "F07"
+      ],
+      "lexicalPool": [
+        "L-P10-001",
+        "L-P10-002",
+        "L-P10-003",
+        "L-P10-004",
+        "L-P10-005",
+        "L-P10-006",
+        "L-P10-007",
+        "L-P10-008",
+        "L-P10-009",
+        "L-P10-010",
+        "L-P10-011",
+        "L-P11-001",
+        "L-P11-002",
+        "L-P11-003",
+        "L-P11-004",
+        "L-P11-005",
+        "L-P11-006",
+        "L-P11-007",
+        "L-P11-008",
+        "L-P11-009",
+        "L-P11-010",
+        "L-P12-001",
+        "L-P12-002",
+        "L-P12-003",
+        "L-P12-004",
+        "L-P12-005",
+        "L-P12-006",
+        "L-P12-007",
+        "L-P13-001",
+        "L-P13-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-03",
+      "domain": "TIM",
+      "band": "A1",
+      "action": "Поставить будильник",
+      "transfer": "Другое время с изученным AM/PM",
+      "success": "Точное время",
+      "skillIds": [
+        "C009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-04",
+      "domain": "TIM",
+      "band": "A1",
+      "action": "Уточнить дату мероприятия",
+      "transfer": "Другие месяц и число",
+      "success": "Дата точна",
+      "skillIds": [
+        "C009"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "W",
+        "S"
+      ],
+      "grammarPool": [
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-05",
+      "domain": "TIM",
+      "band": "A1",
+      "action": "Выбрать покупку в пределах бюджета",
+      "transfer": "Другие суммы",
+      "success": "Выбор в рамках вымышленного бюджета",
+      "skillIds": [
+        "C023",
+        "C035"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "R"
+      ],
+      "grammarPool": [
+        "G41",
+        "G21",
+        "G49"
+      ],
+      "lexicalPool": [
+        "L-T01-018",
+        "L-T01-003",
+        "L-T01-006",
+        "L-R02-008",
+        "L-K08-012",
+        "L-K08-013",
+        "L-K08-010",
+        "L-K08-011",
+        "L-Z02-010",
+        "L-C04-001",
+        "L-S01-001",
+        "L-S01-002",
+        "L-S01-011",
+        "L-S01-012"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-06",
+      "domain": "TIM",
+      "band": "A1",
+      "action": "Описать привычный день",
+      "transfer": "Другое расписание",
+      "success": "Действия и время согласованы",
+      "skillIds": [
+        "C039",
+        "C009"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "R",
+        "W"
+      ],
+      "grammarPool": [
+        "G44",
+        "G46",
+        "G47",
+        "G48",
+        "G42",
+        "G43"
+      ],
+      "lexicalPool": [
+        "L-K06-015",
+        "L-K06-014",
+        "L-Z02-008",
+        "L-K09-011",
+        "L-K02-021",
+        "L-K09-001",
+        "L-K10-009",
+        "L-P14-002",
+        "L-P14-003",
+        "L-P14-004",
+        "L-P14-005",
+        "L-K06-017",
+        "L-Z02-005",
+        "L-C03-001",
+        "L-C03-002",
+        "L-C03-003",
+        "L-C01-001",
+        "L-C01-002",
+        "L-C01-003",
+        "L-C01-004",
+        "L-C01-005",
+        "L-C01-006",
+        "L-C01-007",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-C03-006",
+        "L-C03-007",
+        "L-C03-008",
+        "L-C03-009",
+        "L-C03-010",
+        "L-C03-011",
+        "L-C03-012",
+        "L-C03-013",
+        "L-C03-014",
+        "L-C03-015",
+        "L-C03-016",
+        "L-C03-017",
+        "L-C03-018",
+        "L-C03-019",
+        "L-C03-020",
+        "L-C03-021",
+        "L-C03-022",
+        "L-C03-023",
+        "L-C03-024",
+        "L-C03-025",
+        "L-C03-026",
+        "L-C03-004",
+        "L-C03-005"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-07",
+      "domain": "TIM",
+      "band": "A2",
+      "action": "Сообщить план на день",
+      "transfer": "Иной набор дел",
+      "success": "План понятен",
+      "skillIds": [
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-TIM-08",
+      "domain": "TIM",
+      "band": "A2",
+      "action": "Перестроить план при препятствии",
+      "transfer": "Недоступная услуга и другой срок",
+      "success": "Новый план соответствует условию",
+      "skillIds": [
+        "C050",
+        "C043"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G78",
+        "G79",
+        "G81",
+        "G58",
+        "G59",
+        "G60"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002",
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-01",
+      "domain": "IND",
+      "band": "A1",
+      "action": "Ответить на понятный вопрос и переспросить при непонимании",
+      "transfer": "Другой голос и вопрос с да/нет",
+      "success": "Осмысленный ответ либо уместный переспрос",
+      "skillIds": [
+        "C002",
+        "C017"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "F02"
+      ],
+      "lexicalPool": [
+        "L-P08-005",
+        "L-P08-006",
+        "L-P09-001",
+        "L-P09-002",
+        "L-A08-008",
+        "L-A08-009",
+        "L-A08-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-02",
+      "domain": "IND",
+      "band": "A1",
+      "action": "Попросить бытовой помощи",
+      "transfer": "Другая проблема",
+      "success": "Запрос и причина понятны",
+      "skillIds": [
+        "C016",
+        "C027"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G07",
+        "G09",
+        "G30",
+        "G31",
+        "G21"
+      ],
+      "lexicalPool": [
+        "L-K07-004",
+        "L-K05-015",
+        "L-P01-003",
+        "L-P07-002",
+        "L-K02-020",
+        "L-A08-003",
+        "L-P09-001",
+        "L-H01-010",
+        "L-H01-011",
+        "L-H01-012",
+        "L-H01-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-03",
+      "domain": "IND",
+      "band": "A1",
+      "action": "Исправить неверное предположение",
+      "transfer": "Смена ошибочного факта",
+      "success": "Собеседник получил правильные сведения",
+      "skillIds": [
+        "C020",
+        "C013"
+      ],
+      "modalities": [
+        "I",
+        "S",
+        "L"
+      ],
+      "grammarPool": [
+        "G22",
+        "G23",
+        "G24",
+        "G25",
+        "G26",
+        "G27",
+        "G28",
+        "G29",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "lexicalPool": [
+        "L-Z02-006",
+        "L-K09-001",
+        "L-A01-008",
+        "L-P07-002",
+        "L-P01-003",
+        "L-K02-002",
+        "L-Z01-008",
+        "L-P07-001",
+        "L-K07-004",
+        "L-A08-001",
+        "L-P08-005",
+        "L-P08-006",
+        "L-A03-002",
+        "L-A03-001",
+        "L-K08-020",
+        "L-A02-008"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-04",
+      "domain": "IND",
+      "band": "A2",
+      "action": "Отказаться и выбрать альтернативу",
+      "transfer": "Другое ограничение",
+      "success": "Выбран подходящий вариант",
+      "skillIds": [
+        "C041",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G50",
+        "G51",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K08-010",
+        "L-K08-011",
+        "L-E02-012",
+        "L-P01-003",
+        "L-E02-009",
+        "L-E02-010",
+        "L-Z01-001",
+        "L-Z02-004",
+        "L-K04-005",
+        "L-E01-018",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-05",
+      "domain": "IND",
+      "band": "A2",
+      "action": "Рассказать о произошедшем",
+      "transfer": "Иные обстоятельства потери или ошибки",
+      "success": "Последовательность и результат верны",
+      "skillIds": [
+        "C042",
+        "C049"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G52",
+        "G53",
+        "G54",
+        "G55",
+        "G56",
+        "G57",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77"
+      ],
+      "lexicalPool": [
+        "L-K06-003",
+        "L-C04-004",
+        "L-A01-008",
+        "L-E01-001",
+        "L-K04-005",
+        "L-K02-027",
+        "L-K02-002",
+        "L-P07-002",
+        "L-K02-028",
+        "L-A03-002",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-P04-004",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-06",
+      "domain": "IND",
+      "band": "A2",
+      "action": "Уточнить непонятное правило",
+      "transfer": "Новое условие правила",
+      "success": "Не перепутана обязательность",
+      "skillIds": [
+        "C045",
+        "C044"
+      ],
+      "modalities": [
+        "R",
+        "L",
+        "I",
+        "S"
+      ],
+      "grammarPool": [
+        "G62",
+        "G63",
+        "G64",
+        "G80",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-E02-003",
+        "L-K02-021",
+        "L-E02-004",
+        "L-T01-013",
+        "L-E06-004",
+        "L-E02-005",
+        "L-E06-003",
+        "L-E09-009",
+        "L-E09-010",
+        "L-E09-011",
+        "L-K05-020",
+        "L-E05-001",
+        "L-E05-003",
+        "L-E05-005",
+        "L-E05-006",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-K02-031",
+        "L-K02-002",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-07",
+      "domain": "IND",
+      "band": "A2",
+      "action": "Согласовать альтернативный маршрут",
+      "transfer": "Другая локация",
+      "success": "План подтверждён",
+      "skillIds": [
+        "C043",
+        "C050"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G58",
+        "G59",
+        "G60",
+        "G78",
+        "G79",
+        "G81"
+      ],
+      "lexicalPool": [
+        "L-K02-031",
+        "L-K06-002",
+        "L-E02-001",
+        "L-K02-020",
+        "L-K02-002",
+        "L-E09-005",
+        "L-E09-017",
+        "L-K09-018",
+        "L-K07-015",
+        "L-S01-018",
+        "L-Z02-007",
+        "L-E09-006",
+        "L-E09-007",
+        "L-E09-008",
+        "L-K02-016",
+        "L-K07-014",
+        "L-A03-002"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-IND-08",
+      "domain": "IND",
+      "band": "A2",
+      "action": "Объяснить важное бытовое ограничение",
+      "transfer": "Другое ограничение",
+      "success": "Критический факт и подтверждение точны",
+      "skillIds": [
+        "C048",
+        "C049",
+        "C044"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G71",
+        "G72",
+        "G73",
+        "G74",
+        "G75",
+        "G76",
+        "G77",
+        "G61",
+        "G65",
+        "G66"
+      ],
+      "lexicalPool": [
+        "L-K10-001",
+        "L-K10-002",
+        "L-K10-005",
+        "L-K10-003",
+        "L-K10-004",
+        "L-K06-013",
+        "L-K07-004",
+        "L-E03-001",
+        "L-E03-002",
+        "L-E03-003",
+        "L-E03-011",
+        "L-E09-001",
+        "L-K10-010",
+        "L-E09-002",
+        "L-E09-003",
+        "L-K02-021",
+        "L-E09-004",
+        "L-K02-031",
+        "L-K02-027",
+        "L-P04-004",
+        "L-K02-002",
+        "L-K02-028",
+        "L-K02-026",
+        "L-K09-009",
+        "L-K02-006",
+        "L-E09-012",
+        "L-E09-013",
+        "L-E09-014",
+        "L-E09-015",
+        "L-E09-016",
+        "L-A01-007",
+        "L-E02-002",
+        "L-K02-020",
+        "L-A07-001",
+        "L-E02-006",
+        "L-E02-007",
+        "L-E01-001",
+        "L-K04-005",
+        "L-E02-008",
+        "L-E10-001",
+        "L-E10-003"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-01",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Рассказать, сколько живёшь в городе",
+      "transfer": "Другая дата переезда",
+      "success": "Срок передан верно",
+      "skillIds": [
+        "C052"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G82",
+        "G83",
+        "G84",
+        "G89"
+      ],
+      "lexicalPool": [
+        "L-Z02-006",
+        "L-B01-001",
+        "L-B01-002",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-K01-008",
+        "L-K06-002",
+        "L-B01-003",
+        "L-B01-004",
+        "L-B01-010",
+        "L-B01-009",
+        "L-K09-011",
+        "L-K09-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-02",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Согласовать договорённость при изменении обстоятельств",
+      "transfer": "Новый срок и план",
+      "success": "Договорённость подтверждена",
+      "skillIds": [
+        "C052"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G82",
+        "G83",
+        "G84",
+        "G89"
+      ],
+      "lexicalPool": [
+        "L-Z02-006",
+        "L-B01-001",
+        "L-B01-002",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-K01-008",
+        "L-K06-002",
+        "L-B01-003",
+        "L-B01-004",
+        "L-B01-010",
+        "L-B01-009",
+        "L-K09-011",
+        "L-K09-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-03",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Сравнить прежние и нынешние привычки",
+      "transfer": "Другой профиль жизни",
+      "success": "Контраст передан",
+      "skillIds": [
+        "C052"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S"
+      ],
+      "grammarPool": [
+        "G82",
+        "G83",
+        "G84",
+        "G89"
+      ],
+      "lexicalPool": [
+        "L-Z02-006",
+        "L-B01-001",
+        "L-B01-002",
+        "L-C02-001",
+        "L-C02-002",
+        "L-C02-003",
+        "L-C02-004",
+        "L-C02-005",
+        "L-C02-006",
+        "L-C02-007",
+        "L-C02-008",
+        "L-C02-009",
+        "L-C02-010",
+        "L-C02-011",
+        "L-C02-012",
+        "L-K01-008",
+        "L-K06-002",
+        "L-B01-003",
+        "L-B01-004",
+        "L-B01-010",
+        "L-B01-009",
+        "L-K09-011",
+        "L-K09-001"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-04",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Обсудить гипотетический вариант",
+      "transfer": "Другое условие",
+      "success": "Условие и решение ясны",
+      "skillIds": [
+        "C053"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-05",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Передать чужое сообщение",
+      "transfer": "Другой исходный факт",
+      "success": "Сообщение не искажено",
+      "skillIds": [
+        "C053"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-06",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Объяснить статус услуги",
+      "transfer": "Другой объект и статус",
+      "success": "Статус передан",
+      "skillIds": [
+        "C053"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-07",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Обсудить возможное изменение",
+      "transfer": "Другое препятствие",
+      "success": "Возможность не представлена как факт",
+      "skillIds": [
+        "C053"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    },
+    {
+      "id": "S-EXT-08",
+      "domain": "EXT",
+      "band": "B1",
+      "action": "Объяснить решение и выполненное действие",
+      "transfer": "Новая ситуация выбора",
+      "success": "Решение и действие понятны",
+      "skillIds": [
+        "C053"
+      ],
+      "modalities": [
+        "I",
+        "L",
+        "S",
+        "W"
+      ],
+      "grammarPool": [
+        "G85",
+        "G86",
+        "G87",
+        "G88",
+        "G90"
+      ],
+      "lexicalPool": [
+        "L-E09-005",
+        "L-B01-005",
+        "L-K06-017",
+        "L-K09-011",
+        "L-E01-003",
+        "L-E01-001",
+        "L-E01-006",
+        "L-K02-015",
+        "L-K08-021",
+        "L-B01-007",
+        "L-B01-006",
+        "L-B01-008",
+        "L-E09-017",
+        "L-E07-009",
+        "L-K09-018",
+        "L-K02-023",
+        "L-E07-010"
+      ],
+      "status": "candidate_not_authored",
+      "storyOrder": "not_fixed"
+    }
+  ],
+  "validation": {
+    "coreCandidateSituations": 120,
+    "optionalB1CandidateSituations": 8,
+    "totalCandidateSituations": 128,
+    "domains": 16,
+    "coreDomains": 15,
+    "skillsReferenced": 53,
+    "skillsTotal": 53,
+    "bands": {
+      "R": 9,
+      "A1": 67,
+      "A2": 44,
+      "B1": 8
+    },
+    "allSkillsCovered": true,
+    "allReferencesExist": true,
+    "uniqueIds": true,
+    "allGroupsHaveEightCandidates": true,
+    "authoredPlayableMissions": 0,
+    "validatedLearnerOutcomes": 0,
+    "limitations": [
+      "Не готовые миссии и не задания для автоматического зачёта.",
+      "Тематический каталог не задаёт учебный маршрут.",
+      "Пулы грамматики и словаря унаследованы из 04, не точная разметка реплик. Требуется проверка форм и расширение словаря по необходимости.",
+      "Варианты переноса не считаются отдельными полноценными миссиями.",
+      "Экспертная проверка, пилот, аудио и игровая реализация не выполнены."
+    ]
+  },
+  "gatePolicy": "Перед самостоятельным зачётом конкретной задачи проверить точные значения, формы и зависимости всех реплик. Пулы не исчерпывающие и не обязательны одновременно. Неизвестный материал только с поддержкой. При необходимости дополнить карты 02/03 со стабильными ID."
+}
