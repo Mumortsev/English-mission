@@ -188,8 +188,15 @@ function build(inputs){
  const skillEvidence=lines("04_SKILL_EVIDENCE.tsv").map(line=>{const [id,cols]=line.split("|"),s=skills.get(id),groups=cols.split(";");if(groups.length!==s.criticalSlots.length)issues.push({type:"skill_slot_count",id});return {id,band:s.band,title:s.title,criticalSlots:s.criticalSlots,priorSkills:s.priorSkills,components:groups.map((c,i)=>({slot:s.criticalSlots[i],evidencePaths:c.split(",").map(r=>{let [pid,n]=r.split(":");const p=pathMap.get(pid),slot=p?.criticalSlots[Number(n)-1];if(!p||!slot||R[p.band]>R[s.band])issues.push({type:"bad_skill_evidence",id,path:pid,n});return {pathId:p?.id||pid,slot};})})),policy:"Each component uses the referenced specific evidence probe(s), not the legacy entire grammar pool. No inference of full competence from a partial task or different modality."};});
  const gatePaths=lines("04_GATE_PATHS.tsv").map(line=>{let [id,refs,note]=line.split("|");let src=g.gates.find(x=>x.id===id);const ids=refs.split(" ").map(p=>{let q=pathMap.get(p);if(!q||R[q.band]>R[src?.maxBand])issues.push({type:"bad_gate_path",id,path:p});return q?.id||p;});return {id,maxBand:src?.maxBand,outcomeIds:src?.outcomeIds,scopedPaths:ids,additionalCandidateIds:src?.additionalCandidateIds,note,policy:src?.policy,storyFallback:src?.storyFallback,independentGate:"Choose specific path; check exact known forms, lexical meanings and channel evidence; no blanket parent-node gate."};});
  const exitNames=["EXIT-TAXI","EXIT-HOTEL","EXIT-FOOD","EXIT-CITY","EXIT-PHARMACY"],exits=exitNames.map((id,i)=>{const p=pathMap.get("A20"+(i+1));return {id,outcomeId:p.id,criticalSlots:p.criticalSlots,requiredModalities:p.requiredModalities,variantIds:p.variants.map(x=>x.id),pathId:p.id,independentGate:"separate_exit_evidence; no passing by average across missing critical slots or other exits"};});
- const evidenceModes=(v)=>{let set=new Set(v.turns.map(t=>t.mode));let e=[];if(set.has("R")&&v.turns.some(t=>["A","C","W","S"].includes(t.mode)))e.push("R");if(set.has("L")&&v.turns.some(t=>["A","S","W"].includes(t.mode)))e.push("L");if(set.has("S"))e.push("S");if(set.has("W")||set.has("C"))e.push("W");if(set.has("P"))e.push("P");if(set.has("L")&&set.has("S"))e.push("I-oral");if(set.has("R")&&set.has("W"))e.push("I-text");return e;};
- const outcomeEvidence=paths.filter(p=>p.kind==="outcome").map(p=>({outcomeId:p.id,scope:p.scope,requiredModalities:p.requiredModalities,criticalSlots:p.criticalSlots,pathId:p.id,variants:p.variants.map(v=>({variantId:v.id,plannedModalities:evidenceModes(v),slotEvidence:v.slotEvidence,copyOnly:p.id==="R01"||p.id==="R04"||p.id==="A108"})),policy:"Planned evidence only; R01 training-only, R02 guided baseline, constrained form filling not open writing, P phonology separate; scoring/actual learner evidence not yet available."}));
+ const evidencePlan=(v)=>{
+  const t=v.turns,overlap=(a,b)=>a.criticalSlots.some(s=>b.criticalSlots.includes(s));
+  const receptivePairs=t.filter(x=>["R","L"].includes(x.mode)&&x.support!=="obscured_no_evidence").flatMap(x=>t.filter(y=>y.index>x.index&&overlap(x,y)&&(x.mode==="R"?["A","C","W","S"]:["A","S","W"]).includes(y.mode)).map(y=>({input:x.index,response:y.index,modality:x.mode,slots:x.criticalSlots.filter(s=>y.criticalSlots.includes(s)),support:x.support})));
+  const interactivePairs=(a,b)=>t.flatMap(x=>t.filter(y=>y.index>x.index&&overlap(x,y)&&((x.mode===a&&y.mode===b)||(x.mode===b&&y.mode===a))&&x.support!=="obscured_no_evidence"&&y.support!=="obscured_no_evidence").map(y=>({first:x.index,second:y.index,slots:x.criticalSlots.filter(s=>y.criticalSlots.includes(s))})));
+  const oralPairs=interactivePairs("L","S"),textPairs=interactivePairs("R","W"),speaking=t.filter(x=>x.mode==="S").map(x=>x.index),writing=t.filter(x=>["W","C"].includes(x.mode)).map(x=>({index:x.index,scope:x.mode==="C"?"constrained_form_fill":"authored_message"})),phonology=t.filter(x=>x.mode==="P").map(x=>x.index);
+  let modes=[];for(const m of ["R","L"])if(receptivePairs.some(x=>x.modality===m))modes.push(m);if(speaking.length)modes.push("S");if(writing.length)modes.push("W");if(phonology.length)modes.push("P");if(oralPairs.length)modes.push("I-oral");if(textPairs.length)modes.push("I-text");
+  return {modes,receptivePairs,oralPairs,textPairs,speaking,writing,phonology,policy:"These are planned observable response links, not automatic evidence. A guessed/cued response or answer revealed by another turn cannot be credited; only the relevant new fact and actual modality count."};
+ };
+ const outcomeEvidence=paths.filter(p=>p.kind==="outcome").map(p=>({outcomeId:p.id,scope:p.scope,requiredModalities:p.requiredModalities,criticalSlots:p.criticalSlots,pathId:p.id,variants:p.variants.map(v=>{const evidence=evidencePlan(v);return {variantId:v.id,plannedModalities:evidence.modes,modalityEvidence:evidence,slotEvidence:v.slotEvidence,copyOnly:p.id==="R01"||p.id==="R04"||p.id==="A108"};}),policy:"Planned evidence only; R01 training-only, R02 guided baseline, constrained form filling not open writing, P phonology separate; scoring/actual learner evidence not yet available."}));
  const allTurns=paths.flatMap(p=>p.variants.flatMap(v=>v.turns)),allVariants=paths.flatMap(p=>p.variants);
  const checks={
   sourceSkills53:skills.size===53,sourceSituations128:tasks.size===128,sourceOutcomes34:outcomes.size===34,sourceGrammar354:M.size===354,sourceLexicon998:L.size===998,
@@ -224,12 +231,47 @@ function build(inputs){
   allVariantsHaveNegativeControls:allVariants.every(v=>Object.values(v.slotEvidence).every(e=>e.reject.length>=3)),
   allVariantsHaveTransfer:paths.every(p=>p.variants[0].roleCardRu!==p.variants[1].roleCardRu&&(JSON.stringify(p.variants[0].scenarioTruth)!==JSON.stringify(p.variants[1].scenarioTruth)||JSON.stringify(p.variants[0].turns.map(t=>t.text))!==JSON.stringify(p.variants[1].turns.map(t=>t.text)))),
   noRuntimeClaims:paths.every(p=>p.runtimeStatus==="author_specification_not_playable"),
+  validTurnModes:allTurns.every(t=>["R","L","S","W","I","P","A","C","H"].includes(t.mode)&&t.mode!=="I"),
+  noInvalidTurnReferences:!issues.some(x=>["bad_turn","path_or_card_missing","fact_count","missing_micro"].includes(x.type)),
+  validGeneratorIds:allTurns.every(t=>t.lexical.every(x=>x.lexicalId||["GEN-LETTERS","GEN-NAMES","GEN-NUMBERS","GEN-DIGITS","GEN-ORDINALS","GEN-CURRENCY","GEN-TIME","GEN-PLACE-NAMES"].includes(x.generator))),
+  alternativeBindingsValid:allTurns.every(t=>t.alternatives.every(a=>a.lexical.every(x=>x.lexicalId?L.has(x.lexicalId):!!x.generator)&&[...a.grammar.targetMicroIds,...a.grammar.surfaceMicroIds,...a.grammar.learningPrerequisites].every(x=>M.has(x)))),
+  receptiveEvidenceFollowsInput:outcomeEvidence.every(e=>e.variants.every(v=>v.modalityEvidence.receptivePairs.every(x=>x.response>x.input&&x.slots.length>0))),
+  allRequiredChannelsHaveObservableLinks:outcomeEvidence.every(e=>e.variants.every(v=>e.requiredModalities.every(m=>v.plannedModalities.includes(m)))),
  };
  const report={checks,issues,counts:{paths:paths.length,variants:allVariants.length,turns:allTurns.length,situations:paths.filter(x=>x.kind==="situation").length,outcomes:outcomeEvidence.length,skillProbes:paths.filter(x=>x.kind==="skill").length,skills:skillEvidence.length,exits:exits.length,gates:gatePaths.length,lexicalBindings:allTurns.reduce((n,t)=>n+t.lexical.filter(z=>z.lexicalId).length,0),generatedFacts:allTurns.reduce((n,t)=>n+t.lexical.filter(z=>z.generator).length,0),distinctMicroIds:uniq(allTurns.flatMap(t=>t.grammar.targetMicroIds.concat(t.grammar.surfaceMicroIds))).length,explicitAlternatives:allTurns.reduce((n,t)=>n+t.alternatives.length,0),maskedListeningTurns:allTurns.filter(t=>t.support==="obscured_no_evidence").length},missingResponses:paths.flatMap(p=>p.variants.flatMap(v=>Object.entries(v.slotEvidence).filter(([k,e])=>!e.observedResponseTurns.length).map(([k])=>[p.id,v.id,k]))),missingModalities:outcomeEvidence.flatMap(e=>e.variants.flatMap(v=>e.requiredModalities.filter(m=>!v.plannedModalities.includes(m)).map(m=>[e.outcomeId,v.variantId,m]))),identicalTransfers:paths.filter(p=>p.variants[0].roleCardRu===p.variants[1].roleCardRu||JSON.stringify(p.variants[0].scenarioTruth)===JSON.stringify(p.variants[1].scenarioTruth)&&JSON.stringify(p.variants[0].turns.map(t=>t.text))===JSON.stringify(p.variants[1].turns.map(t=>t.text))).map(p=>p.id)};
  return {paths,skillEvidence,outcomeEvidence,gatePaths,exits,report};
 }
+function regress(inputs,build){
+ const tests=[
+ ["missing_micro", "04_PATHS_01.tsv", s=>s.replace("R@F03.labels@1,2,3","R@NO.SUCH.MICRO@1,2,3"), r=>!r.checks.allMicroIdsExist&&r.issues.some(x=>x.type==="missing_micro")],
+ ["future_micro", "04_PATHS_01.tsv", s=>s.replace("R@F03.labels@1,2,3","R@F03.labels,G81.embedded@1,2,3"), r=>!r.checks.noFutureMicro&&!r.checks.noB1InA2Route],
+ ["unknown_lexical_surface", "04_PATHS_01.tsv", s=>s.replace("Name. City. Date.","Zzzunknown. City. Date."), r=>!r.checks.noUnboundLanguage&&r.issues.some(x=>x.type==="unbound_surface")],
+ ["missing_slot_observation", "04_PATHS_01.tsv", s=>s.replace("^A@@1@42 King Street~53 Park Street",""), r=>!r.checks.slotResponsesExist&&r.missingResponses.some(x=>x[0]==="S-TAX-03"&&x[2]==="incorrect_address")],
+ ["missing_role_card", "04_ROLE_CARDS.tsv", s=>s.split("\n").filter(x=>!x.startsWith("TKT-01|")).join("\n"), r=>!r.checks.roleCardsComplete&&r.issues.some(x=>x.type==="path_or_card_missing")],
+ ["missing_exit_payment", "01_OUTCOME_CONTRACT.json", s=>{const x=JSON.parse(s);x.outcomes.find(o=>o.id==="A201").criticalSlots=x.outcomes.find(o=>o.id==="A201").criticalSlots.filter(v=>v!=="payment");return JSON.stringify(x);},r=>!r.checks.taxiPayment],
+ ["recognition_only_production", "03_LEXICAL_MAP.json", s=>{const x=JSON.parse(s);x.entries.find(e=>e.id==="L-P04-001").targetMode="recognition";return JSON.stringify(x);},r=>!r.checks.noUnboundLanguage&&r.issues.some(x=>x.type==="recognition_only_production")],
+ ["missing_oral_interaction", "04_OUTCOME_PROBES.tsv", s=>s.replace("S@G11.yes~G26.short@1@Yes, I am.~No, I don't.","A@@1@yes~no"),r=>!r.checks.declaredOutcomeModalities&&r.missingModalities.some(x=>x[0]==="A101")],
+ ["missing_repair_turn", "04_OUTCOME_PROBES.tsv", s=>s.replace(/(A107\|[^\n]*?)S@G31.repeat@1@Can you repeat that, please\?~Can you repeat that, please\?/, "$1A@@1@repeat~repeat"),r=>!r.checks.allRepairPathsHaveRepeat],
+ ["duplicate_path", "04_PATHS_01.tsv", s=>s+"\n"+s.trim().split("\n")[0]+"\n",r=>!r.checks.uniquePathIds],
+ ["future_gate_path", "04_GATE_PATHS.tsv",s=>s.replace("M0-TICKET|TKT-01 TKT-02 TKT-03|","M0-TICKET|TKT-01 EXT-01|"),r=>!r.checks.validGatePaths],
+ ["bad_turn_mode", "04_PATHS_01.tsv",s=>s.replace("R@F03.labels@1,2,3","Z@F03.labels@1,2,3"),r=>!r.checks.validTurnModes]
+ ];
+ return Object.fromEntries(tests.map(([name,file,mutate,assertion])=>{
+   const changed=mutate(inputs[file]);if(changed===inputs[file])return [name,false];
+   try{return [name,!!assertion(build({...inputs,[file]:changed}).report)];}catch(e){return [name,false];}
+ }));
+}
+function outputs(result){
+ const out={};
+ for(const [i,prefixes] of [["01",["TKT","PKG","AIR","TAX"]],["02",["HOT","CAF","CTY","SHP"]],["03",["MED","SOC","HOM","WRK"]],["04",["DIG","TIM","IND","EXT"]]])out["04_PATH_CONTRACTS_"+i+".json"]={version:"2.0",status:"author_reference_paths_not_playable",paths:result.paths.filter(p=>p.kind==="situation"&&prefixes.includes(p.sourceId.split("-")[0]))};
+ out["04_OUTCOME_AND_SKILL_PROBES_V2.json"]={version:"2.0",status:"author_reference_probes_not_playable",paths:result.paths.filter(p=>p.kind!=="situation")};
+ out["04_EVIDENCE_MATRIX_V2.json"]={version:"2.0",status:"author_design_evidence_contract_not_learner_results",skills:result.skillEvidence,outcomes:result.outcomeEvidence,gates:result.gatePaths,exits:result.exits};
+ return out;
+}
 const inputs=Object.fromEntries(files.map(n=>[n,fs.readFileSync(new URL(n,import.meta.url),'utf8')]));
 const result=build(inputs);
-console.log(JSON.stringify(result.report,null,2));
-if(Object.values(result.report.checks).some(x=>!x)||result.report.issues.length)process.exitCode=1;
-export { build };
+const regression=regress(inputs,build);
+console.log(JSON.stringify({...result.report,regression},null,2));
+if(Object.values(result.report.checks).some(x=>!x)||result.report.issues.length||Object.values(regression).some(x=>!x))process.exitCode=1;
+else if(process.argv.includes("--write"))for(const [n,obj] of Object.entries(outputs(result)))fs.writeFileSync(new URL(n,import.meta.url),JSON.stringify(obj)+"\n","utf8");
+export { build, regress, outputs };
