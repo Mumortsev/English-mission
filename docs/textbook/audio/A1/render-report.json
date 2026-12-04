@@ -1,4 +1,60 @@
 {
+  "A1-001-EX-1": {
+    "duration_seconds": 1.7,
+    "bytes": 14252,
+    "sha256": "dd82060382be5363a1f6addcebea30f11b41d20fa1d04b674da132e8e16b5f18",
+    "source_text_sha256": "2c2b5dd1fde1ffc26cb0336d9626951902dd3bb0186952a71da3b131aa76382d",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-2": {
+    "duration_seconds": 2.04,
+    "bytes": 16940,
+    "sha256": "702bb7b0107ae886864bcfb71f02ebf388ad133567c52873c5aadc3f3469e583",
+    "source_text_sha256": "2928974fa646a1c68a3f970bfc76efc3404a05c1bd3b7d203ae9ac0841c6fa1a",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-3": {
+    "duration_seconds": 1.92,
+    "bytes": 15980,
+    "sha256": "ab3f010784fa8798173b0e3d3c8ca20fc2db4b4b7069555a954d3c7bdd934ed0",
+    "source_text_sha256": "ae0b61628b46a7e1d2a5c06a2f24ac6e939a8992ebba9b1de0a84be99b7f8b5d",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-4": {
+    "duration_seconds": 1.73,
+    "bytes": 14636,
+    "sha256": "2958a823c5b0de1cb3070d55ea8ad0e66fa1120c985c610a51299859634c4adc",
+    "source_text_sha256": "5f1b421e59449ffc7176b31591ff1a70efa345199384408bab22787946c87e2b",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-5": {
+    "duration_seconds": 2.18,
+    "bytes": 18092,
+    "sha256": "1999862ebb4804d77430f1d6589f85144fc84a346428509d6793c25dc50674f8",
+    "source_text_sha256": "322a27dff9943617d5c8fc5f214f72429ae342f667694e69a207be431c32f0f1",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-6": {
+    "duration_seconds": 1.58,
+    "bytes": 13292,
+    "sha256": "0df8817941ad728ed468d4718d39a5b88d6ebe5da8eb3bdd09cc7bcc6f8b257f",
+    "source_text_sha256": "fcd8aed88250d2c680096aa6368711191f25e23b887228ccba84dc7d656d19d0",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-7": {
+    "duration_seconds": 1.67,
+    "bytes": 14060,
+    "sha256": "d7eac4e7c79c1a75c5d199e35a9919688579988d8d7048d6f16f8971a1a32d51",
+    "source_text_sha256": "7fac765bb60550aaeab324498b66a76323e1e0c3c48052a7aa0c7218fc4074a3",
+    "listening_review": "pending"
+  },
+  "A1-001-EX-8": {
+    "duration_seconds": 1.77,
+    "bytes": 14828,
+    "sha256": "7843d8f95e6d880844de9c5872f0b4d4bfffb042a42503e02c62517e0817b23c",
+    "source_text_sha256": "443221396e0bbfa5647c831ffc0d88b86d1ad80e8d97f686d180b559514b862f",
+    "listening_review": "pending"
+  },
   "A1-001-PLUS-1": {
     "duration_seconds": 23.28,
     "bytes": 187052,
