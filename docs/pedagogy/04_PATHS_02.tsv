@@ -1,4 +1,4 @@
-CTY-01|hotel~bank|S@G14.where@1@Where is the hotel?~Where is the bank?^L@G45.next@1@Next to the station.~Next to the hotel.^A@@1@hotel~bank
+CTY-01|hotel~bank|S@G14.where@1@Where is the hotel?~Where is the bank?^L@G45.next@1@Next to the station.~Next to the hotel.^A@@1@hotel next to station~bank next to hotel
 CTY-02|left~right|L@G45.directions@1@Turn left.~Turn right.^A@@1@left~right
 CTY-03|bank~hotel;next to bank~next to hotel;repeat~repeat|L@G45.next,G21.pred@1,2@The hotel is next to the bank.~The pharmacy is next to the hotel.^S@G31.repeat@3@Can you repeat that, please?~Can you repeat that, please?^L@G45.next,G21.pred@1,2@The hotel is next to the bank.~The pharmacy is next to the hotel.^A@@1,2@hotel next to bank~pharmacy next to hotel
 CTY-04|left~right;bank~hotel|S@G45.directions,G45.next@1,2@Turn left. Next to the bank.~Turn right. Next to the hotel.^A@@1,2@left; bank~right; hotel
