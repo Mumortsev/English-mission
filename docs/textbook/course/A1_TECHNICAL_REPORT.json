@@ -325,6 +325,13 @@
     "Z04-DIALOG-MODEL",
     "Z04-TEST"
   ],
+  "lexical_lesson_tables_checked": 132,
+  "lexical_model_rows_checked": 869,
+  "lexical_model_mismatches": [],
+  "dialogue_audio_scripts_checked": 48,
+  "dialogue_audio_script_mismatches": [],
+  "transfer_models_checked": 53,
+  "missing_transfer_models": [],
   "technical_pass": true,
   "release_ready": false
 }
