@@ -1602,7 +1602,10 @@
         "L-U06-023",
         "L-U06-024",
         "L-U06-025",
-        "L-U06-026"
+        "L-U06-026",
+        "L-U06-027",
+        "L-U06-028",
+        "L-U06-029"
       ]
     }
   ],
@@ -38804,9 +38807,9 @@
       "expression": "I'm",
       "meaningRu": "сокращение I am (я + связка be)",
       "kind": "chunk",
-      "band": "A1",
+      "band": "R",
       "group": "U05",
-      "firstContext": "cross-core",
+      "firstContext": "0-intro",
       "targetMode": "production",
       "forms": [
         "I am"
@@ -38822,7 +38825,7 @@
       ],
       "exampleStatus": "author_context_model_not_independent_task",
       "selectionReason": "grammar surface form or functional formula",
-      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла.",
+      "usageNote": "R: только готовое I'm + имя; свободная продуктивная грамматика be позднее.",
       "usagePattern": "Изучать целое выражение в данной функции; не засчитывать автоматически все его компоненты.",
       "reviewPolicy": "Изучить значение и форму, извлечь без ключа в новом контексте, затем отложенная проверка. Непроверенные каналы не засчитывать.",
       "contextUse": {
@@ -38836,7 +38839,8 @@
         ],
         "policy": "form/variant list, not automatic productivity"
       },
-      "curriculumScope": "core_candidate"
+      "curriculumScope": "core_candidate",
+      "firstEncounterMode": "fixed_formula"
     },
     {
       "id": "L-U05-002",
@@ -41086,6 +41090,116 @@
           "took a message",
           "taken a message",
           "taking a message"
+        ],
+        "policy": "form/variant list, not automatic productivity"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-027",
+      "expression": "a hundred",
+      "meaningRu": "сто (готовая числовая формула)",
+      "kind": "chunk",
+      "band": "R",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "A hundred dollars.",
+      "exampleRu": "Сто долларов.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact missing formula for grammar models",
+      "usagePattern": "Изучать выражение в данной функции; не засчитывать автоматически все компоненты.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "A hundred dollars.",
+        "translation": "Сто долларов.",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [],
+        "policy": "form/variant list, not automatic productivity"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-028",
+      "expression": "would you like",
+      "meaningRu": "хотите…? (предложение)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Would you like some tea?",
+      "exampleRu": "Хотите чаю?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact missing formula for grammar models",
+      "usagePattern": "Изучать выражение в данной функции; не засчитывать автоматически все компоненты.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "Would you like some tea?",
+        "translation": "Хотите чаю?",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [],
+        "policy": "form/variant list, not automatic productivity"
+      },
+      "curriculumScope": "core_candidate"
+    },
+    {
+      "id": "L-U06-029",
+      "expression": "come back",
+      "meaningRu": "возвращаться",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "comes back",
+        "came back",
+        "coming back"
+      ],
+      "example": "Call after you come back.",
+      "exampleRu": "Позвоните, когда вернётесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "exact missing formula for grammar models",
+      "usagePattern": "Изучать выражение в данной функции; не засчитывать автоматически все компоненты.",
+      "reviewPolicy": "Извлечение в новом контексте и отложенная проверка.",
+      "contextUse": {
+        "example": "Call after you come back.",
+        "translation": "Позвоните, когда вернётесь.",
+        "role": "model_context_and_collocation_not_exhaustive"
+      },
+      "morphology": {
+        "listedVariants": [
+          "comes back",
+          "came back",
+          "coming back"
         ],
         "policy": "form/variant list, not automatic productivity"
       },
