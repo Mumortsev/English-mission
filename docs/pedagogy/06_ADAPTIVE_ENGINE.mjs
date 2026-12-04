@@ -53,7 +53,8 @@ export function makeModel(spec){
   if(e.verification!=="verified"||e.trustedAdapter!==true)return "invalid";
   if(!["correct","incorrect"].includes(e.semantic)||!["correct","incorrect","not_targeted"].includes(e.targetForm))return "invalid";
   if(e.answerLeak||e.sameTrainingAnswer||e.imitation&&e.modality!=="P"||["H2","H3","H4"].includes(e.support))return "supported";
-  if(e.support==="H1"&&!(e.h1Allowed&&e.naturalRepair&&e.audibleFollowup&&!e.linguisticHint))return "supported";
+  if(e.support==="H1"&&!(e.h1Allowed&&e.naturalRepair&&e.audibleFollowup&&e.userInitiatedRepair&&!e.linguisticHint))return "supported";
+  if(["S","I-oral","I-text"].includes(e.modality)&&e.answerHidden!==true)return "supported";
   if(["S","I-oral","P"].includes(e.modality)&&!(e.actualMode==="recorded_speech"&&e.calibratedVerifier===true))return "technical";
   if(e.modality==="L"&&!(e.actualMode==="audio_observation"&&e.audioPlayed===true&&e.answerHidden===true))return "invalid";
   if(e.modality==="R"&&!(e.actualMode==="reading_observation"&&e.answerHidden===true))return "invalid";
@@ -62,8 +63,8 @@ export function makeModel(spec){
   if(["I-oral","I-text"].includes(e.modality)&&!e.consequentialExchange)return "invalid";
   if(e.modality==="P"&&!e.blindIntelligibility)return "technical";
   if(!e.fresh||!e.itemId||!e.contextKey||!e.factKey)return "supported";
-  if(e.semantic==="incorrect"||M.has(e.targetId)&&e.targetForm==="incorrect")return "incorrect";
-  if(M.has(e.targetId)&&e.targetForm!=="correct")return "invalid";
+  if(e.semantic==="incorrect"||M.has(e.targetId)&&e.targetForm==="incorrect"||L.has(e.targetId)&&["S","W"].includes(e.modality)&&e.targetForm==="incorrect")return "incorrect";
+  if((M.has(e.targetId)||L.has(e.targetId)&&["S","W"].includes(e.modality))&&e.targetForm!=="correct")return "invalid";
   return "correct";
  }
  function dependencyReady(req,profile,now,trail=new Set()){
@@ -83,6 +84,8 @@ export function makeModel(spec){
   if(task.band==="B1"&&!capabilities.optionalB1)return false;
   if(task.phase==="independent"||task.phase==="review"){
    if(!task.authorValidated||!task.fresh||!task.exactDependenciesComplete||!task.factKey||!task.contextKey)return false;
+   if(task.target&&(!validModality(task.target.id,task.target.modality)||M.get(task.target.id)?.supportOnly))return false;
+   if(task.target){const s=state(profile.skills,task.target.id,task.target.modality,task.target.form);if(s?.samples.some(x=>x.itemId===task.id||x.factKey===task.factKey))return false;}
    if(spec.mandatoryOverlayPaths.includes(task.pathId)&&(!task.overlayCaseId||task.overlayVersion!=="2.1-audit"))return false;
    if(task.pathId==="S-TKT-01"&&task.copyPhase)return false;
    return task.dependencies.every(x=>dependencyReady(x,profile,now));
@@ -106,8 +109,9 @@ export function makeModel(spec){
   const missing=[],bad=[];
   if(!run.authorValidated||!run.fresh||!run.itemId||!run.contextKey||!run.factKey||!Number.isFinite(run.at)||run.diagnostic||run.answerLeak)return {status:"not_eligible",missing:[]};
   if(spec.mandatoryOverlayPaths.includes(o.id)&&(run.overlayVersion!=="2.1-audit"||!run.overlayCaseId))return {status:"not_eligible",missing:[]};
-  if(run.outcomeId==="A201"&&run.branch!=="mismatch")bad.push("repair_not_sampled");
-  if(run.outcomeId==="A203"&&(run.branch==="replacement_unavailable"||!["clear","replacement_clear"].includes(run.branch)))bad.push("order_not_completed");
+  if(run.outcomeId==="A201"&&run.branch!=="mismatch")return {status:"incomplete",missing:["I-oral:repair"],bad:[]};
+  if(run.outcomeId==="A203"&&run.branch==="replacement_unavailable")return {status:"incomplete",missing:["L:bill"],bad:[]};
+  if(run.outcomeId==="A203"&&!["clear","replacement_clear"].includes(run.branch))bad.push("unknown_branch");
   if(o.requiresRepair&&!(run.repairObserved&&run.repairResolved))bad.push("repair_not_resolved");
   for(const [ch,slots] of Object.entries(o.requirements))for(const slot of slots){
    const evidence=(run.observations??[]).filter(x=>x.modality===ch&&x.slot===slot);
@@ -124,7 +128,7 @@ export function makeModel(spec){
   const sorted=runs.filter(r=>r.outcomeId===id&&r.at<=now).sort((a,b)=>a.at-b.at||String(a.itemId).localeCompare(String(b.itemId)));
   let accepted=[],failed=false;for(const r of sorted){const g=gradeRun(r);if(g.status==="failed"){accepted=[];failed=true;continue;}if(g.status==="complete"&&!accepted.some(x=>x.itemId===r.itemId||x.factKey===r.factKey)){accepted.push(r);failed=false;}}
   if(!accepted.length)return failed?"needs_repair":"unverified";
-  const first=accepted[0];const delayed=accepted.find(r=>r.at-first.at>=T.exitRetentionMinDays*DAY&&r.contextKey!==first.contextKey&&r.factKey!==first.factKey);
+  const delayed=accepted.some((r,i)=>accepted.slice(0,i).some(first=>r.at-first.at>=T.exitRetentionMinDays*DAY&&r.contextKey!==first.contextKey&&r.factKey!==first.factKey));
   if(accepted.length<T.exitFreshCompleteRuns||!delayed)return "provisional";
   return now-accepted.at(-1).at>=T.reviewIntervalsDays[4]*DAY?"review_due":"retained";
  }
