@@ -1,5 +1,5 @@
-// Reproducible stage-02 data-contract validator. Node.js, no dependencies.
-// From repo root: node docs/pedagogy/02_VALIDATE_GRAMMAR.mjs
+// Stage 02 reproducible project-contract checks, Node.js, no dependencies.
+// node docs/pedagogy/02_VALIDATE_GRAMMAR.mjs
 import { readFileSync } from 'node:fs';
 const read = name => JSON.parse(readFileSync(new URL(name,import.meta.url),'utf8'));
 function validate(a,b,g,c,o){
@@ -69,6 +69,29 @@ function validate(a,b,g,c,o){
  const summary={parents:p.size,microSkills:all.length,requiredEdges:all.reduce((n,x)=>n+x.requiresAll.length,0),recommendedEdges:all.reduce((n,x)=>n+x.recommendedBefore.length,0),bands:Object.fromEntries(ranks.map(k=>[k,all.filter(x=>x.band===k).length])),modes:Object.fromEntries(["R","F","P"].map(k=>[k,all.filter(x=>x.mode===k).length])),outcomes:c.outcomes.length,components:c.outcomes.reduce((n,x)=>n+x.grammarCoverage.length,0),alternativePaths:allPaths.length,gates:c.gates.length,exitTargets:o.policy.requiredExitIds.length,sourceFamilies:refSet.size,structuralChecks:Object.keys(checks).length,contractRegressionChecks:Object.keys(cases).length};
  return {summary,checks,cases,allPassed:[...Object.values(checks),...Object.values(cases)].every(Boolean)};
 }
-const result=validate(read('02_MICROSKILLS_R_A1.json'),read('02_MICROSKILLS_A2_B1.json'),read('02_GRAMMAR_GRAPH.json'),read('02_GRAMMAR_CROSSWALK.json'),read('01_OUTCOME_CONTRACT.json'));
+function validateLevel(a,b,g,l,catalog){
+ const all=[...a.micros,...b.micros],m=new Map(all.map(x=>[x.id,x])),r=new Map(l.rows.map(x=>[x.id,x]));
+ const fields=[["goal","Цель"],["example","Образец"],["error","Контрпример в целевом контексте"],["explanation","Объяснение"],["transferPrompt","Новый контекст"],["transferModel","Модель целевого ответа"]];
+ const segments=new Map();
+ for(const part of catalog.split(/^### /m).slice(1))segments.set(part.split(" · ")[0],part);
+ return {
+  allTargetsReviewed:l.rows.length===all.length&&r.size===all.length&&all.every(x=>r.has(x.id)),
+  allParentFamiliesReviewed:Object.keys(l.reviewedFamilies).length===g.nodes.length&&g.nodes.every(n=>l.reviewedFamilies[n.id]),
+  targetsMatchCurrentData:l.rows.every(x=>m.get(x.id)?.goal===x.target&&m.get(x.id)?.band===x.projectBand&&m.get(x.id)?.parentId===x.parentId),
+  allSourceAnchorsPresent:l.rows.every(x=>x.inventoryPages.length>0&&x.ruleReferences.length>0&&x.ruleReferences.every(y=>l.sourceRegistry[y])&&x.placementRationale.trim().length>0),
+  evidenceGranularityExplicit:l.rows.every(x=>x.evidenceGranularity==="family_and_author_target_review_not_individual_EGP_or_proven_CEFR_attainment"),
+  noImplicitEGPVerification:l.fullEGPItemVerification===false&&g.validation.fullEGPItemVerification===false,
+  allB1Optional:l.rows.filter(x=>x.projectBand==="B1").every(x=>x.disposition==="optional_extension"),
+  supportedOnlyRecognized:l.rows.filter(x=>m.get(x.id).requiredSupport).every(x=>x.disposition==="supported_reception_only"),
+  exceptionsDocumented:l.rows.filter(x=>x.disposition==="bounded_early_or_late_project_placement").every(x=>x.placementRationale.length>50),
+  catalogueMatchesJSON:all.every(x=>segments.has(x.id)&&fields.every(([key,label])=>segments.get(x.id).includes("**"+label+":** "+x[key]+"\n"))),
+  commercialRightsDecisionRecorded:l.sourceRegistry.EGP_TERMS&&l.sourceRegistry.EGP_LICENSE&&l.limits.some(x=>x.includes("сторонние выгрузки не включены"))?true:false,
+  presentPerfectTransferTestsBoth:m.get("G77.contrast").transferModel.includes("yesterday")&&m.get("G77.contrast").transferModel.includes("I've")&&m.get("G77.contrast").explanation.includes("AmE")
+ };
+}
+const a=read('02_MICROSKILLS_R_A1.json'),b=read('02_MICROSKILLS_A2_B1.json'),g=read('02_GRAMMAR_GRAPH.json'),c=read('02_GRAMMAR_CROSSWALK.json'),o=read('01_OUTCOME_CONTRACT.json'),l=read('02_GRAMMAR_LEVEL_REVIEW.json');
+const result=validate(a,b,g,c,o);
+result.levelReviewChecks=validateLevel(a,b,g,l,readFileSync(new URL('02_GRAMMAR_MICROSKILLS.md',import.meta.url),'utf8'));
+result.allPassed=result.allPassed&&Object.values(result.levelReviewChecks).every(Boolean);
 console.log(JSON.stringify(result,null,2));
 if(!result.allPassed)process.exitCode=1;
