@@ -1,0 +1,32 @@
+DIG-01|Alex~Sam;702~509;name and phone fields~name and phone fields|R@F03.labels@1,3@Name.~Name.^H@@3@Phone number.~Phone number.^C@@1,2,3@Alex; 702~Sam; 509
+DIG-02|702~509|L@F07.phone@1@Seven, zero, two.~Five, zero, nine.^A@@1@702~509^S@F07.phone@1@Seven, zero, two.~Five, zero, nine.
+DIG-03|5 May~3 June;10:30~8:45|R@G43.ordinal,G42.digital@1,2@5 May. 10:30.~3 June. 8:45.^A@@1,2@5 May; 10:30~3 June; 8:45
+DIG-04|help~help;wait~call|S@G31.request@1@Can you help?~Can you help?^L@G34.positive@2@Wait, please.~Call me, please.^S@G31.repeat@2@Can you repeat that, please?~Can you repeat that, please?^L@G34.positive@2@Wait, please.~Call me, please.^A@@2@wait~call
+DIG-05|call~meet;6~8|W@G60.will,G42.at@1,2@I'll call at six.~I'll meet at eight.
+DIG-06|book room~book ticket;6~8|S@G66.to@1@I'd like to book a room.~I'd like to book a ticket.^S@G42.ask@2@What time is it?~What time is it?^L@G42.at@2@At six.~At eight.^A@@2@6~8
+DIG-07|wrong tea~wrong coffee;ordered coffee~ordered tea;replacement~replacement|W@G21.pred,G54.ed,G31.have@1,2,3@The tea is wrong. I ordered coffee. Can I have a coffee?~The coffee is wrong. I ordered tea. Can I have a tea?^R@F02.yesno@3@Yes.~Yes.
+DIG-08|6~8;8~6;yes~yes|L@G42.at@1@At six?~At eight?^S@F02.yesno,G42.at@2@No. At eight, please.~No. At six, please.^L@G42.at@2@At eight?~At six?^S@F02.yesno@3@Yes.~Yes.
+TIM-01|7~18|S@F05.say@1@Seven.~Eighteen.
+TIM-02|14~40|L@F05.teens,F06.tens@1@Fourteen.~Forty.^A@@1@14~40
+TIM-03|10:30~8:45|L@G42.digital@1@It's ten thirty.~It's eight forty-five.^A@@1@10:30~8:45
+TIM-04|5 May~3 June|S@G13.when@1@When is the meeting?~When is the meeting?^L@G43.ondate@1@On the fifth of May.~On the third of June.^A@@1@5 May~3 June
+TIM-05|25~40;20~35;coat~jacket|R@G41.currency@2,3@Coat: twenty dollars. Jacket: thirty dollars.~Coat: fifty dollars. Jacket: thirty-five dollars.^A@@1,2,3@25; 20; coat~40; 35; jacket
+TIM-06|get up~go to bed;6~8|S@G44.verb,G42.at@1,2@I usually get up at six.~I usually go to bed at eight.
+TIM-07|call~meet;6~8|S@G58.plan,G42.at@1,2@I'm going to call at six.~I'm going to meet at eight.
+TIM-08|rain~closed shop;stay home~go to bank|L@G21.pred,G46.ing@1@It's raining.~The shop is closed.^S@G60.will,G18.places,G45.tofrom@2@I'll stay home.~I'll go to the bank.
+IND-01|yes~no;repeat~repeat|L@G11.are@1@Are you ready?~Are you ready?^S@G11.yes,G12.noam@1@Yes, I am.~No, I'm not.^L@G34.positive@2@Wait here.~Call me.^S@G31.repeat@2@Can you repeat that, please?~Can you repeat that, please?^L@G34.positive@2@Wait here.~Call me.^A@@2@wait~call
+IND-02|help~help;cold~tired|S@G31.request,G21.pred@1,2@Can you help? I'm cold.~Can you help? I'm tired.^L@F02.yesno@1@Yes.~Yes.
+IND-03|ready~work here;not ready~do not work here|L@G11.are,G26.question@1@Are you ready?~Do you work here?^S@G12.noam,G24.dont@2@No, I'm not.~No, I don't work here.
+IND-04|too expensive~too big;cheaper ticket~smaller bag|S@G51.too,G31.have,G49.er@1,2@It's too expensive. Can I have a cheaper ticket?~It's too big. Can I have a smaller bag?^L@F02.yesno@2@Yes.~Yes.
+IND-05|book then call~call then book;booked and called~called and booked|S@G73.order,G54.ed@1,2@First I booked a room. Then I called.~First I called. Then I booked a room.
+IND-06|wait~call;required~not required;clarification~clarification|S@G62.q@1,3@Do I have to wait?~Do I have to call?^L@G62.have,G62.dont@2@You have to wait.~You don't have to call.^A@@1,2@wait; required~call; not required
+IND-07|bank~hotel;yes~yes|L@G21.pred@1@The street is closed.~The road is closed.^S@G45.tofrom,G60.will@1@I'll go to the bank.~I'll go to the hotel.^L@G31.destination@1@To the bank?~To the hotel?^S@F02.yesno@2@Yes.~Yes.
+IND-08|nuts~milk;no nuts~no milk|S@G24.dont@1@I don't eat nuts.~I don't drink milk.^S@G26.question@2@Does it contain nuts?~Does it contain milk?^L@F02.yesno@2@No.~No.^A@@2@no nuts~no milk
+EXT-01|2 months~3 months;here~here|S@G82.for@1,2@I've lived here for two months.~I've lived here for three months.
+EXT-02|Anna tomorrow~Ben tomorrow;Anna today~Ben today;yes~yes|L@G83.arrangement@1@I'm meeting Anna tomorrow.~I'm meeting Ben tomorrow.^S@G83.arrangement@2@I'm meeting Anna today.~I'm meeting Ben today.^L@G13.when@2@Today?~Today?^S@F02.yesno@3@Yes.~Yes.
+EXT-03|walk~drive;drive~walk|S@G89.used,G22.base@1,2@I used to walk to work. I drive to work now.~I used to drive to work. I walk to work now.
+EXT-04|more time~more money;walk~buy ticket|S@G85.hyp@1,2@If I had more time, I'd walk.~If I had more money, I'd buy a ticket.
+EXT-05|Anna~Ben;tired~ready|L@G21.pred@2@I'm tired.~I'm ready.^S@G87.said@1,2@Anna said she was tired.~Ben said he was ready.
+EXT-06|room~ticket;cleaned~confirmed|S@G86.past@1,2@The room was cleaned.~The ticket was confirmed.
+EXT-07|rain~call;uncertain~uncertain|S@G88.might@1,2@It might rain.~He might call.
+EXT-08|stay~call;packing~reading|S@G90.decide,G90.finish@1,2@I decided to stay. I finished packing.~I decided to call. I finished reading.
