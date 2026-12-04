@@ -25,9 +25,9 @@ try:
         expect(page.locator("#pilot-title")).to_have_text("Представьтесь по-английски")
         expect(page.locator("#original-lesson")).to_be_hidden()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
-        assert page.locator("[data-audio]").count()==3
-        page.locator("[data-audio]").first.click()
-        expect(page.locator("[data-audio]").first).to_contain_text("Остановить")
+        assert page.locator("button[data-audio]").count()==3
+        page.locator("button[data-audio]").first.click()
+        expect(page.locator("button[data-audio]").first).to_contain_text("Остановить")
         page.locator("#next-step").click()
         expect(page.locator(".be-tile")).to_have_count(3)
         page.locator("#next-step").click()

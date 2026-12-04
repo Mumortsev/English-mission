@@ -2,6 +2,7 @@ import { cp, mkdir, readdir, readFile, writeFile, stat } from 'node:fs/promises'
 import { join, posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { esc, renderMarkdown } from './textbook-markdown.js';
+import { compileLesson } from './compile-textbook.js';
 
 const root=fileURLToPath(new URL('../docs/textbook/',import.meta.url));
 const dest=fileURLToPath(new URL('../dist/textbook/',import.meta.url));
@@ -51,6 +52,7 @@ function lessonNav(p,i){
   const next=i<seq.length-1?relative(page(p),page('course/'+seq[i+1].path)):home;
   return '<nav class="lesson-nav" aria-label="Переход между занятиями"><a class="btn secondary" href="'+esc(prev)+'">← '+(i===0?'Старт с нуля':'Назад')+'</a><a class="btn secondary" href="'+esc(home)+'">Оглавление</a><a class="btn primary" href="'+esc(next)+'">'+(i===seq.length-1?'К оглавлению':'Далее →')+'</a></nav>';
 }
+const compiled=[];
 for(const [p,source] of contents){
   const out=page(p),i=positions.get(p)??-1,id=i>=0?seq[i].id:'',home=relative(out,'index.html');
   const lesson=i>=0;
@@ -62,6 +64,13 @@ for(const [p,source] of contents){
     const clips=Array.from({length:8},(_,n)=>String(n+1)).filter(n=>assets.has('audio/A1/A1-001-EX-'+n+'.mp3'));
     if(clips.length!==8)throw Error('Interactive A1-001 requires all eight example recordings');
     body='<a class="crumb" href="'+esc(home)+'">← Оглавление</a><div id="interactive-001" data-audio="'+clips.join(',')+'" hidden></div><article id="original-lesson" class="paper">'+content+'</article><noscript><p>Интерактивный режим требует JavaScript. Выше доступна полная текстовая версия.</p></noscript><details class="pilot-journal"><summary>Заметка к занятию</summary><label for="note">Что непонятно или нужно исправить?</label><textarea id="note" rows="3"></textarea><div hidden><textarea id="draft"></textarea><select id="status"><option value="">Не отмечено</option><option value="done">Самостоятельно</option><option value="help">С подсказкой</option><option value="repeat">Повторить</option><option value="unchecked">Не проверено</option></select></div><p id="save-status" class="muted" role="status">Сохранение на устройстве</p></details><script type="module" src="../../interactive-001.js"></script><a class="pilot-exit" href="A1-V001-1.html">← Предыдущее занятие</a>';
+  }
+  if(lesson&&id!=='A1-001'){
+    const data=compileLesson({id,category:categories.get(id),source,resolve:url=>resolve(p,url)});
+    compiled.push({id,template:data.template,steps:data.steps.length,lexical:data.lexical,automatic:data.automatic});
+    const next=i<seq.length-1?relative(out,page('course/'+seq[i+1].path)):home;
+    const serialized=JSON.stringify(data).replace(/</g,'\\u003c');
+    body='<a class="crumb" href="'+esc(home)+'">← Оглавление</a><p class="eyebrow">Занятие '+(i+1)+' из '+seq.length+'</p><div id="learning-engine" data-next="'+esc(next)+'" hidden></div><div id="engine-original"><article class="paper">'+content+'</article>'+lessonNav(p,i)+'</div><script type="application/json" id="learning-data">'+serialized+'</script><details class="pilot-journal"><summary>Заметка к занятию</summary><label for="note">Что непонятно или нужно исправить?</label><textarea id="note" rows="3"></textarea><div hidden><textarea id="draft"></textarea><select id="status"><option value="">Не отмечено</option><option value="done">Самостоятельно</option><option value="help">С подсказкой</option><option value="repeat">Повторить</option><option value="unchecked">Не проверено</option></select></div><p id="save-status" class="muted" role="status">Сохранение на устройстве</p></details><script type="module" src="../../learning-engine.js"></script>';
   }
   await mkdir(join(dest,posix.dirname(out)),{recursive:true});
   await writeFile(join(dest,out),shell({from:out,title:titleOf(p),body,id,index:i}));
@@ -75,4 +84,7 @@ const options=[...new Set(categories.values())].map(c=>'<option value="'+esc(c)+
 const dashboard='<section class="hero"><div class="eyebrow">УРОВЕНЬ A1 · РЕДАКЦИЯ ДЛЯ ПРОВЕРКИ</div><h1>Английский<br>с первого шага.</h1><p>Полный последовательный учебник: изучай, слушай, практикуйся и проверяй себя в собственном темпе.</p><div class="hero-actions"><a class="btn primary" id="resume" href="'+esc(page('course/'+seq[0].path))+'">Начать A1 →</a><a class="btn secondary" href="START_FROM_ZERO.html">Начать с нуля</a></div><div class="stats"><div><strong>'+seq.length+'</strong><small>занятий</small></div><div><strong>'+audio.length+'</strong><small>аудиозаписей</small></div><div><strong>'+esc(report.lexical_model_rows_checked??869)+'</strong><small>словарных записей</small></div></div></section><section class="progress-card"><div class="progress-top"><h2>Мой прогресс</h2><strong id="progress-count">0 / '+seq.length+'</strong></div><progress id="progress" max="'+seq.length+'" value="0" aria-label="Самостоятельно выполненные занятия"></progress><p id="progress-detail" class="muted">Отмечай занятия после выполнения.</p><button id="export" class="btn secondary" type="button">Скачать журнал и замечания</button><p class="muted" id="storage-warning" hidden>Хранилище недоступно: прогресс не сохранится после закрытия страницы.</p></section><section class="guide-links"><a href="course/A1_SELF_STUDY.html">Как заниматься <span>↗</span></a><a href="course/A1_ASSESSMENT_GUIDE.html">Критерии проверки <span>↗</span></a><a href="audio/A1/README.html">Аудиоматериалы <span>↗</span></a></section><section class="contents"><div class="section-head"><h2>Оглавление</h2><p class="muted">Все обязательные занятия в исходном порядке. Дополнительные материалы доступны по ссылкам внутри уроков.</p></div><div class="filters"><label>Поиск<input id="search" type="search" placeholder="Название или A1-001"></label><label>Тип занятия<select id="category"><option value="">Все типы</option>'+options+'</select></label><label>Статус<select id="filter-status"><option value="">Все</option><option value="new">Не отмечено</option><option value="done">Самостоятельно</option><option value="repeat">Повторить</option><option value="help">С подсказкой</option><option value="unchecked">Не проверено</option></select></label></div><p id="result-count" class="muted" role="status">'+seq.length+' занятий</p><ol id="lessons" class="lesson-list">'+rows+'</ol><p id="empty" hidden>Ничего не найдено. Измените фильтры.</p></section><section class="note"><strong>Важно</strong><p>Это отдельная веб-версия рукописи A1, не сертифицированный экзамен. Аудио синтетическое; слуховая приёмка и независимая оценка навыков ещё не завершены.</p></section>';
 await writeFile(join(dest,'index.html'),shell({from:'index.html',title:'Учебник A1',body:dashboard}));
 for(const x of seq)await stat(join(dest,page('course/'+x.path)));
+if(compiled.length!==seq.length-1)throw Error('Incomplete interactive conversion');
+await writeFile(join(dest,'interactive-report.json'),JSON.stringify({total:seq.length,pilot:1,compiled:compiled.length,lessons:compiled},null,2));
+console.log('Interactive conversion: '+compiled.length+' shared-engine lessons; '+compiled.reduce((n,x)=>n+x.automatic,0)+' automatic prompts');
 console.log('Textbook built: '+seq.length+' lessons, '+sources.size+' pages, '+audio.length+' audio files');

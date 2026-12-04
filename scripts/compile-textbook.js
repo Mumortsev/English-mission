@@ -1,0 +1,86 @@
+// Compile canonical Markdown into ordered learning steps without inventing answer keys.
+import {renderMarkdown} from './textbook-markdown.js';
+export const normalize=s=>String(s??'').normalize('NFC').trim().toLowerCase().replace(/[‘’]/g,"'").replace(/[.!?]+$/,'').replace(/\s+/g,' ');
+export const templateFor=category=>({'лексика':'vocabulary','языковая форма':'grammar','грамматическая практика':'practice','произношение':'pronunciation','интеграция навыков':'integrated','говорение':'speaking','письмо':'writing','углубление формы':'grammar','чтение':'reading','аудирование':'listening','повторение':'review','контроль':'assessment','комплексная практика':'integrated','итоговый контроль':'assessment'})[category]||'study';
+export function lexicalRows(source){
+ return source.split(/\r?\n/).flatMap(line=>{
+  if(!line.startsWith('| '))return [];
+  const c=line.split('|').slice(1,-1).map(s=>s.trim());
+  if(c.length!==3||!c.every(Boolean)||/^(Единица|Слово|Слово \/ выражение)$/.test(c[0])||/^[-:]+$/.test(c[0])||/[А-Яа-яЁё]/.test(c[0]))return [];
+  return [{word:c[0],meaning:c[1],example:c[2]}];
+ });
+}
+function classify(title,body,template){
+ if(/ключ|ответы|скрипт|карточка собеседника|карточка для собеседника|возможный ответ/i.test(title))return 'check';
+ if(/письм|говорение|речь|произнос|перенос|новая ситуация|самостоятель|производство|отсрочен/i.test(title))return 'response';
+ if(/провер|вопрос|трениров|задани|извлечение|различение|практик/i.test(title))return 'response';
+ if(/аудирован|прослушив/i.test(title))return 'response';
+ if(template==='assessment'&&/чтение|форма|слух/i.test(title))return 'response';
+ return /<details>/i.test(body)?'response':'study';
+}
+export function splitSource(source){
+ const lines=source.replace(/\r\n/g,'\n').split('\n');let current={title:'Перед началом',lines:[]},steps=[],depth=0,fence=null;
+ const flush=()=>{const body=current.lines.join('\n').trim();if(body)steps.push({title:current.title,body});};
+ for(const line of lines){
+  const t=line.trim();
+  if(!depth&&!fence){
+   if(/^# /.test(t)||/^\[.*\]\(.*\) · \[Оглавление A1\]/.test(t)||/^Занятие \d+ из \d+\.$/.test(t)||/^Направление:/.test(t)||/^---$/.test(t))continue;
+   // Internal provenance and status labels remain in the full reference manuscript.
+   if(/^(?:Источник(?: упражнений|и)?|Источники|Исходный материал):/.test(t)||/^\*\*Результат:\*\* самостоятельно \//.test(t))continue;
+   const h=/^#{2,6}\s+(.+)$/.exec(t);
+   if(h){flush();current={title:h[1],lines:[]};continue;}
+   const b=/^\*\*(Чтение|Аудирование|Говорение|Письмо|Извлечение|Новый контекст|Закрепление|Перенос|Результат|Цель)\.?:?\*\*\s*(.*)$/.exec(t);
+   if(b){flush();current={title:b[1],lines:b[2]?[b[2]]:[]};continue;}
+  }
+  if(/^(?:~~~|\x60{3})/.test(t)){const f=t.slice(0,3);fence=fence===f?null:fence||f;}
+  if(!fence){depth+=(line.match(/<details>/g)||[]).length-(line.match(/<\/details>/g)||[]).length;}
+  current.lines.push(line);
+ }
+ flush();return steps;
+}
+// Strict extraction for numbered grammar practice with explicit explanations.
+// Compound/multi-answer items remain self-checked from the original manuscript.
+export function closedGrammar(source){
+ const task=source.match(/^### Проверка[^\n]*\n([\s\S]*?)(?=^### |^<details>)/m)?.[1];
+ const key=source.match(/<summary>Ответы после попытки<\/summary>\s*([\s\S]*?)(?=\n\*\*Пример|<\/details>)/)?.[1];
+ if(!task||!key)return [];
+ const prompts=new Map(),answers=new Map();
+ for(const m of task.matchAll(/^(\d+)\.\s+(.+)$/gm)){
+  if(prompts.has(m[1]))return [];prompts.set(m[1],m[2]);
+ }
+ for(const m of key.matchAll(/^(\d+)\.\s+(.+?)\s+—\s+\*\*Почему:\*\*\s*(.+)$/gm)){
+  if(answers.has(m[1]))return [];answers.set(m[1],{answer:m[2],why:m[3]});
+ }
+ if(!prompts.size||prompts.size!==answers.size||[...prompts.keys()].some(n=>!answers.has(n)))return [];
+ return [...prompts].flatMap(([n,prompt])=>{
+  const {answer,why}=answers.get(n);
+  if(!answer||/[А-Яа-яЁё;|]/.test(answer)||/[,()]/.test(answer)||/\s\/\s/.test(answer)||(prompt.match(/___/g)||[]).length>1)return [];
+  if(!/___|исправьте|переведите|вопрос|отрицание/i.test(prompt))return [];
+  return [{prompt,answer,why,number:n}];
+ });
+}
+export function compileLesson({id,category,source,resolve}){
+ const template=templateFor(category),sections=splitSource(source),steps=[];
+ if(template==='vocabulary'){
+  const rows=lexicalRows(source);
+  if(!rows.length)throw Error('Missing lexical table '+id);
+  const links=[...source.matchAll(/\[[^\]\n]+\]\(([^)]+\.mp3)\)/g)].map(m=>resolve(m[1])).filter(Boolean);
+  if(links.length)steps.push({kind:'study',title:'Послушайте слова и примеры',html:renderMarkdown(sections.flatMap(s=>s.body.split('\n').filter(l=>/\.mp3\)/.test(l)).join('\n'),resolve)});
+  for(const row of rows)steps.push({kind:'word',title:'Новое слово',...row});
+  for(const row of rows)steps.push({kind:'recall',title:'Вспомните английское слово',...row,answers:rows.filter(r=>r.meaning===row.meaning).map(r=>r.word)});
+ }
+ const strict=template==='practice'?closedGrammar(source):[];
+ for(const section of sections){
+  let body=section.body;
+  if(template==='vocabulary'){
+   // The table and audio are shown in dedicated steps; retain every original practice and transfer.
+   body=body.split('\n').filter(l=>!l.trim().startsWith('|')&&!/\.mp3\)/.test(l)).join('\n').trim();
+  }
+  if(!body)continue;
+  const kind=classify(section.title,body,template);
+  steps.push({kind,title:section.title,html:renderMarkdown(body,resolve)});
+  if(template==='practice'&&/^Проверка/.test(section.title))for(const q of strict)steps.push({kind:'closed',title:'Проверьте себя',...q,answers:[q.answer]});
+ }
+ if(!steps.length)throw Error('Empty lesson '+id);
+ return {id,template,category,steps,lexical:steps.filter(s=>s.kind==='word').length,automatic:steps.filter(s=>['recall','closed'].includes(s.kind)).length};
+}
