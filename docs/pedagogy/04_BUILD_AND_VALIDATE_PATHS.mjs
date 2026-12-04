@@ -53,6 +53,8 @@ function build(inputs){
   case "from":p="L-U06-002";break;
   case "sorry":p="L-P09-002";break;
   case "than":p="L-C04-001";break;
+  case "may":p=/\d/.test(prev||"")?"L-C02-005":"L-B01-006";break;
+  case "thanks":p="L-P09-006";break;
   }
   return f(p)||null;
  }
@@ -169,7 +171,7 @@ function build(inputs){
     if(!text||criticalSlots.some(x=>!x))issues.push({type:"bad_turn",id,v,index});
     const lex=lexical(text,band,mode,id),gr=grammar(text,mode,band,declared,lex,id);
     const isMasked=masked[id]===index&&mode==="L",support=mode==="H"?"H4":isMasked?"obscured_no_evidence":"H0";
-    const alternatives=explicitAlternatives(text,band,mode,id).map(a=>{let al=lexical(a.text,band,mode,id);return {...a,lexical:al,grammar:grammar(a.text,mode,band,a.extraMicroIds.length?a.extraMicroIds:declared,al,id)}});
+    const alternatives=explicitAlternatives(text,band,mode,id).map(a=>{let al=lexical(a.text,band,mode,id);return {...a,lexical:al,grammar:grammar(a.text,mode,band,a.kind.includes("not_same_target")?a.extraMicroIds:a.extraMicroIds.length?a.extraMicroIds:declared,al,id)}});
     const evidence=mode==="L"||mode==="R"?"input_only_no_credit_without_observable_response":mode==="A"?"observable_semantic_action_not_language_production":mode==="C"?"constrained_copy_or_form_fill_not_free_writing":mode==="P"?"human_or_validated_phonology_sample_not_free_speech":mode==="H"?"supported_no_independent_credit":"production_meaning_and_target_form_separate";
     return {index,mode,criticalSlots,text,lexical:lex,grammar:gr,support,evidence,alternatives,learnerVisibility:mode==="L"?"audio_only":mode==="S"||mode==="W"?"hidden_expected_response":mode==="P"?"sample_card_only":mode==="A"?"hidden_expected_action":mode==="H"?"explicit_support":mode==="C"?"hidden_expected_fields":"visible_reading_input"};
    });
