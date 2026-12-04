@@ -1,0 +1,90 @@
+{
+  "status": "structural_overlay_candidate_checks_only",
+  "checks": [
+    {
+      "id": "45_unique_cases",
+      "passed": true
+    },
+    {
+      "id": "all_five_overlay_families",
+      "passed": true
+    },
+    {
+      "id": "three_contexts_per_family",
+      "passed": true
+    },
+    {
+      "id": "same_visible_card_vary_hidden",
+      "passed": true
+    },
+    {
+      "id": "exact_surface []",
+      "passed": true
+    },
+    {
+      "id": "known_grammar",
+      "passed": true
+    },
+    {
+      "id": "grammar_placement",
+      "passed": true
+    },
+    {
+      "id": "lexical_placement",
+      "passed": true
+    },
+    {
+      "id": "all_edges_and_steps",
+      "passed": true
+    },
+    {
+      "id": "listening_needs_audio_and_action",
+      "passed": true
+    },
+    {
+      "id": "oral_observation_requires_speech",
+      "passed": true
+    },
+    {
+      "id": "correct_taxi_never_repair_credit",
+      "passed": true
+    },
+    {
+      "id": "canceled_food_never_bill_credit",
+      "passed": true
+    },
+    {
+      "id": "complete_candidates_cover_all_pairs",
+      "passed": true
+    },
+    {
+      "id": "price_independent_of_taxi_branch",
+      "passed": true
+    },
+    {
+      "id": "obligation_not_prohibition",
+      "passed": true
+    },
+    {
+      "id": "no_id_collision_existing_registry",
+      "passed": true
+    },
+    {
+      "id": "new_registry_not_activated",
+      "passed": true
+    }
+  ],
+  "passed": 18,
+  "total": 18,
+  "cases": 45,
+  "fullOutcomeCandidates": 18,
+  "counts": {
+    "A201": 12,
+    "A203": 15,
+    "S-HOM-06": 6,
+    "S-WRK-07": 6,
+    "S-IND-06": 6
+  },
+  "approvedIndependentTasks": 0,
+  "stageAccepted": false
+}
