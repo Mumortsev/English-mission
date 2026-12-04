@@ -1344,6 +1344,255 @@
         "L-Z02-009",
         "L-Z02-010"
       ]
+    },
+    {
+      "id": "U01",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Частотные действия и необходимые глагольные формы",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U01-001",
+        "L-U01-002",
+        "L-U01-003",
+        "L-U01-004",
+        "L-U01-005",
+        "L-U01-006",
+        "L-U01-007",
+        "L-U01-008",
+        "L-U01-009",
+        "L-U01-010",
+        "L-U01-011",
+        "L-U01-012",
+        "L-U01-013",
+        "L-U01-014",
+        "L-U01-015",
+        "L-U01-016",
+        "L-U01-017",
+        "L-U01-018",
+        "L-U01-019",
+        "L-U01-020",
+        "L-U01-021",
+        "L-U01-022",
+        "L-U01-023",
+        "L-U01-024",
+        "L-U01-025",
+        "L-U01-026",
+        "L-U01-027",
+        "L-U01-028",
+        "L-U01-029"
+      ]
+    },
+    {
+      "id": "U02",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Служебные слова и отношения",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U02-001",
+        "L-U02-002",
+        "L-U02-003",
+        "L-U02-004",
+        "L-U02-005",
+        "L-U02-006",
+        "L-U02-007",
+        "L-U02-008",
+        "L-U02-009",
+        "L-U02-010",
+        "L-U02-011",
+        "L-U02-012",
+        "L-U02-013",
+        "L-U02-014",
+        "L-U02-015",
+        "L-U02-016",
+        "L-U02-017",
+        "L-U02-018",
+        "L-U02-019",
+        "L-U02-020",
+        "L-U02-021",
+        "L-U02-022",
+        "L-U02-023",
+        "L-U02-024",
+        "L-U02-025",
+        "L-U02-026",
+        "L-U02-027",
+        "L-U02-028",
+        "L-U02-029",
+        "L-U02-030",
+        "L-U02-031",
+        "L-U02-032",
+        "L-U02-033",
+        "L-U02-034",
+        "L-U02-035",
+        "L-U02-036",
+        "L-U02-037",
+        "L-U02-038",
+        "L-U02-039",
+        "L-U02-040"
+      ]
+    },
+    {
+      "id": "U03",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Повседневная жизнь, услуги и общение",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U03-001",
+        "L-U03-002",
+        "L-U03-003",
+        "L-U03-004",
+        "L-U03-005",
+        "L-U03-006",
+        "L-U03-007",
+        "L-U03-008",
+        "L-U03-009",
+        "L-U03-010",
+        "L-U03-011",
+        "L-U03-012",
+        "L-U03-013",
+        "L-U03-014",
+        "L-U03-015",
+        "L-U03-016",
+        "L-U03-017",
+        "L-U03-018",
+        "L-U03-019",
+        "L-U03-020",
+        "L-U03-021",
+        "L-U03-022",
+        "L-U03-023",
+        "L-U03-024",
+        "L-U03-025",
+        "L-U03-026",
+        "L-U03-027",
+        "L-U03-028",
+        "L-U03-029",
+        "L-U03-030",
+        "L-U03-031",
+        "L-U03-032",
+        "L-U03-033",
+        "L-U03-034",
+        "L-U03-035",
+        "L-U03-036",
+        "L-U03-037",
+        "L-U03-038",
+        "L-U03-039",
+        "L-U03-040",
+        "L-U03-041",
+        "L-U03-042",
+        "L-U03-043",
+        "L-U03-044",
+        "L-U03-045",
+        "L-U03-046",
+        "L-U03-047",
+        "L-U03-048",
+        "L-U03-049",
+        "L-U03-050",
+        "L-U03-051",
+        "L-U03-052",
+        "L-U03-053",
+        "L-U03-054",
+        "L-U03-055",
+        "L-U03-056"
+      ]
+    },
+    {
+      "id": "U04",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Описание и сравнение",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U04-001",
+        "L-U04-002",
+        "L-U04-003",
+        "L-U04-004",
+        "L-U04-005",
+        "L-U04-006",
+        "L-U04-007",
+        "L-U04-008",
+        "L-U04-009",
+        "L-U04-010",
+        "L-U04-011",
+        "L-U04-012",
+        "L-U04-013",
+        "L-U04-014",
+        "L-U04-015",
+        "L-U04-016",
+        "L-U04-017",
+        "L-U04-018",
+        "L-U04-019",
+        "L-U04-020",
+        "L-U04-021"
+      ]
+    },
+    {
+      "id": "U05",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Сокращения и функциональные формулы",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U05-001",
+        "L-U05-002",
+        "L-U05-003",
+        "L-U05-004",
+        "L-U05-005",
+        "L-U05-006",
+        "L-U05-007",
+        "L-U05-008",
+        "L-U05-009",
+        "L-U05-010",
+        "L-U05-011",
+        "L-U05-012",
+        "L-U05-013",
+        "L-U05-014",
+        "L-U05-015",
+        "L-U05-016",
+        "L-U05-017",
+        "L-U05-018",
+        "L-U05-019",
+        "L-U05-020",
+        "L-U05-021",
+        "L-U05-022",
+        "L-U05-023",
+        "L-U05-024",
+        "L-U05-025",
+        "L-U05-026",
+        "L-U05-027",
+        "L-U05-028",
+        "L-U05-029",
+        "L-U05-030",
+        "L-U05-031",
+        "L-U05-032",
+        "L-U05-033",
+        "L-U05-034"
+      ]
+    },
+    {
+      "id": "U06",
+      "band": "mixed",
+      "scene": "cross-core",
+      "title": "Разделение значений и региональные варианты",
+      "targetMode": "mixed",
+      "lexicalIds": [
+        "L-U06-001",
+        "L-U06-002",
+        "L-U06-003",
+        "L-U06-004",
+        "L-U06-005",
+        "L-U06-006",
+        "L-U06-007",
+        "L-U06-008",
+        "L-U06-009",
+        "L-U06-010",
+        "L-U06-011",
+        "L-U06-012",
+        "L-U06-013",
+        "L-U06-014",
+        "L-U06-015"
+      ]
     }
   ],
   "entries": [
@@ -9723,9 +9972,11 @@
       "targetMode": "production",
       "forms": [
         "will",
-        "won't"
+        "won't",
+        "will not",
+        "I'll"
       ],
-      "example": "I'll call you tomorrow.",
+      "example": "I will call you tomorrow.",
       "source": "author_selection",
       "grammarLinks": [
         "G60"
@@ -20944,6 +21195,4702 @@
       ],
       "exampleRu": "Этот билет лучше.",
       "exampleStatus": "author_context_model_not_independent_task"
+    },
+    {
+      "id": "L-U01-001",
+      "expression": "sit",
+      "meaningRu": "сидеть, садиться",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "sit",
+        "sits",
+        "sat",
+        "sat",
+        "sitting"
+      ],
+      "example": "Can I sit here?",
+      "exampleRu": "Можно мне здесь сесть?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-002",
+      "expression": "run",
+      "meaningRu": "бежать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "run",
+        "runs",
+        "ran",
+        "run",
+        "running"
+      ],
+      "example": "I run in the park.",
+      "exampleRu": "Я бегаю в парке.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-003",
+      "expression": "try",
+      "meaningRu": "пытаться",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "try",
+        "tries",
+        "tried",
+        "tried",
+        "trying"
+      ],
+      "example": "I'll try again.",
+      "exampleRu": "Я попробую ещё раз.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-004",
+      "expression": "show",
+      "meaningRu": "показывать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "show",
+        "shows",
+        "showed",
+        "shown",
+        "showing"
+      ],
+      "example": "Show me your ticket, please.",
+      "exampleRu": "Покажите билет, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-005",
+      "expression": "wash",
+      "meaningRu": "мыть",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "wash",
+        "washes",
+        "washed",
+        "washed",
+        "washing"
+      ],
+      "example": "I wash my hands.",
+      "exampleRu": "Я мою руки.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-006",
+      "expression": "plan",
+      "meaningRu": "планировать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "plan",
+        "plans",
+        "planned",
+        "planned",
+        "planning"
+      ],
+      "example": "We plan to travel in May.",
+      "exampleRu": "Мы планируем путешествовать в мае.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-007",
+      "expression": "enter",
+      "meaningRu": "входить",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "enter",
+        "enters",
+        "entered",
+        "entered",
+        "entering"
+      ],
+      "example": "Please enter the room.",
+      "exampleRu": "Войдите в комнату, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-008",
+      "expression": "repeat",
+      "meaningRu": "повторять",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "repeat",
+        "repeats",
+        "repeated",
+        "repeated",
+        "repeating"
+      ],
+      "example": "Can you repeat that?",
+      "exampleRu": "Можете это повторить?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-009",
+      "expression": "mean",
+      "meaningRu": "означать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "mean",
+        "means",
+        "meant",
+        "meant",
+        "meaning"
+      ],
+      "example": "What does this word mean?",
+      "exampleRu": "Что означает это слово?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-010",
+      "expression": "put",
+      "meaningRu": "класть",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "put",
+        "puts",
+        "put",
+        "put",
+        "putting"
+      ],
+      "example": "Put the key on the table.",
+      "exampleRu": "Положите ключ на стол.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-011",
+      "expression": "talk",
+      "meaningRu": "разговаривать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "talk",
+        "talks",
+        "talked",
+        "talked",
+        "talking"
+      ],
+      "example": "Can we talk now?",
+      "exampleRu": "Можем сейчас поговорить?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-012",
+      "expression": "cost",
+      "meaningRu": "стоить",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "cost",
+        "costs",
+        "cost",
+        "cost",
+        "costing"
+      ],
+      "example": "How much does it cost?",
+      "exampleRu": "Сколько это стоит?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-013",
+      "expression": "let",
+      "meaningRu": "позволять",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "let",
+        "lets",
+        "let",
+        "let",
+        "letting"
+      ],
+      "example": "Let me help you.",
+      "exampleRu": "Позвольте мне помочь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-014",
+      "expression": "keep",
+      "meaningRu": "хранить, оставлять у себя",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "keep",
+        "keeps",
+        "kept",
+        "kept",
+        "keeping"
+      ],
+      "example": "Keep your ticket.",
+      "exampleRu": "Сохраните билет.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-015",
+      "expression": "begin",
+      "meaningRu": "начинать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "begin",
+        "begins",
+        "began",
+        "begun",
+        "beginning"
+      ],
+      "example": "The class begins at nine.",
+      "exampleRu": "Занятие начинается в девять.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-016",
+      "expression": "contain",
+      "meaningRu": "содержать",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "contain",
+        "contains",
+        "contained",
+        "contained",
+        "containing"
+      ],
+      "example": "Does this dish contain nuts?",
+      "exampleRu": "В этом блюде есть орехи?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-017",
+      "expression": "describe",
+      "meaningRu": "описывать",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "describe",
+        "describes",
+        "described",
+        "described",
+        "describing"
+      ],
+      "example": "Can you describe the problem?",
+      "exampleRu": "Можете описать проблему?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-018",
+      "expression": "raise",
+      "meaningRu": "поднимать",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "raise",
+        "raises",
+        "raised",
+        "raised",
+        "raising"
+      ],
+      "example": "Raise your hand.",
+      "exampleRu": "Поднимите руку.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-019",
+      "expression": "offer",
+      "meaningRu": "предлагать",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "offer",
+        "offers",
+        "offered",
+        "offered",
+        "offering"
+      ],
+      "example": "They offer a free breakfast.",
+      "exampleRu": "Они предлагают бесплатный завтрак.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-020",
+      "expression": "include",
+      "meaningRu": "включать в состав",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "include",
+        "includes",
+        "included",
+        "included",
+        "including"
+      ],
+      "example": "Does the price include breakfast?",
+      "exampleRu": "Завтрак входит в стоимость?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-021",
+      "expression": "spend",
+      "meaningRu": "тратить деньги",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "spend",
+        "spends",
+        "spent",
+        "spent",
+        "spending"
+      ],
+      "example": "I don't want to spend more money.",
+      "exampleRu": "Я не хочу тратить больше денег.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-022",
+      "expression": "hope",
+      "meaningRu": "надеяться",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "hope",
+        "hopes",
+        "hoped",
+        "hoped",
+        "hoping"
+      ],
+      "example": "I hope you feel better.",
+      "exampleRu": "Надеюсь, вам станет лучше.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-023",
+      "expression": "become",
+      "meaningRu": "становиться",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "become",
+        "becomes",
+        "became",
+        "become",
+        "becoming"
+      ],
+      "example": "The room becomes cold at night.",
+      "exampleRu": "Ночью в комнате становится холодно.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-024",
+      "expression": "believe",
+      "meaningRu": "верить",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "believe",
+        "believes",
+        "believed",
+        "believed",
+        "believing"
+      ],
+      "example": "I believe you.",
+      "exampleRu": "Я вам верю.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-025",
+      "expression": "hold",
+      "meaningRu": "держать",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "hold",
+        "holds",
+        "held",
+        "held",
+        "holding"
+      ],
+      "example": "Can you hold my bag?",
+      "exampleRu": "Можете подержать мою сумку?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-026",
+      "expression": "build",
+      "meaningRu": "строить",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "build",
+        "builds",
+        "built",
+        "built",
+        "building"
+      ],
+      "example": "They build houses here.",
+      "exampleRu": "Здесь строят дома.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-027",
+      "expression": "provide",
+      "meaningRu": "предоставлять",
+      "kind": "verb",
+      "band": "A2",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "provide",
+        "provides",
+        "provided",
+        "provided",
+        "providing"
+      ],
+      "example": "Does the hotel provide towels?",
+      "exampleRu": "В гостинице предоставляют полотенца?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-028",
+      "expression": "thank",
+      "meaningRu": "благодарить",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "thank",
+        "thanks",
+        "thanked",
+        "thanked",
+        "thanking"
+      ],
+      "example": "I want to thank you.",
+      "exampleRu": "Я хочу вас поблагодарить.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U01-029",
+      "expression": "search",
+      "meaningRu": "искать",
+      "kind": "verb",
+      "band": "A1",
+      "group": "U01",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "search",
+        "searches",
+        "searched",
+        "searched",
+        "searching"
+      ],
+      "example": "Search for a flight.",
+      "exampleRu": "Найдите рейс.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent everyday action or missing grammar example"
+    },
+    {
+      "id": "L-U02-001",
+      "expression": "by",
+      "meaningRu": "на (способ передвижения)",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I travel by train.",
+      "exampleRu": "Я путешествую на поезде.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-002",
+      "expression": "about",
+      "meaningRu": "о, об",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Tell me about your family.",
+      "exampleRu": "Расскажите о вашей семье.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-003",
+      "expression": "up",
+      "meaningRu": "вверх",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go up the stairs.",
+      "exampleRu": "Поднимитесь по лестнице.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-004",
+      "expression": "down",
+      "meaningRu": "вниз",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go down the stairs.",
+      "exampleRu": "Спуститесь по лестнице.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-005",
+      "expression": "out",
+      "meaningRu": "наружу",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go out through this door.",
+      "exampleRu": "Выйдите через эту дверь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-006",
+      "expression": "also",
+      "meaningRu": "также",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I also speak Russian.",
+      "exampleRu": "Я также говорю по-русски.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-007",
+      "expression": "into",
+      "meaningRu": "внутрь",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Put the key into your bag.",
+      "exampleRu": "Положите ключ в сумку.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-008",
+      "expression": "only",
+      "meaningRu": "только",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I need only one ticket.",
+      "exampleRu": "Мне нужен только один билет.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-009",
+      "expression": "over",
+      "meaningRu": "над",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The lamp is over the table.",
+      "exampleRu": "Лампа над столом.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-010",
+      "expression": "other",
+      "meaningRu": "другой, второй из двух",
+      "kind": "determiner",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Where is the other key?",
+      "exampleRu": "Где второй ключ?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-011",
+      "expression": "another",
+      "meaningRu": "ещё один, другой",
+      "kind": "determiner",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Can I have another cup?",
+      "exampleRu": "Можно ещё одну чашку?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-012",
+      "expression": "same",
+      "meaningRu": "тот же самый",
+      "kind": "determiner",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "We have the same room number.",
+      "exampleRu": "У нас один и тот же номер комнаты.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-013",
+      "expression": "really",
+      "meaningRu": "действительно, очень",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I really like this place.",
+      "exampleRu": "Мне очень нравится это место.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-014",
+      "expression": "often",
+      "meaningRu": "часто",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I often travel by bus.",
+      "exampleRu": "Я часто езжу на автобусе.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-015",
+      "expression": "far",
+      "meaningRu": "далеко",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Is the station far from here?",
+      "exampleRu": "Вокзал далеко отсюда?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-016",
+      "expression": "outside",
+      "meaningRu": "снаружи, на улице",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The taxi is waiting outside.",
+      "exampleRu": "Такси ждёт снаружи.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-017",
+      "expression": "inside",
+      "meaningRu": "внутри",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Please wait inside.",
+      "exampleRu": "Подождите внутри, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-018",
+      "expression": "later",
+      "meaningRu": "позже",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'll call you later.",
+      "exampleRu": "Я позвоню вам позже.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-019",
+      "expression": "tonight",
+      "meaningRu": "сегодня вечером, этой ночью",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Is there a room available tonight?",
+      "exampleRu": "Есть свободный номер на сегодня?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-020",
+      "expression": "whose",
+      "meaningRu": "чей",
+      "kind": "question",
+      "band": "A1",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Whose key is this?",
+      "exampleRu": "Чей это ключ?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-021",
+      "expression": "something",
+      "meaningRu": "что-то",
+      "kind": "grammar",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I need something to eat.",
+      "exampleRu": "Мне нужно что-нибудь поесть.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-022",
+      "expression": "anything",
+      "meaningRu": "что-нибудь, что-либо",
+      "kind": "grammar",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Do you need anything?",
+      "exampleRu": "Вам что-нибудь нужно?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-023",
+      "expression": "nothing",
+      "meaningRu": "ничего",
+      "kind": "grammar",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "There is nothing in the bag.",
+      "exampleRu": "В сумке ничего нет.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-024",
+      "expression": "everything",
+      "meaningRu": "всё",
+      "kind": "grammar",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Is everything ready?",
+      "exampleRu": "Всё готово?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-025",
+      "expression": "both",
+      "meaningRu": "оба",
+      "kind": "determiner",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Both tickets are valid.",
+      "exampleRu": "Оба билета действительны.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-026",
+      "expression": "each",
+      "meaningRu": "каждый по отдельности",
+      "kind": "determiner",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Each guest has a key.",
+      "exampleRu": "У каждого гостя есть ключ.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-027",
+      "expression": "even",
+      "meaningRu": "даже",
+      "kind": "adverb",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Even the small bag is expensive.",
+      "exampleRu": "Даже маленькая сумка дорогая.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-028",
+      "expression": "through",
+      "meaningRu": "через, сквозь",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go through the door.",
+      "exampleRu": "Пройдите через дверь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-029",
+      "expression": "across",
+      "meaningRu": "через, поперёк",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go across the street.",
+      "exampleRu": "Перейдите улицу.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-030",
+      "expression": "along",
+      "meaningRu": "вдоль",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Walk along the road.",
+      "exampleRu": "Идите вдоль дороги.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-031",
+      "expression": "during",
+      "meaningRu": "во время",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "No calls during the meeting.",
+      "exampleRu": "Никаких звонков во время встречи.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-032",
+      "expression": "around",
+      "meaningRu": "вокруг",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "We walk around the park.",
+      "exampleRu": "Мы гуляем вокруг парка.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-033",
+      "expression": "as",
+      "meaningRu": "в качестве",
+      "kind": "preposition",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I work as a driver.",
+      "exampleRu": "Я работаю водителем.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-034",
+      "expression": "quite",
+      "meaningRu": "довольно",
+      "kind": "adverb",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The room is quite small.",
+      "exampleRu": "Номер довольно маленький.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-035",
+      "expression": "actually",
+      "meaningRu": "на самом деле",
+      "kind": "adverb",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Actually, I need two tickets.",
+      "exampleRu": "На самом деле мне нужны два билета.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-036",
+      "expression": "away",
+      "meaningRu": "прочь, в отдалении",
+      "kind": "adverb",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The hotel is a mile away.",
+      "exampleRu": "Гостиница в миле отсюда.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-037",
+      "expression": "most",
+      "meaningRu": "наиболее, самый (в превосходной степени)",
+      "kind": "comparison",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "This is the most expensive room.",
+      "exampleRu": "Это самый дорогой номер.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-038",
+      "expression": "less",
+      "meaningRu": "меньше",
+      "kind": "comparison",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I need less sugar.",
+      "exampleRu": "Мне нужно меньше сахара.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-039",
+      "expression": "once",
+      "meaningRu": "один раз",
+      "kind": "adverb",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I visit my family once a month.",
+      "exampleRu": "Я навещаю семью раз в месяц.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U02-040",
+      "expression": "own",
+      "meaningRu": "собственный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U02",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I have my own room.",
+      "exampleRu": "У меня своя комната.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "frequent function or missing relation"
+    },
+    {
+      "id": "L-U03-001",
+      "expression": "music",
+      "meaningRu": "музыка",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I listen to music.",
+      "exampleRu": "Я слушаю музыку.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-002",
+      "expression": "English",
+      "meaningRu": "английский язык",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I study English.",
+      "exampleRu": "Я изучаю английский.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-003",
+      "expression": "Russian",
+      "meaningRu": "русский язык",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Do you speak Russian?",
+      "exampleRu": "Вы говорите по-русски?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-004",
+      "expression": "school",
+      "meaningRu": "школа",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "schools"
+      ],
+      "example": "My son is at school.",
+      "exampleRu": "Мой сын в школе.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-005",
+      "expression": "question",
+      "meaningRu": "вопрос",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "questions"
+      ],
+      "example": "I have a question.",
+      "exampleRu": "У меня есть вопрос.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-006",
+      "expression": "message",
+      "meaningRu": "сообщение",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "messages"
+      ],
+      "example": "I got your message.",
+      "exampleRu": "Я получил ваше сообщение.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-007",
+      "expression": "sign",
+      "meaningRu": "знак, указатель",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "signs"
+      ],
+      "example": "Follow the signs.",
+      "exampleRu": "Следуйте указателям.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-008",
+      "expression": "desk",
+      "meaningRu": "письменный стол, стойка",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "desks"
+      ],
+      "example": "Where is the information desk?",
+      "exampleRu": "Где стойка информации?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-009",
+      "expression": "sleeve",
+      "meaningRu": "рукав",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "sleeves"
+      ],
+      "example": "This sleeve is too short.",
+      "exampleRu": "Этот рукав слишком короткий.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-010",
+      "expression": "birthday",
+      "meaningRu": "день рождения",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "birthdays"
+      ],
+      "example": "When is your birthday?",
+      "exampleRu": "Когда у вас день рождения?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-011",
+      "expression": "course",
+      "meaningRu": "курс обучения",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "courses"
+      ],
+      "example": "The course starts in May.",
+      "exampleRu": "Курс начинается в мае.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-012",
+      "expression": "weather",
+      "meaningRu": "погода",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The weather is good today.",
+      "exampleRu": "Сегодня хорошая погода.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-013",
+      "expression": "football",
+      "meaningRu": "футбол",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "We play football on Sundays.",
+      "exampleRu": "Мы играем в футбол по воскресеньям.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-014",
+      "expression": "TV",
+      "meaningRu": "телевидение, просмотр телевизора",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I watch TV in the evening.",
+      "exampleRu": "Я смотрю телевизор вечером.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-015",
+      "expression": "film",
+      "meaningRu": "фильм",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "films"
+      ],
+      "example": "This film is interesting.",
+      "exampleRu": "Этот фильм интересный.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-016",
+      "expression": "homework",
+      "meaningRu": "домашнее задание",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I do my homework at home.",
+      "exampleRu": "Я делаю домашнее задание дома.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-017",
+      "expression": "town",
+      "meaningRu": "город (обычно небольшой)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "towns"
+      ],
+      "example": "I live in a small town.",
+      "exampleRu": "Я живу в небольшом городе.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-018",
+      "expression": "place",
+      "meaningRu": "место",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "places"
+      ],
+      "example": "Is this place safe?",
+      "exampleRu": "Это безопасное место?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-019",
+      "expression": "stairs",
+      "meaningRu": "лестница, ступени",
+      "kind": "plural",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Go up the stairs.",
+      "exampleRu": "Поднимитесь по лестнице.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-020",
+      "expression": "word",
+      "meaningRu": "слово",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "words"
+      ],
+      "example": "What does this word mean?",
+      "exampleRu": "Что означает это слово?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-021",
+      "expression": "thing",
+      "meaningRu": "вещь, предмет",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "things"
+      ],
+      "example": "I have two things in my bag.",
+      "exampleRu": "В сумке у меня две вещи.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-022",
+      "expression": "way",
+      "meaningRu": "путь, способ",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "ways"
+      ],
+      "example": "Is this the way to the station?",
+      "exampleRu": "Это дорога к вокзалу?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-023",
+      "expression": "form",
+      "meaningRu": "бланк, форма",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "forms"
+      ],
+      "example": "Please fill in this form.",
+      "exampleRu": "Заполните этот бланк, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-024",
+      "expression": "class",
+      "meaningRu": "занятие, урок",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "classes"
+      ],
+      "example": "My class starts at nine.",
+      "exampleRu": "Моё занятие начинается в девять.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-025",
+      "expression": "meeting",
+      "meaningRu": "встреча",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "meetings"
+      ],
+      "example": "The meeting is at ten.",
+      "exampleRu": "Встреча в десять.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-026",
+      "expression": "line",
+      "meaningRu": "очередь (AmE)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "lines"
+      ],
+      "example": "There is a long line at the airport.",
+      "exampleRu": "В аэропорту длинная очередь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U03-027",
+      "expression": "queue",
+      "meaningRu": "очередь (BrE)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "queues"
+      ],
+      "example": "Please join the queue.",
+      "exampleRu": "Встаньте в очередь, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U03-028",
+      "expression": "noon",
+      "meaningRu": "полдень",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "We meet at noon.",
+      "exampleRu": "Мы встречаемся в полдень.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-029",
+      "expression": "midnight",
+      "meaningRu": "полночь",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The shop closes at midnight.",
+      "exampleRu": "Магазин закрывается в полночь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-030",
+      "expression": "lamp",
+      "meaningRu": "лампа",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "lamps"
+      ],
+      "example": "The lamp is over the table.",
+      "exampleRu": "Лампа над столом.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-031",
+      "expression": "mile",
+      "meaningRu": "миля",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "miles"
+      ],
+      "example": "The hotel is one mile away.",
+      "exampleRu": "Гостиница в одной миле отсюда.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-032",
+      "expression": "kilometre",
+      "meaningRu": "километр",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "kilometres"
+      ],
+      "example": "It's two kilometres from here.",
+      "exampleRu": "Это в двух километрах отсюда.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U03-033",
+      "expression": "sport",
+      "meaningRu": "спорт",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'm interested in sport.",
+      "exampleRu": "Я интересуюсь спортом.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-034",
+      "expression": "payment",
+      "meaningRu": "оплата, платёж",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "payments"
+      ],
+      "example": "Can I make the payment by card?",
+      "exampleRu": "Можно оплатить картой?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-035",
+      "expression": "sauce",
+      "meaningRu": "соус",
+      "kind": "mass",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "No sauce, please.",
+      "exampleRu": "Без соуса, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-036",
+      "expression": "training",
+      "meaningRu": "обучение, тренировка",
+      "kind": "mass",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Training starts at nine.",
+      "exampleRu": "Обучение начинается в девять.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-037",
+      "expression": "practice",
+      "meaningRu": "практика",
+      "kind": "mass",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I need more practice.",
+      "exampleRu": "Мне нужно больше практики.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-038",
+      "expression": "suggestion",
+      "meaningRu": "предложение",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "suggestions"
+      ],
+      "example": "Thank you for your suggestion.",
+      "exampleRu": "Спасибо за предложение.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-039",
+      "expression": "delay",
+      "meaningRu": "задержка",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "delays"
+      ],
+      "example": "How long is the delay?",
+      "exampleRu": "На сколько задерживается рейс?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-040",
+      "expression": "plan",
+      "meaningRu": "план",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "plans"
+      ],
+      "example": "We need to change our plans.",
+      "exampleRu": "Нам нужно изменить планы.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-041",
+      "expression": "route",
+      "meaningRu": "маршрут",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "routes"
+      ],
+      "example": "This route is shorter.",
+      "exampleRu": "Этот маршрут короче.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-042",
+      "expression": "company",
+      "meaningRu": "компания, фирма",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "companies"
+      ],
+      "example": "I work for a small company.",
+      "exampleRu": "Я работаю в небольшой компании.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-043",
+      "expression": "idea",
+      "meaningRu": "идея",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "ideas"
+      ],
+      "example": "That's a good idea.",
+      "exampleRu": "Это хорошая идея.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-044",
+      "expression": "market",
+      "meaningRu": "рынок",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "markets"
+      ],
+      "example": "We buy fruit at the market.",
+      "exampleRu": "Мы покупаем фрукты на рынке.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-045",
+      "expression": "area",
+      "meaningRu": "район, область",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "areas"
+      ],
+      "example": "Is there a pharmacy in this area?",
+      "exampleRu": "В этом районе есть аптека?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-046",
+      "expression": "side",
+      "meaningRu": "сторона",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "sides"
+      ],
+      "example": "The shop is on the other side of the road.",
+      "exampleRu": "Магазин на другой стороне дороги.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-047",
+      "expression": "age",
+      "meaningRu": "возраст",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "ages"
+      ],
+      "example": "What is your age?",
+      "exampleRu": "Сколько вам лет?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-048",
+      "expression": "group",
+      "meaningRu": "группа",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "groups"
+      ],
+      "example": "Our group has ten students.",
+      "exampleRu": "В нашей группе десять учащихся.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-049",
+      "expression": "part",
+      "meaningRu": "часть",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "parts"
+      ],
+      "example": "Which part of the city?",
+      "exampleRu": "Какая часть города?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-050",
+      "expression": "end",
+      "meaningRu": "конец",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "ends"
+      ],
+      "example": "The shop is at the end of the street.",
+      "exampleRu": "Магазин в конце улицы.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-051",
+      "expression": "kind",
+      "meaningRu": "вид, разновидность",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "kinds"
+      ],
+      "example": "What kind of ticket do you need?",
+      "exampleRu": "Какой вид билета вам нужен?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-052",
+      "expression": "example",
+      "meaningRu": "пример",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "examples"
+      ],
+      "example": "Can you give me an example?",
+      "exampleRu": "Можете привести пример?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-053",
+      "expression": "life",
+      "meaningRu": "жизнь",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "lives"
+      ],
+      "example": "I like my new life here.",
+      "exampleRu": "Мне нравится моя новая жизнь здесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-054",
+      "expression": "party",
+      "meaningRu": "вечеринка",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "parties"
+      ],
+      "example": "The party is on Saturday.",
+      "exampleRu": "Вечеринка в субботу.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-055",
+      "expression": "fact",
+      "meaningRu": "факт",
+      "kind": "count",
+      "band": "A2",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "facts"
+      ],
+      "example": "Please check this fact.",
+      "exampleRu": "Проверьте этот факт, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U03-056",
+      "expression": "classroom",
+      "meaningRu": "класс, учебная аудитория",
+      "kind": "count",
+      "band": "A1",
+      "group": "U03",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "classrooms"
+      ],
+      "example": "Where is the classroom?",
+      "exampleRu": "Где аудитория?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing context noun or high-frequency domain"
+    },
+    {
+      "id": "L-U04-001",
+      "expression": "easy",
+      "meaningRu": "лёгкий, простой",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "easier",
+        "easiest"
+      ],
+      "example": "This task is easy.",
+      "exampleRu": "Это простое задание.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-002",
+      "expression": "heavy",
+      "meaningRu": "тяжёлый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "heavier",
+        "heaviest"
+      ],
+      "example": "My suitcase is heavy.",
+      "exampleRu": "Мой чемодан тяжёлый.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-003",
+      "expression": "hot",
+      "meaningRu": "горячий",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "hotter",
+        "hottest"
+      ],
+      "example": "The tea is hot.",
+      "exampleRu": "Чай горячий.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-004",
+      "expression": "high",
+      "meaningRu": "высокий",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "higher",
+        "highest"
+      ],
+      "example": "The price is high.",
+      "exampleRu": "Цена высокая.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-005",
+      "expression": "low",
+      "meaningRu": "низкий",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "lower",
+        "lowest"
+      ],
+      "example": "The price is low.",
+      "exampleRu": "Цена низкая.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-006",
+      "expression": "strong",
+      "meaningRu": "сильный",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "stronger",
+        "strongest"
+      ],
+      "example": "The wind is strong today.",
+      "exampleRu": "Сегодня сильный ветер.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-007",
+      "expression": "wet",
+      "meaningRu": "мокрый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "wetter",
+        "wettest"
+      ],
+      "example": "My coat is wet.",
+      "exampleRu": "Моё пальто мокрое.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-008",
+      "expression": "beautiful",
+      "meaningRu": "красивый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "more beautiful",
+        "most beautiful"
+      ],
+      "example": "This park is beautiful.",
+      "exampleRu": "Этот парк красивый.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-009",
+      "expression": "friendly",
+      "meaningRu": "дружелюбный",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "friendlier",
+        "friendliest"
+      ],
+      "example": "The receptionist is friendly.",
+      "exampleRu": "Администратор дружелюбный.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-010",
+      "expression": "kind",
+      "meaningRu": "добрый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "kinder",
+        "kindest"
+      ],
+      "example": "Our neighbour is very kind.",
+      "exampleRu": "Наш сосед очень добрый.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-011",
+      "expression": "great",
+      "meaningRu": "замечательный",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "greater",
+        "greatest"
+      ],
+      "example": "That's great!",
+      "exampleRu": "Это замечательно!",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-012",
+      "expression": "young",
+      "meaningRu": "молодой",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "younger",
+        "youngest"
+      ],
+      "example": "She is young.",
+      "exampleRu": "Она молодая.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-013",
+      "expression": "large",
+      "meaningRu": "большой",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "larger",
+        "largest"
+      ],
+      "example": "I need a large bag.",
+      "exampleRu": "Мне нужна большая сумка.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-014",
+      "expression": "interesting",
+      "meaningRu": "интересный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "more interesting",
+        "most interesting"
+      ],
+      "example": "This film is interesting.",
+      "exampleRu": "Этот фильм интересный.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-015",
+      "expression": "interested",
+      "meaningRu": "заинтересованный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'm interested in music.",
+      "exampleRu": "Я интересуюсь музыкой.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-016",
+      "expression": "special",
+      "meaningRu": "особенный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "It's a special day.",
+      "exampleRu": "Это особенный день.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-017",
+      "expression": "valid",
+      "meaningRu": "действительный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Is this ticket valid?",
+      "exampleRu": "Этот билет действителен?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-018",
+      "expression": "local",
+      "meaningRu": "местный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Where is the local market?",
+      "exampleRu": "Где местный рынок?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-019",
+      "expression": "public",
+      "meaningRu": "общественный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Is there public transport here?",
+      "exampleRu": "Здесь есть общественный транспорт?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-020",
+      "expression": "sure",
+      "meaningRu": "уверенный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Are you sure?",
+      "exampleRu": "Вы уверены?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U04-021",
+      "expression": "able",
+      "meaningRu": "способный",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U04",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'm able to work today.",
+      "exampleRu": "Я могу работать сегодня.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "missing adjective or comparison target"
+    },
+    {
+      "id": "L-U05-001",
+      "expression": "I'm",
+      "meaningRu": "я есть (сокращение I am)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "I am"
+      ],
+      "example": "I'm ready.",
+      "exampleRu": "Я готов.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-002",
+      "expression": "you're",
+      "meaningRu": "ты/вы есть (you are)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "you are"
+      ],
+      "example": "You're here.",
+      "exampleRu": "Вы здесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-003",
+      "expression": "he's",
+      "meaningRu": "он есть (he is)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "he is"
+      ],
+      "example": "He's ready.",
+      "exampleRu": "Он готов.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-004",
+      "expression": "she's",
+      "meaningRu": "она есть (she is)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "she is"
+      ],
+      "example": "She's here.",
+      "exampleRu": "Она здесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-005",
+      "expression": "it's",
+      "meaningRu": "это есть (it is)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "it is"
+      ],
+      "example": "It's cold.",
+      "exampleRu": "Холодно.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-006",
+      "expression": "we're",
+      "meaningRu": "мы есть (we are)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "we are"
+      ],
+      "example": "We're ready.",
+      "exampleRu": "Мы готовы.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-007",
+      "expression": "they're",
+      "meaningRu": "они есть (they are)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "they are"
+      ],
+      "example": "They're here.",
+      "exampleRu": "Они здесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-008",
+      "expression": "isn't",
+      "meaningRu": "не является (is not)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "is not"
+      ],
+      "example": "The room isn't ready.",
+      "exampleRu": "Номер не готов.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-009",
+      "expression": "aren't",
+      "meaningRu": "не являются (are not)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "are not"
+      ],
+      "example": "They aren't here.",
+      "exampleRu": "Их здесь нет.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-010",
+      "expression": "don't",
+      "meaningRu": "отрицание do not",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "do not"
+      ],
+      "example": "I don't know.",
+      "exampleRu": "Я не знаю.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-011",
+      "expression": "doesn't",
+      "meaningRu": "отрицание does not",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "does not"
+      ],
+      "example": "She doesn't work here.",
+      "exampleRu": "Она здесь не работает.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-012",
+      "expression": "what's",
+      "meaningRu": "что есть (what is)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "what is"
+      ],
+      "example": "What's your name?",
+      "exampleRu": "Как вас зовут?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-013",
+      "expression": "wasn't",
+      "meaningRu": "не был (was not)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "was not"
+      ],
+      "example": "I wasn't ready.",
+      "exampleRu": "Я не был готов.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-014",
+      "expression": "weren't",
+      "meaningRu": "не были (were not)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "were not"
+      ],
+      "example": "They weren't here.",
+      "exampleRu": "Их здесь не было.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-015",
+      "expression": "didn't",
+      "meaningRu": "отрицание did not",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "did not"
+      ],
+      "example": "I didn't call yesterday.",
+      "exampleRu": "Я не звонил вчера.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-016",
+      "expression": "I've",
+      "meaningRu": "вспомогательное I have",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "I have"
+      ],
+      "example": "I've lost my key.",
+      "exampleRu": "Я потерял ключ.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-017",
+      "expression": "haven't",
+      "meaningRu": "отрицание have not",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "have not"
+      ],
+      "example": "I haven't called yet.",
+      "exampleRu": "Я ещё не позвонил.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-018",
+      "expression": "hasn't",
+      "meaningRu": "отрицание has not",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "has not"
+      ],
+      "example": "She hasn't called.",
+      "exampleRu": "Она ещё не позвонила.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-019",
+      "expression": "I'll",
+      "meaningRu": "я буду (I will)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "I will"
+      ],
+      "example": "I'll wait here.",
+      "exampleRu": "Я подожду здесь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-020",
+      "expression": "won't",
+      "meaningRu": "отрицание will not",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "will not"
+      ],
+      "example": "I won't be late.",
+      "exampleRu": "Я не опоздаю.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-021",
+      "expression": "mustn't",
+      "meaningRu": "нельзя (must not)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "must not"
+      ],
+      "example": "You mustn't enter.",
+      "exampleRu": "Входить нельзя.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-022",
+      "expression": "shouldn't",
+      "meaningRu": "не следует (should not)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "should not"
+      ],
+      "example": "You shouldn't call late.",
+      "exampleRu": "Не стоит звонить поздно.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-023",
+      "expression": "I'd",
+      "meaningRu": "я бы (I would в гипотезе)",
+      "kind": "chunk",
+      "band": "B1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "I would"
+      ],
+      "example": "If I had time, I'd help.",
+      "exampleRu": "Если бы у меня было время, я бы помог.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula",
+      "usageNote": "Сокращение в указанной функции; отдельная грамматическая цель; не обобщать на омонимичные функции. Полная форма допустима для смысла."
+    },
+    {
+      "id": "L-U05-024",
+      "expression": "have got",
+      "meaningRu": "иметь, иметься",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "has got"
+      ],
+      "example": "I've got a key.",
+      "exampleRu": "У меня есть ключ.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-025",
+      "expression": "past",
+      "meaningRu": "после (при обозначении минут)",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Quarter past six.",
+      "exampleRu": "Четверть седьмого (6:15).",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-026",
+      "expression": "quarter to",
+      "meaningRu": "без четверти",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Quarter to six.",
+      "exampleRu": "Без четверти шесть.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-027",
+      "expression": "Can I pay by card?",
+      "meaningRu": "Можно оплатить картой?",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Can I pay by card?",
+      "exampleRu": "Можно оплатить картой?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-028",
+      "expression": "Can I have the bill?",
+      "meaningRu": "Можно счёт?",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "Can I have the check?"
+      ],
+      "example": "Can I have the bill?",
+      "exampleRu": "Можно счёт?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-029",
+      "expression": "Can you repeat that?",
+      "meaningRu": "Можете повторить?",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Can you repeat that?",
+      "exampleRu": "Можете повторить?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-030",
+      "expression": "Did you say",
+      "meaningRu": "Вы сказали…? (уточнение)",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "Did you say fifteen?",
+      "exampleRu": "Вы сказали пятнадцать?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-031",
+      "expression": "fill in",
+      "meaningRu": "заполнять бланк",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "fill in",
+        "fills in",
+        "filled in",
+        "filling in"
+      ],
+      "example": "Please fill in this form.",
+      "exampleRu": "Заполните этот бланк, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-032",
+      "expression": "turn on",
+      "meaningRu": "включать",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "turn on",
+        "turns on",
+        "turned on",
+        "turning on"
+      ],
+      "example": "Turn on the light, please.",
+      "exampleRu": "Включите свет, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-033",
+      "expression": "turn off",
+      "meaningRu": "выключать",
+      "kind": "chunk",
+      "band": "A1",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "turn off",
+        "turns off",
+        "turned off",
+        "turning off"
+      ],
+      "example": "Turn off the light, please.",
+      "exampleRu": "Выключите свет, пожалуйста.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U05-034",
+      "expression": "on my own",
+      "meaningRu": "самостоятельно",
+      "kind": "chunk",
+      "band": "A2",
+      "group": "U05",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "on your own"
+      ],
+      "example": "I can manage on my own.",
+      "exampleRu": "Я могу справиться сам.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "grammar surface form or functional formula"
+    },
+    {
+      "id": "L-U06-001",
+      "expression": "to",
+      "meaningRu": "к, в (направление)",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I go to the hotel.",
+      "exampleRu": "Я иду в гостиницу.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-002",
+      "expression": "from",
+      "meaningRu": "из (место отправления)",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The bus leaves from the station.",
+      "exampleRu": "Автобус отправляется от вокзала.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-003",
+      "expression": "for",
+      "meaningRu": "для, предназначение",
+      "kind": "preposition",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "This ticket is for you.",
+      "exampleRu": "Этот билет для вас.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-004",
+      "expression": "to",
+      "meaningRu": "маркер инфинитива",
+      "kind": "grammar",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I want to go.",
+      "exampleRu": "Я хочу уйти.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-005",
+      "expression": "well",
+      "meaningRu": "хорошо (как выполняется действие)",
+      "kind": "adverb",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I sleep well.",
+      "exampleRu": "Я хорошо сплю.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-006",
+      "expression": "work",
+      "meaningRu": "работа (место, деятельность)",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'm at work.",
+      "exampleRu": "Я на работе.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-007",
+      "expression": "open",
+      "meaningRu": "открытый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The shop is open.",
+      "exampleRu": "Магазин открыт.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-008",
+      "expression": "closed",
+      "meaningRu": "закрытый",
+      "kind": "adjective",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "The bank is closed.",
+      "exampleRu": "Банк закрыт.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-009",
+      "expression": "light",
+      "meaningRu": "лампа, источник света",
+      "kind": "count",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "lights"
+      ],
+      "example": "There are two lights in the room.",
+      "exampleRu": "В комнате две лампы.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-010",
+      "expression": "elevator",
+      "meaningRu": "лифт (AmE)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "elevators"
+      ],
+      "example": "Where is the elevator?",
+      "exampleRu": "Где лифт?",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U06-011",
+      "expression": "apartment",
+      "meaningRu": "квартира (AmE)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "apartments"
+      ],
+      "example": "I live in a small apartment.",
+      "exampleRu": "Я живу в небольшой квартире.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U06-012",
+      "expression": "store",
+      "meaningRu": "магазин (особенно AmE)",
+      "kind": "count",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "stores"
+      ],
+      "example": "The store closes at six.",
+      "exampleRu": "Магазин закрывается в шесть.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant",
+      "usageNote": "Принимать подходящий региональный вариант по смыслу; не требовать обе формы одновременно."
+    },
+    {
+      "id": "L-U06-013",
+      "expression": "free",
+      "meaningRu": "свободный по времени",
+      "kind": "adjective",
+      "band": "A2",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I'm free on Friday.",
+      "exampleRu": "Я свободен в пятницу.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-014",
+      "expression": "time",
+      "meaningRu": "раз, случай",
+      "kind": "count",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [
+        "times"
+      ],
+      "example": "I called three times.",
+      "exampleRu": "Я звонил три раза.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
+    },
+    {
+      "id": "L-U06-015",
+      "expression": "help",
+      "meaningRu": "помощь",
+      "kind": "mass",
+      "band": "A1",
+      "group": "U06",
+      "firstContext": "cross-core",
+      "targetMode": "production",
+      "forms": [],
+      "example": "I need help.",
+      "exampleRu": "Мне нужна помощь.",
+      "source": "author_selection_grammar_and_frequency_gap_review",
+      "grammarLinks": [],
+      "audioStatus": "not_produced",
+      "reviewContexts": [
+        "cross-core",
+        "new-domain-transfer"
+      ],
+      "exampleStatus": "author_context_model_not_independent_task",
+      "selectionReason": "distinct meaning or regional variant"
     }
   ],
   "grammarBindings": [
