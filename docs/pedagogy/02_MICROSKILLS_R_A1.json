@@ -33,7 +33,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F01.bye",
@@ -65,7 +69,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F01.thanks",
@@ -97,7 +105,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F02.yesno",
@@ -129,7 +141,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F02.please",
@@ -161,7 +177,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F02.repair",
@@ -193,7 +213,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F03.labels",
@@ -220,10 +244,13 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "R",
-        "L"
+        "R"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F04.type",
@@ -252,10 +279,19 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "R",
-        "L"
+        "R"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F03.labels",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать поля авиасайта. Требуется для учебной микроцели «Различить типы поездки» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F05.digits",
@@ -285,7 +321,11 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F05.teens",
@@ -317,7 +357,17 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Различить 10–20» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F05.say",
@@ -350,7 +400,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Назвать заданное число 0–20» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F05.teens",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить 10–20. Требуется для учебной микроцели «Назвать заданное число 0–20» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F06.tens",
@@ -382,7 +447,17 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Узнать десятки 20–90» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F06.compound",
@@ -415,7 +490,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F06.tens",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать десятки 20–90. Требуется для учебной микроцели «Составить число 21–99» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Составить число 21–99» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F06.hundred",
@@ -447,7 +537,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Назвать 100» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.hundreds",
@@ -480,7 +580,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F06.hundred",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать 100. Требуется для учебной микроцели «Назвать сотни и остаток» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F06.compound",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Составить число 21–99. Требуется для учебной микроцели «Назвать сотни и остаток» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.thousand",
@@ -512,7 +627,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F06.hundred",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать 100. Требуется для учебной микроцели «Назвать целые тысячи» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.phone",
@@ -544,7 +669,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнать названия цифр 0–9. Требуется для учебной микроцели «Продиктовать цифры номера по одной» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.letters",
@@ -573,10 +708,19 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "S",
-        "W"
+        "S"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F07.letter-names",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Узнавать изученные названия букв на слух. Требуется для учебной микроцели «Назвать буквы вымышленного имени» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G01.subject",
@@ -607,7 +751,11 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G02.my",
@@ -638,7 +786,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G02.your",
@@ -669,7 +821,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G03.am",
@@ -702,7 +858,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «I + am для представления» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G03.are",
@@ -735,7 +901,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «You + are» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G03.short",
@@ -769,7 +945,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "apostrophe and spelling W only; separate oral target if tested",
+      "dependencyNotes": [
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «Сокращения I'm/you're» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G03.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: You + are. Требуется для учебной микроцели «Сокращения I'm/you're» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G04.he",
@@ -802,7 +994,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «He + is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G04.she",
@@ -835,7 +1037,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «She + is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G04.it",
@@ -866,7 +1078,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G05.we",
@@ -899,7 +1115,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: You + are. Требуется для учебной микроцели «We + are» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G05.they",
@@ -932,7 +1158,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: You + are. Требуется для учебной микроцели «They + are» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G06.this",
@@ -965,7 +1201,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «This is + именная группа» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G06.that",
@@ -998,7 +1244,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.your",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить вещь собеседника. Требуется для учебной микроцели «That is + именная группа» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G07.a",
@@ -1009,7 +1265,7 @@
       "goal": "A + один неопределённый исчисляемый предмет",
       "example": "A bag.",
       "error": "Bag. (полная именная группа)",
-      "explanation": "Нужен a/an или другой определитель.",
+      "explanation": "В полной именной группе с одним неопределённым исчисляемым предметом нужен a/an или другой определитель; ярлык/эллипсис не ошибка в другом контексте.",
       "transferPrompt": "Назвать новый билет.",
       "transferModel": "A ticket.",
       "sourceCategory": "basic_reference",
@@ -1029,7 +1285,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G07.an",
@@ -1062,7 +1322,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «An перед гласным звуком» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G08.need",
@@ -1096,7 +1366,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «I/you need + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «I/you need + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G08.have",
@@ -1130,7 +1415,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «I/you have + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «I/you have + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G08.want",
@@ -1164,7 +1464,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «I/you want + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «I/you want + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G09.need",
@@ -1200,7 +1515,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «Need + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Need + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G08.need",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: I/you need + предмет; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G09.want",
@@ -1236,7 +1572,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «Want + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Want + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G08.want",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: I/you want + предмет; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G09.have",
@@ -1272,7 +1629,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «Have + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Have + a/an + предмет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G08.have",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: I/you have + предмет; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G10.am",
@@ -1305,7 +1683,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «I am not / I'm not» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G10.is",
@@ -1338,7 +1726,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Is not / isn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G10.are",
@@ -1371,7 +1769,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: You + are. Требуется для учебной микроцели «Are not / aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.am",
@@ -1404,7 +1812,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «Am I + complement?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.is",
@@ -1437,7 +1855,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Is + subject + complement?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.are",
@@ -1470,7 +1898,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: You + are. Требуется для учебной микроцели «Are + subject + complement?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.yes",
@@ -1505,7 +1943,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Короткий положительный ответ с be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Короткий положительный ответ с be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «Короткий положительный ответ с be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G12.noam",
@@ -1540,7 +1998,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G10.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am not / I'm not. Требуется для учебной микроцели «Короткий отрицательный ответ I am not» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Короткий отрицательный ответ I am not» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Короткий отрицательный ответ I am not» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G12.nois",
@@ -1575,7 +2053,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G10.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is not / isn't. Требуется для учебной микроцели «No + he/she/it + isn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «No + he/she/it + isn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «No + he/she/it + isn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G12.noare",
@@ -1610,7 +2108,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G10.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are not / aren't. Требуется для учебной микроцели «No + you/we/they + aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Am I + complement?. Требуется для учебной микроцели «No + you/we/they + aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «No + you/we/they + aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G13.what",
@@ -1643,7 +2161,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.your",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить вещь собеседника. Требуется для учебной микроцели «What is + именная группа?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G13.name",
@@ -1676,7 +2204,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «My name is + имя» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G14.where",
@@ -1710,7 +2248,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «Where is + предмет?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «Where is + предмет?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G15.in",
@@ -1743,7 +2296,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «In: внутри предмета» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G15.on",
@@ -1776,7 +2339,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «On: на поверхности» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G15.at",
@@ -1807,7 +2380,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G15.under",
@@ -1840,7 +2417,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «Under: под объектом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G15.clause",
@@ -1874,7 +2461,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «Предмет + is + предлог места» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G15.in",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: In: внутри предмета. Требуется для учебной микроцели «Предмет + is + предлог места» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.s",
@@ -1905,7 +2507,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.es",
@@ -1918,7 +2524,7 @@
       "goal": "Множественное число -es",
       "example": "Boxes.",
       "error": "Boxs.",
-      "explanation": "После x в box прибавляется -es.",
+      "explanation": "После x в box прибавляется -es; окончания plural произносятся по-разному, слух/произношение проверяются отдельно.",
       "transferPrompt": "Назвать несколько автобусов после обучения слову.",
       "transferModel": "Buses.",
       "sourceCategory": "basic_reference",
@@ -1938,7 +2544,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Множественное число -es» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.irreg",
@@ -1971,7 +2587,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": [
+        {
+          "id": "F05.digits",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Узнать названия цифр 0–9; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G17.these",
@@ -2005,7 +2631,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «These are + plural рядом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.my",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить свою вещь. Требуется для учебной микроцели «These are + plural рядом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G17.those",
@@ -2039,7 +2680,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Those are + plural вдали» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G02.your",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Обозначить вещь собеседника. Требуется для учебной микроцели «Those are + plural вдали» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G18.the",
@@ -2072,7 +2728,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «The при известном предмете» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G19.his",
@@ -2105,7 +2771,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «His + noun» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G19.her",
@@ -2138,7 +2814,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «Her + noun» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G19.its",
@@ -2171,7 +2857,18 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "apostrophe and spelling W only; separate oral target if tested",
+      "dependencyNotes": [
+        {
+          "id": "G04.it",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: It is для погоды. Требуется для учебной микроцели «Its + noun без апострофа» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G19.our",
@@ -2204,7 +2901,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.we",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We + are. Требуется для учебной микроцели «Our + noun» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G19.their",
@@ -2237,7 +2944,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.they",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: They + are. Требуется для учебной микроцели «Their + noun» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G20.s",
@@ -2268,7 +2985,12 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "apostrophe and spelling W only; separate oral target if tested",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G21.pred",
@@ -2301,7 +3023,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «Предмет + is + прилагательное» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G21.attr",
@@ -2334,7 +3066,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Прилагательное перед существительным» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G22.base",
@@ -2367,7 +3109,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «I/you + base verb: регулярный факт» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G22.plural",
@@ -2401,7 +3153,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.we",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We + are. Требуется для учебной микроцели «We/they + base verb» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «We/they + base verb» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.s",
@@ -2435,7 +3202,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «He/she/it + -s» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «He/she/it + -s» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.es",
@@ -2468,7 +3250,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G23.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «Третье лицо: -es» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.ies",
@@ -2501,7 +3293,18 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "правило написания -ies проверяется в W; устная форма и произношение независимо",
+      "dependencyNotes": [
+        {
+          "id": "G23.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He/she/it + -s. Требуется для учебной микроцели «Согласная + y → -ies» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.has",
@@ -2535,7 +3338,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G08.have",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you have + предмет. Требуется для учебной микроцели «Have → has» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Have → has» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.goes",
@@ -2569,7 +3387,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Go → goes» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Go → goes» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G23.does",
@@ -2603,7 +3436,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Do → does как смысловой глагол» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Do → does как смысловой глагол» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G24.dont",
@@ -2636,7 +3484,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «I/you don't + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G24.plural",
@@ -2670,7 +3528,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We/they + base verb. Требуется для учебной микроцели «We/they don't + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G24.dont",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «We/they don't + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G25.doesnt",
@@ -2706,7 +3579,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «He/she/it doesn't + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G24.dont",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «He/she/it doesn't + base» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G23.s",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: He/she/it + -s; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G26.question",
@@ -2739,7 +3633,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Do + I/you + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G26.short",
@@ -2773,7 +3677,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Yes, I do / No, I don't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Yes, I do / No, I don't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G26.plural",
@@ -2807,7 +3726,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Do + we/they + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G22.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We/they + base verb. Требуется для учебной микроцели «Do + we/they + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G27.question",
@@ -2843,7 +3777,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «Does + he/she/it + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Does + he/she/it + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G23.s",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: He/she/it + -s; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G27.short",
@@ -2877,7 +3832,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G27.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Does + he/she/it + base?. Требуется для учебной микроцели «Yes, she does / No, she doesn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Yes, she does / No, she doesn't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G28.where",
@@ -2910,7 +3880,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Where + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G28.what",
@@ -2944,7 +3924,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «What + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G08.need",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you need + предмет. Требуется для учебной микроцели «What + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G29.where",
@@ -2978,7 +3973,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G27.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Does + he/she/it + base?. Требуется для учебной микроцели «Where + does + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G28.where",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Where + do + subject + base?. Требуется для учебной микроцели «Where + does + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G29.what",
@@ -3012,7 +4022,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G27.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Does + he/she/it + base?. Требуется для учебной микроцели «What + does + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G28.what",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: What + do + subject + base?. Требуется для учебной микроцели «What + does + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G30.can",
@@ -3045,7 +4070,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «Can + base: способность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G30.cant",
@@ -3078,7 +4113,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G30.can",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Can't + base: невозможность» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G31.request",
@@ -3111,7 +4156,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G30.can",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Can + base: способность; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G31.permission",
@@ -3144,7 +4199,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G30.can",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Can + base: способность; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G31.have",
@@ -3179,7 +4244,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Can I have + предмет?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G30.can",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Can + base: способность; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G32.noun",
@@ -3212,7 +4293,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G33.me",
@@ -3247,7 +4332,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «Me в позиции объекта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G34.positive",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Указание с базовой формой; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G33.him",
@@ -3280,7 +4381,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Him в позиции объекта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G33.her",
@@ -3313,7 +4424,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «Her в позиции объекта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G33.it",
@@ -3346,7 +4467,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.itref",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: It is для известного предмета. Требуется для учебной микроцели «It для уже названного предмета» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G33.us",
@@ -3381,7 +4512,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.we",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We + are. Требуется для учебной микроцели «Us в позиции объекта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G34.positive",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Указание с базовой формой; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G33.them",
@@ -3414,7 +4561,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.they",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: They + are. Требуется для учебной микроцели «Them в позиции объекта» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G34.positive",
@@ -3445,7 +4602,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G34.negative",
@@ -3478,7 +4639,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G34.positive",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Указание с базовой формой. Требуется для учебной микроцели «Don't + base: запрет» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G35.sing",
@@ -3511,7 +4682,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «There is + singular: наличие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G35.plural",
@@ -3544,7 +4725,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «There are + plural» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.isq",
@@ -3577,7 +4768,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.sing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There is + singular: наличие. Требуется для учебной микроцели «Is there + singular?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.areq",
@@ -3610,7 +4811,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There are + plural. Требуется для учебной микроцели «Are there + plural?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.isnot",
@@ -3643,7 +4854,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.sing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There is + singular: наличие. Требуется для учебной микроцели «There isn't + singular» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.arenot",
@@ -3676,7 +4897,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There are + plural. Требуется для учебной микроцели «There aren't + plural» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G37.count",
@@ -3710,7 +4941,22 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Исчисляемое значение: единицы» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Исчисляемое значение: единицы» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G37.mass",
@@ -3741,7 +4987,11 @@
         "R",
         "L"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.some",
@@ -3751,7 +5001,7 @@
       "requiresAll": [
         "G37.mass"
       ],
-      "goal": "Some + mass/plural в утверждении",
+      "goal": "Some + mass в утверждении",
       "example": "I have some water.",
       "error": "I have a water. (вещество)",
       "explanation": "Some обозначает неопределённое количество.",
@@ -3774,7 +5024,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «Some + mass в утверждении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.anyneg",
@@ -3808,7 +5068,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «Any в обычном отрицании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G24.dont",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «Any в обычном отрицании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.anyq",
@@ -3842,7 +5117,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «Any в нейтральном вопросе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Any в нейтральном вопросе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G39.request",
@@ -3877,7 +5167,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G38.some",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Some + mass в утверждении. Требуется для учебной микроцели «Some в просьбе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": [
+        {
+          "id": "G31.have",
+          "kind": "recommended_preparation_not_gate",
+          "rationale": "Полезная подготовка: Can I have + предмет?; допустимо обучение целевой конструкции напрямую."
+        }
+      ]
     },
     {
       "id": "G39.unit",
@@ -3911,7 +5217,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «Мера + of + вещество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G07.a",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: A + один неопределённый исчисляемый предмет. Требуется для учебной микроцели «Мера + of + вещество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G40.many",
@@ -3944,7 +5265,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.count",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «How many + plural: количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G40.much",
@@ -3977,7 +5308,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «How much + mass: количество» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G41.is",
@@ -4010,7 +5351,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «How much is + singular? цена» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G41.are",
@@ -4044,7 +5395,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «How much are + plural? цена» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «How much are + plural? цена» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.ask",
@@ -4078,7 +5444,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.digital",
@@ -4113,7 +5483,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F06.compound",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Составить число 21–99. Требуется для учебной микроцели «Цифровое время» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «Цифровое время» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.past",
@@ -4147,7 +5532,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «Half past + час» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.to",
@@ -4181,7 +5576,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «Quarter to: четверть до часа» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.at",
@@ -4215,7 +5620,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «At + время» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G43.on",
@@ -4247,7 +5662,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G43.in",
@@ -4279,7 +5698,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G43.ordinal",
@@ -4311,7 +5734,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G44.verb",
@@ -4344,7 +5771,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Наречие частоты перед смысловым глаголом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G44.be",
@@ -4377,7 +5814,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Наречие частоты после be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.next",
@@ -4410,7 +5857,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «Next to: рядом» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.opposite",
@@ -4443,7 +5900,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «Opposite: напротив» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.between",
@@ -4476,7 +5943,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G18.the",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: The при известном предмете. Требуется для учебной микроцели «Between X and Y: между ориентирами» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.directions",
@@ -4509,7 +5986,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G34.positive",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Указание с базовой формой. Требуется для учебной микроцели «Turn left/right» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.straight",
@@ -4542,7 +6029,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G34.positive",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Указание с базовой формой. Требуется для учебной микроцели «Go straight: идти прямо» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G46.ing",
@@ -4575,7 +6072,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «I am + verb-ing: действие сейчас» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G46.sing",
@@ -4609,7 +6116,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «He/she/it is + verb-ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «He/she/it is + verb-ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G46.plural",
@@ -4643,7 +6165,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G05.they",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: They + are. Требуется для учебной микроцели «We/they are + verb-ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «We/they are + verb-ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G46.drop-e",
@@ -4673,10 +6210,20 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "W only; cannot award S or P pronunciation evidence",
+      "dependencyNotes": [
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Образование -ing: немое e опускается» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G46.double",
@@ -4706,10 +6253,20 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "W only; cannot award S or P pronunciation evidence",
+      "dependencyNotes": [
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Удвоение согласной в частых формах» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.question",
@@ -4743,7 +6300,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Be + subject + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Be + subject + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.negative",
@@ -4777,7 +6349,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Be not + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G10.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am not / I'm not. Требуется для учебной микроцели «Be not + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.short",
@@ -4812,7 +6399,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G47.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Be + subject + -ing?. Требуется для учебной микроцели «Короткий ответ be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.yes",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Короткий положительный ответ с be. Требуется для учебной микроцели «Короткий ответ be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G12.noam",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Короткий отрицательный ответ I am not. Требуется для учебной микроцели «Короткий ответ be» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G48.contrast",
@@ -4847,7 +6454,27 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «Привычное действие vs происходящее сейчас» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G46.ing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I am + verb-ing: действие сейчас. Требуется для учебной микроцели «Привычное действие vs происходящее сейчас» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G44.verb",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Наречие частоты перед смысловым глаголом. Требуется для учебной микроцели «Привычное действие vs происходящее сейчас» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G49.er",
@@ -4880,7 +6507,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G21.pred",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Короткое прилагательное + -er + than» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G49.more",
@@ -4913,7 +6550,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G21.pred",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «More + длинное прилагательное + than» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G49.better",
@@ -4946,7 +6593,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G21.pred",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Предмет + is + прилагательное. Требуется для учебной микроцели «Good → better» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G03.origin",
@@ -4979,7 +6636,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G03.am",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I + am для представления. Требуется для учебной микроцели «Be from + место происхождения» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G04.itref",
@@ -5010,7 +6677,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G05.short",
@@ -5044,7 +6715,23 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "apostrophe and spelling W only; separate oral target if tested",
+      "dependencyNotes": [
+        {
+          "id": "G05.we",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We + are. Требуется для учебной микроцели «Сокращения we're/they're» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G05.they",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: They + are. Требуется для учебной микроцели «Сокращения we're/they're» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G04.short",
@@ -5079,7 +6766,28 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "apostrophe and spelling W only; separate oral target if tested",
+      "dependencyNotes": [
+        {
+          "id": "G04.he",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He + is. Требуется для учебной микроцели «Сокращения he's/she's/it's в значении is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.she",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: She + is. Требуется для учебной микроцели «Сокращения he's/she's/it's в значении is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G04.itref",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: It is для известного предмета. Требуется для учебной микроцели «Сокращения he's/she's/it's в значении is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.yesis",
@@ -5113,7 +6821,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «Положительный краткий ответ is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Положительный краткий ответ is» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G11.yesare",
@@ -5147,7 +6870,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Положительный краткий ответ are» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Положительный краткий ответ are» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G12.nothey",
@@ -5181,7 +6919,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «No + they/we + aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G10.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are not / aren't. Требуется для учебной микроцели «No + they/we + aren't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G14.plural",
@@ -5215,7 +6968,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Where are + plural?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Where are + plural?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G13.who",
@@ -5248,7 +7016,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «Who is + subject?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G28.when",
@@ -5281,7 +7059,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «When + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G28.how",
@@ -5314,7 +7102,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «How + do + subject + base?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G30.q",
@@ -5347,7 +7145,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G30.can",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Can + base: способность. Требуется для учебной микроцели «Can + subject + base? вопрос о способности» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G30.answer",
@@ -5381,7 +7189,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G30.q",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Can + subject + base? вопрос о способности. Требуется для учебной микроцели «Короткий ответ can/can't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "F02.yesno",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Подтвердить или отрицать известный факт. Требуется для учебной микроцели «Короткий ответ can/can't» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G33.you",
@@ -5414,7 +7237,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G01.subject",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различить I и you. Требуется для учебной микроцели «You как объект глагола» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.y",
@@ -5444,10 +7277,20 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "orthographicEvidence": "W only; cannot award S or P pronunciation evidence",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Согласная+y → -ies во множественном числе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.men",
@@ -5478,7 +7321,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G16.women",
@@ -5509,7 +7356,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G18.zero",
@@ -5542,7 +7393,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Неисчисляемое значение. Требуется для учебной микроцели «Нулевой артикль для массы в общем значении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G18.zeroplural",
@@ -5575,7 +7436,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G16.s",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Регулярное множественное число -s. Требуется для учебной микроцели «Нулевой артикль для plural в общем значении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G18.places",
@@ -5608,7 +7479,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar"
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G35.mass",
@@ -5641,7 +7516,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G38.some",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Some + mass в утверждении. Требуется для учебной микроцели «There is + mass: наличие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.someplural",
@@ -5674,7 +7559,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.count",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «Some + plural в утверждении» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.anyplural",
@@ -5708,7 +7603,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.count",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «Any + plural в вопросе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G26.question",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Do + I/you + base?. Требуется для учебной микроцели «Any + plural в вопросе» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G38.anypluralneg",
@@ -5742,7 +7652,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G37.count",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Исчисляемое значение: единицы. Требуется для учебной микроцели «Any + plural в отрицании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G24.dont",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you don't + base. Требуется для учебной микроцели «Any + plural в отрицании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G41.currency",
@@ -5775,7 +7700,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F06.compound",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Составить число 21–99. Требуется для учебной микроцели «Сумма в валюте: число + форма названия валюты» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.quarterpast",
@@ -5809,7 +7744,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «Quarter past + час» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.tofrom",
@@ -5842,7 +7787,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «To + место назначения» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.by",
@@ -5875,7 +7830,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.otherq",
@@ -5909,7 +7868,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.sing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He/she/it is + verb-ing. Требуется для учебной микроцели «Is + he/she + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «Is + he/she + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.otherneg",
@@ -5943,7 +7917,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.sing",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: He/she/it is + verb-ing. Требуется для учебной микроцели «Isn't + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G10.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is not / isn't. Требуется для учебной микроцели «Isn't + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G71.and",
@@ -5974,7 +7963,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G71.or",
@@ -6005,7 +7998,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F01.intro",
@@ -6019,7 +8016,7 @@
       "explanation": "Запомнить целую формулу; не засчитывать правило be.",
       "transferPrompt": "Представиться по карточке Sam.",
       "transferModel": "I'm Sam.",
-      "sourceCategory": "basic_reference",
+      "sourceCategory": "functional_foundation",
       "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
       "references": [
         "FOUND"
@@ -6033,11 +8030,15 @@
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
         "S",
-        "W",
         "I-oral",
+        "W",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.alphabet",
@@ -6064,10 +8065,13 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "R",
-        "L"
+        "R"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "F07.letter-names",
@@ -6096,10 +8100,19 @@
       "requiredForCore": true,
       "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
       "evidenceChannels": [
-        "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F07.alphabet",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различать изученные латинские буквы и регистр. Требуется для учебной микроцели «Узнавать изученные названия букв на слух» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G13.when",
@@ -6132,7 +8145,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G11.is",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Is + subject + complement?. Требуется для учебной микроцели «When is + событие? вопрос о времени» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G13.which",
@@ -6142,8 +8165,8 @@
       "requiresAll": [],
       "goal": "Which + noun? выбор из известного набора",
       "example": "Which bus?",
-      "error": "What bus? (выбрать из двух конкретных)",
-      "explanation": "Which подчёркивает выбор; what также возможен в иных контекстах.",
+      "error": "Which ticket? (указан не тот предмет/набор в ответе)",
+      "explanation": "Which запрашивает выбор; What ticket? также может быть естественным. Оценивать функцию выбора, а не запрещать what автоматически.",
       "transferPrompt": "Спросить, какой билет из двух.",
       "transferModel": "Which ticket?",
       "sourceCategory": "basic_reference",
@@ -6163,7 +8186,11 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G31.destination",
@@ -6180,7 +8207,7 @@
       "sourceCategory": "basic_reference",
       "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
       "references": [
-        "BASIC",
+        "FOUND",
         "REF"
       ],
       "levelEvidence": "author_sequence_reference_family_only",
@@ -6196,7 +8223,11 @@
         "I-oral",
         "I-text"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.massneg",
@@ -6230,7 +8261,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There is + mass: наличие. Требуется для учебной микроцели «There isn't any + mass: отсутствие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G38.anyneg",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Any в обычном отрицании. Требуется для учебной микроцели «There isn't any + mass: отсутствие» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G36.massq",
@@ -6264,7 +8310,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G35.mass",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: There is + mass: наличие. Требуется для учебной микроцели «Is there any + mass?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G38.anyq",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Any в нейтральном вопросе. Требуется для учебной микроцели «Is there any + mass?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.ampm",
@@ -6297,7 +8358,17 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "F05.say",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Назвать заданное число 0–20. Требуется для учебной микроцели «Различать a.m. и p.m. в расписании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G45.from",
@@ -6330,7 +8401,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G22.base",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: I/you + base verb: регулярный факт. Требуется для учебной микроцели «From + исходная точка маршрута» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.pluralq",
@@ -6364,7 +8445,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We/they are + verb-ing. Требуется для учебной микроцели «Are + we/they + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G11.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are + subject + complement?. Требуется для учебной микроцели «Are + we/they + -ing?» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G47.pluralneg",
@@ -6398,7 +8494,22 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G46.plural",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: We/they are + verb-ing. Требуется для учебной микроцели «Aren't + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        },
+        {
+          "id": "G10.are",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Are not / aren't. Требуется для учебной микроцели «Aren't + -ing» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G08.havegot",
@@ -6429,7 +8540,11 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G43.ondate",
@@ -6462,7 +8577,17 @@
         "S",
         "W"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G43.ordinal",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Порядковая форма в дате. Требуется для учебной микроцели «On + конкретная календарная дата» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
     },
     {
       "id": "G42.noon",
@@ -6495,7 +8620,165 @@
         "R",
         "L"
       ],
-      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required"
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [
+        {
+          "id": "G42.ampm",
+          "kind": "required_component_or_contrast",
+          "rationale": "Опора: Различать a.m. и p.m. в расписании. Требуется для учебной микроцели «Полдень и полночь в расписании» в выбранной модели; не для всех естественных альтернатив выражения смысла."
+        }
+      ],
+      "recommendedBeforeNotes": []
+    },
+    {
+      "id": "G31.pay",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Спросить о способе оплаты изученной формулой",
+      "example": "Can I pay by card?",
+      "error": "Can I pay by the card? (обычный способ оплаты)",
+      "explanation": "By card — устойчивое обозначение способа; in cash — другая формула.",
+      "transferPrompt": "Узнать, можно ли оплатить наличными.",
+      "transferModel": "Can I pay in cash?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "new_context_and_facts_without_answer; lexical_and_line_review_required",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
+    },
+    {
+      "id": "G31.bill",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Попросить счёт готовой формулой",
+      "example": "Can I have the bill, please?",
+      "error": "Can I has the bill?",
+      "explanation": "После can — have; bill/check изучаются как варианты английского.",
+      "transferPrompt": "После нового заказа попросить счёт у другого официанта.",
+      "transferModel": "Can I have the bill, please?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
+    },
+    {
+      "id": "G31.repeat",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Попросить повторить понятной формулой",
+      "example": "Can you repeat that, please?",
+      "error": "Yes. (не понял)",
+      "explanation": "Просьба о повторе вместо угадывания; конкретное выражение изучается целиком.",
+      "transferPrompt": "NPC назвал незнакомый по звучанию номер комнаты.",
+      "transferModel": "Can you repeat that, please?",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "MODAL",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
+    },
+    {
+      "id": "G31.help",
+      "parentId": "G31",
+      "band": "A1",
+      "mode": "F",
+      "requiresAll": [],
+      "goal": "Попросить помощь короткой готовой фразой",
+      "example": "I need help, please.",
+      "error": "I am need help.",
+      "explanation": "Need — смысловой глагол; help как потребность здесь без неопределённого артикля.",
+      "transferPrompt": "Герой потерялся в новом месте, попросить помощи.",
+      "transferModel": "I need help, please.",
+      "sourceCategory": "basic_reference",
+      "exampleStatus": "author_model_not_executable_until_line_dependencies_checked",
+      "references": [
+        "BASIC",
+        "REF"
+      ],
+      "levelEvidence": "author_sequence_reference_family_only",
+      "assessmentPolicy": "independent_fixed_formula_or_slot_pattern_not_general_rule",
+      "requiredExampleReview": "stage03 precise word senses and inflections; stage04/07 exact line-level grammar and lexical prerequisites; no unchecked independent tasks",
+      "recommendedBefore": [],
+      "requiresAny": [],
+      "requiredForCore": true,
+      "dependencyPolicy": "learning_order_not_utterance_permission; validated_diagnostic_can_satisfy; stage03/04/07 bind exact language slots",
+      "evidenceChannels": [
+        "S",
+        "W",
+        "I-oral",
+        "I-text"
+      ],
+      "transferPolicy": "same_surface_allowed_only_as_fixed_target_or_form_in_changed_context; not proof of generalized grammar",
+      "scope": "core_curriculum_candidate",
+      "contrastPolicy": "counterexample is tied to target form or specified context, not automatically a globally ungrammatical utterance; meaning and form scored separately",
+      "dependencyNotes": [],
+      "recommendedBeforeNotes": []
     }
   ],
   "sourceRegistry": {
