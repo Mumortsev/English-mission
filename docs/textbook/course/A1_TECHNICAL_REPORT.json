@@ -18,98 +18,15 @@
   },
   "navigation_checked": 286,
   "missing_markdown_links": [],
-  "missing_audio_links": [
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z01-LETTERS-1.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z01-LETTERS-2.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z01-LETTERS-3.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z01-LETTERS-4.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z01-LETTERS-PRACTICE.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z02-TRANSFER.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z03-NUMBERS-MODEL.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z03-COMMANDS-MODEL.mp3"
-    ],
-    [
-      "START_FROM_ZERO",
-      "audio/A1/Z04-DIALOG-MODEL.mp3"
-    ],
-    [
-      "README",
-      "Z01-LETTERS-1.mp3"
-    ],
-    [
-      "README",
-      "Z01-LETTERS-2.mp3"
-    ],
-    [
-      "README",
-      "Z01-LETTERS-3.mp3"
-    ],
-    [
-      "README",
-      "Z01-LETTERS-4.mp3"
-    ],
-    [
-      "README",
-      "Z01-LETTERS-PRACTICE.mp3"
-    ],
-    [
-      "README",
-      "Z02-TRANSFER.mp3"
-    ],
-    [
-      "README",
-      "Z03-NUMBERS-MODEL.mp3"
-    ],
-    [
-      "README",
-      "Z03-COMMANDS-MODEL.mp3"
-    ],
-    [
-      "README",
-      "Z04-DIALOG-MODEL.mp3"
-    ]
-  ],
+  "missing_audio_links": [],
   "unbalanced_details": [],
   "status": "technical checks only; independent language and audio review pending",
   "extra_files_checked": 10,
   "expected_audio": 295,
-  "published_audio": 286,
+  "published_audio": 295,
   "unexpected_audio": [],
   "unexpected_audio_report_entries": [],
-  "missing_planned_audio": [
-    "Z01-LETTERS-1",
-    "Z01-LETTERS-2",
-    "Z01-LETTERS-3",
-    "Z01-LETTERS-4",
-    "Z01-LETTERS-PRACTICE",
-    "Z02-TRANSFER",
-    "Z03-COMMANDS-MODEL",
-    "Z03-NUMBERS-MODEL",
-    "Z04-DIALOG-MODEL"
-  ],
+  "missing_planned_audio": [],
   "stale_or_invalid_audio": [],
   "human_listening_pending": [
     "A1-001-PLUS-1",
@@ -408,6 +325,6 @@
     "Z04-DIALOG-MODEL",
     "Z04-TEST"
   ],
-  "technical_pass": false,
+  "technical_pass": true,
   "release_ready": false
 }
