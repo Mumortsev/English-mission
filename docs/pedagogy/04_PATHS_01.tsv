@@ -24,7 +24,7 @@ AIR-07|baggage claim~baggage claim;red suitcase~blue suitcase|R@@1@Baggage claim
 AIR-08|suitcase~bag;lost~lost;help~help|S@G76.have@1,2@I've lost my suitcase.~I've lost my bag.^S@G61.you@3@Could you help me?~Could you help me?^L@F02.yesno@3@Yes.~Yes.
 TAX-01|taxi~taxi;station~airport|S@G09.need,G31.destination@1,2@I need a taxi. To the station, please.~I need a taxi. To the airport, please.^L@F02.yesno@2@Yes.~Yes.
 TAX-02|King Street~Park Street;24~35|S@F06.compound@1,2@Twenty-four King Street.~Thirty-five Park Street.^L@F06.compound@1,2@Twenty-four King Street.~Thirty-five Park Street.
-TAX-03|42 King Street~53 Park Street;24 King Street~35 Park Street;correction~correction|L@F06.compound@1@Forty-two King Street?~Fifty-three Park Street?^S@F02.yesno,F06.compound@2,3@No. Twenty-four King Street, please.~No. Thirty-five Park Street, please.^L@F06.compound@2@Twenty-four King Street.~Thirty-five Park Street.^A@@2@24 King Street~35 Park Street
+TAX-03|42 King Street~53 Park Street;24 King Street~35 Park Street;correction~correction|L@F06.compound@1@Forty-two King Street?~Fifty-three Park Street?^A@@1@42 King Street~53 Park Street^S@F02.yesno,F06.compound@2,3@No. Twenty-four King Street, please.~No. Thirty-five Park Street, please.^L@F06.compound@2@Twenty-four King Street.~Thirty-five Park Street.^A@@2@24 King Street~35 Park Street
 TAX-04|20~35;dollars~dollars|S@G41.is@1,2@How much is it?~How much is it?^L@G41.currency@1,2@Twenty dollars.~Thirty-five dollars.^A@@1,2@20 dollars~35 dollars
 TAX-05|here~here;card~cash|S@G34.positive,G31.pay@1,2@Stop here, please. Can I pay by card?~Stop here, please. Can I pay in cash?^L@F02.yesno@2@Yes.~Yes.
 TAX-06|too expensive~too small;bus~train|S@G51.too@1@It's too expensive.~It's too small.^S@G31.have@2@Can I have a bus ticket?~Can I have a train ticket?^L@F02.yesno@2@Yes.~Yes.
@@ -37,7 +37,7 @@ HOT-04|towel~soap|S@G31.have~G39.request@1@Can I have a towel?~Can I have some s
 HOT-05|check-out~check-out;10:30~8:45|S@G42.ask@1@What time is check-out?~What time is check-out?^L@G42.at,G42.digital@2@At ten thirty.~At eight forty-five.^A@@2@10:30~8:45
 HOT-06|cold~noisy;new room~quiet room|S@G51.too@1@The room is too cold.~The room is too noisy.^S@G31.have,G21.attr@2@Can I have a new room?~Can I have a quiet room?^L@F02.yesno@2@Yes.~Yes.
 HOT-07|lost key~lost key card;new key~new key card|S@G76.have@1@I've lost my key.~I've lost my key card.^S@G31.have,G21.attr@2@Can I have a new key?~Can I have a new key card?^L@F02.yesno@2@Yes.~Yes.
-HOT-08|two nights~three nights;Friday~Sunday;yes~yes|S@G65.want,F05.say,G16.s@1@I want to stay two nights.~I want to stay three nights.^L@G43.on@2@Check-out on Friday.~Check-out on Sunday.^S@F02.yesno@3@Yes.~Yes.
+HOT-08|two nights~three nights;Friday~Sunday;yes~yes|S@G65.want,F05.say,G16.s@1@I want to stay two nights.~I want to stay three nights.^L@G43.on@2@Check-out on Friday.~Check-out on Sunday.^S@F02.yesno,G43.on@2,3@Yes. On Friday.~Yes. On Sunday.
 CAF-01|tea~coffee|S@G32.noun@1@I'd like a tea, please.~I'd like a coffee, please.^L@F02.yesno@1@Yes.~Yes.
 CAF-02|sandwich~salad;two~three|S@G32.noun,G16.es,F05.say~G32.noun,G16.s,F05.say@1,2@I'd like two sandwiches, please.~I'd like three salads, please.^L@F02.yesno@2@Yes.~Yes.
 CAF-03|water~milk;yes~no|S@G38.anyq@1@Do you have any water?~Do you have any milk?^L@F02.yesno@2@Yes.~No.^A@@1,2@water; yes~milk; no
