@@ -1,0 +1,3042 @@
+{
+  "version": "0.10-lexical-variant-review-and-readiness-holds",
+  "status": "partial_author_scope_review_not_stage_acceptance",
+  "policy": {
+    "purpose": "Manual semantic classification of all 113 previously unclassified listed variants. The full form/channel inventory is preserved; core headword channel targets follow 06; no independent lexical task is activated. Inflection context scope and exact dependencies remain open.",
+    "lateRows": "Hold independent use of late grammar examples. This is a lower bound, not an approved reschedule, not a change to the original target chapter. Earlier lessons and supported story remain available.",
+    "alternatives": "Regional spellings and full contractions may be accepted for semantic success only when sense and context match; do not treat negative or subject-specific forms as synonyms. No extra mastery gate solely for a variant. Individual exact-form tasks may distinguish variants.",
+    "homographs": "Role-specific inflections remain separate; no automatic production permission."
+  },
+  "counts": {
+    "keys": 997,
+    "forms": 1868,
+    "channelInventory": 7364,
+    "variantReviews": 113,
+    "lateRows": 151,
+    "approvedIndependent": 0
+  },
+  "checks": {
+    "canonicalKeys": true,
+    "formInventory": true,
+    "channelInventory": true,
+    "profileChannels": true,
+    "variantCoverage": true,
+    "allMicroIdsKnown": true,
+    "lateRows": true,
+    "allLaterRowsDeferred": true,
+    "noCredit": true,
+    "allVariantsNoCredit": true,
+    "headwordCoverage": true
+  },
+  "variantReviews": [
+    {
+      "key": "L-P02-001",
+      "form": "one-way ticket",
+      "classification": "fixed_context_variant",
+      "minimumMicroIds": [
+        "F04.type"
+      ],
+      "notBeforeChapter": 0,
+      "note": "Не синоним в любом контексте: тип билета, не способ движения.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-P02-002",
+      "form": "round-trip ticket",
+      "classification": "regional_equivalent",
+      "minimumMicroIds": [
+        "F04.type"
+      ],
+      "notBeforeChapter": 0,
+      "note": "Американский вариант return ticket; один смысл.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-P03-005",
+      "form": "last name",
+      "classification": "regional_equivalent",
+      "minimumMicroIds": [
+        "F03.labels"
+      ],
+      "notBeforeChapter": 0,
+      "note": "Фамилия, не последнее слово в произвольной строке.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-A08-001",
+      "form": "does",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G27.question"
+      ],
+      "notBeforeChapter": 5,
+      "note": "Вспомогательный does; не самостоятельное действие.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-A08-001",
+      "form": "did",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G56.question"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Вспомогательный did в Past Simple; смысл вопроса/отрицания зависит от контекста.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-A08-002",
+      "form": "can't",
+      "classification": "polarity_contrast",
+      "minimumMicroIds": [
+        "G30.cant"
+      ],
+      "notBeforeChapter": 6,
+      "note": "Противоположная полярность can, не взаимозаменяемый ответ.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-A08-002",
+      "form": "cannot",
+      "classification": "polarity_contrast",
+      "minimumMicroIds": [
+        "G30.cant"
+      ],
+      "notBeforeChapter": 6,
+      "note": "Полная форма can't; отдельное отрицательное значение.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-008",
+      "form": "gets off",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 4,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-008",
+      "form": "got off",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.get"
+      ],
+      "notBeforeChapter": 15,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-008",
+      "form": "gotten off",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G76.participle"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-008",
+      "form": "getting off",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-009",
+      "form": "gets on",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 4,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-009",
+      "form": "got on",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.get"
+      ],
+      "notBeforeChapter": 15,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-009",
+      "form": "gotten on",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G76.participle"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-D01-009",
+      "form": "getting on",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-S01-006",
+      "form": "gray",
+      "classification": "regional_equivalent",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 4,
+      "note": "Американская орфография grey.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-S01-016",
+      "form": "tries on",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.ies"
+      ],
+      "notBeforeChapter": 5,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-S01-016",
+      "form": "tried on",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G54.ied"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку. Эта же форма может быть причастием, но только после G76.regular и контракта Present Perfect.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-S01-016",
+      "form": "trying on",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-M01-008",
+      "form": "a sore throat",
+      "classification": "construction_variant",
+      "minimumMicroIds": [
+        "G21.attr"
+      ],
+      "notBeforeChapter": 4,
+      "note": "Неизолированный именной компонент с артиклем; симптом, не диагноз.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-E02-001",
+      "form": "won't",
+      "classification": "polarity_contrast",
+      "minimumMicroIds": [
+        "G60.wont"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Отрицание будущего/отказ, не положительное will.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-E02-001",
+      "form": "will not",
+      "classification": "polarity_contrast",
+      "minimumMicroIds": [
+        "G60.wont"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Полная отрицательная форма.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-E02-001",
+      "form": "I'll",
+      "classification": "subject_specific_contraction",
+      "minimumMicroIds": [
+        "G60.will"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Первое лицо; не замена will после любого подлежащего.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-E02-003",
+      "form": "has to",
+      "classification": "construction_variant",
+      "minimumMicroIds": [
+        "G62.has"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Третье лицо ед. числа.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-E02-003",
+      "form": "had to",
+      "classification": "construction_gap",
+      "minimumMicroIds": [
+        "G55.have"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Прошлая обязанность; G55.have описывает had, но не гарантирует конструкцию had to. Требуется отдельная проверка.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-010",
+      "form": "goes out",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.goes"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-010",
+      "form": "went out",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.go"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-010",
+      "form": "gone out",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G77.gone"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-010",
+      "form": "going out",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-012",
+      "form": "deals with",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-012",
+      "form": "dealt with",
+      "classification": "past",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Нет точного микро-ID для этой формы; требуется явный контракт.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-B01-012",
+      "form": "dealing with",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K08-013",
+      "form": "biggest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K08-015",
+      "form": "busiest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-023",
+      "form": "gets up",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-023",
+      "form": "got up",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.get"
+      ],
+      "notBeforeChapter": 15,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-023",
+      "form": "gotten up",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G76.participle"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-023",
+      "form": "getting up",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-024",
+      "form": "goes to bed",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.goes"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-024",
+      "form": "went to bed",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.go"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-024",
+      "form": "gone to bed",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G77.gone"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-K09-024",
+      "form": "going to bed",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U04-001",
+      "form": "easiest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U04-002",
+      "form": "heaviest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U04-003",
+      "form": "hottest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U04-007",
+      "form": "wettest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U04-009",
+      "form": "friendliest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-001",
+      "form": "I am",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.am"
+      ],
+      "notBeforeChapter": 3,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-002",
+      "form": "you are",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.are"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-003",
+      "form": "he is",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.is"
+      ],
+      "notBeforeChapter": 9,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-004",
+      "form": "she is",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.is"
+      ],
+      "notBeforeChapter": 9,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-005",
+      "form": "it is",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.is"
+      ],
+      "notBeforeChapter": 4,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-006",
+      "form": "we are",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.are"
+      ],
+      "notBeforeChapter": 9,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-007",
+      "form": "they are",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G10.are"
+      ],
+      "notBeforeChapter": 9,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-008",
+      "form": "is not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G12.nois"
+      ],
+      "notBeforeChapter": 3,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-009",
+      "form": "are not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G12.noare"
+      ],
+      "notBeforeChapter": 3,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-010",
+      "form": "do not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G24.dont"
+      ],
+      "notBeforeChapter": 5,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-011",
+      "form": "does not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G25.doesnt"
+      ],
+      "notBeforeChapter": 5,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-012",
+      "form": "what is",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G13.what"
+      ],
+      "notBeforeChapter": 2,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-013",
+      "form": "was not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G53.neg"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-014",
+      "form": "were not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G53.negplural"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-015",
+      "form": "did not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G56.neg"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-016",
+      "form": "I have",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G76.have"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-017",
+      "form": "have not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G77.neg"
+      ],
+      "notBeforeChapter": 14,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-018",
+      "form": "has not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G77.hasneg"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-019",
+      "form": "I will",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G60.will"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-020",
+      "form": "will not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G60.wont"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-021",
+      "form": "must not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G63.mustnt"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-022",
+      "form": "should not",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G64.shouldnt"
+      ],
+      "notBeforeChapter": 13,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-023",
+      "form": "I would",
+      "classification": "full_contraction_equivalent",
+      "minimumMicroIds": [
+        "G85.hyp"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "has got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "I've got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "he's got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "she's got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "we've got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-024",
+      "form": "they've got",
+      "classification": "possession_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 11,
+      "note": "Have got — отдельная конструкция владения с согласованием/сокращением; не подменять Present Perfect. Нужна проверка наличия точной микроцели, самостоятельный барьер не вводить.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-028",
+      "form": "Can I have the check?",
+      "classification": "regional_equivalent",
+      "minimumMicroIds": [
+        "G31.bill"
+      ],
+      "notBeforeChapter": 5,
+      "note": "Американский ресторанный вариант bill.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-031",
+      "form": "fills in",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-031",
+      "form": "filled in",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G54.ed"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку. Эта же форма может быть причастием, но только после G76.regular и контракта Present Perfect.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-031",
+      "form": "filling in",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-032",
+      "form": "turns on",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-032",
+      "form": "turned on",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G54.ed"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку. Эта же форма может быть причастием, но только после G76.regular и контракта Present Perfect.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-032",
+      "form": "turning on",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-033",
+      "form": "turns off",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-033",
+      "form": "turned off",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G54.ed"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку. Эта же форма может быть причастием, но только после G76.regular и контракта Present Perfect.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-033",
+      "form": "turning off",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U05-034",
+      "form": "on your own",
+      "classification": "subject_specific_variant",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 16,
+      "note": "Зависит от адресата; не синоним on my own.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-018",
+      "form": "busiest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-019",
+      "form": "earliest",
+      "classification": "superlative",
+      "minimumMicroIds": [
+        "G50.est"
+      ],
+      "notBeforeChapter": 12,
+      "note": "Превосходная степень, не эквивалент положительной; требуется сравнение не менее трёх объектов/контекст выбора.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-023",
+      "form": "gets to",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-023",
+      "form": "got to",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.get"
+      ],
+      "notBeforeChapter": 15,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-023",
+      "form": "getting to",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 11,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-026",
+      "form": "takes a message",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-026",
+      "form": "took a message",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.take"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-026",
+      "form": "taken a message",
+      "classification": "past_participle",
+      "minimumMicroIds": [
+        "G76.taken"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-026",
+      "form": "taking a message",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-029",
+      "form": "comes back",
+      "classification": "present_inflection",
+      "minimumMicroIds": [
+        "G23.s"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-029",
+      "form": "came back",
+      "classification": "past",
+      "minimumMicroIds": [
+        "G55.come"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-029",
+      "form": "coming back",
+      "classification": "ing_form",
+      "minimumMicroIds": [
+        "G46.ing"
+      ],
+      "notBeforeChapter": 16,
+      "note": "Фразовый глагол: частица сохраняет смысл, форма проверяется только в полном соответствующем контексте. Минимальная зависимость не заменяет полную синтаксическую проверку.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-031",
+      "form": "has",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G76.has"
+      ],
+      "notBeforeChapter": 14,
+      "note": "Present Perfect третьего лица; не владение.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-031",
+      "form": "had",
+      "classification": "construction_gap",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 14,
+      "note": "Past Perfect не утверждён в карте 02; не вводить как обязательную форму.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "am",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G46.sing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Continuous, I am.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "is",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G46.sing"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Continuous, третье лицо.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "are",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G46.plural"
+      ],
+      "notBeforeChapter": 8,
+      "note": "Continuous, you/we/they.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "was",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G74.was"
+      ],
+      "notBeforeChapter": 14,
+      "note": "Past Continuous ед. числа.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "were",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G74.were"
+      ],
+      "notBeforeChapter": 14,
+      "note": "Past Continuous мн. числа/you.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-032",
+      "form": "being",
+      "classification": "construction_gap",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 8,
+      "note": "Continuous формы be в специальных конструкциях не следует автоматически включать в ядро.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "am",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G86.present"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Present Passive, I am.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "is",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G86.present"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Present Passive, третье лицо.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "are",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G86.present"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Present Passive, you/we/they.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "was",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G86.past"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Past Passive ед. числа.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "were",
+      "classification": "auxiliary_context",
+      "minimumMicroIds": [
+        "G86.past"
+      ],
+      "notBeforeChapter": 17,
+      "note": "Past Passive мн. числа/you.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    },
+    {
+      "key": "L-U06-033",
+      "form": "been",
+      "classification": "construction_gap",
+      "minimumMicroIds": [],
+      "notBeforeChapter": 17,
+      "note": "Perfect Passive не следует автоматически считать утверждённой конструкцией.",
+      "independentCredit": false,
+      "reviewState": "author_scope_decision_context_contract_pending"
+    }
+  ],
+  "lateGrammarHolds": [
+    {
+      "id": "G07-B1-G22.base-S-3",
+      "target": "G22.base",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.base-W-1",
+      "target": "G22.base",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.base-W-2",
+      "target": "G22.base",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-K09-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.base-W-3",
+      "target": "G22.base",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.plural-S-3",
+      "target": "G22.plural",
+      "channel": "S",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.plural-W-1",
+      "target": "G22.plural",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.plural-W-2",
+      "target": "G22.plural",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-K09-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G22.plural-W-3",
+      "target": "G22.plural",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.s-S-3",
+      "target": "G23.s",
+      "channel": "S",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.s-W-1",
+      "target": "G23.s",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.s-W-2",
+      "target": "G23.s",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.s-W-3",
+      "target": "G23.s",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.es-S-3",
+      "target": "G23.es",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-K02-023",
+        "L-U06-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.es-W-3",
+      "target": "G23.es",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-K02-023",
+        "L-U06-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.goes-S-3",
+      "target": "G23.goes",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K07-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.goes-W-2",
+      "target": "G23.goes",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-015"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G23.goes-W-3",
+      "target": "G23.goes",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.dont-S-3",
+      "target": "G24.dont",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.dont-W-1",
+      "target": "G24.dont",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.dont-W-3",
+      "target": "G24.dont",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.plural-S-3",
+      "target": "G24.plural",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.plural-W-1",
+      "target": "G24.plural",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G24.plural-W-3",
+      "target": "G24.plural",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G25.doesnt-S-3",
+      "target": "G25.doesnt",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G25.doesnt-W-1",
+      "target": "G25.doesnt",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G25.doesnt-W-3",
+      "target": "G25.doesnt",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.question-S-3",
+      "target": "G26.question",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.question-W-1",
+      "target": "G26.question",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.question-W-2",
+      "target": "G26.question",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-K09-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.question-W-3",
+      "target": "G26.question",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.plural-S-3",
+      "target": "G26.plural",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.plural-W-1",
+      "target": "G26.plural",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.plural-W-3",
+      "target": "G26.plural",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.question-S-3",
+      "target": "G27.question",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.question-W-1",
+      "target": "G27.question",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.question-W-3",
+      "target": "G27.question",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.short-S-3",
+      "target": "G26.short",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.short-W-1",
+      "target": "G26.short",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G26.short-W-3",
+      "target": "G26.short",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.short-S-3",
+      "target": "G27.short",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.short-W-1",
+      "target": "G27.short",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G27.short-W-3",
+      "target": "G27.short",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.where-S-3",
+      "target": "G28.where",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-K09-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.where-W-1",
+      "target": "G28.where",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.where-W-2",
+      "target": "G28.where",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.where-W-3",
+      "target": "G28.where",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.what-S-3",
+      "target": "G28.what",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.what-W-1",
+      "target": "G28.what",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K02-028"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.what-W-2",
+      "target": "G28.what",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.what-W-3",
+      "target": "G28.what",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K02-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.where-W-1",
+      "target": "G29.where",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.where-W-2",
+      "target": "G29.where",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.where-W-3",
+      "target": "G29.where",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.what-S-3",
+      "target": "G29.what",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.what-W-1",
+      "target": "G29.what",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K02-028"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.what-W-2",
+      "target": "G29.what",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G29.what-W-3",
+      "target": "G29.what",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K02-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.can-S-1",
+      "target": "G30.can",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-013"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.can-S-2",
+      "target": "G30.can",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-012"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.can-S-3",
+      "target": "G30.can",
+      "channel": "S",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.can-W-1",
+      "target": "G30.can",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.can-W-3",
+      "target": "G30.can",
+      "channel": "W",
+      "originalChapter": 5,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.cant-S-1",
+      "target": "G30.cant",
+      "channel": "S",
+      "originalChapter": 6,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-013"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.cant-S-2",
+      "target": "G30.cant",
+      "channel": "S",
+      "originalChapter": 6,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-012"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.cant-S-3",
+      "target": "G30.cant",
+      "channel": "S",
+      "originalChapter": 6,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.cant-W-1",
+      "target": "G30.cant",
+      "channel": "W",
+      "originalChapter": 6,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G30.cant-W-3",
+      "target": "G30.cant",
+      "channel": "W",
+      "originalChapter": 6,
+      "notBeforeChapter": 8,
+      "blockingLexicalKeys": [
+        "L-K09-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.request-W-3",
+      "target": "G31.request",
+      "channel": "W",
+      "originalChapter": 6,
+      "notBeforeChapter": 10,
+      "blockingLexicalKeys": [
+        "L-U01-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-S-1",
+      "target": "G31.have",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-S-2",
+      "target": "G31.have",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-S-3",
+      "target": "G31.have",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-W-1",
+      "target": "G31.have",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-W-2",
+      "target": "G31.have",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.have-W-3",
+      "target": "G31.have",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G33.it-S-1",
+      "target": "G33.it",
+      "channel": "S",
+      "originalChapter": 6,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G34.positive-S-2",
+      "target": "G34.positive",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 4,
+      "blockingLexicalKeys": [
+        "L-Z02-001"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G34.negative-S-2",
+      "target": "G34.negative",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 4,
+      "blockingLexicalKeys": [
+        "L-Z02-001"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G37.count-L-3",
+      "target": "G37.count",
+      "channel": "L",
+      "originalChapter": 7,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G37.mass-L-1",
+      "target": "G37.mass",
+      "channel": "L",
+      "originalChapter": 2,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K05-006",
+        "L-K04-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G37.mass-L-2",
+      "target": "G37.mass",
+      "channel": "L",
+      "originalChapter": 2,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G37.mass-L-3",
+      "target": "G37.mass",
+      "channel": "L",
+      "originalChapter": 2,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-S-1",
+      "target": "G38.some",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-S-2",
+      "target": "G38.some",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-S-3",
+      "target": "G38.some",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-W-1",
+      "target": "G38.some",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-K05-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-W-2",
+      "target": "G38.some",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.some-W-3",
+      "target": "G38.some",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.anyneg-W-3",
+      "target": "G38.anyneg",
+      "channel": "W",
+      "originalChapter": 7,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.anyq-W-1",
+      "target": "G38.anyq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K05-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.anyq-W-2",
+      "target": "G38.anyq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.anyq-W-3",
+      "target": "G38.anyq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.request-S-2",
+      "target": "G39.request",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.request-S-3",
+      "target": "G39.request",
+      "channel": "S",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.request-W-1",
+      "target": "G39.request",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-K05-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.request-W-2",
+      "target": "G39.request",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.request-W-3",
+      "target": "G39.request",
+      "channel": "W",
+      "originalChapter": 2,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016",
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G40.much-W-3",
+      "target": "G40.much",
+      "channel": "W",
+      "originalChapter": 7,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G35.mass-W-1",
+      "target": "G35.mass",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K05-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G35.mass-W-2",
+      "target": "G35.mass",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G35.mass-W-3",
+      "target": "G35.mass",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G36.massq-W-1",
+      "target": "G36.massq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K05-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G36.massq-W-2",
+      "target": "G36.massq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-Z01-009"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G36.massq-W-3",
+      "target": "G36.massq",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G39.unit-S-2",
+      "target": "G39.unit",
+      "channel": "S",
+      "originalChapter": 7,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z01-010"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-S-1",
+      "target": "G38.someplural",
+      "channel": "S",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-S-2",
+      "target": "G38.someplural",
+      "channel": "S",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-S-3",
+      "target": "G38.someplural",
+      "channel": "S",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-W-1",
+      "target": "G38.someplural",
+      "channel": "W",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-W-2",
+      "target": "G38.someplural",
+      "channel": "W",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G38.someplural-W-3",
+      "target": "G38.someplural",
+      "channel": "W",
+      "originalChapter": 10,
+      "notBeforeChapter": 12,
+      "blockingLexicalKeys": [
+        "L-U05-016"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-S-1",
+      "target": "G43.ordinal",
+      "channel": "S",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C02-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-S-2",
+      "target": "G43.ordinal",
+      "channel": "S",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C02-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-S-3",
+      "target": "G43.ordinal",
+      "channel": "S",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C03-012"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-W-1",
+      "target": "G43.ordinal",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C03-015"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-W-2",
+      "target": "G43.ordinal",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C03-017",
+        "L-C02-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G43.ordinal-W-3",
+      "target": "G43.ordinal",
+      "channel": "W",
+      "originalChapter": 4,
+      "notBeforeChapter": 5,
+      "blockingLexicalKeys": [
+        "L-C02-003"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.verb-W-1",
+      "target": "G44.verb",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 10,
+      "blockingLexicalKeys": [
+        "L-U02-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.verb-W-2",
+      "target": "G44.verb",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-Z02-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-S-1",
+      "target": "G44.be",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-003"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-S-2",
+      "target": "G44.be",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-003"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-S-3",
+      "target": "G44.be",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-003"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-W-1",
+      "target": "G44.be",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 10,
+      "blockingLexicalKeys": [
+        "L-U05-003",
+        "L-U02-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-W-2",
+      "target": "G44.be",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-003",
+        "L-Z02-008"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G44.be-W-3",
+      "target": "G44.be",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-003"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G45.next-S-3",
+      "target": "G45.next",
+      "channel": "S",
+      "originalChapter": 6,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-015"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G45.next-W-1",
+      "target": "G45.next",
+      "channel": "W",
+      "originalChapter": 6,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-S-1",
+      "target": "G46.sing",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-S-2",
+      "target": "G46.sing",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-S-3",
+      "target": "G46.sing",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-W-1",
+      "target": "G46.sing",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-W-2",
+      "target": "G46.sing",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.sing-W-3",
+      "target": "G46.sing",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-004"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-S-1",
+      "target": "G46.plural",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-S-2",
+      "target": "G46.plural",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-S-3",
+      "target": "G46.plural",
+      "channel": "S",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-W-1",
+      "target": "G46.plural",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-W-2",
+      "target": "G46.plural",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G46.plural-W-3",
+      "target": "G46.plural",
+      "channel": "W",
+      "originalChapter": 8,
+      "notBeforeChapter": 9,
+      "blockingLexicalKeys": [
+        "L-U05-007"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.how-S-1",
+      "target": "G28.how",
+      "channel": "S",
+      "originalChapter": 9,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-U06-023"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.how-S-3",
+      "target": "G28.how",
+      "channel": "S",
+      "originalChapter": 9,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-U06-023"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.how-W-1",
+      "target": "G28.how",
+      "channel": "W",
+      "originalChapter": 9,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-U06-023",
+        "L-U06-006"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.how-W-2",
+      "target": "G28.how",
+      "channel": "W",
+      "originalChapter": 9,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-U06-023"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G28.how-W-3",
+      "target": "G28.how",
+      "channel": "W",
+      "originalChapter": 9,
+      "notBeforeChapter": 11,
+      "blockingLexicalKeys": [
+        "L-U06-023"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-S-3",
+      "target": "G31.destination",
+      "channel": "S",
+      "originalChapter": 3,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-015"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-W-1",
+      "target": "G31.destination",
+      "channel": "W",
+      "originalChapter": 3,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-W-2",
+      "target": "G31.destination",
+      "channel": "W",
+      "originalChapter": 3,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K07-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-W-3",
+      "target": "G31.destination",
+      "channel": "W",
+      "originalChapter": 3,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K07-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-I-oral-3",
+      "target": "G31.destination",
+      "channel": "I-oral",
+      "originalChapter": 3,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-015"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-I-text-1",
+      "target": "G31.destination",
+      "channel": "I-text",
+      "originalChapter": 3,
+      "notBeforeChapter": 7,
+      "blockingLexicalKeys": [
+        "L-K07-018"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-I-text-2",
+      "target": "G31.destination",
+      "channel": "I-text",
+      "originalChapter": 3,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K07-011"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    },
+    {
+      "id": "G07-B1-G31.destination-I-text-3",
+      "target": "G31.destination",
+      "channel": "I-text",
+      "originalChapter": 3,
+      "notBeforeChapter": 6,
+      "blockingLexicalKeys": [
+        "L-K07-014"
+      ],
+      "status": "hold_independent_use_until_exact_readiness; earlier target teaching preserved"
+    }
+  ],
+  "stageAccepted": false
+}
