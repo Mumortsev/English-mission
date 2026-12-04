@@ -1,0 +1,116 @@
+{
+  "entries": 780,
+  "distinctWrittenExpressions": 738,
+  "groups": 61,
+  "bands": {
+    "R": 82,
+    "A1": 512,
+    "A2": 164,
+    "B1": 22
+  },
+  "recognition": 51,
+  "production": 729,
+  "sourceReuse": 292,
+  "grammarNodes": 97,
+  "grammarNodesWithLinks": 97,
+  "sourceLabels": 328,
+  "unresolvedLabels": [
+    [
+      "G22",
+      "live"
+    ],
+    [
+      "G28",
+      "live"
+    ],
+    [
+      "G79",
+      "food"
+    ],
+    [
+      "G82",
+      "live"
+    ]
+  ],
+  "ambiguousLabels": [
+    [
+      "F04",
+      "one way",
+      [
+        "L-P02-001",
+        "L-D02-003"
+      ]
+    ],
+    [
+      "G01",
+      "you",
+      [
+        "L-P06-002",
+        "L-A07-002"
+      ]
+    ],
+    [
+      "G06",
+      "that",
+      [
+        "L-A02-002",
+        "L-E09-006"
+      ]
+    ],
+    [
+      "G38",
+      "any",
+      [
+        "L-R02-003",
+        "L-R02-004"
+      ]
+    ],
+    [
+      "G51",
+      "cold",
+      [
+        "L-M01-004",
+        "L-Z01-001"
+      ]
+    ],
+    [
+      "G52",
+      "home",
+      [
+        "L-C04-004",
+        "L-Z02-003"
+      ]
+    ],
+    [
+      "G61",
+      "could",
+      [
+        "L-E02-002",
+        "L-B01-008"
+      ]
+    ],
+    [
+      "G78",
+      "rain",
+      [
+        "L-E09-017",
+        "L-Z01-002"
+      ]
+    ],
+    [
+      "G88",
+      "may",
+      [
+        "L-C02-005",
+        "L-B01-006"
+      ]
+    ]
+  ],
+  "missions": 10,
+  "uniqueIds": true,
+  "allLexicalReferencesExist": true,
+  "allMissionGroupsExist": true,
+  "legacyMorphologyReviewPending": 292,
+  "recordingsProduced": 0,
+  "releaseReady": false
+}
