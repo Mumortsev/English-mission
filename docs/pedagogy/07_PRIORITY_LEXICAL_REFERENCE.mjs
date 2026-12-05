@@ -2137,6 +2137,3668 @@ const explicitPhraseReviews={
     ]
    }
   ]
+ },
+ "L-C03-006": {
+  "word": "first",
+  "cases": [
+   {
+    "expected": "the first person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 1-м месте",
+    "wrong": "the second person",
+    "wrongMeaning": "человек на 2-м месте",
+    "extraDistractors": [
+     "человек на 3-м месте",
+     "человек на 4-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the first floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №1",
+    "wrong": "the second floor",
+    "wrongMeaning": "этаж №2",
+    "extraDistractors": [
+     "этаж №3",
+     "этаж №4"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 1"
+    ]
+   },
+   {
+    "expected": "the first place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №1 по порядку маршрута",
+    "wrong": "the second place on the route",
+    "wrongMeaning": "место №2 по порядку маршрута",
+    "extraDistractors": [
+     "место №3 по порядку маршрута",
+     "место №4 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-007": {
+  "word": "second",
+  "cases": [
+   {
+    "expected": "the second person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 2-м месте",
+    "wrong": "the third person",
+    "wrongMeaning": "человек на 3-м месте",
+    "extraDistractors": [
+     "человек на 4-м месте",
+     "человек на 5-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the second floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №2",
+    "wrong": "the third floor",
+    "wrongMeaning": "этаж №3",
+    "extraDistractors": [
+     "этаж №4",
+     "этаж №5"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 2"
+    ]
+   },
+   {
+    "expected": "the second place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №2 по порядку маршрута",
+    "wrong": "the third place on the route",
+    "wrongMeaning": "место №3 по порядку маршрута",
+    "extraDistractors": [
+     "место №4 по порядку маршрута",
+     "место №5 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-008": {
+  "word": "third",
+  "cases": [
+   {
+    "expected": "the third person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 3-м месте",
+    "wrong": "the fourth person",
+    "wrongMeaning": "человек на 4-м месте",
+    "extraDistractors": [
+     "человек на 5-м месте",
+     "человек на 6-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the third floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №3",
+    "wrong": "the fourth floor",
+    "wrongMeaning": "этаж №4",
+    "extraDistractors": [
+     "этаж №5",
+     "этаж №6"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 3"
+    ]
+   },
+   {
+    "expected": "the third place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №3 по порядку маршрута",
+    "wrong": "the fourth place on the route",
+    "wrongMeaning": "место №4 по порядку маршрута",
+    "extraDistractors": [
+     "место №5 по порядку маршрута",
+     "место №6 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-009": {
+  "word": "fourth",
+  "cases": [
+   {
+    "expected": "the fourth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 4-м месте",
+    "wrong": "the fifth person",
+    "wrongMeaning": "человек на 5-м месте",
+    "extraDistractors": [
+     "человек на 6-м месте",
+     "человек на 7-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the fourth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №4",
+    "wrong": "the fifth floor",
+    "wrongMeaning": "этаж №5",
+    "extraDistractors": [
+     "этаж №6",
+     "этаж №7"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 4"
+    ]
+   },
+   {
+    "expected": "the fourth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №4 по порядку маршрута",
+    "wrong": "the fifth place on the route",
+    "wrongMeaning": "место №5 по порядку маршрута",
+    "extraDistractors": [
+     "место №6 по порядку маршрута",
+     "место №7 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-010": {
+  "word": "fifth",
+  "cases": [
+   {
+    "expected": "the fifth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 5-м месте",
+    "wrong": "the sixth person",
+    "wrongMeaning": "человек на 6-м месте",
+    "extraDistractors": [
+     "человек на 7-м месте",
+     "человек на 8-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the fifth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №5",
+    "wrong": "the sixth floor",
+    "wrongMeaning": "этаж №6",
+    "extraDistractors": [
+     "этаж №7",
+     "этаж №8"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 5"
+    ]
+   },
+   {
+    "expected": "the fifth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №5 по порядку маршрута",
+    "wrong": "the sixth place on the route",
+    "wrongMeaning": "место №6 по порядку маршрута",
+    "extraDistractors": [
+     "место №7 по порядку маршрута",
+     "место №8 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-011": {
+  "word": "sixth",
+  "cases": [
+   {
+    "expected": "the sixth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 6-м месте",
+    "wrong": "the seventh person",
+    "wrongMeaning": "человек на 7-м месте",
+    "extraDistractors": [
+     "человек на 8-м месте",
+     "человек на 9-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the sixth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №6",
+    "wrong": "the seventh floor",
+    "wrongMeaning": "этаж №7",
+    "extraDistractors": [
+     "этаж №8",
+     "этаж №9"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 6"
+    ]
+   },
+   {
+    "expected": "the sixth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №6 по порядку маршрута",
+    "wrong": "the seventh place on the route",
+    "wrongMeaning": "место №7 по порядку маршрута",
+    "extraDistractors": [
+     "место №8 по порядку маршрута",
+     "место №9 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-012": {
+  "word": "seventh",
+  "cases": [
+   {
+    "expected": "the seventh person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 7-м месте",
+    "wrong": "the eighth person",
+    "wrongMeaning": "человек на 8-м месте",
+    "extraDistractors": [
+     "человек на 9-м месте",
+     "человек на 10-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the seventh floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №7",
+    "wrong": "the eighth floor",
+    "wrongMeaning": "этаж №8",
+    "extraDistractors": [
+     "этаж №9",
+     "этаж №10"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 7"
+    ]
+   },
+   {
+    "expected": "the seventh place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №7 по порядку маршрута",
+    "wrong": "the eighth place on the route",
+    "wrongMeaning": "место №8 по порядку маршрута",
+    "extraDistractors": [
+     "место №9 по порядку маршрута",
+     "место №10 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-013": {
+  "word": "eighth",
+  "cases": [
+   {
+    "expected": "the eighth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 8-м месте",
+    "wrong": "the ninth person",
+    "wrongMeaning": "человек на 9-м месте",
+    "extraDistractors": [
+     "человек на 10-м месте",
+     "человек на 11-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the eighth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №8",
+    "wrong": "the ninth floor",
+    "wrongMeaning": "этаж №9",
+    "extraDistractors": [
+     "этаж №10",
+     "этаж №11"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 8"
+    ]
+   },
+   {
+    "expected": "the eighth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №8 по порядку маршрута",
+    "wrong": "the ninth place on the route",
+    "wrongMeaning": "место №9 по порядку маршрута",
+    "extraDistractors": [
+     "место №10 по порядку маршрута",
+     "место №11 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-014": {
+  "word": "ninth",
+  "cases": [
+   {
+    "expected": "the ninth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 9-м месте",
+    "wrong": "the tenth person",
+    "wrongMeaning": "человек на 10-м месте",
+    "extraDistractors": [
+     "человек на 11-м месте",
+     "человек на 12-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the ninth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №9",
+    "wrong": "the tenth floor",
+    "wrongMeaning": "этаж №10",
+    "extraDistractors": [
+     "этаж №11",
+     "этаж №12"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 9"
+    ]
+   },
+   {
+    "expected": "the ninth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №9 по порядку маршрута",
+    "wrong": "the tenth place on the route",
+    "wrongMeaning": "место №10 по порядку маршрута",
+    "extraDistractors": [
+     "место №11 по порядку маршрута",
+     "место №12 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-015": {
+  "word": "tenth",
+  "cases": [
+   {
+    "expected": "the tenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 10-м месте",
+    "wrong": "the eleventh person",
+    "wrongMeaning": "человек на 11-м месте",
+    "extraDistractors": [
+     "человек на 12-м месте",
+     "человек на 13-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the tenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №10",
+    "wrong": "the eleventh floor",
+    "wrongMeaning": "этаж №11",
+    "extraDistractors": [
+     "этаж №12",
+     "этаж №13"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 10"
+    ]
+   },
+   {
+    "expected": "the tenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №10 по порядку маршрута",
+    "wrong": "the eleventh place on the route",
+    "wrongMeaning": "место №11 по порядку маршрута",
+    "extraDistractors": [
+     "место №12 по порядку маршрута",
+     "место №13 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-016": {
+  "word": "eleventh",
+  "cases": [
+   {
+    "expected": "the eleventh person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 11-м месте",
+    "wrong": "the twelfth person",
+    "wrongMeaning": "человек на 12-м месте",
+    "extraDistractors": [
+     "человек на 13-м месте",
+     "человек на 14-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the eleventh floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №11",
+    "wrong": "the twelfth floor",
+    "wrongMeaning": "этаж №12",
+    "extraDistractors": [
+     "этаж №13",
+     "этаж №14"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 11"
+    ]
+   },
+   {
+    "expected": "the eleventh place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №11 по порядку маршрута",
+    "wrong": "the twelfth place on the route",
+    "wrongMeaning": "место №12 по порядку маршрута",
+    "extraDistractors": [
+     "место №13 по порядку маршрута",
+     "место №14 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-017": {
+  "word": "twelfth",
+  "cases": [
+   {
+    "expected": "the twelfth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 12-м месте",
+    "wrong": "the thirteenth person",
+    "wrongMeaning": "человек на 13-м месте",
+    "extraDistractors": [
+     "человек на 14-м месте",
+     "человек на 15-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the twelfth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №12",
+    "wrong": "the thirteenth floor",
+    "wrongMeaning": "этаж №13",
+    "extraDistractors": [
+     "этаж №14",
+     "этаж №15"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 12"
+    ]
+   },
+   {
+    "expected": "the twelfth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №12 по порядку маршрута",
+    "wrong": "the thirteenth place on the route",
+    "wrongMeaning": "место №13 по порядку маршрута",
+    "extraDistractors": [
+     "место №14 по порядку маршрута",
+     "место №15 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-018": {
+  "word": "thirteenth",
+  "cases": [
+   {
+    "expected": "the thirteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 13-м месте",
+    "wrong": "the fourteenth person",
+    "wrongMeaning": "человек на 14-м месте",
+    "extraDistractors": [
+     "человек на 15-м месте",
+     "человек на 16-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the thirteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №13",
+    "wrong": "the fourteenth floor",
+    "wrongMeaning": "этаж №14",
+    "extraDistractors": [
+     "этаж №15",
+     "этаж №16"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 13"
+    ]
+   },
+   {
+    "expected": "the thirteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №13 по порядку маршрута",
+    "wrong": "the fourteenth place on the route",
+    "wrongMeaning": "место №14 по порядку маршрута",
+    "extraDistractors": [
+     "место №15 по порядку маршрута",
+     "место №16 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-019": {
+  "word": "fourteenth",
+  "cases": [
+   {
+    "expected": "the fourteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 14-м месте",
+    "wrong": "the fifteenth person",
+    "wrongMeaning": "человек на 15-м месте",
+    "extraDistractors": [
+     "человек на 16-м месте",
+     "человек на 17-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the fourteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №14",
+    "wrong": "the fifteenth floor",
+    "wrongMeaning": "этаж №15",
+    "extraDistractors": [
+     "этаж №16",
+     "этаж №17"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 14"
+    ]
+   },
+   {
+    "expected": "the fourteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №14 по порядку маршрута",
+    "wrong": "the fifteenth place on the route",
+    "wrongMeaning": "место №15 по порядку маршрута",
+    "extraDistractors": [
+     "место №16 по порядку маршрута",
+     "место №17 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-020": {
+  "word": "fifteenth",
+  "cases": [
+   {
+    "expected": "the fifteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 15-м месте",
+    "wrong": "the sixteenth person",
+    "wrongMeaning": "человек на 16-м месте",
+    "extraDistractors": [
+     "человек на 17-м месте",
+     "человек на 18-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the fifteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №15",
+    "wrong": "the sixteenth floor",
+    "wrongMeaning": "этаж №16",
+    "extraDistractors": [
+     "этаж №17",
+     "этаж №18"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 15"
+    ]
+   },
+   {
+    "expected": "the fifteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №15 по порядку маршрута",
+    "wrong": "the sixteenth place on the route",
+    "wrongMeaning": "место №16 по порядку маршрута",
+    "extraDistractors": [
+     "место №17 по порядку маршрута",
+     "место №18 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-021": {
+  "word": "sixteenth",
+  "cases": [
+   {
+    "expected": "the sixteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 16-м месте",
+    "wrong": "the seventeenth person",
+    "wrongMeaning": "человек на 17-м месте",
+    "extraDistractors": [
+     "человек на 18-м месте",
+     "человек на 19-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the sixteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №16",
+    "wrong": "the seventeenth floor",
+    "wrongMeaning": "этаж №17",
+    "extraDistractors": [
+     "этаж №18",
+     "этаж №19"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 16"
+    ]
+   },
+   {
+    "expected": "the sixteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №16 по порядку маршрута",
+    "wrong": "the seventeenth place on the route",
+    "wrongMeaning": "место №17 по порядку маршрута",
+    "extraDistractors": [
+     "место №18 по порядку маршрута",
+     "место №19 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-022": {
+  "word": "seventeenth",
+  "cases": [
+   {
+    "expected": "the seventeenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 17-м месте",
+    "wrong": "the eighteenth person",
+    "wrongMeaning": "человек на 18-м месте",
+    "extraDistractors": [
+     "человек на 19-м месте",
+     "человек на 20-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the seventeenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №17",
+    "wrong": "the eighteenth floor",
+    "wrongMeaning": "этаж №18",
+    "extraDistractors": [
+     "этаж №19",
+     "этаж №20"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 17"
+    ]
+   },
+   {
+    "expected": "the seventeenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №17 по порядку маршрута",
+    "wrong": "the eighteenth place on the route",
+    "wrongMeaning": "место №18 по порядку маршрута",
+    "extraDistractors": [
+     "место №19 по порядку маршрута",
+     "место №20 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-023": {
+  "word": "eighteenth",
+  "cases": [
+   {
+    "expected": "the eighteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 18-м месте",
+    "wrong": "the nineteenth person",
+    "wrongMeaning": "человек на 19-м месте",
+    "extraDistractors": [
+     "человек на 20-м месте",
+     "человек на 30-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the eighteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №18",
+    "wrong": "the nineteenth floor",
+    "wrongMeaning": "этаж №19",
+    "extraDistractors": [
+     "этаж №20",
+     "этаж №30"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 18"
+    ]
+   },
+   {
+    "expected": "the eighteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №18 по порядку маршрута",
+    "wrong": "the nineteenth place on the route",
+    "wrongMeaning": "место №19 по порядку маршрута",
+    "extraDistractors": [
+     "место №20 по порядку маршрута",
+     "место №30 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-024": {
+  "word": "nineteenth",
+  "cases": [
+   {
+    "expected": "the nineteenth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 19-м месте",
+    "wrong": "the twentieth person",
+    "wrongMeaning": "человек на 20-м месте",
+    "extraDistractors": [
+     "человек на 30-м месте",
+     "человек на 1-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the nineteenth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №19",
+    "wrong": "the twentieth floor",
+    "wrongMeaning": "этаж №20",
+    "extraDistractors": [
+     "этаж №30",
+     "этаж №1"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 19"
+    ]
+   },
+   {
+    "expected": "the nineteenth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №19 по порядку маршрута",
+    "wrong": "the twentieth place on the route",
+    "wrongMeaning": "место №20 по порядку маршрута",
+    "extraDistractors": [
+     "место №30 по порядку маршрута",
+     "место №1 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-025": {
+  "word": "twentieth",
+  "cases": [
+   {
+    "expected": "the twentieth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 20-м месте",
+    "wrong": "the thirtieth person",
+    "wrongMeaning": "человек на 30-м месте",
+    "extraDistractors": [
+     "человек на 1-м месте",
+     "человек на 2-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the twentieth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №20",
+    "wrong": "the thirtieth floor",
+    "wrongMeaning": "этаж №30",
+    "extraDistractors": [
+     "этаж №1",
+     "этаж №2"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 20"
+    ]
+   },
+   {
+    "expected": "the twentieth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №20 по порядку маршрута",
+    "wrong": "the thirtieth place on the route",
+    "wrongMeaning": "место №30 по порядку маршрута",
+    "extraDistractors": [
+     "место №1 по порядку маршрута",
+     "место №2 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-026": {
+  "word": "thirtieth",
+  "cases": [
+   {
+    "expected": "the thirtieth person",
+    "scene": "Очередь: участники пронумерованы по порядку, начиная с 1",
+    "meaning": "человек на 30-м месте",
+    "wrong": "the first person",
+    "wrongMeaning": "человек на 1-м месте",
+    "extraDistractors": [
+     "человек на 2-м месте",
+     "человек на 3-м месте"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K03-012"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "the thirtieth floor",
+    "scene": "Лифт: на списке этажи подписаны порядковыми номерами; первый — 1",
+    "meaning": "этаж №30",
+    "wrong": "the first floor",
+    "wrongMeaning": "этаж №1",
+    "extraDistractors": [
+     "этаж №2",
+     "этаж №3"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-K04-015"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "floor 30"
+    ]
+   },
+   {
+    "expected": "the thirtieth place on the route",
+    "scene": "Маршрут: последовательность посещаемых мест начинается с 1",
+    "meaning": "место №30 по порядку маршрута",
+    "wrong": "the first place on the route",
+    "wrongMeaning": "место №1 по порядку маршрута",
+    "extraDistractors": [
+     "место №2 по порядку маршрута",
+     "место №3 по порядку маршрута"
+    ],
+    "lexical": [
+     "L-A02-007",
+     "L-U03-018",
+     "L-A06-002",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal",
+     "G15.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-001": {
+  "word": "Monday",
+  "cases": [
+   {
+    "expected": "every Monday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждый понедельник (день №1)",
+    "wrong": "every Tuesday",
+    "wrongMeaning": "каждый вторник (день №2)",
+    "extraDistractors": [
+     "каждую среду (день №3)",
+     "каждый четверг (день №4)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Monday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в понедельник (день №1)",
+    "wrong": "on Tuesday",
+    "wrongMeaning": "в вторник (день №2)",
+    "extraDistractors": [
+     "в среду (день №3)",
+     "в четверг (день №4)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Monday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в этот понедельник (колонка 1)",
+    "wrong": "this Tuesday",
+    "wrongMeaning": "в этот вторник (колонка 2)",
+    "extraDistractors": [
+     "в эту среду (колонка 3)",
+     "в этот четверг (колонка 4)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-002": {
+  "word": "Tuesday",
+  "cases": [
+   {
+    "expected": "every Tuesday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждый вторник (день №2)",
+    "wrong": "every Wednesday",
+    "wrongMeaning": "каждую среду (день №3)",
+    "extraDistractors": [
+     "каждый четверг (день №4)",
+     "каждую пятницу (день №5)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Tuesday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в вторник (день №2)",
+    "wrong": "on Wednesday",
+    "wrongMeaning": "в среду (день №3)",
+    "extraDistractors": [
+     "в четверг (день №4)",
+     "в пятницу (день №5)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Tuesday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в этот вторник (колонка 2)",
+    "wrong": "this Wednesday",
+    "wrongMeaning": "в эту среду (колонка 3)",
+    "extraDistractors": [
+     "в этот четверг (колонка 4)",
+     "в эту пятницу (колонка 5)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-003": {
+  "word": "Wednesday",
+  "cases": [
+   {
+    "expected": "every Wednesday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждую среду (день №3)",
+    "wrong": "every Thursday",
+    "wrongMeaning": "каждый четверг (день №4)",
+    "extraDistractors": [
+     "каждую пятницу (день №5)",
+     "каждую субботу (день №6)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Wednesday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в среду (день №3)",
+    "wrong": "on Thursday",
+    "wrongMeaning": "в четверг (день №4)",
+    "extraDistractors": [
+     "в пятницу (день №5)",
+     "в субботу (день №6)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Wednesday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в эту среду (колонка 3)",
+    "wrong": "this Thursday",
+    "wrongMeaning": "в этот четверг (колонка 4)",
+    "extraDistractors": [
+     "в эту пятницу (колонка 5)",
+     "в эту субботу (колонка 6)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-004": {
+  "word": "Thursday",
+  "cases": [
+   {
+    "expected": "every Thursday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждый четверг (день №4)",
+    "wrong": "every Friday",
+    "wrongMeaning": "каждую пятницу (день №5)",
+    "extraDistractors": [
+     "каждую субботу (день №6)",
+     "каждый воскресенье (день №7)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Thursday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в четверг (день №4)",
+    "wrong": "on Friday",
+    "wrongMeaning": "в пятницу (день №5)",
+    "extraDistractors": [
+     "в субботу (день №6)",
+     "в воскресенье (день №7)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Thursday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в этот четверг (колонка 4)",
+    "wrong": "this Friday",
+    "wrongMeaning": "в эту пятницу (колонка 5)",
+    "extraDistractors": [
+     "в эту субботу (колонка 6)",
+     "в этот воскресенье (колонка 7)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-005": {
+  "word": "Friday",
+  "cases": [
+   {
+    "expected": "every Friday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждую пятницу (день №5)",
+    "wrong": "every Saturday",
+    "wrongMeaning": "каждую субботу (день №6)",
+    "extraDistractors": [
+     "каждый воскресенье (день №7)",
+     "каждый понедельник (день №1)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Friday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в пятницу (день №5)",
+    "wrong": "on Saturday",
+    "wrongMeaning": "в субботу (день №6)",
+    "extraDistractors": [
+     "в воскресенье (день №7)",
+     "в понедельник (день №1)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Friday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в эту пятницу (колонка 5)",
+    "wrong": "this Saturday",
+    "wrongMeaning": "в эту субботу (колонка 6)",
+    "extraDistractors": [
+     "в этот воскресенье (колонка 7)",
+     "в этот понедельник (колонка 1)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-006": {
+  "word": "Saturday",
+  "cases": [
+   {
+    "expected": "every Saturday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждую субботу (день №6)",
+    "wrong": "every Sunday",
+    "wrongMeaning": "каждый воскресенье (день №7)",
+    "extraDistractors": [
+     "каждый понедельник (день №1)",
+     "каждый вторник (день №2)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Saturday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в субботу (день №6)",
+    "wrong": "on Sunday",
+    "wrongMeaning": "в воскресенье (день №7)",
+    "extraDistractors": [
+     "в понедельник (день №1)",
+     "в вторник (день №2)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Saturday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в эту субботу (колонка 6)",
+    "wrong": "this Sunday",
+    "wrongMeaning": "в этот воскресенье (колонка 7)",
+    "extraDistractors": [
+     "в этот понедельник (колонка 1)",
+     "в этот вторник (колонка 2)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C01-007": {
+  "word": "Sunday",
+  "cases": [
+   {
+    "expected": "every Sunday",
+    "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
+    "meaning": "каждый воскресенье (день №7)",
+    "wrong": "every Monday",
+    "wrongMeaning": "каждый понедельник (день №1)",
+    "extraDistractors": [
+     "каждый вторник (день №2)",
+     "каждую среду (день №3)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "on Sunday",
+    "scene": "Назначение встречи: нумерация дней с понедельника",
+    "meaning": "в воскресенье (день №7)",
+    "wrong": "on Monday",
+    "wrongMeaning": "в понедельник (день №1)",
+    "extraDistractors": [
+     "в вторник (день №2)",
+     "в среду (день №3)"
+    ],
+    "lexical": [
+     "L-C03-004"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this Sunday",
+    "scene": "Календарь текущей недели: понедельник в первой колонке",
+    "meaning": "в этот воскресенье (колонка 7)",
+    "wrong": "this Monday",
+    "wrongMeaning": "в этот понедельник (колонка 1)",
+    "extraDistractors": [
+     "в этот вторник (колонка 2)",
+     "в эту среду (колонка 3)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-001": {
+  "word": "January",
+  "cases": [
+   {
+    "expected": "every January",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый январь (месяц №1)",
+    "wrong": "every February",
+    "wrongMeaning": "каждый февраль (месяц №2)",
+    "extraDistractors": [
+     "каждый март (месяц №3)",
+     "каждый апрель (месяц №4)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in January",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в январе (месяц №1)",
+    "wrong": "in February",
+    "wrongMeaning": "в феврале (месяц №2)",
+    "extraDistractors": [
+     "в марте (месяц №3)",
+     "в апреле (месяц №4)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this January",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом январе (месяц №1)",
+    "wrong": "this February",
+    "wrongMeaning": "в этом феврале (месяц №2)",
+    "extraDistractors": [
+     "в этом марте (месяц №3)",
+     "в этом апреле (месяц №4)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-002": {
+  "word": "February",
+  "cases": [
+   {
+    "expected": "every February",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый февраль (месяц №2)",
+    "wrong": "every March",
+    "wrongMeaning": "каждый март (месяц №3)",
+    "extraDistractors": [
+     "каждый апрель (месяц №4)",
+     "каждый май (месяц №5)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in February",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в феврале (месяц №2)",
+    "wrong": "in March",
+    "wrongMeaning": "в марте (месяц №3)",
+    "extraDistractors": [
+     "в апреле (месяц №4)",
+     "в мае (месяц №5)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this February",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом феврале (месяц №2)",
+    "wrong": "this March",
+    "wrongMeaning": "в этом марте (месяц №3)",
+    "extraDistractors": [
+     "в этом апреле (месяц №4)",
+     "в этом мае (месяц №5)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-003": {
+  "word": "March",
+  "cases": [
+   {
+    "expected": "every March",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый март (месяц №3)",
+    "wrong": "every April",
+    "wrongMeaning": "каждый апрель (месяц №4)",
+    "extraDistractors": [
+     "каждый май (месяц №5)",
+     "каждый июнь (месяц №6)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in March",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в марте (месяц №3)",
+    "wrong": "in April",
+    "wrongMeaning": "в апреле (месяц №4)",
+    "extraDistractors": [
+     "в мае (месяц №5)",
+     "в июне (месяц №6)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this March",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом марте (месяц №3)",
+    "wrong": "this April",
+    "wrongMeaning": "в этом апреле (месяц №4)",
+    "extraDistractors": [
+     "в этом мае (месяц №5)",
+     "в этом июне (месяц №6)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-004": {
+  "word": "April",
+  "cases": [
+   {
+    "expected": "every April",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый апрель (месяц №4)",
+    "wrong": "every May",
+    "wrongMeaning": "каждый май (месяц №5)",
+    "extraDistractors": [
+     "каждый июнь (месяц №6)",
+     "каждый июль (месяц №7)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in April",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в апреле (месяц №4)",
+    "wrong": "in May",
+    "wrongMeaning": "в мае (месяц №5)",
+    "extraDistractors": [
+     "в июне (месяц №6)",
+     "в июле (месяц №7)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this April",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом апреле (месяц №4)",
+    "wrong": "this May",
+    "wrongMeaning": "в этом мае (месяц №5)",
+    "extraDistractors": [
+     "в этом июне (месяц №6)",
+     "в этом июле (месяц №7)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-005": {
+  "word": "May",
+  "cases": [
+   {
+    "expected": "every May",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый май (месяц №5)",
+    "wrong": "every June",
+    "wrongMeaning": "каждый июнь (месяц №6)",
+    "extraDistractors": [
+     "каждый июль (месяц №7)",
+     "каждый август (месяц №8)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in May",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в мае (месяц №5)",
+    "wrong": "in June",
+    "wrongMeaning": "в июне (месяц №6)",
+    "extraDistractors": [
+     "в июле (месяц №7)",
+     "в августе (месяц №8)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this May",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом мае (месяц №5)",
+    "wrong": "this June",
+    "wrongMeaning": "в этом июне (месяц №6)",
+    "extraDistractors": [
+     "в этом июле (месяц №7)",
+     "в этом августе (месяц №8)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-006": {
+  "word": "June",
+  "cases": [
+   {
+    "expected": "every June",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый июнь (месяц №6)",
+    "wrong": "every July",
+    "wrongMeaning": "каждый июль (месяц №7)",
+    "extraDistractors": [
+     "каждый август (месяц №8)",
+     "каждый сентябрь (месяц №9)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in June",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в июне (месяц №6)",
+    "wrong": "in July",
+    "wrongMeaning": "в июле (месяц №7)",
+    "extraDistractors": [
+     "в августе (месяц №8)",
+     "в сентябре (месяц №9)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this June",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом июне (месяц №6)",
+    "wrong": "this July",
+    "wrongMeaning": "в этом июле (месяц №7)",
+    "extraDistractors": [
+     "в этом августе (месяц №8)",
+     "в этом сентябре (месяц №9)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-007": {
+  "word": "July",
+  "cases": [
+   {
+    "expected": "every July",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый июль (месяц №7)",
+    "wrong": "every August",
+    "wrongMeaning": "каждый август (месяц №8)",
+    "extraDistractors": [
+     "каждый сентябрь (месяц №9)",
+     "каждый октябрь (месяц №10)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in July",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в июле (месяц №7)",
+    "wrong": "in August",
+    "wrongMeaning": "в августе (месяц №8)",
+    "extraDistractors": [
+     "в сентябре (месяц №9)",
+     "в октябре (месяц №10)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this July",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом июле (месяц №7)",
+    "wrong": "this August",
+    "wrongMeaning": "в этом августе (месяц №8)",
+    "extraDistractors": [
+     "в этом сентябре (месяц №9)",
+     "в этом октябре (месяц №10)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-008": {
+  "word": "August",
+  "cases": [
+   {
+    "expected": "every August",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый август (месяц №8)",
+    "wrong": "every September",
+    "wrongMeaning": "каждый сентябрь (месяц №9)",
+    "extraDistractors": [
+     "каждый октябрь (месяц №10)",
+     "каждый ноябрь (месяц №11)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in August",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в августе (месяц №8)",
+    "wrong": "in September",
+    "wrongMeaning": "в сентябре (месяц №9)",
+    "extraDistractors": [
+     "в октябре (месяц №10)",
+     "в ноябре (месяц №11)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this August",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом августе (месяц №8)",
+    "wrong": "this September",
+    "wrongMeaning": "в этом сентябре (месяц №9)",
+    "extraDistractors": [
+     "в этом октябре (месяц №10)",
+     "в этом ноябре (месяц №11)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-009": {
+  "word": "September",
+  "cases": [
+   {
+    "expected": "every September",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый сентябрь (месяц №9)",
+    "wrong": "every October",
+    "wrongMeaning": "каждый октябрь (месяц №10)",
+    "extraDistractors": [
+     "каждый ноябрь (месяц №11)",
+     "каждый декабрь (месяц №12)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in September",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в сентябре (месяц №9)",
+    "wrong": "in October",
+    "wrongMeaning": "в октябре (месяц №10)",
+    "extraDistractors": [
+     "в ноябре (месяц №11)",
+     "в декабре (месяц №12)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this September",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом сентябре (месяц №9)",
+    "wrong": "this October",
+    "wrongMeaning": "в этом октябре (месяц №10)",
+    "extraDistractors": [
+     "в этом ноябре (месяц №11)",
+     "в этом декабре (месяц №12)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-010": {
+  "word": "October",
+  "cases": [
+   {
+    "expected": "every October",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый октябрь (месяц №10)",
+    "wrong": "every November",
+    "wrongMeaning": "каждый ноябрь (месяц №11)",
+    "extraDistractors": [
+     "каждый декабрь (месяц №12)",
+     "каждый январь (месяц №1)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in October",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в октябре (месяц №10)",
+    "wrong": "in November",
+    "wrongMeaning": "в ноябре (месяц №11)",
+    "extraDistractors": [
+     "в декабре (месяц №12)",
+     "в январе (месяц №1)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this October",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом октябре (месяц №10)",
+    "wrong": "this November",
+    "wrongMeaning": "в этом ноябре (месяц №11)",
+    "extraDistractors": [
+     "в этом декабре (месяц №12)",
+     "в этом январе (месяц №1)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-011": {
+  "word": "November",
+  "cases": [
+   {
+    "expected": "every November",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый ноябрь (месяц №11)",
+    "wrong": "every December",
+    "wrongMeaning": "каждый декабрь (месяц №12)",
+    "extraDistractors": [
+     "каждый январь (месяц №1)",
+     "каждый февраль (месяц №2)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in November",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в ноябре (месяц №11)",
+    "wrong": "in December",
+    "wrongMeaning": "в декабре (месяц №12)",
+    "extraDistractors": [
+     "в январе (месяц №1)",
+     "в феврале (месяц №2)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this November",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом ноябре (месяц №11)",
+    "wrong": "this December",
+    "wrongMeaning": "в этом декабре (месяц №12)",
+    "extraDistractors": [
+     "в этом январе (месяц №1)",
+     "в этом феврале (месяц №2)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C02-012": {
+  "word": "December",
+  "cases": [
+   {
+    "expected": "every December",
+    "scene": "Годовой календарь: ежегодное событие, январь — месяц №1",
+    "meaning": "каждый декабрь (месяц №12)",
+    "wrong": "every January",
+    "wrongMeaning": "каждый январь (месяц №1)",
+    "extraDistractors": [
+     "каждый февраль (месяц №2)",
+     "каждый март (месяц №3)"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "in December",
+    "scene": "Месячный отчёт: укажи, когда происходило событие",
+    "meaning": "в декабре (месяц №12)",
+    "wrong": "in January",
+    "wrongMeaning": "в январе (месяц №1)",
+    "extraDistractors": [
+     "в феврале (месяц №2)",
+     "в марте (месяц №3)"
+    ],
+    "lexical": [
+     "L-C03-005"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this December",
+    "scene": "Анкета о событии текущего года: номер месяца в дате",
+    "meaning": "в этом декабре (месяц №12)",
+    "wrong": "this January",
+    "wrongMeaning": "в этом январе (месяц №1)",
+    "extraDistractors": [
+     "в этом феврале (месяц №2)",
+     "в этом марте (месяц №3)"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E02-009": {
+  "word": "too",
+  "cases": [
+   {
+    "expected": "too expensive",
+    "scene": "Цена выше допустимого",
+    "meaning": "слишком дорого",
+    "wrong": "very expensive",
+    "wrongMeaning": "очень дорого, не обязательно сверх допустимого",
+    "extraDistractors": [
+     "недостаточно дорого",
+     "дёшево"
+    ],
+    "lexical": [
+     "L-K08-011"
+    ],
+    "grammar": [
+     "G51.too"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "too heavy",
+    "scene": "Вес багажа превышает допустимый",
+    "meaning": "слишком тяжёлый",
+    "wrong": "very heavy",
+    "wrongMeaning": "очень тяжёлый, не обязательно сверх допустимого",
+    "extraDistractors": [
+     "достаточно лёгкий",
+     "слишком лёгкий"
+    ],
+    "lexical": [
+     "L-U04-002"
+    ],
+    "grammar": [
+     "G51.too"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "too hot",
+    "scene": "Температура кофе выше желаемой",
+    "meaning": "слишком горячий",
+    "wrong": "very hot",
+    "wrongMeaning": "очень горячий, не обязательно сверх желаемого",
+    "extraDistractors": [
+     "слишком холодный",
+     "достаточно тёплый"
+    ],
+    "lexical": [
+     "L-U04-003"
+    ],
+    "grammar": [
+     "G51.too"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K10-006": {
+  "word": "again",
+  "cases": [
+   {
+    "expected": "call again",
+    "scene": "Разговор: просьба повторно позвонить",
+    "meaning": "позвоните снова",
+    "wrong": "call later",
+    "wrongMeaning": "позвоните позже",
+    "extraDistractors": [
+     "не звоните",
+     "подождите"
+    ],
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "open the door again",
+    "scene": "Дверь: повторное действие",
+    "meaning": "откройте дверь снова",
+    "wrong": "close the door",
+    "wrongMeaning": "закройте дверь",
+    "extraDistractors": [
+     "откройте окно снова",
+     "откройте дверь позже"
+    ],
+    "lexical": [
+     "L-K02-024",
+     "L-A02-007",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "check the ticket again",
+    "scene": "Билет: повторная сверка",
+    "meaning": "проверьте билет снова",
+    "wrong": "check the ticket later",
+    "wrongMeaning": "проверьте билет позже",
+    "extraDistractors": [
+     "проверьте паспорт снова",
+     "отмените билет"
+    ],
+    "lexical": [
+     "L-E01-005",
+     "L-A02-007",
+     "L-P01-003"
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K10-007": {
+  "word": "slowly",
+  "cases": [
+   {
+    "expected": "speak slowly",
+    "scene": "Разговор: темп речи",
+    "meaning": "говорите медленно",
+    "wrong": "speak quickly",
+    "wrongMeaning": "говорите быстро",
+    "extraDistractors": [
+     "говорите громко",
+     "говорите снова"
+    ],
+    "lexical": [
+     "L-K09-010"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "I walk slowly",
+    "scene": "Движение пешком",
+    "meaning": "я иду медленно",
+    "wrong": "I walk quickly",
+    "wrongMeaning": "я иду быстро",
+    "extraDistractors": [
+     "ты идёшь медленно",
+     "я бегу"
+    ],
+    "lexical": [
+     "L-P06-001",
+     "L-K09-011"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "I read slowly",
+    "scene": "Темп чтения",
+    "meaning": "я читаю медленно",
+    "wrong": "I read quickly",
+    "wrongMeaning": "я читаю быстро",
+    "extraDistractors": [
+     "ты читаешь медленно",
+     "я пишу медленно"
+    ],
+    "lexical": [
+     "L-P06-001",
+     "L-K09-008"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K10-008": {
+  "word": "together",
+  "cases": [
+   {
+    "expected": "we work together",
+    "scene": "Совместная работа двух знакомых",
+    "meaning": "мы работаем вместе",
+    "wrong": "we work alone",
+    "wrongMeaning": "мы работаем по отдельности",
+    "extraDistractors": [
+     "мы отдыхаем вместе",
+     "они работают вместе"
+    ],
+    "lexical": [
+     "L-A01-005",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "we cook together",
+    "scene": "Совместное приготовление ужина",
+    "meaning": "мы готовим вместе",
+    "wrong": "we cook alone",
+    "wrongMeaning": "мы готовим по отдельности",
+    "extraDistractors": [
+     "мы едим вместе",
+     "они готовят вместе"
+    ],
+    "lexical": [
+     "L-A01-005",
+     "L-K09-014"
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "we travel together",
+    "scene": "Совместная поездка",
+    "meaning": "мы путешествуем вместе",
+    "wrong": "we travel alone",
+    "wrongMeaning": "мы путешествуем по отдельности",
+    "extraDistractors": [
+     "мы работаем вместе",
+     "они путешествуют вместе"
+    ],
+    "lexical": [
+     "L-A01-005",
+     "L-K09-019"
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K11-005": {
+  "word": "very",
+  "cases": [
+   {
+    "expected": "very big",
+    "scene": "Размер: высокая степень признака",
+    "meaning": "очень большой",
+    "wrong": "too big",
+    "wrongMeaning": "слишком большой",
+    "extraDistractors": [
+     "довольно большой",
+     "очень маленький"
+    ],
+    "lexical": [
+     "L-K08-013"
+    ],
+    "grammar": [
+     "G21.attr"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "very cold",
+    "scene": "Температура: высокая степень признака",
+    "meaning": "очень холодный",
+    "wrong": "too cold",
+    "wrongMeaning": "слишком холодный",
+    "extraDistractors": [
+     "довольно холодный",
+     "очень горячий"
+    ],
+    "lexical": [
+     "L-Z01-001"
+    ],
+    "grammar": [
+     "G21.attr"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "very good",
+    "scene": "Оценка: высокая степень признака",
+    "meaning": "очень хороший",
+    "wrong": "quite good",
+    "wrongMeaning": "довольно хороший",
+    "extraDistractors": [
+     "плохой",
+     "достаточно хороший"
+    ],
+    "lexical": [
+     "L-K08-018"
+    ],
+    "grammar": [
+     "G21.attr"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-U02-016": {
+  "word": "outside",
+  "cases": [
+   {
+    "expected": "wait outside",
+    "scene": "Место ожидания вне здания",
+    "meaning": "ждите снаружи",
+    "wrong": "wait inside",
+    "wrongMeaning": "ждите внутри",
+    "extraDistractors": [
+     "ждите здесь",
+     "ждите позже"
+    ],
+    "lexical": [
+     "L-K02-021"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "I walk outside",
+    "scene": "Прогулка вне помещения",
+    "meaning": "я гуляю на улице",
+    "wrong": "I walk inside",
+    "wrongMeaning": "я хожу внутри помещения",
+    "extraDistractors": [
+     "ты гуляешь на улице",
+     "я работаю на улице"
+    ],
+    "lexical": [
+     "L-P06-001",
+     "L-K09-011"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "leave the bag outside",
+    "scene": "Место для сумки вне здания",
+    "meaning": "оставьте сумку снаружи",
+    "wrong": "leave the bag inside",
+    "wrongMeaning": "оставьте сумку внутри",
+    "extraDistractors": [
+     "оставьте ключ снаружи",
+     "возьмите сумку"
+    ],
+    "lexical": [
+     "L-K09-021",
+     "L-A02-007",
+     "L-P04-002"
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-U02-017": {
+  "word": "inside",
+  "cases": [
+   {
+    "expected": "stay inside",
+    "scene": "Нахождение внутри дома",
+    "meaning": "оставайтесь внутри",
+    "wrong": "stay outside",
+    "wrongMeaning": "оставайтесь снаружи",
+    "extraDistractors": [
+     "оставайтесь здесь",
+     "идите домой"
+    ],
+    "lexical": [
+     "L-K09-018"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "wait inside",
+    "scene": "Вокзал: место ожидания внутри",
+    "meaning": "ждите внутри",
+    "wrong": "wait outside",
+    "wrongMeaning": "ждите снаружи",
+    "extraDistractors": [
+     "ждите позже",
+     "идите домой"
+    ],
+    "lexical": [
+     "L-K02-021"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "leave the key inside",
+    "scene": "Помещение: место для ключа внутри",
+    "meaning": "оставьте ключ внутри",
+    "wrong": "leave the key outside",
+    "wrongMeaning": "оставьте ключ снаружи",
+    "extraDistractors": [
+     "оставьте сумку внутри",
+     "возьмите ключ"
+    ],
+    "lexical": [
+     "L-K09-021",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-004": {
+  "word": "morning",
+  "cases": [
+   {
+    "expected": "in the morning",
+    "scene": "Распорядок до полудня",
+    "meaning": "утром",
+    "wrong": "in the evening",
+    "wrongMeaning": "вечером",
+    "extraDistractors": [
+     "днём",
+     "ночью"
+    ],
+    "lexical": [
+     "L-C03-005",
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this morning",
+    "scene": "Сегодняшний завтрак",
+    "meaning": "сегодня утром",
+    "wrong": "this afternoon",
+    "wrongMeaning": "сегодня днём",
+    "extraDistractors": [
+     "сегодня вечером",
+     "прошлой ночью"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "every morning",
+    "scene": "Ежедневный утренний распорядок",
+    "meaning": "каждое утро",
+    "wrong": "every night",
+    "wrongMeaning": "каждую ночь",
+    "extraDistractors": [
+     "каждый вечер",
+     "каждый день после полудня"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-005": {
+  "word": "afternoon",
+  "cases": [
+   {
+    "expected": "in the afternoon",
+    "scene": "Распорядок после полудня",
+    "meaning": "днём после полудня",
+    "wrong": "in the morning",
+    "wrongMeaning": "утром",
+    "extraDistractors": [
+     "вечером",
+     "ночью"
+    ],
+    "lexical": [
+     "L-C03-005",
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this afternoon",
+    "scene": "После сегодняшнего обеда",
+    "meaning": "сегодня днём после полудня",
+    "wrong": "this evening",
+    "wrongMeaning": "сегодня вечером",
+    "extraDistractors": [
+     "сегодня утром",
+     "прошлой ночью"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "every afternoon",
+    "scene": "Регулярная встреча в 15:00",
+    "meaning": "каждый день после полудня",
+    "wrong": "every morning",
+    "wrongMeaning": "каждое утро",
+    "extraDistractors": [
+     "каждый вечер",
+     "каждую ночь"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-006": {
+  "word": "evening",
+  "cases": [
+   {
+    "expected": "in the evening",
+    "scene": "После рабочего дня",
+    "meaning": "вечером",
+    "wrong": "in the morning",
+    "wrongMeaning": "утром",
+    "extraDistractors": [
+     "днём",
+     "ночью"
+    ],
+    "lexical": [
+     "L-C03-005",
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this evening",
+    "scene": "Сегодняшний ужин",
+    "meaning": "сегодня вечером",
+    "wrong": "this afternoon",
+    "wrongMeaning": "сегодня днём",
+    "extraDistractors": [
+     "сегодня утром",
+     "прошлой ночью"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "every evening",
+    "scene": "Регулярная встреча в 19:00",
+    "meaning": "каждый вечер",
+    "wrong": "every morning",
+    "wrongMeaning": "каждое утро",
+    "extraDistractors": [
+     "каждую ночь",
+     "каждый день после полудня"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-008": {
+  "word": "week",
+  "cases": [
+   {
+    "expected": "one week",
+    "scene": "Единица длительности: семь дней",
+    "meaning": "ровно одна неделя",
+    "wrong": "one day",
+    "wrongMeaning": "один день",
+    "extraDistractors": [
+     "один месяц",
+     "один год"
+    ],
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this week",
+    "scene": "Календарь с понедельника по воскресенье",
+    "meaning": "эта неделя",
+    "wrong": "this month",
+    "wrongMeaning": "этот месяц",
+    "extraDistractors": [
+     "следующая неделя",
+     "прошлая неделя"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "next week",
+    "scene": "Следующий период недельного расписания",
+    "meaning": "следующая неделя",
+    "wrong": "next year",
+    "wrongMeaning": "следующий год",
+    "extraDistractors": [
+     "эта неделя",
+     "прошлая неделя"
+    ],
+    "lexical": [
+     "L-Z01-005"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-009": {
+  "word": "month",
+  "cases": [
+   {
+    "expected": "one month",
+    "scene": "Единица длительности: одна двенадцатая года",
+    "meaning": "ровно один месяц",
+    "wrong": "one year",
+    "wrongMeaning": "один год",
+    "extraDistractors": [
+     "одна неделя",
+     "один день"
+    ],
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this month",
+    "scene": "Календарь: от первого числа до следующего первого",
+    "meaning": "этот месяц",
+    "wrong": "this week",
+    "wrongMeaning": "эта неделя",
+    "extraDistractors": [
+     "следующий месяц",
+     "прошлый месяц"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "every month",
+    "scene": "Регулярный платёж за аренду",
+    "meaning": "каждый месяц",
+    "wrong": "every day",
+    "wrongMeaning": "каждый день",
+    "extraDistractors": [
+     "каждую неделю",
+     "каждый год"
+    ],
+    "lexical": [
+     "L-K11-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-010": {
+  "word": "year",
+  "cases": [
+   {
+    "expected": "one year",
+    "scene": "Длительность: двенадцать месяцев",
+    "meaning": "ровно один год",
+    "wrong": "one month",
+    "wrongMeaning": "один месяц",
+    "extraDistractors": [
+     "одна неделя",
+     "один день"
+    ],
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "this year",
+    "scene": "Календарь от января до декабря",
+    "meaning": "этот год",
+    "wrong": "this month",
+    "wrongMeaning": "этот месяц",
+    "extraDistractors": [
+     "следующий год",
+     "прошлый год"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "next year",
+    "scene": "План обучения на следующий год",
+    "meaning": "следующий год",
+    "wrong": "next week",
+    "wrongMeaning": "следующая неделя",
+    "extraDistractors": [
+     "этот год",
+     "прошлый год"
+    ],
+    "lexical": [
+     "L-Z01-005"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K06-011": {
+  "word": "minute",
+  "cases": [
+   {
+    "expected": "one minute",
+    "scene": "Единица длительности: шестьдесят секунд",
+    "meaning": "ровно одна минута",
+    "wrong": "one hour",
+    "wrongMeaning": "один час",
+    "extraDistractors": [
+     "одна секунда",
+     "один день"
+    ],
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "a minute",
+    "scene": "Короткое ожидание",
+    "meaning": "одна минута",
+    "wrong": "a day",
+    "wrongMeaning": "один день",
+    "extraDistractors": [
+     "один час",
+     "одна неделя"
+    ],
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "for a minute",
+    "scene": "Таймер длительности",
+    "meaning": "в течение одной минуты",
+    "wrong": "for an hour",
+    "wrongMeaning": "в течение часа",
+    "extraDistractors": [
+     "в течение дня",
+     "в течение недели"
+    ],
+    "lexical": [
+     "L-B01-001",
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-A04-011": {
+  "word": "hour",
+  "cases": [
+   {
+    "expected": "an hour",
+    "scene": "Ожидание длится 60 минут",
+    "meaning": "один час",
+    "wrong": "a minute",
+    "wrongMeaning": "одна минута",
+    "extraDistractors": [
+     "один день",
+     "одна неделя"
+    ],
+    "lexical": [
+     "L-A02-006"
+    ],
+    "grammar": [
+     "G07.an"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "one hour",
+    "scene": "Длительность полёта: ровно 60 минут",
+    "meaning": "ровно один час",
+    "wrong": "one day",
+    "wrongMeaning": "один день",
+    "extraDistractors": [
+     "одна минута",
+     "одна неделя"
+    ],
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "for an hour",
+    "scene": "Период работы по расписанию",
+    "meaning": "в течение часа",
+    "wrong": "for a day",
+    "wrongMeaning": "в течение дня",
+    "extraDistractors": [
+     "в течение минуты",
+     "в течение недели"
+    ],
+    "lexical": [
+     "L-B01-001",
+     "L-A02-006"
+    ],
+    "grammar": [
+     "G07.an"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-K11-008": {
+  "word": "weekend",
+  "cases": [
+   {
+    "expected": "this weekend",
+    "scene": "Календарь: текущие суббота и воскресенье",
+    "meaning": "эти выходные",
+    "wrong": "this week",
+    "wrongMeaning": "эта неделя",
+    "extraDistractors": [
+     "следующие выходные",
+     "прошлые выходные"
+    ],
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "next weekend",
+    "scene": "План после следующей рабочей недели",
+    "meaning": "следующие выходные",
+    "wrong": "next month",
+    "wrongMeaning": "следующий месяц",
+    "extraDistractors": [
+     "прошлые выходные",
+     "эта неделя"
+    ],
+    "lexical": [
+     "L-Z01-005"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "last weekend",
+    "scene": "Два выходных дня предыдущей недели",
+    "meaning": "прошлые выходные",
+    "wrong": "last night",
+    "wrongMeaning": "прошлая ночь",
+    "extraDistractors": [
+     "следующие выходные",
+     "эти выходные"
+    ],
+    "lexical": [
+     "L-Z01-004"
+    ],
+    "grammar": [],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
  }
 };
 const fixedLexicalReviews={
@@ -6602,7 +10264,7 @@ export function makePriorityLexicalReference(source,map,route,model){
     if(ch==='W'&&input.actualTyping===true)answer=norm(input.text);
     if(ch==='S'&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
     if(answer){
-     if(k.accepted.some(x=>norm(x)===answer)){semantic='correct';targetForm='correct';}
+     if(k.accepted.some(x=>norm(x)===answer)){semantic='correct';const calendarWriting=ch==='W'&&/^L-C0[12]-/.test(t.target.id);const literal=String(input.text??'').normalize('NFKC').replace(/’/g,"'").trim();targetForm=calendarWriting&&!literal.includes(t.target.form)?'incorrect':'correct';}
      else if(k.meaningAlternatives.some(x=>norm(x)===answer)){semantic='correct';targetForm='incorrect';}
      else if(k.wrong.some(x=>norm(x)===answer)){semantic='incorrect';targetForm='incorrect';}
      else if(input.semanticReviewVerified===true&&input.semanticReviewTaskId===id&&['correct','incorrect'].includes(input.semantic)){semantic=input.semantic;targetForm='incorrect';}
