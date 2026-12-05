@@ -86,7 +86,49 @@ function advance(t,state,event){
  const value=event.kind==='restriction_unknown'?'Состав неизвестен, заказ не сделан':event.kind==='safe_cancel'?'Заказ отменён; еда не заказана':event.kind==='skip_bill'?'Счёт отсутствует, оплата не совершалась':event.kind==='safe_abstain'?'Безопасный отказ от действия, медицинское действие отсутствует':t.result.value;
  out.world[t.result.key]={value,via:event.kind};out.completed.push(t.id);return out;
 }
-const checks=[],report=validate(story);checks.push('all source chapter, episode, situation, language and reference identities preserved');
+// Context links describe supported use of the existing episode, not new tasks or credit.
+const links=read('07_STORY_CONTEXT_LINKS.json');
+const dictionary=new Map(read('03_LEXICAL_MAP.json').entries.map(x=>[x.id,x]));
+const standard=new Map([...read('02_MICROSKILLS_R_A1.json').micros,...read('02_MICROSKILLS_A2_B1.json').micros].map(x=>[x.id,x]));
+function validateContextLinks(s,m){
+ const episodeList=s.chapters.flatMap(c=>c.episodes.map(e=>({...e,optional:c.optional})));
+ const byEpisode=new Map(episodeList.map((e,i)=>[e.id,{...e,index:i}]));
+ const all=kind=>new Map(episodeList.flatMap(e=>e.learning[kind].filter(t=>t.activation==='supported_source_context_no_direct_reference').map(t=>[t.id,{...t,episode:e.id}])));
+ const expectedLex=all('lexical'),expectedGrammar=all('grammar');
+ const seenLex=new Set(),seenGrammar=new Set();
+ const uniqueFields=(o,fields)=>eq(sorted(Object.keys(o)),sorted(fields));
+ const checkContext=(g,t,source)=>{const a=byEpisode.get(t.introductionEpisode),b=byEpisode.get(g.episode);assert(a&&b&&b.steps.some(z=>z.id===g.step)&&nonempty(g.cue));eq(t.introductionEpisode,source.episode);assert(a.index<=b.index,'context before introduction');eq(a.optional,b.optional);};
+ for(const g of m.groups){
+  uniqueFields(g,['sourceContext','sourceGroup','episode','step','cue','targets']);
+  assert(g.targets.length>0);
+  for(const t of g.targets){
+   uniqueFields(t,['key','headword','meaningRu','introductionEpisode']);
+   const source=expectedLex.get(t.key),word=lex.get(t.key),definition=dictionary.get(t.key);
+   assert(source&&word&&definition&&!seenLex.has(t.key),'missing or duplicated source lexical target');seenLex.add(t.key);
+   eq(t.headword,word.forms[0]);eq(t.meaningRu,definition.meaningRu);eq(g.sourceContext,source.sourceContext);eq(g.sourceGroup,word.group);checkContext(g,t,source);
+   eq(source.credit,'training_only_no_independent_evidence');
+  }
+ }
+ for(const g of m.grammarGroups){
+  uniqueFields(g,['episode','step','cue','targets']);
+  assert(g.targets.length>0);
+  for(const t of g.targets){
+   uniqueFields(t,['id','introductionEpisode','sourcePurpose','sourceExample','channels','scope']);
+   const source=expectedGrammar.get(t.id),original=standard.get(t.id);
+   assert(source&&original&&!seenGrammar.has(t.id),'missing or duplicated source grammar target');seenGrammar.add(t.id);
+   eq(t.sourcePurpose,source.sourcePurpose);eq(t.sourceExample,original.example);eq(t.channels,source.channels);eq(t.scope,source.scope);
+   checkContext(g,t,source);eq(source.credit,'training_only_no_independent_evidence');
+  }
+ }
+ eq(sorted(seenLex),sorted(expectedLex.keys()));eq(sorted(seenGrammar),sorted(expectedGrammar.keys()));
+ eq(m.counts,{sourceContextOnlyLexical:expectedLex.size,linked:seenLex.size,pending:0,groups:m.groups.length});
+ eq(m.grammarCounts,{sourceContextOnlyGrammar:expectedGrammar.size,linked:seenGrammar.size,pending:0,groups:m.grammarGroups.length});
+ eq(m.pendingBySourceContext,{});
+ return {linkedLexical:seenLex.size,linkedGrammar:seenGrammar.size,totalContextLinks:seenLex.size+seenGrammar.size,remainingContextOnlyTargets:0,newMandatoryActions:0,independentEvidenceGenerated:0};
+}
+const checks=[],report=validate(story),contextLinks=validateContextLinks(story,links);
+checks.push('all source-context-only targets have existing non-earlier supported checkpoints, exact source meaning/form scope and no independent credit');
+checks.push('all source chapter, episode, situation, language and reference identities preserved');
 const steps=story.chapters.flatMap(c=>c.episodes.flatMap(e=>e.steps)),core=story.chapters.filter(c=>!c.optional).flatMap(c=>c.episodes.flatMap(e=>e.steps));
 function run(list,mode){let state=initial(story);for(const t of list){
  if(mode==='support'){eq(advance(t,state,{kind:'incorrect',resolved:true}),state);eq(advance(t,state,{kind:'unavailable',resolved:true}),state);eq(advance(t,state,{kind:'supported',resolved:false}),state);}
@@ -136,4 +178,13 @@ reject('B1 forced',s=>s.chapters[16].next='CH17');
 reject('assessment as story barrier',s=>s.chapters[16].assessment.anchors[0].storyRequired=true);
 reject('removed food cancellation',s=>delete s.chapters[13].episodes[0].steps[2].branches.priorCancellation);
 reject('lost exit',s=>s.exitPolicy.ids.pop());
-console.log(JSON.stringify({version:'0.44',scope:'educational_story_map_integration_only',...report,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
+function rejectContext(name,mutate){const copy=structuredClone(links);mutate(copy);assert.throws(()=>validateContextLinks(story,copy));negative.push(name);}
+rejectContext('lost contextual lexical target',m=>m.groups[0].targets.pop());
+rejectContext('duplicated contextual grammar target',m=>m.grammarGroups[0].targets.push(structuredClone(m.grammarGroups[0].targets[0])));
+rejectContext('wrong lexical sense',m=>m.groups[0].targets[0].meaningRu='wrong meaning');
+rejectContext('invented contextual situation',m=>m.groups[0].step='FAKE');
+rejectContext('context earlier than exact introduction',m=>{const g=m.grammarGroups.at(-1);g.episode='CH00-E1';g.step='S-TKT-01';});
+rejectContext('B1 context made core',m=>{const g=m.grammarGroups.at(-1);g.episode='CH16-E3';g.step='S-IND-05';});
+rejectContext('changed source grammar channels',m=>m.grammarGroups[0].targets[0].channels=['fake']);
+rejectContext('false context credit',m=>m.groups[0].targets[0].credit='independent');
+console.log(JSON.stringify({version:'0.44',scope:'educational_story_map_integration_only',...report,contextLinks,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
