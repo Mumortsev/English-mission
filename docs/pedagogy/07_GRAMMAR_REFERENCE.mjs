@@ -1,4 +1,4 @@
-// Stage07 reference decisions for existing G03/G04/G05/G22/G23 source rows.
+// Stage07 reference decisions for existing G03/G04/G05/G06/G22/G23 source rows.
 // This is author-design replay, not a production verifier or a new mission bank.
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
@@ -70,7 +70,7 @@ export function makeGrammarReference(early,later,map,route,model){
   const sample=i%3,phase=sample===2?'review':'independent';
   const factKey='G07-fact:'+id+':'+info.fact,contextKey='G07-context:'+id+':'+ch+':'+info.context;
   if(!info.prompt||!info.expected||!info.fact)throw Error('missing semantic contract '+source);
-  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact},delivery:{mode:ch==='S'?'recorded_speech':'authored_text'},checkpoint:null});
+  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact},delivery:{mode:ch==='S'?'recorded_speech':'authored_text'},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
  }
  for(const [id,ns] of Object.entries(names)){
   for(let i=0;i<6;i++){
@@ -88,6 +88,45 @@ export function makeGrammarReference(early,later,map,route,model){
    add(id,ch,i,source.id,source.minimumChapter,{prompt:prompt+' Сообщи состояние или местоположение указанной группы одним утверждением, с полной формой связки.',context:i<2?locations[i]:['после дороги','ответ на приглашение','после пропущенного обеда','сверка местоположения'][i-2],fact:subject+'|'+fact,expected,alternatives:[short[subject]+' '+word,subject+' '+word],wrong:[subject+' are '+(word==='tired'?'hungry':'tired')],lex:[[subjects[subject],subject.toLowerCase()],['L-A01-007','be'],[key,word]],lexicalTarget:{key:'L-A01-007',base:'be',form:'are'}});
   }
  }
+
+ // Existing G06 source obligations, placed in the already designed packing/airport scenes.
+ // Two G06.that W examples duplicated stage02 teaching/transfer; substitute fresh facts within the same IDs.
+ const demonstratives={
+  'G06.this':[
+   ['key','L-P04-004','ключ','CH02-E1','S-PKG-06','Вещи перед вылетом: ключ найден рядом с тобой.'],
+   ['book','L-P04-005','книга','CH02-E2','S-AIR-02','На стойке среди предъявленных вещей лежит твоя книга рядом с тобой.'],
+   ['passport','L-P04-003','паспорт','CH02-E4','S-AIR-07','При сверке вещей после прилёта твой паспорт лежит рядом с тобой.'],
+   ['wallet','L-P05-002','кошелёк','CH02-E1','S-PKG-06','На снимке сборов твой кошелёк находится рядом с тобой.'],
+   ['suitcase','L-P05-001','чемодан','CH02-E2','S-AIR-02','На снимке у стойки твой чемодан находится рядом с тобой.'],
+   ['shirt','L-P05-004','рубашка','CH02-E4','S-AIR-07','На снимке полученных вещей твоя рубашка лежит рядом с тобой.']
+  ],
+  'G06.that':[
+   ['suitcase','L-P05-001','чемодан','CH02-E1','S-PKG-03','Чемодан собеседника стоит в дальнем углу комнаты.'],
+   ['shirt','L-P05-004','рубашка','CH02-E2','S-AIR-02','На стойке вдали видна рубашка собеседника среди его вещей.'],
+   ['ticket','L-P01-003','билет','CH02-E4','S-AIR-07','При сверке вещей после прилёта билет собеседника находится на дальнем столе.'],
+   ['wallet','L-P05-002','кошелёк','CH02-E1','S-PKG-03','На снимке сборов кошелёк собеседника лежит вдали от тебя.'],
+   ['book','L-P04-005','книга','CH02-E2','S-AIR-02','На снимке у стойки книга собеседника находится вдали от тебя.'],
+   ['umbrella','L-K04-001','зонт','CH02-E4','S-AIR-07','На снимке после получения багажа зонт собеседника находится вдали от тебя.']
+  ]
+ };
+ for(const [id,rows] of Object.entries(demonstratives)){
+  for(let i=0;i<rows.length;i++){
+   const ch=i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1));if(!source)throw Error(id);
+   const [word,key,ru,checkpoint,storyStep,scene]=rows[i],near=id==='G06.this',subject=near?'This':'That',owner=near?'my':'your',other=near?'your':'my',expected=subject+' is '+owner+' '+word;
+   const sourceAnswer=norm(source.evaluatorOnly.targetForm);
+   if(sourceAnswer!==norm(expected)&&!(id==='G06.that'&&ch==='W'&&i<5))throw Error('unreviewed G06 source change '+source.id);
+   add(id,ch,i,source.id,source.minimumChapter,{
+    prompt:scene+' '+(ch==='S'?'Скажи собеседнику':'Напиши собеседнику')+' одним утверждением, указывая на предмет и называя владельца. Используй полную форму связки.',
+    context:checkpoint+' / '+storyStep+' / '+(ch==='S'?'разговор':'сообщение')+' / '+ru,
+    fact:(near?'near':'far')+'|'+owner+'|'+word,expected,
+    alternatives:['It is '+owner+' '+word,...(near?[]:["That's "+owner+' '+word])],
+    wrong:[subject+' is '+other+' '+word],
+    lex:[[near?'L-A02-001':'L-A02-002',subject.toLowerCase()],['L-A01-007','is'],[near?'L-P06-003':'L-P06-004',owner],[key,word]],
+    checkpoint,storyStep
+   });
+  }
+ }
+
  for(const [id,rows] of Object.entries(present)){
   for(let i=0;i<6;i++){
    const ch=i<3?'S':'W',j=i%3+1,source=later.targets[id]?.[i];if(!source)throw Error(id);
@@ -104,7 +143,7 @@ export function makeGrammarReference(early,later,map,route,model){
   const first=a.filter(t=>t.phase==='independent'),last=a.find(t=>t.phase==='review');
   if(first.length!==2||!last)throw Error('invalid lifecycle');last.chapter=Math.max(last.chapter,...first.map(t=>t.chapter));last.band=map.chapters[last.chapter].band;
  }
- for(const t of tasks)t.checkpoint=route.chapters[t.chapter].episodes.at(-1).id;
+ for(const t of tasks)t.checkpoint=t.checkpoint??route.chapters[t.chapter].episodes.at(-1).id;
  const entries=new Map(tasks.map(t=>[t.id,t]));if(entries.size!==tasks.length)throw Error('duplicate task');
  function view(id){const t=entries.get(id);return t?{id,visible:structuredClone(t.visible),channels:t.channels}:null;}
  function eligible(t,profile,at,cap,chapter){
