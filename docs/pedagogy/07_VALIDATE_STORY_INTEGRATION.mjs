@@ -126,6 +126,40 @@ function validateContextLinks(s,m){
  eq(m.pendingBySourceContext,{});
  return {linkedLexical:seenLex.size,linkedGrammar:seenGrammar.size,totalContextLinks:seenLex.size+seenGrammar.size,remainingContextOnlyTargets:0,newMandatoryActions:0,independentEvidenceGenerated:0};
 }
+
+const assessmentLinks=read('07_STORY_ASSESSMENT_LINKS.json'),referenceBank=read('07_REFERENCE_OUTCOME_BANK.json');
+function validateAssessmentLinks(s,m){
+ const episodeRank=new Map(),stepRank=new Map(),anchors=new Map();
+ for(const [i,c] of s.chapters.entries()){
+  for(const [j,e] of c.episodes.entries()){const rank=i*100+j;episodeRank.set(e.id,{rank,chapter:i,optional:c.optional});for(const t of e.steps)stepRank.set(t.id,rank);}
+  for(const a of c.assessment.anchors)anchors.set(a.id,a);
+ }
+ const covered=[],cases=[],branches=[];
+ for(const x of m.rows){
+  const o=spec.outcomes.find(o=>o.id===x.outcomeId),a=anchors.get(x.outcomeId),e=episodeRank.get(x.episode);
+  assert(o&&a&&e&&nonempty(x.purpose));eq(x.episode,a.episode);eq(x.chapter,s.chapters[e.chapter].id);eq(x.scope,o.scope);eq(x.credit,o.credit);eq(x.storyRequired,false);
+  assert(x.priorSteps.length>0&&new Set(x.priorSteps).size===x.priorSteps.length&&x.priorSteps.every(id=>stepRank.has(id)&&stepRank.get(id)<=e.rank),x.outcomeId);
+  eq(e.optional,o.band==='B1');
+  const source=referenceBank.contracts.filter(t=>t.outcomeId===o.id),branch=referenceBank.branchCases.filter(t=>t.outcomeId===o.id);
+  eq(x.referenceCaseIds,source.map(t=>t.id));eq(x.branchCaseIds,branch.map(t=>t.id));
+  if(o.credit==='baseline_only'){eq(source.length,0);eq(branch.length,0);}
+  else {eq(source.length,3);eq(new Set(source.map(t=>t.contextKey)).size,3);eq(new Set(source.map(t=>t.factKey)).size,3);}
+  assert([...source,...branch].every(t=>t.chapter<=e.chapter&&t.registryStatus==='reference_only'&&t.authorValidated===true),x.outcomeId);
+  eq(sorted(Object.keys(x)),sorted(['outcomeId','scope','chapter','episode','priorSteps','purpose','referenceCaseIds','branchCaseIds','credit','storyRequired']));
+  covered.push(o.id);cases.push(...x.referenceCaseIds);branches.push(...x.branchCaseIds);
+ }
+ eq(sorted(covered),sorted(spec.outcomes.map(o=>o.id)));eq(sorted(cases),sorted(referenceBank.contracts.map(t=>t.id)));eq(sorted(branches),sorted(referenceBank.branchCases.map(t=>t.id)));
+ return {outcomes:covered.length,independentFamilies:m.rows.filter(x=>x.credit==='independent').length,baselineOnly:m.rows.filter(x=>x.credit==='baseline_only').length,referenceCases:cases.length,branchCases:branches.length,exitRevisits:m.rows.filter(x=>campaign.exits.some(e=>e.outcomeId===x.outcomeId)).length,newMandatoryActions:0};
+}
+const assessmentRoute=validateAssessmentLinks(story,assessmentLinks);
+function rejectAssessment(mutate){const copy=structuredClone(assessmentLinks);mutate(copy);assert.throws(()=>validateAssessmentLinks(story,copy));}
+rejectAssessment(m=>m.rows.pop());
+rejectAssessment(m=>m.rows.find(x=>x.outcomeId==='A201').referenceCaseIds.pop());
+rejectAssessment(m=>m.rows.find(x=>x.outcomeId==='R01').credit='independent');
+rejectAssessment(m=>m.rows.find(x=>x.outcomeId==='R04').priorSteps.push('S-EXT-08'));
+rejectAssessment(m=>m.rows.find(x=>x.outcomeId==='B101').episode='CH16-E3');
+rejectAssessment(m=>m.rows.find(x=>x.outcomeId==='A203').storyRequired=true);
+
 const checks=[],report=validate(story),contextLinks=validateContextLinks(story,links);
 checks.push('all source-context-only targets have existing non-earlier supported checkpoints, exact source meaning/form scope and no independent credit');
 checks.push('all source chapter, episode, situation, language and reference identities preserved');
@@ -187,4 +221,4 @@ rejectContext('context earlier than exact introduction',m=>{const g=m.grammarGro
 rejectContext('B1 context made core',m=>{const g=m.grammarGroups.at(-1);g.episode='CH16-E3';g.step='S-IND-05';});
 rejectContext('changed source grammar channels',m=>m.grammarGroups[0].targets[0].channels=['fake']);
 rejectContext('false context credit',m=>m.groups[0].targets[0].credit='independent');
-console.log(JSON.stringify({version:'0.44',scope:'educational_story_map_integration_only',...report,contextLinks,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.46',scope:'educational_story_map_integration_only',...report,contextLinks,assessmentRoute,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
