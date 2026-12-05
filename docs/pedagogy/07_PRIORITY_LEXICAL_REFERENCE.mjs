@@ -4,6 +4,1270 @@ import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
 
+ "L-A03-008": {
+  "word": "from",
+  "cases": [
+   {
+    "expected": "I am from Spain",
+    "meaning": "Я родом из Испании",
+    "wrong": "I am in Spain",
+    "wrongMeaning": "Я нахожусь в Испании",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "am"
+     }
+    ],
+    "grammar": [
+     "G03.origin"
+    ],
+    "scene": "Знакомство и страна происхождения: передай факт карточки",
+    "recognitionScene": "Знакомство и страна происхождения",
+    "accepted": [
+     "I'm from Spain"
+    ],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я родом из Польши",
+     "Я родом из Канады"
+    ]
+   },
+   {
+    "expected": "I am from Poland",
+    "meaning": "Я родом из Польши",
+    "wrong": "I am in Poland",
+    "wrongMeaning": "Я нахожусь в Польше",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "am"
+     }
+    ],
+    "grammar": [
+     "G03.origin"
+    ],
+    "scene": "Знакомство и страна происхождения: передай факт карточки",
+    "recognitionScene": "Знакомство и страна происхождения",
+    "accepted": [
+     "I'm from Poland"
+    ],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я родом из Испании",
+     "Я родом из Канады"
+    ]
+   },
+   {
+    "expected": "I am from Canada",
+    "meaning": "Я родом из Канады",
+    "wrong": "I am in Canada",
+    "wrongMeaning": "Я нахожусь в Канаде",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "am"
+     }
+    ],
+    "grammar": [
+     "G03.origin"
+    ],
+    "scene": "Знакомство и страна происхождения: передай факт карточки",
+    "recognitionScene": "Знакомство и страна происхождения",
+    "accepted": [
+     "I'm from Canada"
+    ],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я родом из Испании",
+     "Я родом из Польши"
+    ]
+   }
+  ]
+ },
+ "L-H01-007": {
+  "word": "Wi-Fi",
+  "cases": [
+   {
+    "expected": "I need Wi-Fi",
+    "meaning": "Мне нужен вайфай",
+    "wrong": "I need a phone",
+    "wrongMeaning": "Мне нужен телефон",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-P07-001",
+      "form": "need"
+     }
+    ],
+    "grammar": [
+     "G08.need"
+    ],
+    "scene": "Доступ к беспроводной сети: передай факт карточки",
+    "recognitionScene": "Доступ к беспроводной сети",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "У нас есть вайфай",
+     "Можно мне воспользоваться вайфаем?"
+    ]
+   },
+   {
+    "expected": "We have Wi-Fi",
+    "meaning": "У нас есть вайфай",
+    "wrong": "We have a phone",
+    "wrongMeaning": "У нас есть телефон",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-P07-002",
+      "form": "have"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Доступ к беспроводной сети: передай факт карточки",
+    "recognitionScene": "Доступ к беспроводной сети",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мне нужен вайфай",
+     "Можно мне воспользоваться вайфаем?"
+    ]
+   },
+   {
+    "expected": "Can I use Wi-Fi?",
+    "meaning": "Можно мне воспользоваться вайфаем?",
+    "wrong": "Can I use the phone?",
+    "wrongMeaning": "Можно мне воспользоваться телефоном?",
+    "lexical": [
+     {
+      "id": "L-A08-003",
+      "form": "can"
+     },
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K02-030",
+      "form": "use"
+     }
+    ],
+    "grammar": [
+     "G31.permission"
+    ],
+    "scene": "Доступ к беспроводной сети: передай факт карточки",
+    "recognitionScene": "Доступ к беспроводной сети",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мне нужен вайфай",
+     "У нас есть вайфай"
+    ]
+   }
+  ]
+ },
+ "L-C04-001": {
+  "word": "than",
+  "cases": [
+   {
+    "expected": "The price is higher than before",
+    "meaning": "Цена выше, чем раньше",
+    "wrong": "The price is lower than before",
+    "wrongMeaning": "Цена ниже, чем раньше",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-018",
+      "form": "price"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-U04-004",
+      "form": "higher"
+     },
+     {
+      "id": "L-E09-010",
+      "form": "before"
+     }
+    ],
+    "grammar": [
+     "G49.er",
+     "G18.the"
+    ],
+    "scene": "Сравнение двух объектов: передай факт карточки",
+    "recognitionScene": "Сравнение двух объектов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Комната больше кухни",
+     "Поезд дороже автобуса"
+    ]
+   },
+   {
+    "expected": "The room is bigger than the kitchen",
+    "meaning": "Комната больше кухни",
+    "wrong": "The room is smaller than the kitchen",
+    "wrongMeaning": "Комната меньше кухни",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-K08-013",
+      "form": "bigger"
+     },
+     {
+      "id": "L-K04-014",
+      "form": "kitchen"
+     }
+    ],
+    "grammar": [
+     "G49.er",
+     "G18.the"
+    ],
+    "scene": "Сравнение двух объектов: передай факт карточки",
+    "recognitionScene": "Сравнение двух объектов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Цена выше, чем раньше",
+     "Поезд дороже автобуса"
+    ]
+   },
+   {
+    "expected": "The train is more expensive than the bus",
+    "meaning": "Поезд дороже автобуса",
+    "wrong": "The train is cheaper than the bus",
+    "wrongMeaning": "Поезд дешевле автобуса",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-K08-011",
+      "form": "more expensive"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     }
+    ],
+    "grammar": [
+     "G49.more",
+     "G18.the"
+    ],
+    "scene": "Сравнение двух объектов: передай факт карточки",
+    "recognitionScene": "Сравнение двух объектов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Цена выше, чем раньше",
+     "Комната больше кухни"
+    ]
+   }
+  ]
+ },
+ "L-K02-009": {
+  "word": "think",
+  "cases": [
+   {
+    "expected": "I think about the option",
+    "meaning": "Я обдумываю вариант",
+    "wrong": "I ask about the option",
+    "wrongMeaning": "Я спрашиваю о варианте",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U02-002",
+      "form": "about"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E03-007",
+      "form": "option"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Мнение и размышление: передай факт карточки",
+    "recognitionScene": "Мнение и размышление",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я считаю, что это хорошо",
+     "Мы обдумываем маршрут"
+    ]
+   },
+   {
+    "expected": "I think it is good",
+    "meaning": "Я считаю, что это хорошо",
+    "wrong": "I think it is bad",
+    "wrongMeaning": "Я считаю, что это плохо",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A01-003",
+      "form": "it"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-K08-018",
+      "form": "good"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G21.pred"
+    ],
+    "scene": "Мнение и размышление: передай факт карточки",
+    "recognitionScene": "Мнение и размышление",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я обдумываю вариант",
+     "Мы обдумываем маршрут"
+    ]
+   },
+   {
+    "expected": "We think about the route",
+    "meaning": "Мы обдумываем маршрут",
+    "wrong": "We talk about the route",
+    "wrongMeaning": "Мы разговариваем о маршруте",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U02-002",
+      "form": "about"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-041",
+      "form": "route"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Мнение и размышление: передай факт карточки",
+    "recognitionScene": "Мнение и размышление",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я обдумываю вариант",
+     "Я считаю, что это хорошо"
+    ]
+   }
+  ]
+ },
+ "L-U02-002": {
+  "word": "about",
+  "cases": [
+   {
+    "expected": "Talk about the route",
+    "meaning": "Расскажи о маршруте",
+    "wrong": "Talk about the price",
+    "wrongMeaning": "Расскажи о цене",
+    "lexical": [
+     {
+      "id": "L-U01-011",
+      "form": "talk"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-041",
+      "form": "route"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Тема сообщения или разговора: передай факт карточки",
+    "recognitionScene": "Тема сообщения или разговора",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Спроси о работе",
+     "Прочитай о городе"
+    ]
+   },
+   {
+    "expected": "Ask about the job",
+    "meaning": "Спроси о работе",
+    "wrong": "Ask about the room",
+    "wrongMeaning": "Спроси о комнате",
+    "lexical": [
+     {
+      "id": "L-K02-017",
+      "form": "ask"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-002",
+      "form": "job"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Тема сообщения или разговора: передай факт карточки",
+    "recognitionScene": "Тема сообщения или разговора",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Расскажи о маршруте",
+     "Прочитай о городе"
+    ]
+   },
+   {
+    "expected": "Read about the city",
+    "meaning": "Прочитай о городе",
+    "wrong": "Read about the country",
+    "wrongMeaning": "Прочитай о стране",
+    "lexical": [
+     {
+      "id": "L-K09-008",
+      "form": "read"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-002",
+      "form": "city"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Тема сообщения или разговора: передай факт карточки",
+    "recognitionScene": "Тема сообщения или разговора",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Расскажи о маршруте",
+     "Спроси о работе"
+    ]
+   }
+  ]
+ },
+ "L-U02-003": {
+  "word": "up",
+  "cases": [
+   {
+    "expected": "Go up the stairs",
+    "meaning": "Поднимись по лестнице",
+    "wrong": "Go down the stairs",
+    "wrongMeaning": "Спустись по лестнице",
+    "lexical": [
+     {
+      "id": "L-K02-002",
+      "form": "go"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-019",
+      "form": "stairs"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Направление движения и взгляда: передай факт карточки",
+    "recognitionScene": "Направление движения и взгляда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Посмотри вверх",
+     "Иди вверх по дороге"
+    ]
+   },
+   {
+    "expected": "Look up",
+    "meaning": "Посмотри вверх",
+    "wrong": "Look down",
+    "wrongMeaning": "Посмотри вниз",
+    "lexical": [
+     {
+      "id": "L-K02-012",
+      "form": "look"
+     }
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Направление движения и взгляда: передай факт карточки",
+    "recognitionScene": "Направление движения и взгляда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Поднимись по лестнице",
+     "Иди вверх по дороге"
+    ]
+   },
+   {
+    "expected": "Walk up the road",
+    "meaning": "Иди вверх по дороге",
+    "wrong": "Walk down the road",
+    "wrongMeaning": "Иди вниз по дороге",
+    "lexical": [
+     {
+      "id": "L-K09-011",
+      "form": "walk"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-008",
+      "form": "road"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Направление движения и взгляда: передай факт карточки",
+    "recognitionScene": "Направление движения и взгляда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Поднимись по лестнице",
+     "Посмотри вверх"
+    ]
+   }
+  ]
+ },
+ "L-E09-008": {
+  "word": "who",
+  "cases": [
+   {
+    "expected": "The person who helps",
+    "meaning": "Человек, который помогает",
+    "wrong": "The person who waits",
+    "wrongMeaning": "Человек, который ждёт",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K03-012",
+      "form": "person"
+     },
+     {
+      "id": "L-K02-020",
+      "form": "helps"
+     }
+    ],
+    "grammar": [
+     "G79.receptive"
+    ],
+    "scene": "Описание человека по действию: передай факт карточки",
+    "recognitionScene": "Описание человека по действию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Учитель, который звонит",
+     "Друг, который приехал"
+    ]
+   },
+   {
+    "expected": "The teacher who calls",
+    "meaning": "Учитель, который звонит",
+    "wrong": "The teacher who reads",
+    "wrongMeaning": "Учитель, который читает",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-007",
+      "form": "teacher"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "calls"
+     }
+    ],
+    "grammar": [
+     "G79.receptive"
+    ],
+    "scene": "Описание человека по действию: передай факт карточки",
+    "recognitionScene": "Описание человека по действию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Человек, который помогает",
+     "Друг, который приехал"
+    ]
+   },
+   {
+    "expected": "The friend who arrived",
+    "meaning": "Друг, который приехал",
+    "wrong": "The friend who left",
+    "wrongMeaning": "Друг, который уехал",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-004",
+      "form": "friend"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrived"
+     }
+    ],
+    "grammar": [
+     "G79.receptive"
+    ],
+    "scene": "Описание человека по действию: передай факт карточки",
+    "recognitionScene": "Описание человека по действию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Человек, который помогает",
+     "Учитель, который звонит"
+    ]
+   }
+  ]
+ },
+ "L-E09-018": {
+  "word": "happen",
+  "cases": [
+   {
+    "expected": "Did it happen at the hotel?",
+    "meaning": "Это произошло в гостинице?",
+    "wrong": "Did it happen at the station?",
+    "wrongMeaning": "Это произошло на вокзале?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "did"
+     },
+     {
+      "id": "L-A01-003",
+      "form": "it"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G56.question",
+     "G15.at",
+     "G18.the"
+    ],
+    "scene": "Уточнение места прошедшего события: передай факт карточки",
+    "recognitionScene": "Уточнение места прошедшего события",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это произошло в дороге?",
+     "Это произошло на встрече?"
+    ]
+   },
+   {
+    "expected": "Did it happen on the road?",
+    "meaning": "Это произошло в дороге?",
+    "wrong": "Did it happen at home?",
+    "wrongMeaning": "Это произошло дома?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "did"
+     },
+     {
+      "id": "L-A01-003",
+      "form": "it"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-008",
+      "form": "road"
+     }
+    ],
+    "grammar": [
+     "G56.question",
+     "G15.on",
+     "G18.the"
+    ],
+    "scene": "Уточнение места прошедшего события: передай факт карточки",
+    "recognitionScene": "Уточнение места прошедшего события",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это произошло в гостинице?",
+     "Это произошло на встрече?"
+    ]
+   },
+   {
+    "expected": "Did it happen at the meeting?",
+    "meaning": "Это произошло на встрече?",
+    "wrong": "Did it happen at school?",
+    "wrongMeaning": "Это произошло в школе?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "did"
+     },
+     {
+      "id": "L-A01-003",
+      "form": "it"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-025",
+      "form": "meeting"
+     }
+    ],
+    "grammar": [
+     "G56.question",
+     "G15.at",
+     "G18.the"
+    ],
+    "scene": "Уточнение места прошедшего события: передай факт карточки",
+    "recognitionScene": "Уточнение места прошедшего события",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это произошло в гостинице?",
+     "Это произошло в дороге?"
+    ]
+   }
+  ]
+ },
+ "L-U03-040": {
+  "word": "plan",
+  "cases": [
+   {
+    "expected": "A new plan",
+    "meaning": "Новый план",
+    "wrong": "A new idea",
+    "wrongMeaning": "Новая идея",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-K08-016",
+      "form": "new"
+     }
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ],
+    "scene": "Намеченные действия: существительное: передай факт карточки",
+    "recognitionScene": "Намеченные действия: существительное",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Наш план на выходные",
+     "План на день"
+    ]
+   },
+   {
+    "expected": "Our plan for the weekend",
+    "meaning": "Наш план на выходные",
+    "wrong": "Our idea for the weekend",
+    "wrongMeaning": "Наша идея на выходные",
+    "lexical": [
+     {
+      "id": "L-A06-009",
+      "form": "our"
+     },
+     {
+      "id": "L-U06-003",
+      "form": "for"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K11-008",
+      "form": "weekend"
+     }
+    ],
+    "grammar": [
+     "G19.our",
+     "G18.the"
+    ],
+    "scene": "Намеченные действия: существительное: передай факт карточки",
+    "recognitionScene": "Намеченные действия: существительное",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Новый план",
+     "План на день"
+    ]
+   },
+   {
+    "expected": "The plan for the day",
+    "meaning": "План на день",
+    "wrong": "The plan for the week",
+    "wrongMeaning": "План на неделю",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-003",
+      "form": "for"
+     },
+     {
+      "id": "L-C03-027",
+      "form": "day"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Намеченные действия: существительное: передай факт карточки",
+    "recognitionScene": "Намеченные действия: существительное",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Новый план",
+     "Наш план на выходные"
+    ]
+   }
+  ]
+ },
+ "L-U03-051": {
+  "word": "kind",
+  "cases": [
+   {
+    "expected": "What kind of bread?",
+    "meaning": "Какой вид хлеба?",
+    "wrong": "What kind of milk?",
+    "wrongMeaning": "Какой вид молока?",
+    "lexical": [
+     {
+      "id": "L-A03-001",
+      "form": "what"
+     },
+     {
+      "id": "L-R02-005",
+      "form": "of"
+     },
+     {
+      "id": "L-K05-006",
+      "form": "bread"
+     }
+    ],
+    "grammar": [
+     "G13.what"
+    ],
+    "scene": "Разновидность предмета или услуги: передай факт карточки",
+    "recognitionScene": "Разновидность предмета или услуги",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Какой тип автобуса?",
+     "Какой тип комнаты?"
+    ]
+   },
+   {
+    "expected": "What kind of bus?",
+    "meaning": "Какой тип автобуса?",
+    "wrong": "What kind of train?",
+    "wrongMeaning": "Какой тип поезда?",
+    "lexical": [
+     {
+      "id": "L-A03-001",
+      "form": "what"
+     },
+     {
+      "id": "L-R02-005",
+      "form": "of"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     }
+    ],
+    "grammar": [
+     "G13.what"
+    ],
+    "scene": "Разновидность предмета или услуги: передай факт карточки",
+    "recognitionScene": "Разновидность предмета или услуги",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Какой вид хлеба?",
+     "Какой тип комнаты?"
+    ]
+   },
+   {
+    "expected": "What kind of room?",
+    "meaning": "Какой тип комнаты?",
+    "wrong": "What kind of house?",
+    "wrongMeaning": "Какой тип дома?",
+    "lexical": [
+     {
+      "id": "L-A03-001",
+      "form": "what"
+     },
+     {
+      "id": "L-R02-005",
+      "form": "of"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G13.what"
+    ],
+    "scene": "Разновидность предмета или услуги: передай факт карточки",
+    "recognitionScene": "Разновидность предмета или услуги",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Какой вид хлеба?",
+     "Какой тип автобуса?"
+    ]
+   }
+  ]
+ },
+ "L-B01-002": {
+  "word": "since",
+  "cases": [
+   {
+    "expected": "I have lived here since January",
+    "meaning": "Я живу здесь с января",
+    "wrong": "I have lived here since March",
+    "wrongMeaning": "Я живу здесь с марта",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-031",
+      "form": "have"
+     },
+     {
+      "id": "L-Z02-006",
+      "form": "lived"
+     },
+     {
+      "id": "L-A01-008",
+      "form": "here"
+     },
+     {
+      "id": "L-C02-001",
+      "form": "January"
+     }
+    ],
+    "grammar": [
+     "G82.since",
+     "G76.have"
+    ],
+    "scene": "Начальный момент продолжающегося периода: передай факт карточки",
+    "recognitionScene": "Начальный момент продолжающегося периода",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мы работаем здесь с понедельника",
+     "Вы находитесь здесь с декабря"
+    ]
+   },
+   {
+    "expected": "We have worked here since Monday",
+    "meaning": "Мы работаем здесь с понедельника",
+    "wrong": "We have worked here since Friday",
+    "wrongMeaning": "Мы работаем здесь с пятницы",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-031",
+      "form": "have"
+     },
+     {
+      "id": "L-K09-001",
+      "form": "worked"
+     },
+     {
+      "id": "L-A01-008",
+      "form": "here"
+     },
+     {
+      "id": "L-C01-001",
+      "form": "Monday"
+     }
+    ],
+    "grammar": [
+     "G82.since",
+     "G76.have"
+    ],
+    "scene": "Начальный момент продолжающегося периода: передай факт карточки",
+    "recognitionScene": "Начальный момент продолжающегося периода",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я живу здесь с января",
+     "Вы находитесь здесь с декабря"
+    ]
+   },
+   {
+    "expected": "You have stayed here since December",
+    "meaning": "Вы находитесь здесь с декабря",
+    "wrong": "You have stayed here since February",
+    "wrongMeaning": "Вы находитесь здесь с февраля",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-031",
+      "form": "have"
+     },
+     {
+      "id": "L-K09-018",
+      "form": "stayed"
+     },
+     {
+      "id": "L-A01-008",
+      "form": "here"
+     },
+     {
+      "id": "L-C02-012",
+      "form": "December"
+     }
+    ],
+    "grammar": [
+     "G82.since",
+     "G76.have"
+    ],
+    "scene": "Начальный момент продолжающегося периода: передай факт карточки",
+    "recognitionScene": "Начальный момент продолжающегося периода",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я живу здесь с января",
+     "Мы работаем здесь с понедельника"
+    ]
+   }
+  ]
+ },
+ "L-B01-015": {
+  "word": "avoid",
+  "cases": [
+   {
+    "expected": "Avoid the busy road",
+    "meaning": "Избегай оживлённой дороги",
+    "wrong": "Avoid the quiet road",
+    "wrongMeaning": "Избегай тихой дороги",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-015",
+      "form": "busy"
+     },
+     {
+      "id": "L-K07-008",
+      "form": "road"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the",
+     "G21.attr"
+    ],
+    "scene": "Отказ от нежелательного варианта: передай факт карточки",
+    "recognitionScene": "Отказ от нежелательного варианта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Избегай дорогих вариантов",
+     "Избегай той же ошибки"
+    ]
+   },
+   {
+    "expected": "Avoid expensive options",
+    "meaning": "Избегай дорогих вариантов",
+    "wrong": "Avoid cheap options",
+    "wrongMeaning": "Избегай дешёвых вариантов",
+    "lexical": [
+     {
+      "id": "L-K08-011",
+      "form": "expensive"
+     },
+     {
+      "id": "L-E03-007",
+      "form": "options"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G21.attr",
+     "G16.s"
+    ],
+    "scene": "Отказ от нежелательного варианта: передай факт карточки",
+    "recognitionScene": "Отказ от нежелательного варианта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Избегай оживлённой дороги",
+     "Избегай той же ошибки"
+    ]
+   },
+   {
+    "expected": "Avoid the same mistake",
+    "meaning": "Избегай той же ошибки",
+    "wrong": "Avoid the same problem",
+    "wrongMeaning": "Избегай той же проблемы",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U02-012",
+      "form": "same"
+     },
+     {
+      "id": "L-E01-010",
+      "form": "mistake"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the",
+     "G21.attr"
+    ],
+    "scene": "Отказ от нежелательного варианта: передай факт карточки",
+    "recognitionScene": "Отказ от нежелательного варианта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Избегай оживлённой дороги",
+     "Избегай дорогих вариантов"
+    ]
+   }
+  ]
+ }
+,
+
  "L-A01-001": {
   "word": "he",
   "cases": [
@@ -35375,6 +36639,33 @@ const explicitPhraseReviews={
  }
 };
 const fixedLexicalReviews={
+
+ "L-K01-010": {
+  "word": "welcome",
+  "meaning": "Добро пожаловать",
+  "distractors": [
+   "До свидания",
+   "Спасибо за помощь",
+   "Извините за опоздание"
+  ],
+  "settings": [
+   "Гость впервые входит в гостиницу",
+   "Новый участник приходит на встречу клуба",
+   "Новый ученик входит в класс"
+  ],
+  "cues": [
+   "Встреть прибывшего гостя коротким приветствием: добро пожаловать.",
+   "Поприветствуй нового участника клуба словом «добро пожаловать».",
+   "Скажи новому ученику «добро пожаловать» одной репликой."
+  ],
+  "alternatives": [],
+  "wrong": [
+   "Goodbye",
+   "Thank you",
+   "Sorry"
+  ]
+ }
+,
  "L-D02-001": {
   "word": "entrance",
   "meaning": "Вход внутрь",

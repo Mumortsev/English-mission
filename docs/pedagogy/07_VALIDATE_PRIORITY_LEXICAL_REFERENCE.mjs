@@ -9,9 +9,9 @@ function check(n,f){f();checks.push(n)}
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
-check('exact existing 896 lexical keys, 3528 channel obligations and 2688 shared source facts',()=>{
- assert.equal(bank.tasks.length,10584);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,10584);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,896);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,2688);
+check('exact existing 909 lexical keys, 3578 channel obligations and 2727 shared source facts',()=>{
+ assert.equal(bank.tasks.length,10734);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,10734);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,909);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,2727);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
@@ -34,7 +34,7 @@ check('exact existing 896 lexical keys, 3528 channel obligations and 2688 shared
   assert(q.dependencies.some(d=>d.form&&q.evaluator.expected.endsWith(' '+d.form)&&d.id!==q.target.id));
   if(q.visible.choices)assert(q.visible.choices.every(c=>c.item.includes('Объект: ')));
  }
- assert.equal(groups.size,3528);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+ assert.equal(groups.size,3578);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
 check('explicit contextual contrasts and mixed-channel grammar prerequisite identity',()=>{
  for(const t of bank.tasks.filter(x=>x.lexicalTransfer==='explicit_phrase_context')){
@@ -71,6 +71,10 @@ check('reviewed batch preserves exact contextual dependencies and separates rece
 check('remaining contextual batch: exact source identity, neutral recognition, and distinct productive facts',()=>{
  const keys=new Set(["L-A01-001","L-A01-004","L-R02-005","L-S01-017","L-C03-002","L-C04-003","L-C04-004","L-E02-010","L-E02-012","L-E09-001","L-E09-002","L-E09-003","L-E09-004","L-E09-005","L-E09-006","L-E09-007","L-E09-012","L-E09-013","L-E09-014","L-E09-015","L-E09-016","L-E09-017","L-B01-001","L-B01-003","L-B01-004","L-B01-005","L-B01-006","L-B01-007","L-B01-008","L-B01-009","L-B01-011","L-K02-013","L-K02-021","L-K03-012","L-K06-007","L-K06-017","L-K07-019","L-K10-001","L-K10-002","L-K10-003","L-K10-004","L-K10-005","L-K10-010","L-K11-007","L-K13-003","L-K13-038","L-K13-040","L-K13-041","L-K13-043","L-K13-046","L-Z01-005","L-Z02-009","L-Z02-010","L-U01-009","L-U01-012","L-U01-013","L-U01-015","L-U01-016","L-U01-020","L-U01-021","L-U01-022","L-U01-023","L-U02-004","L-U02-005","L-U02-008","L-U02-013","L-U02-015","L-U02-020","L-U02-021","L-U02-022","L-U02-023","L-U02-024","L-U02-027","L-U02-031","L-U02-035","L-U02-036","L-U02-037","L-U03-014","L-U03-031","L-U03-032","L-U03-033","L-U05-002","L-U05-003","L-U05-004","L-U05-005","L-U05-006","L-U05-007","L-U05-008","L-U05-009","L-U05-010","L-U05-011","L-U05-012","L-U05-013","L-U05-014","L-U05-015","L-U05-016","L-U05-017","L-U05-018","L-U05-019","L-U05-020","L-U05-021","L-U05-022","L-U05-023","L-U05-024","L-U05-025","L-U05-030","L-U06-004","L-U06-021","L-U06-028","L-U06-030","L-U06-031","L-T01-006","L-T01-007","L-T01-008","L-T01-009","L-T01-010","L-T01-013","L-M01-002","L-M01-008"]);const ts=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(ts.length,1416);for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.dependencies.length>0);if(['R','L'].includes(t.target.modality))assert(!('card' in t.visible));if(['S','W'].includes(t.target.modality)&&/^L-U05-0(0[2-9]|1[0-9]|2[0-3])$/.test(t.target.id))assert(t.evaluator.meaningAlternatives.length===1);}
 });
+check('final contextual batch: original IDs, exact base form, receptive relative and fixed greeting',()=>{
+ const keys=new Set(["L-A03-008","L-H01-007","L-C04-001","L-K02-009","L-U02-002","L-U02-003","L-E09-008","L-E09-018","L-U03-040","L-U03-051","L-B01-002","L-B01-015","L-K01-010"]), ts=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(ts.length,150);
+ for(const t of ts){assert(t.evaluator.expected.toLowerCase().includes(t.target.form.toLowerCase()));if(t.target.id==='L-E09-008')assert(['R','L'].includes(t.target.modality));if(t.target.id==='L-K01-010')assert.equal(t.lexicalTransfer,'fixed_unit_context_only');else assert.equal(t.lexicalTransfer,'explicit_phrase_context');if(t.target.id==='L-U03-040')assert(!t.dependencies.some(d=>d.id==='L-U01-006'));if(t.target.id==='L-U03-051')assert(!t.dependencies.some(d=>d.id==='L-U04-010'));}
+});
 check('calendar names and ordinal positions retain original lexical identity and written capitalization',()=>{
  const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&t.lexicalTransfer==='explicit_phrase_context');
  assert.equal(new Set(calendar.map(t=>t.target.id)).size,19);
@@ -82,7 +86,7 @@ check('calendar names and ordinal positions retain original lexical identity and
  assert.equal(new Set(ordinal.map(t=>t.target.id)).size,21);
  for(const q of ordinal){assert(q.evaluator.expected.includes('the '+q.target.form+' '));assert(q.dependencies.some(d=>d.id==='L-A02-007'));if(['S','W'].includes(q.target.modality))assert(q.dependencies.some(d=>d.id==='G43.ordinal'));}
 });
-check('all 3528 obligations replay independent and delayed retained through stage06',()=>{
+check('all 3578 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
  const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -110,4 +114,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.67',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.68',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
