@@ -36,6 +36,19 @@ check('exact existing 511 lexical keys, 1992 channel obligations and 1533 shared
  }
  assert.equal(groups.size,1992);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
+check('explicit contextual contrasts and mixed-channel grammar prerequisite identity',()=>{
+ for(const t of bank.tasks.filter(x=>x.lexicalTransfer==='explicit_phrase_context')){
+  assert(!/^Существующая контекстная карточка/.test(t.visible.scene));
+  assert(t.dependencies.length>0);
+  assert(t.evaluator.expected.toLowerCase().includes(t.target.form.toLowerCase()));
+  if(t.target.modality==='S'||t.target.modality==='W'){
+   const count=t.dependencies.find(d=>['G38.someplural','G40.many'].includes(d.id))?.prerequisites['G37.count'];
+   if(count){assert.equal(count.modality,'R');for(const id of ['G07.a','G16.s'])assert.equal(count.prerequisites[id].modality,t.target.modality);}
+   const p=seed(t,model.profileAt([],now),now);
+   for(const d of t.dependencies){const a=structuredClone(p);delete a.skills[model.key(d.id,d.modality,d.form)];assert(!bank.eligible(t,a,now,cap,t.chapter),t.id+' '+d.id);}
+  }
+ }
+});
 check('all 1992 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
@@ -64,4 +77,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.58',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.58.1',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));

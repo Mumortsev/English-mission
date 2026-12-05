@@ -8,19 +8,24 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my change",
-    "meaning": "моя сдача после оплаты",
+    "meaning": "моя сдача",
     "wrong": "my money",
-    "wrongMeaning": "мои деньги до оплаты",
+    "wrongMeaning": "мои деньги",
     "lexical": [
      "L-P06-003"
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Касса: сверка наличного расчёта",
+    "extraDistractors": [
+     "ваша сдача",
+     "мой чек"
     ]
    },
    {
     "expected": "your change",
-    "meaning": "ваша сдача за поездку",
+    "meaning": "ваша сдача",
     "wrong": "your ticket",
     "wrongMeaning": "ваш билет",
     "lexical": [
@@ -28,11 +33,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "scene": "Такси: расчёт наличными",
+    "extraDistractors": [
+     "моя сдача",
+     "ваш чек"
     ]
    },
    {
     "expected": "the change",
-    "meaning": "сдача с купюры в киоске",
+    "meaning": "сдача с платежа",
     "wrong": "the price",
     "wrongMeaning": "цена товара",
     "lexical": [
@@ -40,6 +50,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Киоск: возврат остатка",
+    "extraDistractors": [
+     "способ оплаты",
+     "сумма залога"
     ]
    }
   ]
@@ -49,7 +64,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "some hot water",
-    "meaning": "немного горячей воды из душа",
+    "meaning": "немного горячей воды",
     "wrong": "some cold water",
     "wrongMeaning": "немного холодной воды",
     "lexical": [
@@ -57,11 +72,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G38.some"
+    ],
+    "scene": "Гостиничный душ",
+    "extraDistractors": [
+     "немного мыла",
+     "немного молока"
     ]
    },
    {
     "expected": "I need hot water",
-    "meaning": "мне нужна горячая вода из крана",
+    "meaning": "мне нужна горячая вода",
     "wrong": "I need cold water",
     "wrongMeaning": "мне нужна холодная вода",
     "lexical": [
@@ -69,19 +89,34 @@ const explicitPhraseReviews={
      "L-P07-001"
     ],
     "grammar": [
-     "G22.base"
+     "G22.base",
+     "G08.need"
+    ],
+    "accepted": [
+     "I need some hot water"
+    ],
+    "alternatives": [],
+    "scene": "Кран в гостиничной кухне",
+    "extraDistractors": [
+     "мне нужен чай",
+     "мне нужна помощь"
     ]
    },
    {
     "expected": "the hot water",
-    "meaning": "горячая вода в ванной, о которой говорим",
+    "meaning": "горячая вода, о которой говорим",
     "wrong": "the cold water",
-    "wrongMeaning": "холодная вода в ванной",
+    "wrongMeaning": "холодная вода, о которой говорим",
     "lexical": [
      "L-A02-007"
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Ванная: проверка подачи воды",
+    "extraDistractors": [
+     "холодный воздух",
+     "чистое полотенце"
     ]
    }
   ]
@@ -91,7 +126,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my order",
-    "meaning": "мой заказ еды",
+    "meaning": "мой заказ",
     "wrong": "my bill",
     "wrongMeaning": "мой счёт",
     "lexical": [
@@ -99,11 +134,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Кафе: расчёт заказа",
+    "extraDistractors": [
+     "ваш заказ",
+     "мой чек"
     ]
    },
    {
     "expected": "your order",
-    "meaning": "ваш заказ блюд, который проверяют",
+    "meaning": "ваш заказ",
     "wrong": "your menu",
     "wrongMeaning": "ваше меню",
     "lexical": [
@@ -111,11 +151,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "scene": "Кафе: сверка заявки гостя",
+    "extraDistractors": [
+     "мой заказ",
+     "ваш столик"
     ]
    },
    {
     "expected": "the order",
-    "meaning": "оформленный заказ гостя на кухне",
+    "meaning": "заказ, о котором говорим",
     "wrong": "the dish",
     "wrongMeaning": "блюдо, а не заказ",
     "lexical": [
@@ -123,6 +168,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Кухня: сверка заявки",
+    "extraDistractors": [
+     "номер столика",
+     "счёт гостя"
     ]
    }
   ]
@@ -131,39 +181,74 @@ const explicitPhraseReviews={
   "word": "tea",
   "cases": [
    {
-    "expected": "a tea",
-    "meaning": "одна порция чая в кафе",
-    "wrong": "a coffee",
-    "wrongMeaning": "одна порция кофе",
+    "expected": "a tea, please",
+    "meaning": "один чай, пожалуйста",
+    "wrong": "a coffee, please",
+    "wrongMeaning": "один кофе, пожалуйста",
     "lexical": [
-     "L-A02-005"
+     "L-A02-005",
+     "L-P09-001"
     ],
     "grammar": [
      "G07.a"
+    ],
+    "accepted": [
+     "one tea, please",
+     "I'd like a tea, please"
+    ],
+    "alternatives": [],
+    "scene": "Кафе: заказ одной порции",
+    "extraDistractors": [
+     "один сок, пожалуйста",
+     "две порции чая, пожалуйста"
     ]
    },
    {
     "expected": "one tea",
-    "meaning": "ровно одна порция чая за завтраком",
+    "meaning": "одна порция чая",
     "wrong": "one coffee",
     "wrongMeaning": "ровно одна порция кофе",
     "lexical": [
      "L-P10-002"
     ],
-    "grammar": []
+    "grammar": [],
+    "accepted": [
+     "a tea"
+    ],
+    "alternatives": [
+     "one cup of tea"
+    ],
+    "scene": "Завтрак: количество порций",
+    "extraDistractors": [
+     "две порции чая",
+     "одна порция сока"
+    ]
    },
    {
-    "expected": "I want a tea",
-    "meaning": "я хочу одну порцию чая в киоске",
-    "wrong": "I want a coffee",
-    "wrongMeaning": "я хочу одну порцию кофе",
+    "expected": "I'd like a tea",
+    "meaning": "я хотел бы одну порцию чая",
+    "wrong": "I'd like a coffee",
+    "wrongMeaning": "я хотел бы одну порцию кофе",
     "lexical": [
-     "L-P06-001",
-     "L-P07-003",
+     "L-A08-004",
      "L-A02-005"
     ],
     "grammar": [
-     "G09.want"
+     "G32.noun",
+     "G07.a"
+    ],
+    "accepted": [
+     "I'd like one tea",
+     "I'd like a tea, please",
+     "Can I have a tea, please?"
+    ],
+    "alternatives": [
+     "I'd like a cup of tea"
+    ],
+    "scene": "Киоск: вежливый заказ",
+    "extraDistractors": [
+     "я хотел бы один сок",
+     "я хотел бы одну воду"
     ]
    }
   ]
@@ -172,39 +257,74 @@ const explicitPhraseReviews={
   "word": "coffee",
   "cases": [
    {
-    "expected": "a coffee",
-    "meaning": "одна порция кофе в кафе",
-    "wrong": "a tea",
-    "wrongMeaning": "одна порция чая",
+    "expected": "a coffee, please",
+    "meaning": "один кофе, пожалуйста",
+    "wrong": "a tea, please",
+    "wrongMeaning": "один чай, пожалуйста",
     "lexical": [
-     "L-A02-005"
+     "L-A02-005",
+     "L-P09-001"
     ],
     "grammar": [
      "G07.a"
+    ],
+    "accepted": [
+     "one coffee, please",
+     "I'd like a coffee, please"
+    ],
+    "alternatives": [],
+    "scene": "Кафе: заказ одной порции",
+    "extraDistractors": [
+     "один сок, пожалуйста",
+     "две порции кофе, пожалуйста"
     ]
    },
    {
     "expected": "one coffee",
-    "meaning": "ровно одна порция кофе на вокзале",
+    "meaning": "одна порция кофе",
     "wrong": "one tea",
     "wrongMeaning": "ровно одна порция чая",
     "lexical": [
      "L-P10-002"
     ],
-    "grammar": []
+    "grammar": [],
+    "accepted": [
+     "a coffee"
+    ],
+    "alternatives": [
+     "one cup of coffee"
+    ],
+    "scene": "Вокзал: количество порций",
+    "extraDistractors": [
+     "две порции кофе",
+     "одна порция сока"
+    ]
    },
    {
-    "expected": "I want a coffee",
-    "meaning": "я хочу одну порцию кофе за завтраком",
-    "wrong": "I want a tea",
-    "wrongMeaning": "я хочу одну порцию чая",
+    "expected": "I'd like a coffee",
+    "meaning": "я хотел бы одну порцию кофе",
+    "wrong": "I'd like a tea",
+    "wrongMeaning": "я хотел бы одну порцию чая",
     "lexical": [
-     "L-P06-001",
-     "L-P07-003",
+     "L-A08-004",
      "L-A02-005"
     ],
     "grammar": [
-     "G09.want"
+     "G32.noun",
+     "G07.a"
+    ],
+    "accepted": [
+     "I'd like one coffee",
+     "I'd like a coffee, please",
+     "Can I have a coffee, please?"
+    ],
+    "alternatives": [
+     "I'd like a cup of coffee"
+    ],
+    "scene": "Завтрак: вежливый заказ",
+    "extraDistractors": [
+     "я хотел бы один сок",
+     "я хотел бы одну воду"
     ]
    }
   ]
@@ -214,7 +334,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "I have a cold",
-    "meaning": "у меня простуда (учебный герой)",
+    "meaning": "у меня простуда",
     "wrong": "I have a headache",
     "wrongMeaning": "у меня головная боль",
     "lexical": [
@@ -224,11 +344,20 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G09.have"
+    ],
+    "accepted": [
+     "I've got a cold"
+    ],
+    "alternatives": [],
+    "scene": "Учебный диалог о самочувствии",
+    "extraDistractors": [
+     "у меня зубная боль",
+     "у меня кашель"
     ]
    },
    {
     "expected": "a bad cold",
-    "meaning": "сильная простуда (вымышленная карточка)",
+    "meaning": "сильная простуда",
     "wrong": "a bad cough",
     "wrongMeaning": "сильный кашель",
     "lexical": [
@@ -238,11 +367,20 @@ const explicitPhraseReviews={
     "grammar": [
      "G07.a",
      "G21.attr"
+    ],
+    "accepted": [
+     "a heavy cold"
+    ],
+    "alternatives": [],
+    "scene": "Вымышленная карточка симптома",
+    "extraDistractors": [
+     "лёгкая головная боль",
+     "сильная зубная боль"
     ]
    },
    {
     "expected": "his cold",
-    "meaning": "простуда Макса, не температура воздуха",
+    "meaning": "его простуда",
     "wrong": "his headache",
     "wrongMeaning": "головная боль Макса",
     "lexical": [
@@ -250,6 +388,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G19.his"
+    ],
+    "scene": "Вымышленная карточка Макса",
+    "extraDistractors": [
+     "моя простуда",
+     "его кашель"
     ]
    }
   ]
@@ -259,7 +402,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "a drink",
-    "meaning": "один напиток из меню",
+    "meaning": "один напиток",
     "wrong": "a dish",
     "wrongMeaning": "одно блюдо",
     "lexical": [
@@ -267,11 +410,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G07.a"
+    ],
+    "scene": "Меню: отдельная позиция",
+    "extraDistractors": [
+     "один десерт",
+     "один столик"
     ]
    },
    {
     "expected": "my drink",
-    "meaning": "мой напиток в стакане на подносе",
+    "meaning": "мой напиток",
     "wrong": "my food",
     "wrongMeaning": "моя еда",
     "lexical": [
@@ -279,11 +427,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Поднос в кафе",
+    "extraDistractors": [
+     "ваш напиток",
+     "мой десерт"
     ]
    },
    {
     "expected": "the drink",
-    "meaning": "напиток, указанный в заказе",
+    "meaning": "напиток из обсуждаемого заказа",
     "wrong": "the dessert",
     "wrongMeaning": "десерт из заказа",
     "lexical": [
@@ -291,6 +444,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Бланк заказа",
+    "extraDistractors": [
+     "номер заказа",
+     "цена заказа"
     ]
    }
   ]
@@ -300,7 +458,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "your name",
-    "meaning": "ваше личное имя при знакомстве",
+    "meaning": "ваше имя",
     "wrong": "your address",
     "wrongMeaning": "ваш адрес",
     "lexical": [
@@ -308,23 +466,33 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "scene": "Знакомство с коллегой",
+    "extraDistractors": [
+     "ваш номер телефона",
+     "моё имя"
     ]
    },
    {
     "expected": "his name",
-    "meaning": "личное имя гостя Макса",
+    "meaning": "его имя",
     "wrong": "his phone number",
-    "wrongMeaning": "номер телефона Макса",
+    "wrongMeaning": "его номер телефона",
     "lexical": [
      "L-A06-006"
     ],
     "grammar": [
      "G19.his"
+    ],
+    "scene": "Гостиничная карточка Макса",
+    "extraDistractors": [
+     "его адрес",
+     "моё имя"
     ]
    },
    {
     "expected": "my name",
-    "meaning": "моё личное имя в анкете",
+    "meaning": "моё имя",
     "wrong": "my surname",
     "wrongMeaning": "моя фамилия",
     "lexical": [
@@ -332,6 +500,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Личная анкета",
+    "extraDistractors": [
+     "мой адрес",
+     "ваше имя"
     ]
    }
   ]
@@ -341,7 +514,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my jeans",
-    "meaning": "мои джинсы из денима",
+    "meaning": "мои джинсы",
     "wrong": "my trousers",
     "wrongMeaning": "мои брюки, не обязательно джинсы",
     "lexical": [
@@ -349,6 +522,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Покупка одежды из денима",
+    "extraDistractors": [
+     "ваши джинсы",
+     "мои носки"
     ]
    },
    {
@@ -361,17 +539,29 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Выбор цвета брюк в магазине",
+    "extraDistractors": [
+     "чёрные джинсы",
+     "синяя рубашка"
     ]
    },
    {
     "expected": "these jeans",
-    "meaning": "эти джинсы рядом, с заклёпками",
+    "meaning": "эти джинсы",
     "wrong": "those jeans",
     "wrongMeaning": "те джинсы вдали",
     "lexical": [
      "L-A02-003"
     ],
-    "grammar": []
+    "grammar": [
+     "G17.these"
+    ],
+    "scene": "Витрина: предметы рядом",
+    "extraDistractors": [
+     "эти носки",
+     "эти ботинки"
+    ]
    }
   ]
  },
@@ -380,17 +570,22 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "one day",
-    "meaning": "ровно один день, 24 часа",
+    "meaning": "ровно один день",
     "wrong": "one hour",
     "wrongMeaning": "ровно один час",
     "lexical": [
      "L-P10-002"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Расписание длительности",
+    "extraDistractors": [
+     "два дня",
+     "одна неделя"
+    ]
    },
    {
     "expected": "for a day",
-    "meaning": "на один день поездки",
+    "meaning": "на один день",
     "wrong": "for a week",
     "wrongMeaning": "на неделю поездки",
     "lexical": [
@@ -399,11 +594,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G07.a"
+    ],
+    "scene": "План короткой поездки",
+    "extraDistractors": [
+     "на один час",
+     "на один месяц"
     ]
    },
    {
     "expected": "this day",
-    "meaning": "этот календарный день",
+    "meaning": "этот день",
     "wrong": "this week",
     "wrongMeaning": "эта неделя",
     "lexical": [
@@ -411,6 +611,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G06.this"
+    ],
+    "scene": "Календарная карточка",
+    "extraDistractors": [
+     "тот день",
+     "этот месяц"
     ]
    }
   ]
@@ -420,19 +625,24 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "some people",
-    "meaning": "несколько людей в зале",
-    "wrong": "some chairs",
-    "wrongMeaning": "несколько стульев",
+    "meaning": "несколько человек",
+    "wrong": "some tables",
+    "wrongMeaning": "несколько столов",
     "lexical": [
      "L-R02-001"
     ],
     "grammar": [
      "G38.someplural"
+    ],
+    "scene": "Зал: описание группы",
+    "extraDistractors": [
+     "один человек",
+     "несколько стульев"
     ]
    },
    {
     "expected": "many people",
-    "meaning": "много людей на улице",
+    "meaning": "много людей",
     "wrong": "many cars",
     "wrongMeaning": "много машин",
     "lexical": [
@@ -440,17 +650,29 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G40.many"
+    ],
+    "scene": "Улица: описание группы",
+    "extraDistractors": [
+     "мало людей",
+     "много автобусов"
     ]
    },
    {
     "expected": "these people",
-    "meaning": "эти люди на встрече",
+    "meaning": "эти люди",
     "wrong": "those people",
     "wrongMeaning": "те люди вдали",
     "lexical": [
      "L-A02-003"
     ],
-    "grammar": []
+    "grammar": [
+     "G17.these"
+    ],
+    "scene": "Встреча: группа рядом",
+    "extraDistractors": [
+     "этот человек",
+     "эти стулья"
+    ]
    }
   ]
  },
@@ -459,7 +681,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "a woman",
-    "meaning": "одна взрослая женщина",
+    "meaning": "одна женщина",
     "wrong": "a man",
     "wrongMeaning": "один взрослый мужчина",
     "lexical": [
@@ -467,11 +689,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G07.a"
+    ],
+    "scene": "Описание взрослого человека",
+    "extraDistractors": [
+     "одна девочка",
+     "две женщины"
     ]
    },
    {
     "expected": "the woman",
-    "meaning": "женщина у стойки, о которой говорим",
+    "meaning": "женщина, о которой говорим",
     "wrong": "the man",
     "wrongMeaning": "мужчина у стойки",
     "lexical": [
@@ -479,11 +706,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Стойка: разговор об известном человеке",
+    "extraDistractors": [
+     "другая женщина",
+     "ребёнок у стойки"
     ]
    },
    {
     "expected": "that woman",
-    "meaning": "та женщина на семейном фото",
+    "meaning": "та женщина",
     "wrong": "that man",
     "wrongMeaning": "тот мужчина на фото",
     "lexical": [
@@ -491,6 +723,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G06.that"
+    ],
+    "scene": "Семейное фото: выбор человека",
+    "extraDistractors": [
+     "эта женщина",
+     "тот ребёнок"
     ]
    }
   ]
@@ -500,7 +737,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "a man",
-    "meaning": "один взрослый мужчина",
+    "meaning": "один мужчина",
     "wrong": "a woman",
     "wrongMeaning": "одна взрослая женщина",
     "lexical": [
@@ -508,11 +745,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G07.a"
+    ],
+    "scene": "Описание взрослого человека",
+    "extraDistractors": [
+     "один мальчик",
+     "два мужчины"
     ]
    },
    {
     "expected": "the man",
-    "meaning": "мужчина на остановке, о котором говорим",
+    "meaning": "мужчина, о котором говорим",
     "wrong": "the woman",
     "wrongMeaning": "женщина на остановке",
     "lexical": [
@@ -520,11 +762,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Остановка: разговор об известном человеке",
+    "extraDistractors": [
+     "другой мужчина",
+     "ребёнок на остановке"
     ]
    },
    {
     "expected": "that man",
-    "meaning": "тот мужчина в офисе",
+    "meaning": "тот мужчина",
     "wrong": "that woman",
     "wrongMeaning": "та женщина в офисе",
     "lexical": [
@@ -532,6 +779,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G06.that"
+    ],
+    "scene": "Офис: выбор человека",
+    "extraDistractors": [
+     "этот мужчина",
+     "тот ребёнок"
     ]
    }
   ]
@@ -541,7 +793,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my glasses",
-    "meaning": "мои очки для зрения",
+    "meaning": "мои очки",
     "wrong": "my shoes",
     "wrongMeaning": "мои туфли",
     "lexical": [
@@ -549,11 +801,19 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "alternatives": [
+     "my spectacles"
+    ],
+    "scene": "Предметы для зрения",
+    "extraDistractors": [
+     "ваши очки",
+     "моя шляпа"
     ]
    },
    {
     "expected": "your glasses",
-    "meaning": "ваши очки для чтения",
+    "meaning": "ваши очки",
     "wrong": "your book",
     "wrongMeaning": "ваша книга",
     "lexical": [
@@ -561,11 +821,19 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "alternatives": [
+     "your spectacles"
+    ],
+    "scene": "Сверка личных вещей для чтения",
+    "extraDistractors": [
+     "мои очки",
+     "ваша ручка"
     ]
    },
    {
     "expected": "his glasses",
-    "meaning": "очки Макса на лице",
+    "meaning": "его очки",
     "wrong": "his hat",
     "wrongMeaning": "шляпа Макса",
     "lexical": [
@@ -573,6 +841,14 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G19.his"
+    ],
+    "alternatives": [
+     "his spectacles"
+    ],
+    "scene": "Личные вещи Макса",
+    "extraDistractors": [
+     "мои очки",
+     "его шарф"
     ]
    }
   ]
@@ -582,7 +858,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "a room",
-    "meaning": "одна комната в доме",
+    "meaning": "одна комната",
     "wrong": "a house",
     "wrongMeaning": "один дом целиком",
     "lexical": [
@@ -590,11 +866,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G07.a"
+    ],
+    "scene": "Дом: описание помещений",
+    "extraDistractors": [
+     "одна дверь",
+     "две комнаты"
     ]
    },
    {
     "expected": "the room",
-    "meaning": "комната с дверью, о которой говорим",
+    "meaning": "комната, о которой говорим",
     "wrong": "the door",
     "wrongMeaning": "сама дверь",
     "lexical": [
@@ -602,11 +883,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Обсуждение конкретного помещения",
+    "extraDistractors": [
+     "окно этой комнаты",
+     "другая комната"
     ]
    },
    {
     "expected": "my room",
-    "meaning": "моя комната в квартире",
+    "meaning": "моя комната",
     "wrong": "my flat",
     "wrongMeaning": "моя квартира целиком",
     "lexical": [
@@ -614,6 +900,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Квартира: распределение помещений",
+    "extraDistractors": [
+     "ваша комната",
+     "мой стол"
     ]
    }
   ]
@@ -623,7 +914,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "some vegetables",
-    "meaning": "немного овощей, например морковь и картофель",
+    "meaning": "немного овощей",
     "wrong": "some fruit",
     "wrongMeaning": "немного фруктов",
     "lexical": [
@@ -631,11 +922,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G38.someplural"
+    ],
+    "scene": "Продукты: несколько видов",
+    "extraDistractors": [
+     "немного хлеба",
+     "немного мяса"
     ]
    },
    {
     "expected": "fresh vegetables",
-    "meaning": "свежие овощи для супа",
+    "meaning": "свежие овощи",
     "wrong": "fresh fruit",
     "wrongMeaning": "свежие фрукты",
     "lexical": [
@@ -643,18 +939,28 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Ингредиенты для супа",
+    "extraDistractors": [
+     "замороженные овощи",
+     "свежий хлеб"
     ]
    },
    {
     "expected": "the vegetables",
-    "meaning": "те овощи на рынке",
-    "wrong": "the potatoes",
-    "wrongMeaning": "только картофель",
+    "meaning": "овощи, о которых говорим",
+    "wrong": "the meat",
+    "wrongMeaning": "мясо на прилавке",
     "lexical": [
      "L-A02-007"
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Рынок: несколько видов продукта",
+    "extraDistractors": [
+     "фрукты на прилавке",
+     "сыр на прилавке"
     ]
    }
   ]
@@ -664,7 +970,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my shoes",
-    "meaning": "мои туфли для обеих ног",
+    "meaning": "мои туфли",
     "wrong": "my boots",
     "wrongMeaning": "мои сапоги",
     "lexical": [
@@ -672,11 +978,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Обувь для обеих ног",
+    "extraDistractors": [
+     "ваши туфли",
+     "мои носки"
     ]
    },
    {
     "expected": "black shoes",
-    "meaning": "чёрные туфли для работы",
+    "meaning": "чёрные туфли",
     "wrong": "black trousers",
     "wrongMeaning": "чёрные брюки",
     "lexical": [
@@ -684,6 +995,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Рабочая одежда: выбор обуви",
+    "extraDistractors": [
+     "белые туфли",
+     "чёрная сумка"
     ]
    },
    {
@@ -699,6 +1015,11 @@ const explicitPhraseReviews={
     "grammar": [
      "G39.unit",
      "G07.a"
+    ],
+    "scene": "Комплект обуви",
+    "extraDistractors": [
+     "две пары туфель",
+     "пара перчаток"
     ]
    }
   ]
@@ -708,7 +1029,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my trousers",
-    "meaning": "мои брюки (британское название)",
+    "meaning": "мои брюки",
     "wrong": "my jeans",
     "wrongMeaning": "мои джинсы",
     "lexical": [
@@ -716,11 +1037,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Одежда в британском магазине",
+    "extraDistractors": [
+     "ваши брюки",
+     "моя рубашка"
     ]
    },
    {
     "expected": "new trousers",
-    "meaning": "новые брюки в лондонском магазине",
+    "meaning": "новые брюки",
     "wrong": "new shoes",
     "wrongMeaning": "новые туфли",
     "lexical": [
@@ -728,11 +1054,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Лондон: выбор новой одежды",
+    "extraDistractors": [
+     "старые брюки",
+     "новая рубашка"
     ]
    },
    {
     "expected": "black trousers",
-    "meaning": "чёрные классические брюки",
+    "meaning": "чёрные брюки",
     "wrong": "black boots",
     "wrongMeaning": "чёрные сапоги",
     "lexical": [
@@ -740,6 +1071,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Магазин классической одежды",
+    "extraDistractors": [
+     "белые брюки",
+     "чёрная рубашка"
     ]
    }
   ]
@@ -749,7 +1085,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my boots",
-    "meaning": "мои высокие ботинки",
+    "meaning": "мои ботинки",
     "wrong": "my shoes",
     "wrongMeaning": "мои туфли",
     "lexical": [
@@ -757,11 +1093,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Личные вещи: высокая обувь",
+    "extraDistractors": [
+     "ваши ботинки",
+     "мои перчатки"
     ]
    },
    {
     "expected": "warm boots",
-    "meaning": "тёплые ботинки для зимней прогулки",
+    "meaning": "тёплые ботинки",
     "wrong": "warm socks",
     "wrongMeaning": "тёплые носки",
     "lexical": [
@@ -769,17 +1110,29 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Зимняя одежда",
+    "extraDistractors": [
+     "лёгкие летние ботинки",
+     "тёплый шарф"
     ]
    },
    {
     "expected": "these boots",
-    "meaning": "эти сапоги для дождя",
+    "meaning": "эти сапоги",
     "wrong": "those boots",
     "wrongMeaning": "те сапоги вдали",
     "lexical": [
      "L-A02-003"
     ],
-    "grammar": []
+    "grammar": [
+     "G17.these"
+    ],
+    "scene": "Обувь для дождя: предметы рядом",
+    "extraDistractors": [
+     "эти туфли",
+     "эти носки"
+    ]
    }
   ]
  },
@@ -788,7 +1141,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "a white cloud",
-    "meaning": "одно белое облако в небе",
+    "meaning": "одно белое облако",
     "wrong": "white snow",
     "wrongMeaning": "белый снег",
     "lexical": [
@@ -798,11 +1151,16 @@ const explicitPhraseReviews={
     "grammar": [
      "G07.a",
      "G21.attr"
+    ],
+    "scene": "Погода: цвет облака",
+    "extraDistractors": [
+     "одно серое облако",
+     "белый шарф"
     ]
    },
    {
     "expected": "a big cloud",
-    "meaning": "одно большое облако над горой",
+    "meaning": "одно большое облако",
     "wrong": "a big mountain",
     "wrongMeaning": "одна большая гора",
     "lexical": [
@@ -812,11 +1170,16 @@ const explicitPhraseReviews={
     "grammar": [
      "G07.a",
      "G21.attr"
+    ],
+    "scene": "Горный пейзаж",
+    "extraDistractors": [
+     "одно маленькое облако",
+     "большая река"
     ]
    },
    {
     "expected": "the cloud",
-    "meaning": "то облако перед солнцем",
+    "meaning": "облако, о котором говорим",
     "wrong": "the sun",
     "wrongMeaning": "само солнце",
     "lexical": [
@@ -824,6 +1187,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Небо: известный объект",
+    "extraDistractors": [
+     "ветер",
+     "голубое небо"
     ]
    }
   ]
@@ -833,7 +1201,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "green grass",
-    "meaning": "зелёная трава газона",
+    "meaning": "зелёная трава",
     "wrong": "green trees",
     "wrongMeaning": "зелёные деревья",
     "lexical": [
@@ -841,11 +1209,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Газон: описание покрова",
+    "extraDistractors": [
+     "сухая жёлтая трава",
+     "зелёные листья"
     ]
    },
    {
     "expected": "the grass",
-    "meaning": "та трава на лугу",
+    "meaning": "трава, о которой говорим",
     "wrong": "the flowers",
     "wrongMeaning": "те цветы",
     "lexical": [
@@ -853,11 +1226,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Луг: известный объект",
+    "extraDistractors": [
+     "деревья",
+     "земля без травы"
     ]
    },
    {
     "expected": "on the grass",
-    "meaning": "на траве в парке",
+    "meaning": "на траве",
     "wrong": "on the road",
     "wrongMeaning": "на дороге",
     "lexical": [
@@ -867,6 +1245,11 @@ const explicitPhraseReviews={
     "grammar": [
      "G15.on",
      "G18.the"
+    ],
+    "scene": "Парк: расположение предмета",
+    "extraDistractors": [
+     "под деревом",
+     "на скамейке"
     ]
    }
   ]
@@ -876,7 +1259,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "the light",
-    "meaning": "свет в комнате, само освещение",
+    "meaning": "свет, о котором говорим",
     "wrong": "the lamp",
     "wrongMeaning": "лампа как предмет",
     "lexical": [
@@ -884,11 +1267,19 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "alternatives": [
+     "the lighting"
+    ],
+    "scene": "Видимость в комнате, не инвентарь приборов",
+    "extraDistractors": [
+     "темнота",
+     "цвет стен"
     ]
    },
    {
     "expected": "some light",
-    "meaning": "немного света от окна",
+    "meaning": "немного света",
     "wrong": "some water",
     "wrongMeaning": "немного воды",
     "lexical": [
@@ -896,17 +1287,32 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G38.some"
+    ],
+    "scene": "Освещение от окна",
+    "extraDistractors": [
+     "немного шума",
+     "немного тепла"
     ]
    },
    {
     "expected": "more light",
-    "meaning": "больше света для чтения",
+    "meaning": "больше света",
     "wrong": "more time",
     "wrongMeaning": "больше времени",
     "lexical": [
      "L-K11-006"
     ],
-    "grammar": []
+    "grammar": [
+     "G37.mass"
+    ],
+    "alternatives": [
+     "better lighting"
+    ],
+    "scene": "Чтение: степень освещённости",
+    "extraDistractors": [
+     "меньше света",
+     "больше шума"
+    ]
    }
   ]
  },
@@ -915,7 +1321,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "my back",
-    "meaning": "моя спина, задняя часть туловища",
+    "meaning": "моя спина",
     "wrong": "my face",
     "wrongMeaning": "моё лицо",
     "lexical": [
@@ -923,11 +1329,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.my"
+    ],
+    "scene": "Описание тела",
+    "extraDistractors": [
+     "ваша спина",
+     "моя рука"
     ]
    },
    {
     "expected": "your back",
-    "meaning": "ваша спина под рюкзаком",
+    "meaning": "ваша спина",
     "wrong": "your bag",
     "wrongMeaning": "ваша сумка",
     "lexical": [
@@ -935,11 +1346,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "scene": "Рюкзак на человеке",
+    "extraDistractors": [
+     "моя спина",
+     "ваше плечо"
     ]
    },
    {
     "expected": "his back",
-    "meaning": "спина Макса на спинке кресла",
+    "meaning": "его спина",
     "wrong": "his head",
     "wrongMeaning": "голова Макса",
     "lexical": [
@@ -947,6 +1363,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G19.his"
+    ],
+    "scene": "Положение Макса в кресле",
+    "extraDistractors": [
+     "моя спина",
+     "его рука"
     ]
    }
   ]
@@ -956,7 +1377,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "some tea",
-    "meaning": "немного чая как жидкости, без счёта чашек",
+    "meaning": "немного чая",
     "wrong": "some coffee",
     "wrongMeaning": "немного кофе",
     "lexical": [
@@ -964,11 +1385,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G38.some"
+    ],
+    "scene": "Напиток как жидкость, не заказ порции",
+    "extraDistractors": [
+     "немного воды",
+     "немного молока"
     ]
    },
    {
     "expected": "hot tea",
-    "meaning": "горячий чай в чайнике",
+    "meaning": "горячий чай",
     "wrong": "hot water",
     "wrongMeaning": "горячая вода",
     "lexical": [
@@ -976,6 +1402,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Чайник: температура напитка",
+    "extraDistractors": [
+     "холодный чай",
+     "горячий кофе"
     ]
    },
    {
@@ -987,7 +1418,14 @@ const explicitPhraseReviews={
      "L-K11-009",
      "L-K05-004"
     ],
-    "grammar": []
+    "grammar": [],
+    "accepted": [],
+    "alternatives": [],
+    "scene": "Состав напитка, не количество чашек",
+    "extraDistractors": [
+     "чай без молока",
+     "вода с молоком"
+    ]
    }
   ]
  },
@@ -996,7 +1434,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "some coffee",
-    "meaning": "немного кофе как жидкости, без счёта чашек",
+    "meaning": "немного кофе",
     "wrong": "some tea",
     "wrongMeaning": "немного чая",
     "lexical": [
@@ -1004,6 +1442,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G38.some"
+    ],
+    "scene": "Напиток как жидкость, не заказ порции",
+    "extraDistractors": [
+     "немного воды",
+     "немного молока"
     ]
    },
    {
@@ -1015,11 +1458,16 @@ const explicitPhraseReviews={
      "L-K11-009",
      "L-K05-004"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Состав напитка, не количество чашек",
+    "extraDistractors": [
+     "кофе без молока",
+     "чай с лимоном"
+    ]
    },
    {
     "expected": "hot coffee",
-    "meaning": "горячий кофе в кофейнике",
+    "meaning": "горячий кофе",
     "wrong": "hot water",
     "wrongMeaning": "горячая вода",
     "lexical": [
@@ -1027,6 +1475,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Кофейник: температура напитка",
+    "extraDistractors": [
+     "холодный кофе",
+     "горячий чай"
     ]
    }
   ]
@@ -1035,39 +1488,57 @@ const explicitPhraseReviews={
   "word": "English",
   "cases": [
    {
-    "expected": "learn English",
-    "meaning": "изучать английский язык в курсе",
-    "wrong": "learn Russian",
-    "wrongMeaning": "изучать русский язык",
+    "expected": "I learn English",
+    "meaning": "я изучаю английский",
+    "wrong": "I learn Russian",
+    "wrongMeaning": "я изучаю русский",
     "lexical": [
+     "L-P06-001",
      "L-K09-007"
     ],
     "grammar": [
-     "G34.positive"
+     "G22.base"
+    ],
+    "scene": "Языковой курс",
+    "extraDistractors": [
+     "я преподаю английский",
+     "я изучаю историю"
     ]
    },
    {
-    "expected": "speak English",
-    "meaning": "говорить по-английски в Лондоне",
-    "wrong": "speak Russian",
-    "wrongMeaning": "говорить по-русски",
+    "expected": "we speak English",
+    "meaning": "мы говорим по-английски",
+    "wrong": "we speak Russian",
+    "wrongMeaning": "мы говорим по-русски",
     "lexical": [
+     "L-A01-005",
      "L-K09-010"
     ],
     "grammar": [
-     "G34.positive"
+     "G22.plural"
+    ],
+    "scene": "Разговор в Лондоне",
+    "extraDistractors": [
+     "мы читаем по-английски",
+     "они говорят по-английски"
     ]
    },
    {
-    "expected": "study English",
-    "meaning": "изучать английский язык как предмет",
-    "wrong": "study Russian",
-    "wrongMeaning": "изучать русский язык как предмет",
+    "expected": "you study English",
+    "meaning": "ты изучаешь английский",
+    "wrong": "you study Russian",
+    "wrongMeaning": "ты изучаешь русский",
     "lexical": [
+     "L-P06-002",
      "L-K09-006"
     ],
     "grammar": [
-     "G34.positive"
+     "G22.base"
+    ],
+    "scene": "Предмет обучения",
+    "extraDistractors": [
+     "я изучаю английский",
+     "ты изучаешь математику"
     ]
    }
   ]
@@ -1077,7 +1548,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "in Russian",
-    "meaning": "на русском языке, об инструкции",
+    "meaning": "на русском языке",
     "wrong": "in English",
     "wrongMeaning": "на английском языке",
     "lexical": [
@@ -1085,30 +1556,47 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G15.in"
+    ],
+    "scene": "Язык инструкции",
+    "extraDistractors": [
+     "на французском языке",
+     "на немецком языке"
     ]
    },
    {
-    "expected": "study Russian",
-    "meaning": "изучать русский язык как предмет",
-    "wrong": "study English",
-    "wrongMeaning": "изучать английский язык как предмет",
+    "expected": "we study Russian",
+    "meaning": "мы изучаем русский",
+    "wrong": "we study English",
+    "wrongMeaning": "мы изучаем английский",
     "lexical": [
+     "L-A01-005",
      "L-K09-006"
     ],
     "grammar": [
-     "G34.positive"
+     "G22.plural"
+    ],
+    "scene": "Учебный предмет",
+    "extraDistractors": [
+     "мы преподаём русский",
+     "мы изучаем математику"
     ]
    },
    {
-    "expected": "speak Russian",
-    "meaning": "говорить по-русски",
-    "wrong": "speak English",
-    "wrongMeaning": "говорить по-английски",
+    "expected": "I speak Russian",
+    "meaning": "я говорю по-русски",
+    "wrong": "I speak English",
+    "wrongMeaning": "я говорю по-английски",
     "lexical": [
+     "L-P06-001",
      "L-K09-010"
     ],
     "grammar": [
-     "G34.positive"
+     "G22.base"
+    ],
+    "scene": "Разговор в России",
+    "extraDistractors": [
+     "я читаю по-русски",
+     "мы говорим по-русски"
     ]
    }
   ]
@@ -1118,7 +1606,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "the weather",
-    "meaning": "погода на улице",
+    "meaning": "погода, о которой говорим",
     "wrong": "the road",
     "wrongMeaning": "дорога",
     "lexical": [
@@ -1126,11 +1614,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Состояние атмосферы на улице",
+    "extraDistractors": [
+     "температура напитка",
+     "время суток"
     ]
    },
    {
     "expected": "good weather",
-    "meaning": "хорошая погода по прогнозу",
+    "meaning": "хорошая погода",
     "wrong": "bad weather",
     "wrongMeaning": "плохая погода",
     "lexical": [
@@ -1138,11 +1631,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Прогноз: оценка условий",
+    "extraDistractors": [
+     "сильный ветер",
+     "плохая дорога"
     ]
    },
    {
     "expected": "bad weather",
-    "meaning": "плохая погода во время поездки",
+    "meaning": "плохая погода",
     "wrong": "good weather",
     "wrongMeaning": "хорошая погода",
     "lexical": [
@@ -1150,6 +1648,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G21.attr"
+    ],
+    "scene": "Поездка: оценка условий",
+    "extraDistractors": [
+     "хорошая дорога",
+     "плохой билет"
     ]
    }
   ]
@@ -1159,7 +1662,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "play football",
-    "meaning": "играть в футбол с мячом и воротами",
+    "meaning": "играть в футбол",
     "wrong": "play tennis",
     "wrongMeaning": "играть в теннис",
     "lexical": [
@@ -1167,11 +1670,16 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G34.positive"
+    ],
+    "scene": "Игровая площадка",
+    "extraDistractors": [
+     "смотреть футбол",
+     "играть в шахматы"
     ]
    },
    {
     "expected": "watch football",
-    "meaning": "смотреть футбол на стадионе",
+    "meaning": "смотреть футбол",
     "wrong": "watch TV",
     "wrongMeaning": "смотреть телевизор",
     "lexical": [
@@ -1179,19 +1687,29 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G34.positive"
+    ],
+    "scene": "Стадион: зритель",
+    "extraDistractors": [
+     "играть в футбол",
+     "смотреть фильм"
     ]
    },
    {
-    "expected": "I like football",
-    "meaning": "мне нравится футбол во дворе",
-    "wrong": "I like music",
-    "wrongMeaning": "мне нравится музыка",
+    "expected": "I play football",
+    "meaning": "я играю в футбол",
+    "wrong": "I play tennis",
+    "wrongMeaning": "я играю в теннис",
     "lexical": [
      "L-P06-001",
-     "L-K02-010"
+     "L-K09-016"
     ],
     "grammar": [
      "G22.base"
+    ],
+    "scene": "Двор: сообщение о привычном занятии",
+    "extraDistractors": [
+     "мы играем в футбол",
+     "я смотрю футбол"
     ]
    }
   ]
@@ -1201,7 +1719,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "at noon",
-    "meaning": "ровно в полдень, в 12 часов дня",
+    "meaning": "в полдень",
     "wrong": "at midnight",
     "wrongMeaning": "в полночь",
     "lexical": [
@@ -1209,6 +1727,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G42.at"
+    ],
+    "scene": "Расписание: дневная отметка",
+    "extraDistractors": [
+     "утром",
+     "вечером"
     ]
    },
    {
@@ -1219,17 +1742,27 @@ const explicitPhraseReviews={
     "lexical": [
      "L-E09-010"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Срок до дневной отметки",
+    "extraDistractors": [
+     "до полуночи",
+     "ровно в полдень"
+    ]
    },
    {
     "expected": "after noon",
-    "meaning": "после полудня в расписании",
+    "meaning": "после полудня",
     "wrong": "before noon",
     "wrongMeaning": "до полудня",
     "lexical": [
      "L-E09-011"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Расписание: после дневной отметки",
+    "extraDistractors": [
+     "после полуночи",
+     "ровно в полдень"
+    ]
    }
   ]
  },
@@ -1238,7 +1771,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "at midnight",
-    "meaning": "ровно в полночь, в 00:00",
+    "meaning": "в полночь",
     "wrong": "at noon",
     "wrongMeaning": "в полдень",
     "lexical": [
@@ -1246,27 +1779,42 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G42.at"
+    ],
+    "scene": "Расписание: ночная отметка",
+    "extraDistractors": [
+     "вечером",
+     "утром"
     ]
    },
    {
     "expected": "before midnight",
-    "meaning": "до полуночи, до смены суток",
+    "meaning": "до полуночи",
     "wrong": "after midnight",
     "wrongMeaning": "после полуночи",
     "lexical": [
      "L-E09-010"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Срок до смены суток",
+    "extraDistractors": [
+     "до полудня",
+     "ровно в полночь"
+    ]
    },
    {
     "expected": "after midnight",
-    "meaning": "после полуночи по расписанию",
+    "meaning": "после полуночи",
     "wrong": "before midnight",
     "wrongMeaning": "до полуночи",
     "lexical": [
      "L-E09-011"
     ],
-    "grammar": []
+    "grammar": [],
+    "scene": "Расписание: после смены суток",
+    "extraDistractors": [
+     "после полудня",
+     "ровно в полночь"
+    ]
    }
   ]
  },
@@ -1275,7 +1823,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "the left side",
-    "meaning": "левая сторона дороги",
+    "meaning": "левая сторона",
     "wrong": "the right side",
     "wrongMeaning": "правая сторона дороги",
     "lexical": [
@@ -1285,11 +1833,16 @@ const explicitPhraseReviews={
     "grammar": [
      "G18.the",
      "G21.attr"
+    ],
+    "scene": "Дорога: обозначение стороны",
+    "extraDistractors": [
+     "середина",
+     "эта сторона без указания направления"
     ]
    },
    {
     "expected": "the right side",
-    "meaning": "правая сторона коробки",
+    "meaning": "правая сторона",
     "wrong": "the left side",
     "wrongMeaning": "левая сторона коробки",
     "lexical": [
@@ -1299,11 +1852,16 @@ const explicitPhraseReviews={
     "grammar": [
      "G18.the",
      "G21.attr"
+    ],
+    "scene": "Коробка: обозначение стороны",
+    "extraDistractors": [
+     "верх",
+     "низ"
     ]
    },
    {
     "expected": "this side",
-    "meaning": "эта сторона здания",
+    "meaning": "эта сторона",
     "wrong": "that side",
     "wrongMeaning": "та сторона здания",
     "lexical": [
@@ -1311,6 +1869,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G06.this"
+    ],
+    "scene": "Здание: указание ближайшей стороны",
+    "extraDistractors": [
+     "эта дверь",
+     "тот угол"
     ]
    }
   ]
@@ -1330,6 +1893,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Карта маршрута",
+    "extraDistractors": [
+     "середина маршрута",
+     "конец улицы"
     ]
    },
    {
@@ -1344,6 +1912,15 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "accepted": [
+     "the end of class"
+    ],
+    "alternatives": [],
+    "scene": "Расписание занятия",
+    "extraDistractors": [
+     "середина занятия",
+     "конец рабочего дня"
     ]
    },
    {
@@ -1358,6 +1935,11 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G18.the"
+    ],
+    "scene": "Карта улицы",
+    "extraDistractors": [
+     "середина улицы",
+     "конец занятия"
     ]
    }
   ]
@@ -1367,7 +1949,7 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "at work",
-    "meaning": "на работе, о месте деятельности",
+    "meaning": "на работе",
     "wrong": "at home",
     "wrongMeaning": "дома",
     "lexical": [
@@ -1376,6 +1958,13 @@ const explicitPhraseReviews={
     "grammar": [
      "G15.at",
      "G18.places"
+    ],
+    "accepted": [],
+    "alternatives": [],
+    "scene": "Местонахождение сотрудника",
+    "extraDistractors": [
+     "в школе",
+     "в магазине"
     ]
    },
    {
@@ -1389,6 +1978,11 @@ const explicitPhraseReviews={
     "grammar": [
      "G45.from",
      "G18.places"
+    ],
+    "scene": "Возвращение сотрудника",
+    "extraDistractors": [
+     "из дома",
+     "из гостиницы"
     ]
    },
    {
@@ -1402,6 +1996,11 @@ const explicitPhraseReviews={
     "grammar": [
      "G45.tofrom",
      "G18.places"
+    ],
+    "scene": "Направление утром",
+    "extraDistractors": [
+     "домой",
+     "в гостиницу"
     ]
    }
   ]
@@ -1411,17 +2010,25 @@ const explicitPhraseReviews={
   "cases": [
    {
     "expected": "one time",
-    "meaning": "один раз посещения",
+    "meaning": "один раз",
     "wrong": "one day",
     "wrongMeaning": "один день",
     "lexical": [
      "L-P10-002"
     ],
-    "grammar": []
+    "grammar": [],
+    "alternatives": [
+     "once"
+    ],
+    "scene": "Счёт посещений",
+    "extraDistractors": [
+     "два раза",
+     "один час"
+    ]
    },
    {
     "expected": "the second time",
-    "meaning": "второй раз поездки",
+    "meaning": "второй раз",
     "wrong": "the first time",
     "wrongMeaning": "первый раз",
     "lexical": [
@@ -1431,11 +2038,16 @@ const explicitPhraseReviews={
     "grammar": [
      "G18.the",
      "G43.ordinal"
+    ],
+    "scene": "Счёт поездок",
+    "extraDistractors": [
+     "третий раз",
+     "второй день"
     ]
    },
    {
     "expected": "the third time",
-    "meaning": "третий раз звонка",
+    "meaning": "третий раз",
     "wrong": "the second time",
     "wrongMeaning": "второй раз",
     "lexical": [
@@ -1445,6 +2057,11 @@ const explicitPhraseReviews={
     "grammar": [
      "G18.the",
      "G43.ordinal"
+    ],
+    "scene": "Счёт звонков",
+    "extraDistractors": [
+     "первый раз",
+     "третья минута"
     ]
    }
   ]
@@ -1462,24 +2079,46 @@ const explicitPhraseReviews={
      "L-P07-001"
     ],
     "grammar": [
-     "G22.base"
+     "G22.base",
+     "G08.need"
+    ],
+    "accepted": [
+     "I need some help"
+    ],
+    "alternatives": [
+     "I need assistance"
+    ],
+    "scene": "Просьба о помощи",
+    "extraDistractors": [
+     "мне нужен билет",
+     "вам нужна помощь"
     ]
    },
    {
     "expected": "some help",
-    "meaning": "немного помощи, которую просят",
+    "meaning": "немного помощи",
     "wrong": "some money",
     "wrongMeaning": "немного денег",
     "lexical": [
      "L-R02-001"
     ],
     "grammar": [
-     "G38.some"
+     "G38.some",
+     "G37.mass"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "some assistance"
+    ],
+    "scene": "Просьба о поддержке",
+    "extraDistractors": [
+     "немного еды",
+     "немного времени"
     ]
    },
    {
     "expected": "your help",
-    "meaning": "ваша помощь, которую получаю",
+    "meaning": "ваша помощь",
     "wrong": "your money",
     "wrongMeaning": "ваши деньги",
     "lexical": [
@@ -1487,6 +2126,14 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G02.your"
+    ],
+    "alternatives": [
+     "your assistance"
+    ],
+    "scene": "Получение поддержки",
+    "extraDistractors": [
+     "моя помощь",
+     "ваш совет"
     ]
    }
   ]
@@ -5808,8 +6455,8 @@ function locationFrames(key){
 export function makePriorityLexicalReference(source,map,route,model){
  const L=new Map(map.lexical.map(x=>[x.key,x])),M=new Map(map.micro.map(x=>[x.id,x]));
  const tasks=[];
- function grammarDep(id,ch){const g=M.get(id),m=g.channels.includes(ch)?ch:g.channels.includes('R')?'R':'L';if(!g.channels.includes(m))throw Error(id);
-  const required=[...g.requiresAll,...(g.requiresAny[0]??[])];return {id,modality:m,prerequisites:Object.fromEntries([...new Set(required)].map(z=>[z,grammarDep(z,m)]))};}
+ function grammarDep(id,ch,preferred=ch){const g=M.get(id),m=g.channels.includes(ch)?ch:g.channels.includes(preferred)?preferred:g.channels.includes('R')?'R':'L';if(!g.channels.includes(m))throw Error(id+' '+ch+' '+preferred);
+  const required=[...g.requiresAll,...(g.requiresAny[0]??[])];return {id,modality:m,prerequisites:Object.fromEntries([...new Set(required)].map(z=>[z,grammarDep(z,m,preferred)]))};}
  for(const [key,r] of Object.entries(reviewed)){
   const s=source.entries.find(x=>x.key===key),l=L.get(key);if(!s||!l||s.homographKeys.length||l.forms[0]!==s.headword||s.contexts.length!==3||!['count','mass'].includes(s.kind))throw Error('source '+key);
   for(const ch of s.channels)for(let i=0;i<3;i++){
@@ -5921,14 +6568,14 @@ export function makePriorityLexicalReference(source,map,route,model){
    const c=s.contexts[i],q=r.cases[i],next=r.cases[(i+1)%3],productive=ch==='S'||ch==='W';
    const dependencies=[...q.lexical.map(id=>({id,modality:ch,form:L.get(id).forms[0]})),...(productive?q.grammar.map(id=>grammarDep(id,ch)):[])];
    const chapter=Math.max(l.chapter,s.chapter,...q.lexical.map(id=>L.get(id).chapter),...q.grammar.map(id=>M.get(id).chapter));
-   const raw=[q.meaning,q.wrongMeaning,next.meaning,next.wrongMeaning];
+   const raw=[q.meaning,q.wrongMeaning,...q.extraDistractors];
    if(new Set(raw).size!==4)throw Error('ambiguous choice '+key);
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
    const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((item,j)=>({item,id:'option-'+(j+1)}));
    const choiceId=choices.find(v=>v.item===q.meaning).id;
-   const visible={scene:'Существующая контекстная карточка '+(i+1),role:'Смысловая проверка конкретной лексической единицы в словосочетании.',prompt:productive?'Передай указанный факт коротким английским словосочетанием или репликой.':'Выбери точное значение английского словосочетания.',...(productive?{card:{item:q.meaning}}:{choices,...(ch==='R'?{reading:q.expected}:{})})};
+   const visible={scene:q.scene,role:'Смысловая проверка конкретной лексической единицы в словосочетании.',prompt:productive?'Передай указанный факт коротким английским словосочетанием или репликой.':'Выбери точное значение английского словосочетания.',...(productive?{card:{item:q.meaning}}:{choices,...(ch==='R'?{reading:q.expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
-   tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'explicit_phrase_context',visible,evaluator:{expected:q.expected,accepted:[q.expected],meaningAlternatives:[],wrong:[q.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?q.expected:null,stimulusId:id+':stimulus'},checkpoint:null});
+   tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'explicit_phrase_context',visible,evaluator:{expected:q.expected,accepted:[q.expected,...(q.accepted??[])],meaningAlternatives:q.alternatives??[],wrong:[q.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?q.expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
