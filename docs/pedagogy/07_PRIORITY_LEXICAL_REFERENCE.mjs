@@ -3,7 +3,6 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
-
  "L-A06-004": {
   "word": "under",
   "cases": [
@@ -280,14 +279,13 @@ const explicitPhraseReviews={
     "wrong": "Wait for him",
     "wrongMeaning": "Подожди его",
     "lexical": [
-     "L-K02-021",
-     "L-U06-003"
+     "L-K02-021"
     ],
     "grammar": [
      "G33.me",
      "G34.positive"
     ],
-    "scene": "Водитель у остановки",
+    "scene": "Водитель у остановки; рамка wait for + человек (предлог внутри управляемого сочетания)",
     "extraDistractors": [
      "Подожди нас",
      "Позвони мне"
@@ -323,14 +321,13 @@ const explicitPhraseReviews={
     "wrongMeaning": "Я жду его",
     "lexical": [
      "L-P06-001",
-     "L-K02-021",
-     "L-U06-003"
+     "L-K02-021"
     ],
     "grammar": [
      "G33.you",
      "G22.base"
     ],
-    "scene": "Друг: регулярное ожидание у входа",
+    "scene": "Друг: регулярное ожидание у входа; рамка wait for + человек (предлог внутри управляемого сочетания)",
     "extraDistractors": [
      "Я жду их",
      "Ты ждёшь меня"
@@ -524,7 +521,7 @@ const explicitPhraseReviews={
     "wrongMeaning": "Дай их мне",
     "lexical": [
      "L-K02-006",
-     "L-P03-002",
+     "L-U06-001",
      "L-A07-001"
     ],
     "grammar": [
@@ -591,14 +588,13 @@ const explicitPhraseReviews={
     "wrong": "Wait for them",
     "wrongMeaning": "Подожди их",
     "lexical": [
-     "L-K02-021",
-     "L-U06-003"
+     "L-K02-021"
     ],
     "grammar": [
      "G33.us",
      "G34.positive"
     ],
-    "scene": "Друг ждёт Алису и спутника",
+    "scene": "Друг ждёт Алису и спутника; рамка wait for + человек (предлог внутри управляемого сочетания)",
     "extraDistractors": [
      "Подожди меня",
      "Позвони нам"
@@ -657,14 +653,13 @@ const explicitPhraseReviews={
     "wrong": "Wait for us",
     "wrongMeaning": "Подожди нас",
     "lexical": [
-     "L-K02-021",
-     "L-U06-003"
+     "L-K02-021"
     ],
     "grammar": [
      "G33.them",
      "G34.positive"
     ],
-    "scene": "Водитель ждёт двух других гостей",
+    "scene": "Водитель ждёт двух других гостей; рамка wait for + человек (предлог внутри управляемого сочетания)",
     "extraDistractors": [
      "Подожди меня",
      "Позвони им"
@@ -918,27 +913,31 @@ const explicitPhraseReviews={
     ]
    },
    {
-    "expected": "Go straight on",
-    "meaning": "Продолжай идти прямо",
-    "wrong": "Turn right",
-    "wrongMeaning": "Поверни направо",
+    "expected": "Go straight to the station",
+    "meaning": "Иди прямо до станции",
+    "wrong": "Go straight to the hotel",
+    "wrongMeaning": "Иди прямо до гостиницы",
     "lexical": [
      "L-K02-002",
-     "L-A06-002"
+     "L-U06-001",
+     "L-A02-007",
+     "L-K07-001"
     ],
     "grammar": [
      "G45.straight",
-     "G34.positive"
+     "G34.positive",
+     "G45.tofrom",
+     "G18.the"
     ],
-    "scene": "Маршрут вдоль улицы: продолжить без поворота",
+    "scene": "Маршрут вдоль улицы: продолжить прямо к станции",
     "extraDistractors": [
-     "Поверни налево",
-     "Остановись"
+     "Поверни к станции",
+     "Иди прямо до банка"
     ],
-    "accepted": [],
-    "alternatives": [
-     "Keep going straight"
-    ]
+    "accepted": [
+     "Walk straight to the station"
+    ],
+    "alternatives": []
    },
    {
     "expected": "Walk straight",
@@ -1061,22 +1060,22 @@ const explicitPhraseReviews={
     ]
    },
    {
-    "expected": "next to the entrance",
-    "meaning": "непосредственно рядом со входом",
-    "wrong": "opposite the entrance",
-    "wrongMeaning": "напротив входа",
+    "expected": "next to the door",
+    "meaning": "непосредственно рядом с дверью",
+    "wrong": "opposite the door",
+    "wrongMeaning": "напротив двери",
     "lexical": [
      "L-A02-007",
-     "L-D02-001"
+     "L-K04-006"
     ],
     "grammar": [
      "G45.next",
      "G18.the"
     ],
-    "scene": "Отель у входа на территорию",
+    "scene": "Отель: соседняя точка непосредственно у входной двери",
     "extraDistractors": [
-     "за входом",
-     "рядом с выходом"
+     "за дверью",
+     "рядом с окном"
     ]
    }
   ]
@@ -2010,7 +2009,6 @@ const explicitPhraseReviews={
    }
   ]
  },
-
  "L-K12-019": {
   "word": "snow",
   "cases": [
