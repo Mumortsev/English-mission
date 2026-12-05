@@ -1,0 +1,78 @@
+// B07-02 / B07-07: independent all-catalog join and abstract readiness analysis.
+// A structural match, an exposed form, or a seeded fixture is NOT evidence of a learner's mastery.
+import fs from 'node:fs';import assert from 'node:assert/strict';import {execFileSync} from 'node:child_process';import {fileURLToPath} from 'node:url';
+import {makeModel,DAY} from './06_ADAPTIVE_ENGINE.mjs';
+import {makeGrammarReference} from './07_GRAMMAR_REFERENCE.mjs';
+import {makeChapter00Bank} from './07_CH00_REFERENCE_ADAPTER.mjs';
+import {makePriorityLexicalReference} from './07_PRIORITY_LEXICAL_REFERENCE.mjs';
+import {makePluralBank} from './07_PLURAL_REFERENCE.mjs';
+import {makeAuxiliaryReference} from './07_AUXILIARY_REFERENCE.mjs';
+import {makeIrregularFormReference} from './07_IRREGULAR_FORM_REFERENCE.mjs';
+import {makeContextualVerbBanks} from './07_CONTEXTUAL_VERB_REFERENCE.mjs';
+import {makeComponentReference} from './07_COMPONENT_REFERENCE.mjs';
+import {makePhonologyBank} from './07_PHONOLOGY_REFERENCE.mjs';
+import {compileStage07Overlay} from './07_OVERLAY_REFERENCE_REGISTRY.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
+const map=read('07_CAMPAIGN_MAP.json'),route=read('07_EDUCATIONAL_ROUTE.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),model=makeModel(spec),draft=read('07_LEXICAL_FORM_READINESS_DRAFT.json'),trace=read('07_FORM_CHANNEL_SOURCE_TRACE.json'),variant=read('07_VARIANT_SCOPE_REVIEW.json'),index=read('07_LEXICAL_HEADWORD_COVERAGE_INDEX.json');
+const L=new Map(map.lexical.map(x=>[x.key,x])),M=new Map(map.micro.map(x=>[x.id,x])),V=new Map(variant.variantReviews.map(x=>[JSON.stringify([x.key,x.form]),x]));
+const source={entries:['07_LEXICAL_CONTEXTS_REMAINDER_A.json','07_LEXICAL_CONTEXTS_REMAINDER_B.json','07_PRIORITY_DOMAIN_LEXICAL_CONTEXTS.json'].flatMap(n=>read(n).entries)},sourcePriority={entries:source.entries.map(x=>({...x,headword:x.headword??x.expression,homographKeys:x.homographKeys??x.homographs,contexts:x.contexts??x.samples}))};
+const foundation=makeChapter00Bank(read('07_FOUNDATION_GRAMMAR_CANDIDATES.json'),read('07_FOUNDATION_LEXICAL_CANDIDATES.json'),model,map),grammar=makeGrammarReference(read('07_A1_GRAMMAR_G03_G21_CANDIDATES.json'),read('07_A1_GRAMMAR_G22_PLUS_AUTHOR_SOURCE.json'),map,route,model,read('07_FOUNDATION_GRAMMAR_CANDIDATES.json'),[read('07_A2_GRAMMAR_AUTHOR_SOURCE_I.json'),read('07_A2_B1_GRAMMAR_AUTHOR_SOURCE_II.json')]),priority=makePriorityLexicalReference(sourcePriority,map,route,model),plural=makePluralBank(draft,map,model,route,read('03_MICRO_LEXICAL_BINDINGS.json').bindings.flatMap(b=>[b.exampleText,b.transferText])),aux=makeAuxiliaryReference(source,map,route,model),irr=makeIrregularFormReference(source,map,route,model),verbBanks=makeContextualVerbBanks(source,map,route,model);
+const groups=[],ids=new Set(),roleReviewed=new Map(),directForms=new Set(),headwords=new Set(),grammarTargets=new Set(),allDeps=new Map();
+const pk=(id,ch,form)=>JSON.stringify([id,ch,form]),rk=(id,ch,form,role)=>JSON.stringify([id,ch,form,role]);
+const bankList=[['foundation',foundation],['grammar',grammar],['headword',priority],['plural',plural],['auxiliary',aux],['irregular',irr],...verbBanks.map(x=>['verb:'+x.role,x.bank])];
+const depErrors=[],coreLate=[],semanticFindings=[],catalogCounts={};let lexicalReferences=0;
+function depsOf(t,catalog,seen=new Set()){
+ const list=[];function visit(d,trail){const m=M.get(d.id),l=L.get(d.id),k=model.key(d.id,d.modality,d.form);
+  if(!m&&!l||!(m??l).channels.includes(d.modality)||l&&!l.forms.includes(d.form)||trail.has(d.id)){depErrors.push({catalog,task:t.id,dependency:d,reason:'invalid exact dependency'});return;}
+  if(Number.isInteger(t.chapter)&&(m??l).chapter>t.chapter)depErrors.push({catalog,task:t.id,dependency:d.id,reason:'dependency after task'});
+  if(l){const p=pk(d.id,d.modality,d.form),v=allDeps.get(p)??{count:0,samples:[]};v.count++;if(v.samples.length<3)v.samples.push(t.id);allDeps.set(p,v);lexicalReferences++;}
+  if(!seen.has(k)){seen.add(k);list.push(k);}
+  const next=new Set([...trail,d.id]);for(const x of Object.values(d.prerequisites??{}))visit(x,next);
+ }
+ for(const d of t.dependencies??[])visit(d,new Set());
+ return list;
+}
+for(const [catalog,bank] of bankList){catalogCounts[catalog]=bank.tasks.length;const by=new Map();
+ for(const t of bank.tasks){assert(!ids.has(t.id),'duplicate executable ID '+t.id);ids.add(t.id);const {id,modality:ch,form}=t.target,k=model.key(id,ch,form);
+  assert(t.authorValidated&&t.fresh&&t.exactDependenciesComplete&&t.contextKey&&t.factKey,t.id);assert(t.phase==='independent'||t.phase==='review',t.id);const row=L.get(id)??M.get(id);assert(row?.channels.includes(ch),t.id);
+  if(row.scope==='core'&&t.chapter===17)coreLate.push({catalog,id:t.id,reason:'core target only after optional chapter'});
+  const dependencies=depsOf(t,catalog);if(dependencies.includes(k))depErrors.push({catalog,task:t.id,dependency:id,reason:'self readiness'});
+  const a=by.get(k)??[];a.push({t,dependencies});by.set(k,a);
+  if(L.has(id)){assert(row.forms.includes(form));directForms.add(pk(id,ch,form));if(catalog==='headword'||catalog==='foundation')headwords.add(pk(id,ch,form));if(catalog==='plural'||t.formRole){const role=catalog==='plural'?'plural':t.formRole,kr=rk(id,ch,form,role),rs=roleReviewed.get(kr)??[];rs.push(t.id);roleReviewed.set(kr,rs);}
+   if(t.evaluator?.expected&&t.evaluator?.wrong?.some(w=>String(w).toLowerCase().trim()===t.evaluator.expected.toLowerCase().trim()))semanticFindings.push({catalog,id:t.id,reason:'wrong identical to correct'});
+   if(t.evaluator?.expected&&t.evaluator?.meaningAlternatives?.some(w=>String(w).toLowerCase().trim()===t.evaluator.expected.toLowerCase().trim()))semanticFindings.push({catalog,id:t.id,reason:'alternative identical to exact'});
+  }else grammarTargets.add(k);
+ }
+ for(const [key,a] of by){assert.equal(a.length,3,catalog+' '+key);assert.equal(new Set(a.map(x=>x.t.factKey)).size,3,key);assert.equal(new Set(a.map(x=>x.t.contextKey)).size,3,key);assert.equal(a.filter(x=>x.t.phase==='independent').length,2,key);assert.equal(a.filter(x=>x.t.phase==='review'&&x.t.minimumHoursAfterIndependent>=24).length,1,key);groups.push({key,catalog,a,scope:(L.get(a[0].t.target.id)??M.get(a[0].t.target.id)).scope});}
+}
+assert.equal(grammarTargets.size,729);assert.equal(headwords.size,3878);for(const [key,rs] of roleReviewed)assert.equal(rs.length,3,key);
+const canonical=new Set(headwords);for(const id of ['L-U06-032','L-U06-033'])for(const ch of L.get(id).channels){for(const f of ['am','is','are','was','were'])assert(roleReviewed.has(rk(id,ch,f,'auxiliary_context')));canonical.add(pk(id,ch,'be'));}
+assert.equal(canonical.size,3886);assert(index.rows.every(x=>x.channels.every(ch=>canonical.has(pk(x.key,ch,x.headword)))));
+const scopeRows=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('07_VALIDATE_NONPLURAL_SCOPE.mjs',import.meta.url)),'--rows'],{encoding:'utf8',maxBuffer:32*1024*1024})).rows,scopeBy=new Map(scopeRows.map(x=>[pk(x.key,x.channel,x.form),x]));assert.equal(scopeBy.size,1882);
+const dispositions={},contextRoles=[],allPositions=new Set(),excluded=[],headRole='headword_or_fixed_expression';
+for(const row of trace.rows)for(const ch of row.channels){const id=row.key,form=row.form,key=pk(id,ch.channel,form),v=V.get(JSON.stringify([id,form]));assert(!allPositions.has(key));allPositions.add(key);dispositions[ch.status]=(dispositions[ch.status]??0)+1;
+ const exactScope=scopeBy.get(key);let roles=exactScope?exactScope.roles.map(r=>({kind:r.kind,disposition:r.disposition,earliestChapter:r.earliestChapter})):row.roles.map(([r,min])=>({kind:r==='listed_variant'?v?.classification:r,disposition:ch.status==='unsupported_construction_hold'?'unsupported_construction':ch.status==='sense_equivalent_variant_reviewed_not_separate_gate'?'equivalent_variant_not_separate_gate':'context_conditioned',earliestChapter:min}));
+ for(const r of roles){if(r.kind===headRole||r.kind==='plural')continue;assert(r.kind,key);const roleKey=rk(id,ch.channel,form,r.kind),required=roleReviewed.has(roleKey)||!['equivalent_variant_not_separate_gate','supported_only_in_this_channel','contextual_only_not_required_in_progressive','unsupported_construction'].includes(r.disposition)&&!r.disposition.startsWith('hold_')&&!['regional_equivalent','full_contraction_equivalent','construction_gap'].includes(r.kind);
+ const entry={id,form,channel:ch.channel,role:r.kind,sourceStatus:ch.status,disposition:r.disposition,earliestChapter:r.earliestChapter,reviewed:roleReviewed.has(roleKey),directForm:directForms.has(key),usedAsPrerequisite:allDeps.has(key)};
+ (required?contextRoles:excluded).push(entry);
+ }
+}
+assert.equal(allPositions.size,7364);assert.equal(new Set(contextRoles.map(x=>rk(x.id,x.channel,x.form,x.role))).size,contextRoles.length);
+for(const [key,rs] of roleReviewed){const [id,ch,form,role]=JSON.parse(key);assert(allPositions.has(pk(id,ch,form)),key);if(role!=='plural')assert(contextRoles.some(x=>x.id===id&&x.channel===ch&&x.form===form&&x.role===role),key);}
+const now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
+function reach(optionalB1){const p=model.profileAt([],now),known=new Set(),byChapter=[],groupReady=new Set();
+ for(let chapter=0;chapter<=(optionalB1?17:16);chapter++){let gained=0,changed=true;while(changed){changed=false;for(const g of groups){if(known.has(g.key)||!optionalB1&&g.scope==='optional')continue;const a=g.a.filter(x=>x.t.phase==='independent'&&x.t.chapter<=chapter&&x.dependencies.every(k=>known.has(k)));if(a.length!==2)continue;if(!a.every(x=>model.taskReady(x.t,p,now,{...cap,optionalB1})))continue;known.add(g.key);p.skills[g.key]={status:'independent',dueAt:now+10*DAY,samples:[],exposures:[]};gained++;changed=true;}}
+  byChapter.push({chapter,reachable:known.size,newlyReachable:gained});
+ }
+ const max=optionalB1?17:16;for(const g of groups)if((optionalB1||g.scope!=='optional')&&g.a.every(x=>x.t.chapter<=max&&x.dependencies.every(k=>known.has(k))))groupReady.add(g.catalog+'|'+g.key);
+ return {known,p,byChapter,groupReady};
+}
+const core=reach(false),full=reach(true),missingGroups=groups.filter(g=>!full.groupReady.has(g.catalog+'|'+g.key)).map(g=>({catalog:g.catalog,key:g.key,target:g.a[0].t.target,missing:[...new Set(g.a.flatMap(x=>x.dependencies.filter(k=>!full.known.has(k))))]})),missingDeps=new Map();
+function inspectOperational(catalog,tasks){catalogCounts[catalog]=tasks.length;let inaccessible=0;for(const t of tasks){const keys=depsOf(t,catalog),optional=t.scope==='optional'||t.band==='B1'||t.chapter===17,p=optional?full:core;const missing=keys.filter(k=>!p.known.has(k));if(missing.length){inaccessible++;for(const k of missing){const a=missingDeps.get(k)??{count:0,samples:[]};a.count++;if(a.samples.length<3)a.samples.push(catalog+':'+t.id);missingDeps.set(k,a);}}}return {catalog,total:tasks.length,inaccessible};}
+const comp=makeComponentReference(read('07_SKILL_COMPONENT_CONTEXT_BANK.json'),read('07_COMPONENT_REFERENCE_BANK.json'),map,spec,route),phon=makePhonologyBank(read('07_DIAGNOSTIC_PHONOLOGY_CONTRACTS.json'),map,spec,route),out=read('07_REFERENCE_OUTCOME_BANK.json'),overlay=compileStage07Overlay(spec,out,read('07_OVERLAY_CANDIDATES.json'),map);
+const operational=[inspectOperational('components',comp.tasks),inspectOperational('phonology',phon.tasks),inspectOperational('outcomes',out.contracts),inspectOperational('overlay',overlay.tasks)];for(const g of missingGroups)for(const k of g.missing){const a=missingDeps.get(k)??{count:0,samples:[]};a.count++;if(a.samples.length<3)a.samples.push(g.catalog+':'+g.a);missingDeps.set(k,a);}
+const directKeys=new Set(groups.map(g=>g.key)),missing=[...missingDeps.entries()].map(([key,v])=>({key,...v,hasDirectReference:directKeys.has(key)})).sort((a,b)=>b.count-a.count);
+const pending=contextRoles.filter(x=>!x.reviewed),roleSummary={};for(const x of contextRoles){const v=roleSummary[x.role]??={positions:0,reviewed:0,remaining:0,prerequisiteUse:0};v.positions++;if(x.reviewed)v.reviewed++;else v.remaining++;if(x.usedAsPrerequisite)v.prerequisiteUse++;}
+const report={version:'0.73',scope:'all_catalog_author_design_audit_not_final_semantic_acceptance',sourcePositions:allPositions.size,sourceDispositions:dispositions,canonicalSenseObligations:canonical.size,grammarObligations:grammarTargets.size,exactIndependentReferenceTargets:directKeys.size,executableReferenceCases:ids.size,catalogCounts,contextualRolePositions:contextRoles.length,reviewedContextualRolePositions:contextRoles.length-pending.length,remainingContextualRolePositions:pending.length,remainingUsedContextualRolePositions:pending.filter(x=>x.usedAsPrerequisite).length,excludedRolePositions:excluded.length,roleSummary,coreReachableTargets:core.known.size,allReachableTargets:full.known.size,unreachableReferenceGroups:missingGroups.length,missingDependencyIdentities:missing.length,missingDependencyIdentitiesWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).length,operational,dependencyErrors:depErrors.length,coreLate:coreLate.length,semanticFindings:semanticFindings.length,lexicalDependencyReferences:lexicalReferences,roleEvidenceIsNotAdditionalLearnerCredit:true,independentSemanticAcceptance:false,stageAccepted:false};
+const details={report,coreByChapter:core.byChapter,fullByChapter:full.byChapter,missingDependencies:missing,unreachableGroups:missingGroups,remainingContextualRoles:pending,excludedContextualRoles:excluded,dependencyErrors:depErrors,coreLate,semanticFindings};
+console.log(JSON.stringify(process.argv.includes('--details')?details:{...report,topMissingDependencies:missing.slice(0,20)},null,2));
