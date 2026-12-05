@@ -57,7 +57,7 @@ const present={
  ['She','play','plays','L-K09-016',null,null,'Женщина регулярно играет. Сообщи о ней, не уточняя игру.']
  ]
 };
-export function makeGrammarReference(early,later,map,route,model,foundation=null){
+export function makeGrammarReference(early,later,map,route,model,foundation=null,upperBanks=[]){
  const M=new Map(map.micro.map(x=>[x.id,x])),L=new Map(map.lexical.map(x=>[x.key,x]));
  const tasks=[];
  const addLex=(deps,id,form,ch)=>{const l=L.get(id);if(!l||!l.forms.includes(form)||!l.channels.includes(ch))throw Error('invalid lexical dependency '+id+' '+form+' '+ch);if(!deps.some(d=>d.id===id&&d.form===form&&d.modality===ch))deps.push({id,form,modality:ch});};
@@ -741,6 +741,7 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
    add(id,ch,i,'G07-B1-'+id+'-'+ch+'-'+j,0,{prompt:prompt+' Используй обычное настоящее время, не действие прямо сейчас.',context:['первое знакомство','сведения о работе и месте','рассказ о привычках','письменная карточка распорядка','сообщение об учёбе или занятии','новая анкета о привычках'][i],fact:sub+'|habit|'+base+'|'+(tail??''),expected,alternatives:id==='G23.s'?[[sub,base,tail].filter(Boolean).join(' ')]:[],wrong:[[sub,id==='G23.s'?"doesn't":"don't",base,tail].filter(Boolean).join(' ')],lex,extraGrammar,lexicalTarget:{key,base,form}});
   }
  }
+ for(const [bi,sourceBank] of [later,...upperBanks].entries())for(const [id,rows] of Object.entries(sourceBank.targets))for(const [j,row] of rows.entries())if(row.referenceDecision){const d=row.referenceDecision,ch=M.get(id).channels[Math.floor(j/3)],sourceId='G07-B'+(bi+1)+'-'+id+'-'+ch+'-'+(j%3+1);if(d.sourceId!==sourceId||d.channel!==ch)throw Error('source identity '+sourceId);add(id,ch,j,sourceId,d.sourceMinimum,d.info);}
  const groups=new Map();
  for(const t of tasks){const k=t.target.id+'|'+t.target.modality;const a=groups.get(k)??[];a.push(t);groups.set(k,a);}
  for(const a of groups.values()){
