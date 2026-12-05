@@ -1,11 +1,7 @@
 {
-  "version": "0.17",
+  "version": "0.33",
   "status": "executable_diagnostic_reference_and_phonology_candidates",
-  "policy": {
-    "diagnostic": "No prior mastery dependencies; baseline only; stop at two correct or incorrect, max 3 per axis, D08 conditional on exact baseline. Rubric tasks require verified adapter; no self-reported marks.",
-    "phonology": "Two candidate samples and a delayed candidate per target; these are target-focused probes, not complete independent contracts. Some are contrast items and do not by themselves establish the target contrast. Same word in fresh context is not automatically fresh independent evidence. All require calibration and semantic acceptance.",
-    "privacy": "Fictional data, no production learner data."
-  },
+  "policy": "{\"diagnostic\":\"No prior mastery dependencies; baseline only; stop at two correct or incorrect, max 3 per axis, D08 conditional on exact baseline. Rubric tasks require verified adapter; no self-reported marks.\",\"phonology\":\"Two candidate samples and a delayed candidate per target; these are target-focused probes, not complete independent contracts. Some are contrast items and do not by themselves establish the target contrast. Same word in fresh context is not automatically fresh independent evidence. All require calibration and semantic acceptance.\",\"privacy\":\"Fictional data, no production learner data.\"}; 45 existing phonology candidates reviewed in author-design scope, independent production approval remains false; reference execution separately.",
   "diagnostics": [
     {
       "id": "DG07-D01-1",
@@ -1005,7 +1001,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "water"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-W-V-2",
@@ -1043,7 +1049,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "wait"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-W-V-3",
@@ -1081,7 +1097,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "very"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-UNVOICED-1",
@@ -1119,7 +1145,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "three"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-UNVOICED-2",
@@ -1157,7 +1193,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "tree"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-UNVOICED-3",
@@ -1195,7 +1241,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "free"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-VOICED-1",
@@ -1233,7 +1289,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "this"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-VOICED-2",
@@ -1271,7 +1337,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "they"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TH-VOICED-3",
@@ -1309,7 +1385,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "day"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-I-VOWELS-1",
@@ -1347,7 +1433,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "sit"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-I-VOWELS-2",
@@ -1385,7 +1481,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "seat"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-I-VOWELS-3",
@@ -1423,7 +1529,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "leave"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-AE-E-1",
@@ -1461,7 +1577,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "bed"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-AE-E-2",
@@ -1499,7 +1625,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "bag"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-AE-E-3",
@@ -1537,7 +1673,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "bad"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FINAL-VOICING-1",
@@ -1575,7 +1721,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "bag"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FINAL-VOICING-2",
@@ -1613,7 +1769,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "back"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FINAL-VOICING-3",
@@ -1625,12 +1791,12 @@
       "minimumHoursAfterIndependent": 24,
       "notBeforeChapter": 11,
       "visible": {
-        "prompt": "На схеме забытых вещей выделена сумка. Назови предмет."
+        "prompt": "В бюро находок видишь свою сумку. Скажи двумя словами, что это твоя сумка."
       },
       "evaluatorOnly": {
-        "model": "bag",
-        "meaning": "сумка",
-        "focus": "конечный /ɡ/",
+        "model": "my bag",
+        "meaning": "моя сумка",
+        "focus": "конечный /ɡ/ в bag; отдельно передать принадлежность",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
       "readiness": {
@@ -1639,9 +1805,19 @@
             "key": "L-P04-002",
             "form": "bag",
             "chapter": 0
+          },
+          {
+            "key": "L-P06-003",
+            "form": "my",
+            "chapter": 0
           }
         ],
-        "grammar": [],
+        "grammar": [
+          {
+            "id": "G02.my",
+            "chapter": 0
+          }
+        ],
         "requiresCalibratedSpeech": true
       },
       "delivery": {
@@ -1651,7 +1827,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "bag",
+          "owner": "self"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-CLUSTERS-1",
@@ -1689,7 +1876,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "direction": "left"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-CLUSTERS-2",
@@ -1727,7 +1924,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "word": "street"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-CLUSTERS-3",
@@ -1765,7 +1972,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "direction": "straight"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TEEN-TENS-1",
@@ -1808,7 +2025,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH01-E2",
+        "expectedBlindDecoded": {
+          "number": 13
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TEEN-TENS-2",
@@ -1851,7 +2078,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH01-E2",
+        "expectedBlindDecoded": {
+          "number": 40
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-TEEN-TENS-3",
@@ -1894,7 +2131,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH01-E2",
+        "expectedBlindDecoded": {
+          "number": 15
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PLURAL-1",
@@ -1937,7 +2184,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "item": "ticket",
+          "number": "plural"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PLURAL-2",
@@ -1980,7 +2238,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "item": "bag",
+          "number": "plural"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PLURAL-3",
@@ -2023,7 +2292,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "item": "sandwich",
+          "number": "plural"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WORD-STRESS-1",
@@ -2061,7 +2341,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "ticket"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WORD-STRESS-2",
@@ -2099,7 +2389,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "hotel"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WORD-STRESS-3",
@@ -2137,7 +2437,17 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E1",
+        "expectedBlindDecoded": {
+          "word": "reservation"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WEAK-FORMS-1",
@@ -2200,7 +2510,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "intent": "request",
+          "item": "key"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WEAK-FORMS-2",
@@ -2263,7 +2584,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "intent": "request",
+          "item": "ticket"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-WEAK-FORMS-3",
@@ -2275,11 +2607,11 @@
       "minimumHoursAfterIndependent": 24,
       "notBeforeChapter": 11,
       "visible": {
-        "prompt": "На новой стойке выдачи ключей попроси ключ полной фразой."
+        "prompt": "На стойке возврата документов попроси паспорт полной вежливой фразой."
       },
       "evaluatorOnly": {
-        "model": "Can I have a key?",
-        "meaning": "просьба дать ключ",
+        "model": "Can I have a passport?",
+        "meaning": "вежливо попросить паспорт",
         "focus": "различимость предмета; слабые формы не обязательны",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
@@ -2306,8 +2638,8 @@
             "chapter": 2
           },
           {
-            "key": "L-P04-004",
-            "form": "key",
+            "key": "L-P04-003",
+            "form": "passport",
             "chapter": 0
           }
         ],
@@ -2326,7 +2658,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "intent": "request",
+          "item": "passport"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FACT-PROMINENCE-1",
@@ -2338,12 +2681,12 @@
       "minimumHoursAfterIndependent": 0,
       "notBeforeChapter": 11,
       "visible": {
-        "prompt": "Твой номер 30. На экране ошибочно указан 20. Произнеси только правильное число, подчеркнув исправление."
+        "prompt": "В такси назван неверный адрес: 20 Oak Street. Правильный адрес: 30 Oak Street. Произнеси правильный адрес полностью, выделив исправленное число."
       },
       "evaluatorOnly": {
-        "model": "thirty",
-        "meaning": "30, не 20",
-        "focus": "смысловое выделение числа",
+        "model": "thirty Oak Street",
+        "meaning": "30 Oak Street",
+        "focus": "смысловое выделение исправленного номера; название улицы сохранено",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
       "readiness": {
@@ -2352,10 +2695,23 @@
             "key": "L-P12-001",
             "form": "thirty",
             "chapter": 1
+          },
+          {
+            "key": "L-K07-007",
+            "form": "street",
+            "chapter": 3
           }
         ],
         "grammar": [],
-        "requiresCalibratedSpeech": true
+        "requiresCalibratedSpeech": true,
+        "generators": [
+          {
+            "id": "GEN-PLACE-NAMES",
+            "surface": "Oak",
+            "source": "role_card",
+            "requireSpelling": false
+          }
+        ]
       },
       "delivery": {
         "mode": "recorded_speech",
@@ -2364,7 +2720,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E3",
+        "expectedBlindDecoded": {
+          "number": 30,
+          "street": "Oak Street"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FACT-PROMINENCE-2",
@@ -2376,12 +2743,12 @@
       "minimumHoursAfterIndependent": 0,
       "notBeforeChapter": 11,
       "visible": {
-        "prompt": "Твой номер 40. На экране ошибочно указан 14. Произнеси только правильное число, подчеркнув исправление."
+        "prompt": "У курьера назван неверный адрес: 14 Maple Street. Правильный адрес: 40 Maple Street. Произнеси правильный адрес полностью, выделив исправленное число."
       },
       "evaluatorOnly": {
-        "model": "forty",
-        "meaning": "40, не 14",
-        "focus": "смысловое выделение числа",
+        "model": "forty Maple Street",
+        "meaning": "40 Maple Street",
+        "focus": "смысловое выделение исправленного номера; название улицы сохранено",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
       "readiness": {
@@ -2390,10 +2757,23 @@
             "key": "L-P12-002",
             "form": "forty",
             "chapter": 0
+          },
+          {
+            "key": "L-K07-007",
+            "form": "street",
+            "chapter": 3
           }
         ],
         "grammar": [],
-        "requiresCalibratedSpeech": true
+        "requiresCalibratedSpeech": true,
+        "generators": [
+          {
+            "id": "GEN-PLACE-NAMES",
+            "surface": "Maple",
+            "source": "role_card",
+            "requireSpelling": false
+          }
+        ]
       },
       "delivery": {
         "mode": "recorded_speech",
@@ -2402,7 +2782,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E3",
+        "expectedBlindDecoded": {
+          "number": 40,
+          "street": "Maple Street"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-FACT-PROMINENCE-3",
@@ -2414,12 +2805,12 @@
       "minimumHoursAfterIndependent": 24,
       "notBeforeChapter": 11,
       "visible": {
-        "prompt": "Твой номер 50. На экране ошибочно указан 15. Произнеси только правильное число, подчеркнув исправление."
+        "prompt": "При подтверждении адреса назван неверный адрес: 15 River Street. Правильный адрес: 50 River Street. Произнеси правильный адрес полностью, выделив исправленное число."
       },
       "evaluatorOnly": {
-        "model": "fifty",
-        "meaning": "50, не 15",
-        "focus": "смысловое выделение числа",
+        "model": "fifty River Street",
+        "meaning": "50 River Street",
+        "focus": "смысловое выделение исправленного номера; название улицы сохранено",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
       "readiness": {
@@ -2428,10 +2819,23 @@
             "key": "L-P12-003",
             "form": "fifty",
             "chapter": 1
+          },
+          {
+            "key": "L-K07-007",
+            "form": "street",
+            "chapter": 3
           }
         ],
         "grammar": [],
-        "requiresCalibratedSpeech": true
+        "requiresCalibratedSpeech": true,
+        "generators": [
+          {
+            "id": "GEN-PLACE-NAMES",
+            "surface": "River",
+            "source": "role_card",
+            "requireSpelling": false
+          }
+        ]
       },
       "delivery": {
         "mode": "recorded_speech",
@@ -2440,7 +2844,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E3",
+        "expectedBlindDecoded": {
+          "number": 50,
+          "street": "River Street"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-NEGATION-1",
@@ -2493,7 +2908,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "action": "call",
+          "possible": false
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-NEGATION-2",
@@ -2546,7 +2972,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "action": "wait",
+          "possible": true
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-NEGATION-3",
@@ -2599,7 +3036,18 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "action": "wait",
+          "possible": false
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PHRASING-1",
@@ -2661,7 +3109,20 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "route": [
+            "left",
+            "straight"
+          ]
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PHRASING-2",
@@ -2723,7 +3184,20 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "route": [
+            "straight",
+            "left"
+          ]
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PHRASING-3",
@@ -2785,7 +3259,21 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH11-E4",
+        "expectedBlindDecoded": {
+          "route": [
+            "left",
+            "straight",
+            "left"
+          ]
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PAST-ED-1",
@@ -2797,11 +3285,11 @@
       "minimumHoursAfterIndependent": 0,
       "notBeforeChapter": 16,
       "visible": {
-        "prompt": "На карточке вчерашняя бронь. Назови прошедшую форму глагола «бронировать» одним словом."
+        "prompt": "Вчера ты забронировал номер. Сообщи сотруднику о завершённом действии от первого лица."
       },
       "evaluatorOnly": {
-        "model": "booked",
-        "meaning": "забронировал",
+        "model": "I booked a room.",
+        "meaning": "забронировал номер",
         "focus": "/t/",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
       },
@@ -2811,12 +3299,35 @@
             "key": "L-E01-001",
             "form": "booked",
             "chapter": 12
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-A02-005",
+            "form": "a",
+            "chapter": 2
+          },
+          {
+            "key": "L-U06-017",
+            "form": "room",
+            "chapter": 4
           }
         ],
         "grammar": [
           {
             "id": "G54.ed",
             "chapter": 12
+          },
+          {
+            "id": "G01.subject",
+            "chapter": 1
+          },
+          {
+            "id": "G07.a",
+            "chapter": 2
           }
         ],
         "requiresCalibratedSpeech": true
@@ -2828,7 +3339,20 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH16-E3",
+        "expectedBlindDecoded": {
+          "actor": "self",
+          "action": "book",
+          "object": "room",
+          "time": "past"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PAST-ED-2",
@@ -2840,10 +3364,10 @@
       "minimumHoursAfterIndependent": 0,
       "notBeforeChapter": 16,
       "visible": {
-        "prompt": "На карточке вчерашний звонок. Назови прошедшую форму «звонить» одним словом."
+        "prompt": "Вчера ты позвонил. Сообщи сотруднику об этом от первого лица."
       },
       "evaluatorOnly": {
-        "model": "called",
+        "model": "I called.",
         "meaning": "позвонил",
         "focus": "/d/",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
@@ -2854,12 +3378,21 @@
             "key": "L-K02-031",
             "form": "called",
             "chapter": 2
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
           }
         ],
         "grammar": [
           {
             "id": "G54.ed",
             "chapter": 12
+          },
+          {
+            "id": "G01.subject",
+            "chapter": 1
           }
         ],
         "requiresCalibratedSpeech": true
@@ -2871,7 +3404,19 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH16-E3",
+        "expectedBlindDecoded": {
+          "actor": "self",
+          "action": "call",
+          "time": "past"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     },
     {
       "id": "P07-P-PAST-ED-3",
@@ -2883,10 +3428,10 @@
       "minimumHoursAfterIndependent": 24,
       "notBeforeChapter": 16,
       "visible": {
-        "prompt": "На карточке вчерашнее ожидание. Назови прошедшую форму «ждать» одним словом."
+        "prompt": "Вчера ты ждал. Сообщи сотруднику об этом от первого лица."
       },
       "evaluatorOnly": {
-        "model": "waited",
+        "model": "I waited.",
         "meaning": "ждал",
         "focus": "/ɪd/",
         "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
@@ -2897,12 +3442,21 @@
             "key": "L-K02-021",
             "form": "waited",
             "chapter": 2
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
           }
         ],
         "grammar": [
           {
             "id": "G54.ed",
             "chapter": 12
+          },
+          {
+            "id": "G01.subject",
+            "chapter": 1
           }
         ],
         "requiresCalibratedSpeech": true
@@ -2914,7 +3468,19 @@
         "noImitation": true
       },
       "approved": false,
-      "independentCredit": false
+      "independentCredit": false,
+      "referenceReview": {
+        "scope": "author_design_only",
+        "reviewed": true,
+        "checkpoint": "CH16-E3",
+        "expectedBlindDecoded": {
+          "actor": "self",
+          "action": "wait",
+          "time": "past"
+        },
+        "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+        "noAutomaticLanguageCredit": true
+      }
     }
   ]
 }
