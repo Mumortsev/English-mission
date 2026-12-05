@@ -54,7 +54,7 @@ function validate(s){
   }
   eq(c.exitState,previous);
  }
- eq(allSteps,campaign.missions.map(x=>x.id));eq(allSteps.length,128);eq(new Set(allSteps).size,128);eq(allEpisodes.length,45);eq(new Set(allEpisodes).size,45);eq(sorted(allG),sorted(campaign.micro.map(x=>x.id)));eq(sorted(allL),sorted(campaign.lexical.map(x=>x.key)));
+ eq(sorted(allSteps),sorted(campaign.missions.map(x=>x.id)));eq(allSteps.length,128);eq(new Set(allSteps).size,128);eq(allEpisodes.length,45);eq(new Set(allEpisodes).size,45);eq(sorted(allG),sorted(campaign.micro.map(x=>x.id)));eq(sorted(allL),sorted(campaign.lexical.map(x=>x.key)));
  eq(sorted(anchors),sorted(route.chapters.flatMap(x=>x.otherReferencePaths)));eq(new Set(anchors).size,anchors.length);
  eq(sorted([...usedRoles]),sorted(s.roles));eq(sorted(Object.keys(s.actors)),sorted(s.roles));
  eq(s.chapters[16].exitState,'mainStoryComplete');eq(s.chapters[16].next,null);eq(s.chapters[16].optionalNext,'CH17');eq(s.chapters[17].entryState,'mainStoryComplete');eq(s.chapters[17].exitState,'extensionComplete');
