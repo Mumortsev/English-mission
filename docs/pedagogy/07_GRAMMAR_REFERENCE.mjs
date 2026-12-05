@@ -67,15 +67,15 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
   const outputChannel=ch==='I-oral'?'S':ch==='I-text'?'W':ch;const deps=[],assessedLexicalMarkers=[];
   // The explicitly tested grammatical marker is an assessment target, not a prerequisite
   // requiring its own prior independent pass. Other lexical and grammar dependencies remain.
-  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when','G52.was':'was','G52.were':'were','G26.question':'do','G45.tofrom':'to',"G15.in":"in","G15.on":"on","G15.at":"at","G15.under":"under","G03.origin":"from","G42.at":"at","G43.in":"in","G43.on":"on","G38.some":"some","G35.sing":"there is","G39.unit":"of","G41.is":"how much","G80.before":"before","G80.after":"after","G71.and":"and","G76.have":"I've","F01.intro":"I'm","F06.hundred":"hundred","F07.thousand":"thousand"};
+  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when','G52.was':'was','G52.were':'were','G26.question':'do','G45.tofrom':'to',"G15.in":"in","G15.on":"on","G15.at":"at","G15.under":"under","G03.origin":"from","G42.at":"at","G43.in":"in","G43.on":"on","G38.some":"some","G35.sing":"there is","G39.unit":"of","G41.is":"how much","G80.before":"before","G80.after":"after","G71.and":"and","G76.have":"I've","F01.intro":"I'm","F06.hundred":"hundred","F07.thousand":"thousand","G51.enough":"enough","G30.can":"can","G04.it":"it","G13.who":"who","G27.question":"does","G32.noun":"I'd like","G35.plural":"there are","G42.past":"half past","G42.to":"quarter to","G45.next":"next to","G45.opposite":"opposite"};
   const finite=['G03.am','G03.are','G04.he','G04.she','G05.we','G05.they'].includes(id);
   for(const [key,form] of info.lex){
    // The regular -ed / participle / -ing grammar probe tests the inflection itself.
    // Preserve the exact base lexical sense; the tested surface is evaluator-only
    // and does not award separate form credit. No general dependency relaxation.
-   const testedInflection=(['G46.ing','G46.sing','G46.plural'].includes(id)&&form.endsWith('ing')||['G54.ed','G76.regular'].includes(id)&&form.endsWith('ed'))&&L.get(key)?.forms[0]!==form&&norm(info.expected).split(/\s+/).includes(form);
+   const testedInflection=(id==='G41.currency'&&['L-T01-006','L-T01-007','L-T01-008'].includes(key)&&form.endsWith('s')||['G46.ing','G46.sing','G46.plural'].includes(id)&&form.endsWith('ing')||['G54.ed','G76.regular'].includes(id)&&form.endsWith('ed'))&&L.get(key)?.forms[0]!==form&&norm(info.expected).split(/\s+/).includes(form);
    if(testedInflection){const base=L.get(key).forms[0];addLex(deps,key,base,outputChannel);assessedLexicalMarkers.push({id:key,form,sourceForm:form,modality:outputChannel});continue;}
-   const surface=finite&&key==='L-A01-007'&&form==='be'?info.lexicalTarget?.form:markers[id]===form?form:null;
+   const surface=finite&&key==='L-A01-007'&&form==='be'?info.lexicalTarget?.form:(markers[id]===form||id==='G43.ordinal'&&/^L-C03-0(0[6-9]|1[0-9]|2[0-6])$/.test(key))?form:null;
    if(surface&&(' '+norm(info.expected)+' ').includes(' '+norm(surface)+' ')){
     if(!L.get(key)?.forms.includes(surface)||!L.get(key).channels.includes(outputChannel))throw Error('invalid assessed marker '+key+' '+surface);
     assessedLexicalMarkers.push({id:key,form:surface,sourceForm:form,modality:outputChannel});
