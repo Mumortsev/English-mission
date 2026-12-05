@@ -1,5 +1,5 @@
 {
-  "version": "0.34",
+  "version": "0.35",
   "policy": "Existing component cases only. Semantic keys explicitly authored; no generic exact-English-match test. Separate source modality, real observations, delayed transfer and no O or lexical/grammar credit. Does not approve the rest of the 113 components.",
   "sourceBlob": "14abc354385e7a7bbc441f82ca77f8a8207c1a92",
   "groups": [
@@ -2312,6 +2312,2477 @@
               "label": "44"
             }
           ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C002",
+      "slot": "polarity",
+      "modality": "S",
+      "pathId": "C002",
+      "sourceSlot": "polarity",
+      "cases": [
+        {
+          "id": "C07-C002-polarity-V2-1",
+          "role": "У героя есть билет, но нет сумки Ответь на английском голосом.",
+          "expected": {
+            "affirmative": false
+          },
+          "grammar": [
+            "F02.yesno",
+            "G26.question",
+            "G08.have"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C002-polarity-V2-2",
+          "role": "На карточке у героя есть ключ Ответь на английском голосом.",
+          "expected": {
+            "affirmative": true
+          },
+          "grammar": [
+            "F02.yesno",
+            "G26.question",
+            "G08.have"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C002-polarity-V2-3",
+          "role": "На карточке у героя нет паспорта Ответь на английском голосом.",
+          "expected": {
+            "affirmative": false
+          },
+          "grammar": [
+            "F02.yesno",
+            "G26.question",
+            "G08.have"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C009",
+      "slot": "date",
+      "modality": "L",
+      "pathId": "S-TIM-04",
+      "sourceSlot": "date",
+      "cases": [
+        {
+          "id": "C07-C009-date-V2-1",
+          "role": "Календарь брони: отметь услышанную дату выезда.",
+          "expected": {
+            "date": "21 June"
+          },
+          "grammar": [
+            "G43.ordinal"
+          ],
+          "choices": [
+            {
+              "value": "21 June",
+              "label": "21 июня"
+            },
+            {
+              "value": "20 June",
+              "label": "20 июня"
+            },
+            {
+              "value": "21 July",
+              "label": "21 июля"
+            }
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "June",
+              "key": "L-C02-006",
+              "candidates": [
+                "L-C02-006"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "twenty",
+              "key": "L-P11-010",
+              "candidates": [
+                "L-P11-010"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "first",
+              "key": "L-C03-006"
+            }
+          ]
+        },
+        {
+          "id": "C07-C009-date-V2-2",
+          "role": "Календарь встречи: отметь услышанную дату.",
+          "expected": {
+            "date": "3 May"
+          },
+          "grammar": [
+            "G43.ordinal"
+          ],
+          "choices": [
+            {
+              "value": "3 May",
+              "label": "3 мая"
+            },
+            {
+              "value": "13 May",
+              "label": "13 мая"
+            },
+            {
+              "value": "3 June",
+              "label": "3 июня"
+            }
+          ]
+        },
+        {
+          "id": "C07-C009-date-V2-3",
+          "role": "Календарь получения пропуска: отметь услышанную дату.",
+          "expected": {
+            "date": "15 July"
+          },
+          "grammar": [
+            "G43.ordinal"
+          ],
+          "choices": [
+            {
+              "value": "15 July",
+              "label": "15 июля"
+            },
+            {
+              "value": "5 July",
+              "label": "5 июля"
+            },
+            {
+              "value": "15 June",
+              "label": "15 июня"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C009",
+      "slot": "time",
+      "modality": "L",
+      "pathId": "S-TIM-03",
+      "sourceSlot": "time",
+      "cases": [
+        {
+          "id": "C07-C009-time-V2-1",
+          "role": "Выбери время из 9:15, 9:45, 10:15",
+          "expected": {
+            "time": "09:15"
+          },
+          "grammar": [
+            "G42.quarterpast"
+          ],
+          "choices": [
+            {
+              "value": "09:15",
+              "label": "09:15"
+            },
+            {
+              "value": "09:45",
+              "label": "09:45"
+            },
+            {
+              "value": "10:15",
+              "label": "10:15"
+            }
+          ]
+        },
+        {
+          "id": "C07-C009-time-V2-2",
+          "role": "Выбери время из 5:30, 6:30, 6:00",
+          "expected": {
+            "time": "06:30"
+          },
+          "grammar": [
+            "G42.digital"
+          ],
+          "choices": [
+            {
+              "value": "05:30",
+              "label": "05:30"
+            },
+            {
+              "value": "06:30",
+              "label": "06:30"
+            },
+            {
+              "value": "06:00",
+              "label": "06:00"
+            }
+          ]
+        },
+        {
+          "id": "C07-C009-time-V2-3",
+          "role": "Выбери время из 7:45, 8:45, 7:15",
+          "expected": {
+            "time": "07:45"
+          },
+          "grammar": [
+            "G42.to"
+          ],
+          "choices": [
+            {
+              "value": "07:45",
+              "label": "07:45"
+            },
+            {
+              "value": "08:45",
+              "label": "08:45"
+            },
+            {
+              "value": "07:15",
+              "label": "07:15"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C010",
+      "slot": "identity",
+      "modality": "S",
+      "pathId": "S-SOC-01",
+      "sourceSlot": "name",
+      "cases": [
+        {
+          "id": "C07-C010-identity-V2-1",
+          "role": "Роль: тебя зовут Zoe Ответь на английском голосом.",
+          "expected": {
+            "name": "Zoe"
+          },
+          "grammar": [
+            "F01.intro",
+            "G13.name"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C010-identity-V2-2",
+          "role": "Роль: тебя зовут Dana Ответь на английском голосом.",
+          "expected": {
+            "name": "Dana"
+          },
+          "grammar": [
+            "F01.intro",
+            "G13.name"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C010-identity-V2-3",
+          "role": "Роль: тебя зовут Max Ответь на английском голосом.",
+          "expected": {
+            "name": "Max"
+          },
+          "grammar": [
+            "F01.intro",
+            "G13.name"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C011",
+      "slot": "identity",
+      "modality": "S",
+      "pathId": "S-SOC-02",
+      "sourceSlot": "identity",
+      "cases": [
+        {
+          "id": "C07-C011-identity-V2-1",
+          "role": "Мужчина по имени Daniel Ответь на английском голосом.",
+          "expected": {
+            "name": "Daniel",
+            "referent": "male"
+          },
+          "grammar": [
+            "G04.he"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C011-identity-V2-2",
+          "role": "Женщина по имени Erin Ответь на английском голосом.",
+          "expected": {
+            "name": "Erin",
+            "referent": "female"
+          },
+          "grammar": [
+            "G04.she"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C011-identity-V2-3",
+          "role": "Мужчина по имени Milo Ответь на английском голосом.",
+          "expected": {
+            "name": "Milo",
+            "referent": "male"
+          },
+          "grammar": [
+            "G04.he"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C011",
+      "slot": "ownership",
+      "modality": "S",
+      "pathId": "S-SOC-02",
+      "sourceSlot": "ownership",
+      "cases": [
+        {
+          "id": "C07-C011-ownership-V2-1",
+          "role": "Телефон принадлежит женщине Ответь на английском голосом.",
+          "expected": {
+            "item": "phone",
+            "owner": "female"
+          },
+          "grammar": [
+            "G06.this",
+            "G19.her"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C011-ownership-V2-2",
+          "role": "Ключ принадлежит мужчине Ответь на английском голосом.",
+          "expected": {
+            "item": "key",
+            "owner": "male"
+          },
+          "grammar": [
+            "G06.this",
+            "G19.his"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C011-ownership-V2-3",
+          "role": "Билет принадлежит женщине Ответь на английском голосом.",
+          "expected": {
+            "item": "ticket",
+            "owner": "female"
+          },
+          "grammar": [
+            "G06.this",
+            "G19.her"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C012",
+      "slot": "object",
+      "modality": "S",
+      "pathId": "S-HOM-01",
+      "sourceSlot": "object",
+      "cases": [
+        {
+          "id": "C07-C012-object-V2-1",
+          "role": "Фото кухни: отдельный стол Ответь на английском голосом.",
+          "expected": {
+            "item": "table"
+          },
+          "grammar": [
+            "G07.a"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C012-object-V2-2",
+          "role": "Фото комнаты: отдельный стул Ответь на английском голосом.",
+          "expected": {
+            "item": "chair"
+          },
+          "grammar": [
+            "G07.a"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C012-object-V2-3",
+          "role": "Фото сумки: отдельная ручка Ответь на английском голосом.",
+          "expected": {
+            "item": "pen"
+          },
+          "grammar": [
+            "G07.a"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C012",
+      "slot": "number",
+      "modality": "S",
+      "pathId": "S-PKG-05",
+      "sourceSlot": "number",
+      "cases": [
+        {
+          "id": "C07-C012-number-V2-1",
+          "role": "На карточке четыре билета Ответь на английском голосом.",
+          "expected": {
+            "item": "ticket",
+            "quantity": 4
+          },
+          "grammar": [
+            "F05.say",
+            "G16.s"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C012-number-V2-2",
+          "role": "На карточке три ключа Ответь на английском голосом.",
+          "expected": {
+            "item": "key",
+            "quantity": 3
+          },
+          "grammar": [
+            "F05.say",
+            "G16.s"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C012-number-V2-3",
+          "role": "На карточке пять сумок Ответь на английском голосом.",
+          "expected": {
+            "item": "bag",
+            "quantity": 5
+          },
+          "grammar": [
+            "F05.say",
+            "G16.s"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C013",
+      "slot": "state",
+      "modality": "S",
+      "pathId": "S-SOC-03",
+      "sourceSlot": "state",
+      "cases": [
+        {
+          "id": "C07-C013-state-V2-1",
+          "role": "Ты собрал вещи и готов Ответь на английском голосом.",
+          "expected": {
+            "state": "ready"
+          },
+          "grammar": [
+            "G03.am",
+            "G21.pred"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C013-state-V2-2",
+          "role": "После долгой поездки устал Ответь на английском голосом.",
+          "expected": {
+            "state": "tired"
+          },
+          "grammar": [
+            "G03.am",
+            "G21.pred"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C013-state-V2-3",
+          "role": "Перед обедом голоден Ответь на английском голосом.",
+          "expected": {
+            "state": "hungry"
+          },
+          "grammar": [
+            "G03.am",
+            "G21.pred"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C014",
+      "slot": "sign",
+      "modality": "R",
+      "pathId": "S-AIR-01",
+      "sourceSlot": "sign",
+      "cases": [
+        {
+          "id": "C07-C014-sign-V2-1",
+          "role": "Найди указатель места получения багажа",
+          "expected": {
+            "sign": "baggage claim"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "check-in",
+              "label": "Check-in"
+            },
+            {
+              "value": "exit",
+              "label": "Exit"
+            },
+            {
+              "value": "baggage claim",
+              "label": "Baggage claim"
+            }
+          ]
+        },
+        {
+          "id": "C07-C014-sign-V2-2",
+          "role": "Найди указатель регистрации на рейс",
+          "expected": {
+            "sign": "check-in"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "departures",
+              "label": "Departures"
+            },
+            {
+              "value": "check-in",
+              "label": "Check-in"
+            },
+            {
+              "value": "arrivals",
+              "label": "Arrivals"
+            }
+          ]
+        },
+        {
+          "id": "C07-C014-sign-V2-3",
+          "role": "Найди указатель паспортного контроля",
+          "expected": {
+            "sign": "passport control"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "security",
+              "label": "Security"
+            },
+            {
+              "value": "passport control",
+              "label": "Passport control"
+            },
+            {
+              "value": "exit",
+              "label": "Exit"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C014",
+      "slot": "place",
+      "modality": "R",
+      "pathId": "S-AIR-07",
+      "sourceSlot": "zone",
+      "cases": [
+        {
+          "id": "C07-C014-place-V2-1",
+          "role": "На плане аэропорта найди выход",
+          "expected": {
+            "place": "exit"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "passport control",
+              "label": "Passport control"
+            },
+            {
+              "value": "exit",
+              "label": "Exit"
+            },
+            {
+              "value": "check-in",
+              "label": "Check-in"
+            }
+          ]
+        },
+        {
+          "id": "C07-C014-place-V2-2",
+          "role": "На плане найди зал прилёта",
+          "expected": {
+            "place": "arrivals"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "arrivals",
+              "label": "Arrivals"
+            },
+            {
+              "value": "departures",
+              "label": "Departures"
+            },
+            {
+              "value": "security",
+              "label": "Security"
+            }
+          ]
+        },
+        {
+          "id": "C07-C014-place-V2-3",
+          "role": "На плане найди зал вылета",
+          "expected": {
+            "place": "departures"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "baggage claim",
+              "label": "Baggage claim"
+            },
+            {
+              "value": "departures",
+              "label": "Departures"
+            },
+            {
+              "value": "exit",
+              "label": "Exit"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C015",
+      "slot": "object",
+      "modality": "L",
+      "pathId": "S-PKG-06",
+      "sourceSlot": "object",
+      "cases": [
+        {
+          "id": "C07-C015-object-V2-1",
+          "role": "Сцена: ключ, паспорт, билет",
+          "expected": {
+            "item": "passport"
+          },
+          "grammar": [
+            "G15.clause",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "key",
+              "label": "Ключ"
+            },
+            {
+              "value": "passport",
+              "label": "Паспорт"
+            },
+            {
+              "value": "ticket",
+              "label": "Билет"
+            }
+          ]
+        },
+        {
+          "id": "C07-C015-object-V2-2",
+          "role": "Сцена: книга, телефон, сумка",
+          "expected": {
+            "item": "phone"
+          },
+          "grammar": [
+            "G15.on",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "book",
+              "label": "Книга"
+            },
+            {
+              "value": "phone",
+              "label": "Телефон"
+            },
+            {
+              "value": "bag",
+              "label": "Сумка"
+            }
+          ]
+        },
+        {
+          "id": "C07-C015-object-V2-3",
+          "role": "Сцена: ключ, книга, билет",
+          "expected": {
+            "item": "ticket"
+          },
+          "grammar": [
+            "G15.clause",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "key",
+              "label": "Ключ"
+            },
+            {
+              "value": "book",
+              "label": "Книга"
+            },
+            {
+              "value": "ticket",
+              "label": "Билет"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C015",
+      "slot": "location",
+      "modality": "L",
+      "pathId": "S-PKG-06",
+      "sourceSlot": "location",
+      "cases": [
+        {
+          "id": "C07-C015-location-V2-1",
+          "role": "Выбери место ключа на рисунке",
+          "expected": {
+            "location": "on the table"
+          },
+          "grammar": [
+            "G15.on",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "on the table",
+              "label": "На столе"
+            },
+            {
+              "value": "in the bag",
+              "label": "В сумке"
+            },
+            {
+              "value": "under the chair",
+              "label": "Под стулом"
+            }
+          ]
+        },
+        {
+          "id": "C07-C015-location-V2-2",
+          "role": "Выбери место билета на рисунке",
+          "expected": {
+            "location": "in the bag"
+          },
+          "grammar": [
+            "G15.clause",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "on the table",
+              "label": "На столе"
+            },
+            {
+              "value": "in the bag",
+              "label": "В сумке"
+            },
+            {
+              "value": "under the chair",
+              "label": "Под стулом"
+            }
+          ]
+        },
+        {
+          "id": "C07-C015-location-V2-3",
+          "role": "Выбери место книги на рисунке",
+          "expected": {
+            "location": "under the chair"
+          },
+          "grammar": [
+            "G15.under",
+            "G02.your"
+          ],
+          "choices": [
+            {
+              "value": "on the table",
+              "label": "На столе"
+            },
+            {
+              "value": "in the bag",
+              "label": "В сумке"
+            },
+            {
+              "value": "under the chair",
+              "label": "Под стулом"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C016",
+      "slot": "item",
+      "modality": "S",
+      "pathId": "S-AIR-06",
+      "sourceSlot": "item",
+      "cases": [
+        {
+          "id": "C07-C016-item-V2-1",
+          "role": "У стойки нужно попросить чай Ответь на английском голосом.",
+          "expected": {
+            "intent": "request",
+            "item": "tea"
+          },
+          "grammar": [
+            "G31.have",
+            "F02.please"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C016-item-V2-2",
+          "role": "На вокзале нужен билет Ответь на английском голосом.",
+          "expected": {
+            "intent": "request",
+            "item": "ticket"
+          },
+          "grammar": [
+            "G31.have",
+            "F02.please"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C016-item-V2-3",
+          "role": "В гостинице нужен ключ Ответь на английском голосом.",
+          "expected": {
+            "intent": "request",
+            "item": "key"
+          },
+          "grammar": [
+            "G31.have",
+            "F02.please"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C016",
+      "slot": "request",
+      "modality": "S",
+      "pathId": "S-WRK-04",
+      "sourceSlot": "request",
+      "cases": [
+        {
+          "id": "C07-C016-request-V2-1",
+          "role": "Не можешь найти выход, нужна помощь Ответь на английском голосом.",
+          "expected": {
+            "intent": "help"
+          },
+          "grammar": [
+            "G31.help"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C016-request-V2-2",
+          "role": "Не можешь заполнить форму, нужна помощь Ответь на английском голосом.",
+          "expected": {
+            "intent": "help"
+          },
+          "grammar": [
+            "G31.help"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C016-request-V2-3",
+          "role": "Не можешь найти билет, нужна помощь Ответь на английском голосом.",
+          "expected": {
+            "intent": "help"
+          },
+          "grammar": [
+            "G31.help"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C018",
+      "slot": "document",
+      "modality": "L",
+      "pathId": "S-AIR-02",
+      "sourceSlot": "document",
+      "cases": [
+        {
+          "id": "C07-C018-document-V2-1",
+          "role": "На стойке паспорт, билет, посадочный талон",
+          "expected": {
+            "document": "boarding pass"
+          },
+          "grammar": [
+            "G02.your",
+            "F02.please"
+          ],
+          "choices": [
+            {
+              "value": "passport",
+              "label": "Паспорт"
+            },
+            {
+              "value": "ticket",
+              "label": "Билет"
+            },
+            {
+              "value": "boarding pass",
+              "label": "Посадочный талон"
+            }
+          ]
+        },
+        {
+          "id": "C07-C018-document-V2-2",
+          "role": "На стойке паспорт, телефон, талон",
+          "expected": {
+            "document": "passport"
+          },
+          "grammar": [
+            "G02.your",
+            "F02.please"
+          ],
+          "choices": [
+            {
+              "value": "passport",
+              "label": "Паспорт"
+            },
+            {
+              "value": "phone",
+              "label": "Телефон"
+            },
+            {
+              "value": "boarding pass",
+              "label": "Посадочный талон"
+            }
+          ]
+        },
+        {
+          "id": "C07-C018-document-V2-3",
+          "role": "На стойке билет, паспорт, ключ",
+          "expected": {
+            "document": "ticket"
+          },
+          "grammar": [
+            "G02.your",
+            "F02.please"
+          ],
+          "choices": [
+            {
+              "value": "ticket",
+              "label": "Билет"
+            },
+            {
+              "value": "passport",
+              "label": "Паспорт"
+            },
+            {
+              "value": "key",
+              "label": "Ключ"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C018",
+      "slot": "seat",
+      "modality": "S",
+      "pathId": "S-AIR-03",
+      "sourceSlot": "seat_type",
+      "cases": [
+        {
+          "id": "C07-C018-seat-V2-1",
+          "role": "Хочешь сидеть у прохода Ответь на английском голосом.",
+          "expected": {
+            "seat": "aisle"
+          },
+          "grammar": [
+            "G07.a",
+            "G07.an",
+            "G71.or",
+            "F02.please"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C018-seat-V2-2",
+          "role": "Хочешь сидеть у окна Ответь на английском голосом.",
+          "expected": {
+            "seat": "window"
+          },
+          "grammar": [
+            "G07.a",
+            "G07.an",
+            "G71.or",
+            "F02.please"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C018-seat-V2-3",
+          "role": "При бронировании хочешь место у окна Ответь на английском голосом.",
+          "expected": {
+            "seat": "window"
+          },
+          "grammar": [
+            "G07.a",
+            "G07.an",
+            "G71.or",
+            "F02.please"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C019",
+      "slot": "gate",
+      "modality": "L",
+      "pathId": "S-AIR-04",
+      "sourceSlot": "gate",
+      "cases": [
+        {
+          "id": "C07-C019-gate-V2-1",
+          "role": "Выходы 13, 30, 31",
+          "expected": {
+            "number": 31
+          },
+          "grammar": [
+            "F06.compound"
+          ],
+          "choices": [
+            {
+              "value": 13,
+              "label": "13"
+            },
+            {
+              "value": 30,
+              "label": "30"
+            },
+            {
+              "value": 31,
+              "label": "31"
+            }
+          ]
+        },
+        {
+          "id": "C07-C019-gate-V2-2",
+          "role": "Выходы 14, 40, 44",
+          "expected": {
+            "number": 14
+          },
+          "grammar": [
+            "F05.teens"
+          ],
+          "choices": [
+            {
+              "value": 14,
+              "label": "14"
+            },
+            {
+              "value": 40,
+              "label": "40"
+            },
+            {
+              "value": 44,
+              "label": "44"
+            }
+          ]
+        },
+        {
+          "id": "C07-C019-gate-V2-3",
+          "role": "Выходы 15, 50, 55",
+          "expected": {
+            "number": 50
+          },
+          "grammar": [
+            "F06.tens"
+          ],
+          "choices": [
+            {
+              "value": 15,
+              "label": "15"
+            },
+            {
+              "value": 50,
+              "label": "50"
+            },
+            {
+              "value": 55,
+              "label": "55"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C020",
+      "slot": "polarity",
+      "modality": "S",
+      "pathId": "S-IND-03",
+      "sourceSlot": "corrected_fact",
+      "cases": [
+        {
+          "id": "C07-C020-polarity-V2-1",
+          "role": "Карточка: ты здесь не работаешь Ответь на английском голосом.",
+          "expected": {
+            "action": "work",
+            "affirmative": false
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C020-polarity-V2-2",
+          "role": "Карточка: ты здесь не живёшь Ответь на английском голосом.",
+          "expected": {
+            "action": "live",
+            "affirmative": false
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C020-polarity-V2-3",
+          "role": "Карточка: ты здесь не учишься Ответь на английском голосом.",
+          "expected": {
+            "action": "study",
+            "affirmative": false
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C022",
+      "slot": "number",
+      "modality": "S",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "number",
+      "cases": [
+        {
+          "id": "C07-C022-number-V2-1",
+          "role": "Карточка: адрес 42 Hill Road Ответь на английском голосом.",
+          "expected": {
+            "number": 42
+          },
+          "grammar": [
+            "F05.say",
+            "F06.compound",
+            "G13.what"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C022-number-V2-2",
+          "role": "Карточка: адрес 17 King Street Ответь на английском голосом.",
+          "expected": {
+            "number": 17
+          },
+          "grammar": [
+            "F05.say",
+            "G13.what"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C022-number-V2-3",
+          "role": "Карточка: адрес 63 Park Road Ответь на английском голосом.",
+          "expected": {
+            "number": 63
+          },
+          "grammar": [
+            "F05.say",
+            "F06.compound",
+            "G13.what"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C026",
+      "slot": "facility",
+      "modality": "S",
+      "pathId": "S-HOT-03",
+      "sourceSlot": "facility",
+      "cases": [
+        {
+          "id": "C07-C026-facility-V2-1",
+          "role": "Уточни, есть ли интернет Ответь на английском голосом.",
+          "expected": {
+            "intent": "ask_availability",
+            "facility": "wifi"
+          },
+          "grammar": [
+            "G36.massq"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C026-facility-V2-2",
+          "role": "Уточни, есть ли горячая вода Ответь на английском голосом.",
+          "expected": {
+            "intent": "ask_availability",
+            "facility": "hot water"
+          },
+          "grammar": [
+            "G36.massq"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C026-facility-V2-3",
+          "role": "Уточни, есть ли лифт Ответь на английском голосом.",
+          "expected": {
+            "intent": "ask_availability",
+            "facility": "lift"
+          },
+          "grammar": [
+            "G36.isq"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C026",
+      "slot": "availability",
+      "modality": "L",
+      "pathId": "S-HOT-03",
+      "sourceSlot": "availability",
+      "cases": [
+        {
+          "id": "C07-C026-availability-V2-1",
+          "role": "На стойке гостиницы уточняют наличие лифта.",
+          "expected": {
+            "available": false
+          },
+          "grammar": [
+            "G36.isnot"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Доступно"
+            },
+            {
+              "value": false,
+              "label": "Недоступно"
+            }
+          ]
+        },
+        {
+          "id": "C07-C026-availability-V2-2",
+          "role": "При осмотре другого здания уточняют наличие лифта.",
+          "expected": {
+            "available": true
+          },
+          "grammar": [
+            "G35.sing"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Доступно"
+            },
+            {
+              "value": false,
+              "label": "Недоступно"
+            }
+          ]
+        },
+        {
+          "id": "C07-C026-availability-V2-3",
+          "role": "В объявлении о номере уточняют наличие ванной.",
+          "expected": {
+            "available": false
+          },
+          "grammar": [
+            "G36.isnot"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Доступно"
+            },
+            {
+              "value": false,
+              "label": "Недоступно"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C030",
+      "slot": "quantity",
+      "modality": "S",
+      "pathId": "S-CAF-02",
+      "sourceSlot": "quantity",
+      "cases": [
+        {
+          "id": "C07-C030-quantity-V2-1",
+          "role": "Три чашки чая Ответь на английском голосом.",
+          "expected": {
+            "quantity": 3
+          },
+          "grammar": [
+            "G40.many",
+            "F05.say"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C030-quantity-V2-2",
+          "role": "Два бутерброда Ответь на английском голосом.",
+          "expected": {
+            "quantity": 2
+          },
+          "grammar": [
+            "G40.many",
+            "F05.say"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C030-quantity-V2-3",
+          "role": "Четыре яблока Ответь на английском голосом.",
+          "expected": {
+            "quantity": 4
+          },
+          "grammar": [
+            "G40.many",
+            "F05.say"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C030",
+      "slot": "availability",
+      "modality": "L",
+      "pathId": "S-CAF-03",
+      "sourceSlot": "availability",
+      "cases": [
+        {
+          "id": "C07-C030-availability-V2-1",
+          "role": "Определи наличие чая",
+          "expected": {
+            "available": false
+          },
+          "grammar": [
+            "G24.plural",
+            "G38.anyneg"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Есть"
+            },
+            {
+              "value": false,
+              "label": "Нет"
+            }
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "Sorry",
+              "key": "L-P09-003"
+            },
+            {
+              "surface": "we",
+              "key": "L-A01-005",
+              "candidates": [
+                "L-A01-005"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "don't",
+              "key": "L-U05-010",
+              "candidates": [
+                "L-U05-010"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "have",
+              "key": "L-P07-002",
+              "candidates": [
+                "L-P07-002",
+                "L-U06-031"
+              ],
+              "selection": "context_rule_candidate"
+            },
+            {
+              "surface": "any",
+              "key": "L-R02-004",
+              "candidates": [
+                "L-R02-003",
+                "L-R02-004"
+              ],
+              "selection": "context_rule_candidate"
+            },
+            {
+              "surface": "tea",
+              "key": "L-Z01-009",
+              "candidates": [
+                "L-R01-014",
+                "L-Z01-009"
+              ],
+              "selection": "context_rule_candidate"
+            }
+          ]
+        },
+        {
+          "id": "C07-C030-availability-V2-2",
+          "role": "Определи наличие кофе",
+          "expected": {
+            "available": true
+          },
+          "grammar": [
+            "G22.plural"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Есть"
+            },
+            {
+              "value": false,
+              "label": "Нет"
+            }
+          ]
+        },
+        {
+          "id": "C07-C030-availability-V2-3",
+          "role": "Определи наличие хлеба",
+          "expected": {
+            "available": false
+          },
+          "grammar": [
+            "G24.plural",
+            "G38.anyneg"
+          ],
+          "choices": [
+            {
+              "value": true,
+              "label": "Есть"
+            },
+            {
+              "value": false,
+              "label": "Нет"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C035",
+      "slot": "item",
+      "modality": "R",
+      "pathId": "S-SHP-01",
+      "sourceSlot": "item",
+      "cases": [
+        {
+          "id": "C07-C035-item-V2-1",
+          "role": "Нужна рубашка. Выбери карточку",
+          "expected": {
+            "item": "shirt"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "shoes",
+              "label": "Shoes"
+            },
+            {
+              "value": "shirt",
+              "label": "Shirt"
+            },
+            {
+              "value": "bag",
+              "label": "Bag"
+            }
+          ]
+        },
+        {
+          "id": "C07-C035-item-V2-2",
+          "role": "Нужно пальто. Выбери карточку",
+          "expected": {
+            "item": "coat"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "jacket",
+              "label": "Jacket"
+            },
+            {
+              "value": "coat",
+              "label": "Coat"
+            },
+            {
+              "value": "t-shirt",
+              "label": "T-shirt"
+            }
+          ]
+        },
+        {
+          "id": "C07-C035-item-V2-3",
+          "role": "Нужны джинсы. Выбери карточку",
+          "expected": {
+            "item": "jeans"
+          },
+          "grammar": [
+            "F03.labels"
+          ],
+          "choices": [
+            {
+              "value": "jeans",
+              "label": "Jeans"
+            },
+            {
+              "value": "shoes",
+              "label": "Shoes"
+            },
+            {
+              "value": "shirt",
+              "label": "Shirt"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C035",
+      "slot": "attribute",
+      "modality": "R",
+      "pathId": "S-SHP-02",
+      "sourceSlot": "colour",
+      "cases": [
+        {
+          "id": "C07-C035-attribute-V2-1",
+          "role": "Выбери синий товар",
+          "expected": {
+            "colour": "blue"
+          },
+          "grammar": [],
+          "choices": [
+            {
+              "value": "red",
+              "label": "Red"
+            },
+            {
+              "value": "green",
+              "label": "Green"
+            },
+            {
+              "value": "blue",
+              "label": "Blue"
+            }
+          ]
+        },
+        {
+          "id": "C07-C035-attribute-V2-2",
+          "role": "Выбери зелёный товар",
+          "expected": {
+            "colour": "green"
+          },
+          "grammar": [],
+          "choices": [
+            {
+              "value": "white",
+              "label": "White"
+            },
+            {
+              "value": "green",
+              "label": "Green"
+            },
+            {
+              "value": "black",
+              "label": "Black"
+            }
+          ]
+        },
+        {
+          "id": "C07-C035-attribute-V2-3",
+          "role": "Выбери красный товар",
+          "expected": {
+            "colour": "red"
+          },
+          "grammar": [],
+          "choices": [
+            {
+              "value": "brown",
+              "label": "Brown"
+            },
+            {
+              "value": "yellow",
+              "label": "Yellow"
+            },
+            {
+              "value": "red",
+              "label": "Red"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C036",
+      "slot": "item",
+      "modality": "S",
+      "pathId": "S-SHP-03",
+      "sourceSlot": "item",
+      "cases": [
+        {
+          "id": "C07-C036-item-V2-1",
+          "role": "Нужна новая рубашка Ответь на английском голосом.",
+          "expected": {
+            "item": "shirt",
+            "attribute": "new"
+          },
+          "grammar": [
+            "G09.need",
+            "G21.attr"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C036-item-V2-2",
+          "role": "Нужно новое пальто Ответь на английском голосом.",
+          "expected": {
+            "item": "coat",
+            "attribute": "new"
+          },
+          "grammar": [
+            "G09.need",
+            "G21.attr"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C036-item-V2-3",
+          "role": "Нужна большая сумка Ответь на английском голосом.",
+          "expected": {
+            "item": "bag",
+            "attribute": "large"
+          },
+          "grammar": [
+            "G09.need",
+            "G21.attr"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C036",
+      "slot": "payment",
+      "modality": "S",
+      "pathId": "S-SHP-04",
+      "sourceSlot": "payment",
+      "cases": [
+        {
+          "id": "C07-C036-payment-V2-1",
+          "role": "На кассе магазина одежды хочешь оплатить картой. Ответь на английском голосом.",
+          "expected": {
+            "method": "card"
+          },
+          "grammar": [
+            "G31.pay",
+            "G71.or"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C036-payment-V2-2",
+          "role": "В магазине обуви хочешь оплатить наличными. Ответь на английском голосом.",
+          "expected": {
+            "method": "cash"
+          },
+          "grammar": [
+            "G31.pay",
+            "G71.or"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C036-payment-V2-3",
+          "role": "При покупке сумки хочешь оплатить картой. Ответь на английском голосом.",
+          "expected": {
+            "method": "card"
+          },
+          "grammar": [
+            "G31.pay",
+            "G71.or"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C039",
+      "slot": "habit",
+      "modality": "S",
+      "pathId": "S-SOC-05",
+      "sourceSlot": "habit",
+      "cases": [
+        {
+          "id": "C07-C039-habit-V2-1",
+          "role": "Герой читает утром каждый день Ответь на английском голосом.",
+          "expected": {
+            "action": "read",
+            "time": "morning"
+          },
+          "grammar": [
+            "G22.base",
+            "G44.verb",
+            "G43.in",
+            "G28.what"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C039-habit-V2-2",
+          "role": "Герой работает вечером Ответь на английском голосом.",
+          "expected": {
+            "action": "work",
+            "time": "evening"
+          },
+          "grammar": [
+            "G22.base",
+            "G44.verb",
+            "G43.in",
+            "G28.what"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C039-habit-V2-3",
+          "role": "Герой гуляет утром Ответь на английском голосом.",
+          "expected": {
+            "action": "walk",
+            "time": "morning"
+          },
+          "grammar": [
+            "G22.base",
+            "G44.verb",
+            "G43.in",
+            "G28.what"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C039",
+      "slot": "current_action",
+      "modality": "S",
+      "pathId": "S-SOC-05",
+      "sourceSlot": "current_action",
+      "cases": [
+        {
+          "id": "C07-C039-current_action-V2-1",
+          "role": "Герой сейчас готовит еду Ответь на английском голосом.",
+          "expected": {
+            "action": "cook",
+            "time": "now"
+          },
+          "grammar": [
+            "G46.ing",
+            "G47.question"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C039-current_action-V2-2",
+          "role": "Герой сейчас читает Ответь на английском голосом.",
+          "expected": {
+            "action": "read",
+            "time": "now"
+          },
+          "grammar": [
+            "G46.ing",
+            "G47.question"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C039-current_action-V2-3",
+          "role": "Герой сейчас ждёт Ответь на английском голосом.",
+          "expected": {
+            "action": "wait",
+            "time": "now"
+          },
+          "grammar": [
+            "G46.ing",
+            "G47.question"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C040",
+      "slot": "action",
+      "modality": "L",
+      "pathId": "S-PKG-07",
+      "sourceSlot": "action",
+      "cases": [
+        {
+          "id": "C07-C040-action-V2-1",
+          "role": "На сцене ящик и дверь",
+          "expected": {
+            "action": "close box"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "close box",
+              "label": "Закрыть ящик"
+            },
+            {
+              "value": "open box",
+              "label": "Открыть ящик"
+            },
+            {
+              "value": "close door",
+              "label": "Закрыть дверь"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-action-V2-2",
+          "role": "На сцене дверь и окно",
+          "expected": {
+            "action": "open door"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "open door",
+              "label": "Открыть дверь"
+            },
+            {
+              "value": "close door",
+              "label": "Закрыть дверь"
+            },
+            {
+              "value": "open window",
+              "label": "Открыть окно"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-action-V2-3",
+          "role": "На сцене сумка, стул и стол",
+          "expected": {
+            "action": "move bag onto chair"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the",
+            "G15.on"
+          ],
+          "choices": [
+            {
+              "value": "move bag onto chair",
+              "label": "Положить сумку на стул"
+            },
+            {
+              "value": "move bag onto table",
+              "label": "Положить сумку на стол"
+            },
+            {
+              "value": "move chair",
+              "label": "Передвинуть стул"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C040",
+      "slot": "object",
+      "modality": "L",
+      "pathId": "S-PKG-07",
+      "sourceSlot": "object",
+      "cases": [
+        {
+          "id": "C07-C040-object-V2-1",
+          "role": "Сцена окно, дверь, коробка",
+          "expected": {
+            "item": "window"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "window",
+              "label": "Окно"
+            },
+            {
+              "value": "door",
+              "label": "Дверь"
+            },
+            {
+              "value": "box",
+              "label": "Коробка"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-object-V2-2",
+          "role": "Сцена книга, сумка, коробка",
+          "expected": {
+            "item": "box"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "book",
+              "label": "Книга"
+            },
+            {
+              "value": "bag",
+              "label": "Сумка"
+            },
+            {
+              "value": "box",
+              "label": "Коробка"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-object-V2-3",
+          "role": "Сцена ключ, телефон, билет",
+          "expected": {
+            "item": "ticket"
+          },
+          "grammar": [
+            "G34.positive",
+            "G18.the",
+            "G33.me"
+          ],
+          "choices": [
+            {
+              "value": "key",
+              "label": "Ключ"
+            },
+            {
+              "value": "phone",
+              "label": "Телефон"
+            },
+            {
+              "value": "ticket",
+              "label": "Билет"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C040",
+      "slot": "recipient",
+      "modality": "L",
+      "pathId": "C040",
+      "sourceSlot": "recipient_and_instruction",
+      "cases": [
+        {
+          "id": "C07-C040-recipient-V2-1",
+          "role": "Один говорящий и двое других",
+          "expected": {
+            "recipient": "two others"
+          },
+          "grammar": [
+            "G34.positive",
+            "G33.them"
+          ],
+          "choices": [
+            {
+              "value": "two others",
+              "label": "Двое других людей"
+            },
+            {
+              "value": "speaker",
+              "label": "Говорящий"
+            },
+            {
+              "value": "speaker and friend",
+              "label": "Говорящий и его друг"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-recipient-V2-2",
+          "role": "Говорящий и двое других",
+          "expected": {
+            "recipient": "speaker"
+          },
+          "grammar": [
+            "G34.positive",
+            "G33.me"
+          ],
+          "choices": [
+            {
+              "value": "two others",
+              "label": "Двое других людей"
+            },
+            {
+              "value": "speaker",
+              "label": "Говорящий"
+            },
+            {
+              "value": "speaker and friend",
+              "label": "Говорящий и его друг"
+            }
+          ]
+        },
+        {
+          "id": "C07-C040-recipient-V2-3",
+          "role": "Говорящий и его друг, ты отдельно",
+          "expected": {
+            "recipient": "speaker and friend"
+          },
+          "grammar": [
+            "G34.positive",
+            "G33.us"
+          ],
+          "choices": [
+            {
+              "value": "two others",
+              "label": "Двое других людей"
+            },
+            {
+              "value": "speaker",
+              "label": "Говорящий"
+            },
+            {
+              "value": "speaker and friend",
+              "label": "Говорящий и его друг"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C042",
+      "slot": "event",
+      "modality": "S",
+      "pathId": "C042",
+      "sourceSlot": "event",
+      "cases": [
+        {
+          "id": "C07-C042-event-V2-1",
+          "role": "Вчера купил новый билет Ответь на английском голосом.",
+          "expected": {
+            "action": "buy",
+            "item": "ticket",
+            "time": "yesterday"
+          },
+          "grammar": [
+            "G55.buy"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C042-event-V2-2",
+          "role": "Вчера потерял ключ Ответь на английском голосом.",
+          "expected": {
+            "action": "lose",
+            "item": "key",
+            "time": "yesterday"
+          },
+          "grammar": [
+            "G55.lose"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C042-event-V2-3",
+          "role": "Вчера ездил в парк Ответь на английском голосом.",
+          "expected": {
+            "action": "go",
+            "item": "park",
+            "time": "yesterday"
+          },
+          "grammar": [
+            "G55.go"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C046",
+      "slot": "interest",
+      "modality": "S",
+      "pathId": "S-SOC-06",
+      "sourceSlot": "own_interest",
+      "cases": [
+        {
+          "id": "C07-C046-interest-V2-1",
+          "role": "Герой любит плавать Ответь на английском голосом.",
+          "expected": {
+            "attitude": "like",
+            "activity": "swimming"
+          },
+          "grammar": [
+            "G67.ing"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C046-interest-V2-2",
+          "role": "Герой любит читать Ответь на английском голосом.",
+          "expected": {
+            "attitude": "like",
+            "activity": "reading"
+          },
+          "grammar": [
+            "G67.ing"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C046-interest-V2-3",
+          "role": "Герой любит музыку Ответь на английском голосом.",
+          "expected": {
+            "attitude": "like",
+            "activity": "music"
+          },
+          "grammar": [
+            "G67.noun"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C048",
+      "slot": "restriction",
+      "modality": "S",
+      "pathId": "S-CAF-06",
+      "sourceSlot": "restriction",
+      "cases": [
+        {
+          "id": "C07-C048-restriction-V2-1",
+          "role": "Вымышленный герой не ест яйца Ответь на английском голосом.",
+          "expected": {
+            "decision": "exclude",
+            "ingredient": "eggs"
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C048-restriction-V2-2",
+          "role": "Вымышленный герой не ест орехи Ответь на английском голосом.",
+          "expected": {
+            "decision": "exclude",
+            "ingredient": "nuts"
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C048-restriction-V2-3",
+          "role": "Вымышленный герой не ест рыбу Ответь на английском голосом.",
+          "expected": {
+            "decision": "exclude",
+            "ingredient": "fish"
+          },
+          "grammar": [
+            "G24.dont"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C049",
+      "slot": "result",
+      "modality": "S",
+      "pathId": "C049",
+      "sourceSlot": "result",
+      "cases": [
+        {
+          "id": "C07-C049-result-V2-1",
+          "role": "Ключ потерян, дверь не открыть Ответь на английском голосом.",
+          "expected": {
+            "action": "open door",
+            "possible": false
+          },
+          "grammar": [
+            "G30.cant"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C049-result-V2-2",
+          "role": "Билет потерян, не можешь сесть в поезд Ответь на английском голосом.",
+          "expected": {
+            "action": "get on train",
+            "possible": false
+          },
+          "grammar": [
+            "G30.cant"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C049-result-V2-3",
+          "role": "Телефон потерян, не можешь позвонить Ответь на английском голосом.",
+          "expected": {
+            "action": "call",
+            "possible": false
+          },
+          "grammar": [
+            "G30.cant"
+          ],
+          "choices": null
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C050",
+      "slot": "change",
+      "modality": "L",
+      "pathId": "S-CTY-07",
+      "sourceSlot": "blocked_route",
+      "cases": [
+        {
+          "id": "C07-C050-change-V2-1",
+          "role": "На карте две улицы и мост, отметь закрытый путь",
+          "expected": {
+            "blocked": "bridge"
+          },
+          "grammar": [
+            "G21.pred",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "bridge",
+              "label": "Мост"
+            },
+            {
+              "value": "road",
+              "label": "Дорога"
+            },
+            {
+              "value": "street",
+              "label": "Улица"
+            }
+          ]
+        },
+        {
+          "id": "C07-C050-change-V2-2",
+          "role": "На карте дорога и мост, отметь закрытый путь",
+          "expected": {
+            "blocked": "road"
+          },
+          "grammar": [
+            "G21.pred",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "bridge",
+              "label": "Мост"
+            },
+            {
+              "value": "road",
+              "label": "Дорога"
+            },
+            {
+              "value": "street",
+              "label": "Улица"
+            }
+          ]
+        },
+        {
+          "id": "C07-C050-change-V2-3",
+          "role": "На карте улица и дорога, отметь закрытый путь",
+          "expected": {
+            "blocked": "street"
+          },
+          "grammar": [
+            "G21.pred",
+            "G18.the"
+          ],
+          "choices": [
+            {
+              "value": "bridge",
+              "label": "Мост"
+            },
+            {
+              "value": "road",
+              "label": "Дорога"
+            },
+            {
+              "value": "street",
+              "label": "Улица"
+            }
+          ]
+        }
+      ],
+      "reviewScope": "author_reference_only"
+    },
+    {
+      "skillId": "C051",
+      "slot": "action",
+      "modality": "S",
+      "pathId": "S-HOM-08",
+      "sourceSlot": "requested_action",
+      "cases": [
+        {
+          "id": "C07-C051-action-V2-1",
+          "role": "Нужно починить душ Ответь на английском голосом.",
+          "expected": {
+            "intent": "request_repair",
+            "item": "shower"
+          },
+          "grammar": [
+            "G61.you",
+            "G18.the"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C051-action-V2-2",
+          "role": "Нужно починить дверь Ответь на английском голосом.",
+          "expected": {
+            "intent": "request_repair",
+            "item": "door"
+          },
+          "grammar": [
+            "G61.you",
+            "G18.the"
+          ],
+          "choices": null
+        },
+        {
+          "id": "C07-C051-action-V2-3",
+          "role": "Нужно починить окно Ответь на английском голосом.",
+          "expected": {
+            "intent": "request_repair",
+            "item": "window"
+          },
+          "grammar": [
+            "G61.you",
+            "G18.the"
+          ],
+          "choices": null
         }
       ],
       "reviewScope": "author_reference_only"
