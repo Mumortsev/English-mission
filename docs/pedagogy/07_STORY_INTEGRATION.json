@@ -143,7 +143,18 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH00-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "R01",
+              "R04"
+            ]
+          }
         },
         {
           "id": "CH00-E2",
@@ -214,7 +225,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH00-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -230,7 +249,27 @@
           "M0-TICKET"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "R01",
+            "episode": "CH00-E1",
+            "context": "Форма билета",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "R04",
+            "episode": "CH00-E1",
+            "context": "Новый интерфейс билета",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -319,7 +358,19 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH01-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "R03",
+              "C002",
+              "C001"
+            ]
+          }
         },
         {
           "id": "CH01-E2",
@@ -392,7 +443,18 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH01-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "R02",
+              "C008"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -411,7 +473,54 @@
         "phonology": [
           "P-TEEN-TENS"
         ],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "R02",
+            "episode": "CH01-E2",
+            "context": "Новая карточка предмета и числа",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "R03",
+            "episode": "CH01-E1",
+            "context": "Контакт с помощником при заполнении профиля",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C002",
+            "episode": "CH01-E1",
+            "context": "Уточнение контакта",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C008",
+            "episode": "CH01-E2",
+            "context": "Новые числовые данные",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C001",
+            "episode": "CH01-E1",
+            "context": "Приветствие и завершение контакта",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -584,7 +693,18 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH02-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "C020",
+              "C040"
+            ]
+          }
         },
         {
           "id": "CH02-E2",
@@ -688,7 +808,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH02-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH02-E3",
@@ -765,7 +893,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH02-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH02-E4",
@@ -841,7 +977,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH02-E4",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -855,7 +999,27 @@
           "M1-AIRPORT"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "C020",
+            "episode": "CH02-E1",
+            "context": "Уточнение потребностей при сборах",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C040",
+            "episode": "CH02-E1",
+            "context": "Инструкция с вещами",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -940,7 +1104,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH03-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH03-E2",
@@ -1042,7 +1214,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH03-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -1052,7 +1232,8 @@
           "M2-TAXI-BASIC"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": []
       }
     },
     {
@@ -1139,7 +1320,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH04-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH04-E2",
@@ -1240,7 +1429,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH04-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -1250,7 +1447,8 @@
           "M3-HOTEL-BASIC"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": []
       }
     },
     {
@@ -1336,7 +1534,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH05-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A105"
+            ]
+          }
         },
         {
           "id": "CH05-E2",
@@ -1439,7 +1647,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH05-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -1453,7 +1669,18 @@
           "M4-FOOD-BASIC"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A105",
+            "episode": "CH05-E1",
+            "context": "Новый заказ с изменением количества",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -1568,7 +1795,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH06-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH06-E2",
@@ -1669,7 +1904,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH06-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -1679,7 +1922,8 @@
           "M5-DIRECTIONS"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": []
       }
     },
     {
@@ -1764,7 +2008,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH07-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "C035"
+            ]
+          }
         },
         {
           "id": "CH07-E2",
@@ -1839,7 +2093,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH07-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -1849,7 +2111,18 @@
         "outcomes": [],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "C035",
+            "episode": "CH07-E1",
+            "context": "Новый выбор товара",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -1936,7 +2209,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH08-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH08-E2",
@@ -2037,7 +2318,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH08-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -2047,7 +2336,8 @@
           "M6-PHARMACY-BASIC"
         ],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": []
       }
     },
     {
@@ -2220,7 +2510,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH09-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A102"
+            ]
+          }
         },
         {
           "id": "CH09-E2",
@@ -2322,7 +2622,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH09-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         }
       ],
       "assessment": {
@@ -2334,7 +2642,18 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A102",
+            "episode": "CH09-E1",
+            "context": "Встреча и представление знакомого с вещью",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -2422,7 +2741,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH10-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH10-E2",
@@ -2522,7 +2849,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH10-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A106"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -2534,7 +2871,18 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A106",
+            "episode": "CH10-E2",
+            "context": "Рабочая просьба с наблюдаемым действием",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -2656,7 +3004,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH11-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A104"
+            ]
+          }
         },
         {
           "id": "CH11-E2",
@@ -2732,7 +3090,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH11-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A108"
+            ]
+          }
         },
         {
           "id": "CH11-E3",
@@ -2864,7 +3232,18 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH11-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A103",
+              "A109"
+            ]
+          }
         },
         {
           "id": "CH11-E4",
@@ -2969,7 +3348,19 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH11-E4",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A101",
+              "A107",
+              "A110"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -3009,7 +3400,72 @@
           "P-NEGATION",
           "P-PHRASING"
         ],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A101",
+            "episode": "CH11-E4",
+            "context": "Вопрос о новом бытовом факте",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A103",
+            "episode": "CH11-E3",
+            "context": "Новые числа, время и стоимость в плане дня",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A104",
+            "episode": "CH11-E1",
+            "context": "Новый билет, указатель и меню",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A107",
+            "episode": "CH11-E4",
+            "context": "Непонятный запрос",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A108",
+            "episode": "CH11-E2",
+            "context": "Новая форма сервиса, не копия профиля",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A109",
+            "episode": "CH11-E3",
+            "context": "Записка о месте и времени",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A110",
+            "episode": "CH11-E4",
+            "context": "Разборчивость знакомой формулы при общении",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -3098,7 +3554,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH12-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A206"
+            ]
+          }
         },
         {
           "id": "CH12-E2",
@@ -3175,7 +3641,18 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH12-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "C042",
+              "C047"
+            ]
+          }
         },
         {
           "id": "CH12-E3",
@@ -3281,7 +3758,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH12-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH12-E4",
@@ -3389,7 +3874,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH12-E4",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "C049"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -3404,7 +3899,45 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A206",
+            "episode": "CH12-E1",
+            "context": "Изменённый маршрут поездки",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C042",
+            "episode": "CH12-E2",
+            "context": "Новый факт о случившемся с багажом",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C049",
+            "episode": "CH12-E4",
+            "context": "Проблема номера и её результат",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C047",
+            "episode": "CH12-E2",
+            "context": "Уточнение принадлежности сумки и количества",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -3521,7 +4054,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH13-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH13-E2",
@@ -3597,7 +4138,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH13-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH13-E3",
@@ -3731,7 +4280,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH13-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A207"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -3743,7 +4302,18 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A207",
+            "episode": "CH13-E3",
+            "context": "Новый товар с другими параметрами",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -3864,7 +4434,15 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH14-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": []
+          }
         },
         {
           "id": "CH14-E2",
@@ -3973,7 +4551,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH14-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A208"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -3985,7 +4573,18 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A208",
+            "episode": "CH14-E2",
+            "context": "Обмен фактами о жизни и интересах",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -4161,7 +4760,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH15-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A210"
+            ]
+          }
         },
         {
           "id": "CH15-E2",
@@ -4267,7 +4876,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH15-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A209"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -4281,7 +4900,27 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A209",
+            "episode": "CH15-E2",
+            "context": "Новая рабочая задача и смена",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A210",
+            "episode": "CH15-E1",
+            "context": "Проблема дома и согласование визита",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -4427,7 +5066,19 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH16-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A212",
+              "A213",
+              "A214"
+            ]
+          }
         },
         {
           "id": "CH16-E2",
@@ -4502,7 +5153,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH16-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A211"
+            ]
+          }
         },
         {
           "id": "CH16-E3",
@@ -4669,7 +5330,24 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH16-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "A201",
+              "A202",
+              "A203",
+              "A204",
+              "A205",
+              "A215",
+              "A216",
+              "A217"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -4707,7 +5385,117 @@
         "phonology": [
           "P-PAST-ED"
         ],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A201",
+            "episode": "CH16-E3",
+            "context": "Возврат к знакомому такси: новый адрес, ошибка подтверждения и цена",
+            "mode": "existing_exit_reference_revisit",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A202",
+            "episode": "CH16-E3",
+            "context": "Возврат к гостиничному сервису: новая бронь и проблема номера",
+            "mode": "existing_exit_reference_revisit",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A203",
+            "episode": "CH16-E3",
+            "context": "Возврат к кафе: новые блюдо, количество и ограничение",
+            "mode": "existing_exit_reference_revisit",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A204",
+            "episode": "CH16-E3",
+            "context": "Возврат к карте: новый пункт назначения и реальные действия на графе",
+            "mode": "existing_exit_reference_revisit",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A205",
+            "episode": "CH16-E3",
+            "context": "Возврат к учебной аптеке: новый вымышленный симптом и безопасное уточнение",
+            "mode": "existing_exit_reference_revisit",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A211",
+            "episode": "CH16-E2",
+            "context": "Новая договорённость о времени и месте",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A212",
+            "episode": "CH16-E1",
+            "context": "Новое короткое аудиосообщение сервиса",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A213",
+            "episode": "CH16-E1",
+            "context": "Новый бытовой текст сервиса",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A214",
+            "episode": "CH16-E1",
+            "context": "Новое сообщение о просьбе или изменении заказа",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A215",
+            "episode": "CH16-E3",
+            "context": "Новый рассказ о бытовом событии",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A216",
+            "episode": "CH16-E3",
+            "context": "Новая необходимость переспросить и проверить понимание",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A217",
+            "episode": "CH16-E3",
+            "context": "Разборчивая реплика с критическим фактом",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     },
     {
@@ -4821,7 +5609,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH17-E1",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "B101"
+            ]
+          }
         },
         {
           "id": "CH17-E2",
@@ -4922,7 +5720,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH17-E2",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "B103"
+            ]
+          }
         },
         {
           "id": "CH17-E3",
@@ -4996,7 +5804,17 @@
               },
               "completionPolicy": "story_result_separate_from_independent_credit"
             }
-          ]
+          ],
+          "learning": {
+            "placementRef": "07_LEARNING_PLACEMENT.json#CH17-E3",
+            "prepare": "Only necessary unknown exact senses, forms and grammar from existing packages before the relevant action; skip already mastered material.",
+            "practice": "Use the current episode's objects and supported actions; never silently require future language.",
+            "transfer": "Use existing reference contracts after readiness; review schedule is separate from story.",
+            "unlinked": "Remaining assigned material is supported preparation or adaptive review, not a compulsory opening quiz.",
+            "assessmentRefs": [
+              "B102"
+            ]
+          }
         }
       ],
       "assessment": {
@@ -5012,8 +5830,68 @@
         ],
         "gates": [],
         "phonology": [],
-        "mode": "existing_reference_contracts_only_not_story_barriers"
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "B101",
+            "episode": "CH17-E1",
+            "context": "Новая нетипичная проблема поездки и соглашение",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "B102",
+            "episode": "CH17-E3",
+            "context": "Новые изменения в жизни и планы",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "B103",
+            "episode": "CH17-E2",
+            "context": "Новое сообщение, переданное письменно",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
       }
     }
-  ]
+  ],
+  "exitPolicy": {
+    "ids": [
+      "EXIT-TAXI",
+      "EXIT-HOTEL",
+      "EXIT-FOOD",
+      "EXIT-CITY",
+      "EXIT-PHARMACY"
+    ],
+    "chapter": "CH16",
+    "storyFinal": "mainStoryComplete",
+    "storyFinalRequiresEvidence": false,
+    "independentAcceptance": "06/A09 all required slot/modality pairs in two complete fresh runs, one delayed >=24h; no substitution across EXIT, matched taxi does not satisfy repair; cancelled food order is partial only; no medical advice",
+    "afterStory": "Unverified EXIT and delayed review remain available through existing reference revisits without mandatory B1 or new chapters."
+  },
+  "actors": {
+    "home_contact": "Помогает собрать вещи и проверить данные перед переездом.",
+    "transport_service": "Отображает актуальные документы и объявления, не раскрывая скрытый ответ заранее.",
+    "transport_staff": "Проверяет документы и обрабатывает запросы поездки и багажа.",
+    "digital_service": "Хранит контакт, уведомления, сообщения и записи.",
+    "driver": "Подтверждает адрес, отвечает на запросы стоимости и изменения маршрута.",
+    "receptionist": "Проверяет бронь, помогает получить номер и согласовать условия.",
+    "server": "Подтверждает заказ и доступность, исправляет ошибку счёта.",
+    "local_resident": "Даёт и принимает указания маршрута.",
+    "shop_assistant": "Предлагает товар, уточняет параметры и исправляет ошибки.",
+    "pharmacist": "Учебная роль: уточняет вымышленные факты; не назначает лечение.",
+    "neighbor": "Возвращающийся знакомый: контакт, встреча, обмен сведениями и планы.",
+    "housing_manager": "Обсуждает квартиру, условия и ремонт.",
+    "colleague": "Обсуждает расписание, рабочие задачи и смены.",
+    "player": "Принимает решения на карте и в ежедневнике.",
+    "service_staff": "Обрабатывает бытовые запросы и подтверждения."
+  }
 }
