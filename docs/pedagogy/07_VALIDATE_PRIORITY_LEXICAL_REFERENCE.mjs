@@ -2,16 +2,16 @@ import fs from 'node:fs';import assert from 'node:assert/strict';
 import {makeModel,DAY} from './06_ADAPTIVE_ENGINE.mjs';
 import {makePriorityLexicalReference} from './07_PRIORITY_LEXICAL_REFERENCE.mjs';
 const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
-const source=read('07_PRIORITY_DOMAIN_LEXICAL_CONTEXTS.json'),map=read('07_CAMPAIGN_MAP.json'),route=read('07_EDUCATIONAL_ROUTE.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),model=makeModel(spec),bank=makePriorityLexicalReference(source,map,route,model);
+const source={entries:[...read('07_PRIORITY_DOMAIN_LEXICAL_CONTEXTS.json').entries,...['07_LEXICAL_CONTEXTS_REMAINDER_A.json','07_LEXICAL_CONTEXTS_REMAINDER_B.json'].flatMap(n=>read(n).entries.map(x=>({...x,headword:x.expression,homographKeys:x.homographs,contexts:x.samples}))) ]},map=read('07_CAMPAIGN_MAP.json'),route=read('07_EDUCATIONAL_ROUTE.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),model=makeModel(spec),bank=makePriorityLexicalReference(source,map,route,model);
 const index=new Map(read('07_LEXICAL_HEADWORD_COVERAGE_INDEX.json').rows.map(x=>[x.key,x])),L=new Map(map.lexical.map(x=>[x.key,x])),M=new Map(map.micro.map(x=>[x.id,x]));
 const groups=new Map(),checks=[],now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
 function check(n,f){f();checks.push(n)}
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
-check('exact existing 35 lexical keys, 140 channel obligations and 105 shared source facts',()=>{
- assert.equal(bank.tasks.length,420);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,420);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,35);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,105);
+check('exact existing 107 lexical keys, 428 channel obligations and 321 shared source facts',()=>{
+ assert.equal(bank.tasks.length,1284);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,1284);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,107);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,321);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
@@ -21,9 +21,9 @@ check('exact existing 35 lexical keys, 140 channel obligations and 105 shared so
  if(t.target.modality==='L'||t.target.modality==='S'||t.target.modality==='W')assert(!JSON.stringify(v).toLowerCase().includes(t.evaluator.expected.toLowerCase()),t.id);
  if(t.target.modality==='R'||t.target.modality==='L'){const c=t.visible.choices.find(x=>x.id===t.evaluator.choiceId);assert(c);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item===c.item));assert(t.visible.choices.some(x=>x.owner===c.owner&&x.item!==c.item));}
  }
- assert.equal(groups.size,140);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+ assert.equal(groups.size,428);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
-check('all 140 obligations replay independent and delayed retained through stage06',()=>{
+check('all 428 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
  const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -51,4 +51,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.47',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.48',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,stageAccepted:false},null,2));
