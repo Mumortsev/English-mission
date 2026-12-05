@@ -10,8 +10,8 @@ function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]=
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
 check('exact existing 35 lexical keys, 140 channel obligations and 105 shared source facts',()=>{
- assert.equal(bank.tasks.length,420);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,1050);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,35);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,42);
+ assert.equal(bank.tasks.length,420);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,420);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,35);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,105);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
