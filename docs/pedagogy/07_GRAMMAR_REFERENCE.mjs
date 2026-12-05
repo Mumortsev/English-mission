@@ -81,6 +81,7 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
     assessedLexicalMarkers.push({id:key,form:surface,sourceForm:form,modality:outputChannel});
    }else addLex(deps,key,form,outputChannel);
   }for(const [key,form] of info.readingLex??[])addLex(deps,key,form,'R');for(const [key,form] of info.listeningLex??[])addLex(deps,key,form,'L');
+  if(id==='F01.intro')addLex(deps,'L-P06-001','I',outputChannel);
   for(const z of [...new Set([...g.requiresAll,...(g.requiresAny[0]??[])])])deps.push(dep(z,ch));for(const z of info.extraGrammar??[])if(!deps.some(d=>d.id===z))deps.push(dep(z,outputChannel));
   const chapter=Math.max(g.chapter,sourceMinimum,info.floor??0,...deps.map(d=>L.get(d.id)?.chapter??M.get(d.id)?.chapter??0),...assessedLexicalMarkers.map(d=>L.get(d.id).chapter));
   const sample=i%3,phase=sample===2?'review':'independent';

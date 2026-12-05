@@ -73,6 +73,7 @@ const contextualVerbReference=verify('07_VALIDATE_CONTEXTUAL_VERB_REFERENCE.mjs'
 const contextualVariantReference=verify('07_VALIDATE_CONTEXTUAL_VARIANT_REFERENCE.mjs');
 const contextualRemainingReference=verify('07_VALIDATE_CONTEXTUAL_REMAINING_REFERENCE.mjs');
 const contextualFinalReference=verify('07_VALIDATE_CONTEXTUAL_FINAL_REFERENCE.mjs');
+const equivalentDependencies=verify('07_VALIDATE_EQUIVALENT_DEPENDENCY_REFERENCE.mjs');
 const crossCatalogAudit=verify('07_VALIDATE_CROSS_CATALOG_ACCEPTANCE.mjs');
 
 const pluralReference=verify('07_VALIDATE_PLURALS.mjs');
