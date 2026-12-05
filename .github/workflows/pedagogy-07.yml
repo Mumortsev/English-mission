@@ -41,6 +41,7 @@ jobs:
       - run: node docs/pedagogy/07_VALIDATE_REFERENCE_OUTCOMES.mjs
       - run: node docs/pedagogy/07_VALIDATE_CH00_REFERENCE.mjs
       - run: node docs/pedagogy/07_VALIDATE_PLURALS.mjs
+      - run: node docs/pedagogy/07_VALIDATE_EDUCATIONAL_ROUTE.mjs
       - name: Record acceptance boundary
         run: |
           echo '## Stage 07 candidate verification' >> "$GITHUB_STEP_SUMMARY"
