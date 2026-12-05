@@ -3,6 +3,2219 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
+
+ "L-A01-002": {
+  "word": "she",
+  "cases": [
+   {
+    "expected": "She is ready",
+    "meaning": "Она готова (Анна)",
+    "wrong": "He is ready",
+    "wrongMeaning": "Он готов",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-K08-020"
+    ],
+    "grammar": [
+     "G04.she",
+     "G21.pred"
+    ],
+    "scene": "Анна собирается на встречу",
+    "extraDistractors": [
+     "Она устала",
+     "Он устал"
+    ],
+    "accepted": [
+     "She's ready"
+    ]
+   },
+   {
+    "expected": "She is tired",
+    "meaning": "Она устала (мама)",
+    "wrong": "He is tired",
+    "wrongMeaning": "Он устал",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-K08-021"
+    ],
+    "grammar": [
+     "G04.she",
+     "G21.pred"
+    ],
+    "scene": "Мама друга после рабочего дня",
+    "extraDistractors": [
+     "Она готова",
+     "Он готов"
+    ],
+    "accepted": [
+     "She's tired"
+    ]
+   },
+   {
+    "expected": "She is busy",
+    "meaning": "Она занята (Мия)",
+    "wrong": "He is busy",
+    "wrongMeaning": "Он занят",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-K08-015"
+    ],
+    "grammar": [
+     "G04.she",
+     "G21.pred"
+    ],
+    "scene": "Мия на рабочем месте",
+    "extraDistractors": [
+     "Она свободна",
+     "Он свободен"
+    ],
+    "accepted": [
+     "She's busy"
+    ]
+   }
+  ]
+ },
+ "L-A01-006": {
+  "word": "they",
+  "cases": [
+   {
+    "expected": "They are ready",
+    "meaning": "Они готовы (другие гости)",
+    "wrong": "We are ready",
+    "wrongMeaning": "Мы готовы",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     "L-K08-020"
+    ],
+    "grammar": [
+     "G05.they",
+     "G21.pred"
+    ],
+    "scene": "Два гостя собрали багаж; говорящий не входит в группу",
+    "extraDistractors": [
+     "Они устали",
+     "Мы устали"
+    ],
+    "accepted": [
+     "They're ready"
+    ]
+   },
+   {
+    "expected": "They are busy",
+    "meaning": "Они заняты (соседи)",
+    "wrong": "We are busy",
+    "wrongMeaning": "Мы заняты",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     "L-K08-015"
+    ],
+    "grammar": [
+     "G05.they",
+     "G21.pred"
+    ],
+    "scene": "Семья соседей работает; говорящий не входит в группу",
+    "extraDistractors": [
+     "Они свободны",
+     "Мы свободны"
+    ],
+    "accepted": [
+     "They're busy"
+    ]
+   },
+   {
+    "expected": "They are here",
+    "meaning": "Они здесь (пассажиры)",
+    "wrong": "We are here",
+    "wrongMeaning": "Мы здесь",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     "L-A01-008"
+    ],
+    "grammar": [
+     "G05.they"
+    ],
+    "scene": "Три других пассажира пришли к месту встречи",
+    "extraDistractors": [
+     "Они там",
+     "Мы там"
+    ],
+    "accepted": [
+     "They're here"
+    ]
+   }
+  ]
+ },
+ "L-A02-004": {
+  "word": "those",
+  "cases": [
+   {
+    "expected": "Those are bags",
+    "meaning": "Вон те предметы — сумки",
+    "wrong": "These are bags",
+    "wrongMeaning": "Вот эти предметы — сумки",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bags"
+     }
+    ],
+    "grammar": [
+     "G17.those",
+     "G16.s"
+    ],
+    "scene": "Несколько сумок вдали от говорящего",
+    "extraDistractors": [
+     "Вон те предметы — книги",
+     "Вот эти предметы — книги"
+    ]
+   },
+   {
+    "expected": "Those are houses",
+    "meaning": "Вон те здания — дома",
+    "wrong": "These are houses",
+    "wrongMeaning": "Вот эти здания — дома",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-K12-038",
+      "form": "houses"
+     }
+    ],
+    "grammar": [
+     "G17.those",
+     "G16.s"
+    ],
+    "scene": "Дома на противоположном берегу",
+    "extraDistractors": [
+     "Вон те здания — гостиницы",
+     "Вот эти здания — гостиницы"
+    ]
+   },
+   {
+    "expected": "Those are books",
+    "meaning": "Вон те предметы — книги",
+    "wrong": "These are books",
+    "wrongMeaning": "Вот эти предметы — книги",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-P04-005",
+      "form": "books"
+     }
+    ],
+    "grammar": [
+     "G17.those",
+     "G16.s"
+    ],
+    "scene": "Книги на дальней полке",
+    "extraDistractors": [
+     "Вон те предметы — сумки",
+     "Вот эти предметы — сумки"
+    ]
+   }
+  ]
+ },
+ "L-A02-008": {
+  "word": "not",
+  "cases": [
+   {
+    "expected": "I am not ready",
+    "meaning": "Я не готов",
+    "wrong": "I am ready",
+    "wrongMeaning": "Я готов",
+    "lexical": [
+     "L-P06-001",
+     {
+      "id": "L-A01-007",
+      "form": "am"
+     },
+     "L-K08-020"
+    ],
+    "grammar": [
+     "G10.am",
+     "G21.pred"
+    ],
+    "scene": "Перед выходом: сборы ещё не закончены",
+    "extraDistractors": [
+     "Я не устал",
+     "Я устал"
+    ],
+    "accepted": [
+     "I'm not ready"
+    ]
+   },
+   {
+    "expected": "I do not have the key",
+    "meaning": "У меня нет ключа, о котором говорим",
+    "wrong": "I have the key",
+    "wrongMeaning": "У меня есть этот ключ",
+    "lexical": [
+     "L-P06-001",
+     "L-A08-001",
+     "L-P07-002",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G24.dont",
+     "G08.have",
+     "G18.the"
+    ],
+    "scene": "У двери: нужный ключ отсутствует",
+    "extraDistractors": [
+     "У меня нет билета",
+     "У меня есть билет"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I don't have the key"
+    ]
+   },
+   {
+    "expected": "The car is not here",
+    "meaning": "Машины здесь нет",
+    "wrong": "The car is here",
+    "wrongMeaning": "Машина здесь",
+    "lexical": [
+     "L-A02-007",
+     "L-T01-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-A01-008"
+    ],
+    "grammar": [
+     "G10.is",
+     "G18.the"
+    ],
+    "scene": "Стоянка: ожидаемая машина не прибыла",
+    "extraDistractors": [
+     "Автобуса здесь нет",
+     "Автобус здесь"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The car isn't here"
+    ]
+   }
+  ]
+ },
+ "L-A08-002": {
+  "word": "can",
+  "cases": [
+   {
+    "expected": "I can swim",
+    "meaning": "Я умею плавать",
+    "wrong": "I cannot swim",
+    "wrongMeaning": "Я не умею плавать",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-013"
+    ],
+    "grammar": [
+     "G30.can"
+    ],
+    "scene": "Анкета о навыках: плавание",
+    "extraDistractors": [
+     "Я умею водить",
+     "Я не умею водить"
+    ]
+   },
+   {
+    "expected": "I can drive",
+    "meaning": "Я умею водить машину",
+    "wrong": "I cannot drive",
+    "wrongMeaning": "Я не умею водить машину",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-012"
+    ],
+    "grammar": [
+     "G30.can"
+    ],
+    "scene": "Анкета: вождение",
+    "extraDistractors": [
+     "Я умею плавать",
+     "Я не умею плавать"
+    ]
+   },
+   {
+    "expected": "I can read English",
+    "meaning": "Я умею читать по-английски",
+    "wrong": "I cannot read English",
+    "wrongMeaning": "Я не умею читать по-английски",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-008",
+     "L-U03-002"
+    ],
+    "grammar": [
+     "G30.can"
+    ],
+    "scene": "Языковая анкета: чтение",
+    "extraDistractors": [
+     "Я умею говорить по-английски",
+     "Я не умею говорить по-английски"
+    ],
+    "accepted": [
+     "I can read in English"
+    ]
+   }
+  ]
+ },
+ "L-A08-003": {
+  "word": "can",
+  "cases": [
+   {
+    "expected": "Can you open the door?",
+    "meaning": "Можешь открыть дверь? (просьба)",
+    "wrong": "Can you close the door?",
+    "wrongMeaning": "Можешь закрыть дверь?",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-024",
+     "L-A02-007",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G31.request",
+     "G18.the"
+    ],
+    "scene": "Руки заняты: просьба открыть дверь",
+    "extraDistractors": [
+     "Можно мне открыть дверь?",
+     "Можешь открыть окно?"
+    ]
+   },
+   {
+    "expected": "Can I sit here?",
+    "meaning": "Можно мне здесь сесть?",
+    "wrong": "Can I sit there?",
+    "wrongMeaning": "Можно мне там сесть?",
+    "lexical": [
+     "L-P06-001",
+     "L-U01-001",
+     "L-A01-008"
+    ],
+    "grammar": [
+     "G31.permission"
+    ],
+    "scene": "Свободный стул рядом",
+    "extraDistractors": [
+     "Можешь здесь сесть?",
+     "Можно мне здесь стоять?"
+    ]
+   },
+   {
+    "expected": "Can you help me?",
+    "meaning": "Можешь мне помочь?",
+    "wrong": "Can I help you?",
+    "wrongMeaning": "Могу я тебе помочь?",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-020",
+     "L-A07-001"
+    ],
+    "grammar": [
+     "G31.request",
+     "G33.me"
+    ],
+    "scene": "Герой просит собеседника помочь",
+    "extraDistractors": [
+     "Можешь мне позвонить?",
+     "Могу я ему помочь?"
+    ],
+    "accepted": [
+     "Can you help me, please?"
+    ],
+    "alternatives": [
+     "Could you help me?"
+    ]
+   }
+  ]
+ },
+ "L-A08-005": {
+  "word": "there is",
+  "cases": [
+   {
+    "expected": "There is a chair",
+    "meaning": "Здесь есть один стул",
+    "wrong": "There is a table",
+    "wrongMeaning": "Здесь есть один стол",
+    "lexical": [
+     "L-A02-005",
+     "L-K04-009"
+    ],
+    "grammar": [
+     "G35.sing",
+     "G07.a"
+    ],
+    "scene": "Осмотр пустой комнаты: один стул",
+    "extraDistractors": [
+     "Здесь есть два стула",
+     "Здесь нет стула"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "There's a chair"
+    ]
+   },
+   {
+    "expected": "There is a key",
+    "meaning": "Здесь есть один ключ",
+    "wrong": "There is a ticket",
+    "wrongMeaning": "Здесь есть один билет",
+    "lexical": [
+     "L-A02-005",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G35.sing",
+     "G07.a"
+    ],
+    "scene": "Стойка: на ней один ключ",
+    "extraDistractors": [
+     "Здесь есть два ключа",
+     "Здесь нет ключа"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "There's a key"
+    ]
+   },
+   {
+    "expected": "There is a door",
+    "meaning": "Здесь есть одна дверь",
+    "wrong": "There is a window",
+    "wrongMeaning": "Здесь есть одно окно",
+    "lexical": [
+     "L-A02-005",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G35.sing",
+     "G07.a"
+    ],
+    "scene": "План помещения: одна дверь",
+    "extraDistractors": [
+     "Здесь есть две двери",
+     "Здесь нет двери"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "There's a door"
+    ]
+   }
+  ]
+ },
+ "L-A08-006": {
+  "word": "there are",
+  "cases": [
+   {
+    "expected": "There are two chairs",
+    "meaning": "Здесь есть два стула",
+    "wrong": "There are three chairs",
+    "wrongMeaning": "Здесь есть три стула",
+    "lexical": [
+     "L-P10-003",
+     {
+      "id": "L-K04-009",
+      "form": "chairs"
+     }
+    ],
+    "grammar": [
+     "G35.plural",
+     "G16.s"
+    ],
+    "scene": "Осмотр комнаты: два стула",
+    "extraDistractors": [
+     "Здесь есть один стул",
+     "Здесь есть два стола"
+    ]
+   },
+   {
+    "expected": "There are three keys",
+    "meaning": "Здесь есть три ключа",
+    "wrong": "There are two keys",
+    "wrongMeaning": "Здесь есть два ключа",
+    "lexical": [
+     "L-P10-004",
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     }
+    ],
+    "grammar": [
+     "G35.plural",
+     "G16.s"
+    ],
+    "scene": "Стойка: три ключа",
+    "extraDistractors": [
+     "Здесь есть один ключ",
+     "Здесь есть три билета"
+    ]
+   },
+   {
+    "expected": "There are four windows",
+    "meaning": "Здесь есть четыре окна",
+    "wrong": "There are three windows",
+    "wrongMeaning": "Здесь есть три окна",
+    "lexical": [
+     "L-P10-005",
+     {
+      "id": "L-K04-007",
+      "form": "windows"
+     }
+    ],
+    "grammar": [
+     "G35.plural",
+     "G16.s"
+    ],
+    "scene": "План помещения: четыре окна",
+    "extraDistractors": [
+     "Здесь есть одно окно",
+     "Здесь есть четыре двери"
+    ]
+   }
+  ]
+ },
+ "L-R02-002": {
+  "word": "some",
+  "cases": [
+   {
+    "expected": "Can I have some water?",
+    "meaning": "Можно мне немного воды?",
+    "wrong": "Can I have some milk?",
+    "wrongMeaning": "Можно мне немного молока?",
+    "lexical": [
+     "L-A08-003",
+     "L-P06-001",
+     "L-P07-002",
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G31.have",
+     "G39.request"
+    ],
+    "scene": "Кафе: просьба о воде",
+    "extraDistractors": [
+     "Можно мне немного сахара?",
+     "Можно мне немного сока?"
+    ]
+   },
+   {
+    "expected": "Can I have some milk?",
+    "meaning": "Можно мне немного молока?",
+    "wrong": "Can I have some water?",
+    "wrongMeaning": "Можно мне немного воды?",
+    "lexical": [
+     "L-A08-003",
+     "L-P06-001",
+     "L-P07-002",
+     "L-K05-004"
+    ],
+    "grammar": [
+     "G31.have",
+     "G39.request"
+    ],
+    "scene": "Завтрак: просьба о молоке",
+    "extraDistractors": [
+     "Можно мне немного чая?",
+     "Можно мне немного кофе?"
+    ]
+   },
+   {
+    "expected": "Can I have some sugar?",
+    "meaning": "Можно мне немного сахара?",
+    "wrong": "Can I have some salt?",
+    "wrongMeaning": "Можно мне немного соли?",
+    "lexical": [
+     "L-A08-003",
+     "L-P06-001",
+     "L-P07-002",
+     "L-R01-013"
+    ],
+    "grammar": [
+     "G31.have",
+     "G39.request"
+    ],
+    "scene": "Чаепитие: просьба о сахаре",
+    "extraDistractors": [
+     "Можно мне немного молока?",
+     "Можно мне немного воды?"
+    ]
+   }
+  ]
+ },
+ "L-R02-003": {
+  "word": "any",
+  "cases": [
+   {
+    "expected": "Is there any water?",
+    "meaning": "Есть ли вообще вода?",
+    "wrong": "Is there any milk?",
+    "wrongMeaning": "Есть ли вообще молоко?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-C04-003",
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G36.massq",
+     "G38.anyq"
+    ],
+    "scene": "Кухня: наличие воды неизвестно",
+    "extraDistractors": [
+     "Есть ли вообще сахар?",
+     "Воды совсем нет"
+    ]
+   },
+   {
+    "expected": "Are there any free seats?",
+    "meaning": "Есть ли свободные места?",
+    "wrong": "Are there any free rooms?",
+    "wrongMeaning": "Есть ли свободные комнаты?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     "L-C04-003",
+     "L-H01-013",
+     {
+      "id": "L-A04-005",
+      "form": "seats"
+     }
+    ],
+    "grammar": [
+     "G36.areq",
+     "G38.anyplural",
+     "G21.attr",
+     "G16.s"
+    ],
+    "scene": "Зал ожидания: наличие свободных мест неизвестно",
+    "extraDistractors": [
+     "Есть ли занятые места?",
+     "Свободных мест нет"
+    ]
+   },
+   {
+    "expected": "Is there any sugar?",
+    "meaning": "Есть ли вообще сахар?",
+    "wrong": "Is there any salt?",
+    "wrongMeaning": "Есть ли вообще соль?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-C04-003",
+     "L-R01-013"
+    ],
+    "grammar": [
+     "G36.massq",
+     "G38.anyq"
+    ],
+    "scene": "Кухня: наличие сахара неизвестно",
+    "extraDistractors": [
+     "Есть ли вообще молоко?",
+     "Сахара совсем нет"
+    ]
+   }
+  ]
+ },
+ "L-R02-004": {
+  "word": "any",
+  "cases": [
+   {
+    "expected": "I do not have any water",
+    "meaning": "У меня совсем нет воды",
+    "wrong": "I do not have any milk",
+    "wrongMeaning": "У меня совсем нет молока",
+    "lexical": [
+     "L-P06-001",
+     "L-A08-001",
+     "L-A02-008",
+     "L-P07-002",
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G24.dont",
+     "G08.have",
+     "G38.anyneg"
+    ],
+    "scene": "Запасы: вода отсутствует",
+    "extraDistractors": [
+     "У меня есть немного воды",
+     "У меня совсем нет сахара"
+    ],
+    "accepted": [
+     "I don't have any water"
+    ]
+   },
+   {
+    "expected": "I do not have any tickets",
+    "meaning": "У меня совсем нет билетов",
+    "wrong": "I do not have any keys",
+    "wrongMeaning": "У меня совсем нет ключей",
+    "lexical": [
+     "L-P06-001",
+     "L-A08-001",
+     "L-A02-008",
+     "L-P07-002",
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G24.dont",
+     "G08.have",
+     "G38.anypluralneg",
+     "G16.s"
+    ],
+    "scene": "Касса: нет ни одного билета",
+    "extraDistractors": [
+     "У меня есть несколько билетов",
+     "У меня нет сумок"
+    ],
+    "accepted": [
+     "I don't have any tickets"
+    ]
+   },
+   {
+    "expected": "I do not have any sugar",
+    "meaning": "У меня совсем нет сахара",
+    "wrong": "I do not have any salt",
+    "wrongMeaning": "У меня совсем нет соли",
+    "lexical": [
+     "L-P06-001",
+     "L-A08-001",
+     "L-A02-008",
+     "L-P07-002",
+     "L-R01-013"
+    ],
+    "grammar": [
+     "G24.dont",
+     "G08.have",
+     "G38.anyneg"
+    ],
+    "scene": "Кухня: сахар закончился",
+    "extraDistractors": [
+     "У меня есть немного сахара",
+     "У меня совсем нет молока"
+    ],
+    "accepted": [
+     "I don't have any sugar"
+    ]
+   }
+  ]
+ },
+ "L-R02-006": {
+  "word": "how many",
+  "cases": [
+   {
+    "expected": "How many tickets?",
+    "meaning": "Сколько билетов?",
+    "wrong": "How many keys?",
+    "wrongMeaning": "Сколько ключей?",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Касса: уточнение числа билетов",
+    "extraDistractors": [
+     "Сколько сумок?",
+     "Сколько стоит билет?"
+    ]
+   },
+   {
+    "expected": "How many apples?",
+    "meaning": "Сколько яблок?",
+    "wrong": "How many bags?",
+    "wrongMeaning": "Сколько сумок?",
+    "lexical": [
+     {
+      "id": "L-K05-015",
+      "form": "apples"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Рынок: уточнение числа яблок",
+    "extraDistractors": [
+     "Сколько груш?",
+     "Сколько стоит яблоко?"
+    ]
+   },
+   {
+    "expected": "How many rooms?",
+    "meaning": "Сколько комнат?",
+    "wrong": "How many doors?",
+    "wrongMeaning": "Сколько дверей?",
+    "lexical": [
+     {
+      "id": "L-K04-005",
+      "form": "rooms"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Гостиница: уточнение числа комнат",
+    "extraDistractors": [
+     "Сколько окон?",
+     "Сколько стоит комната?"
+    ]
+   }
+  ]
+ },
+ "L-R02-007": {
+  "word": "how much",
+  "cases": [
+   {
+    "expected": "How much water?",
+    "meaning": "Сколько воды (объём)?",
+    "wrong": "How much milk?",
+    "wrongMeaning": "Сколько молока (объём)?",
+    "lexical": [
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Наполнение ёмкости: уточнение объёма воды",
+    "extraDistractors": [
+     "Сколько сахара?",
+     "Сколько стоит вода?"
+    ]
+   },
+   {
+    "expected": "How much rice?",
+    "meaning": "Сколько риса (количество)?",
+    "wrong": "How much salt?",
+    "wrongMeaning": "Сколько соли (количество)?",
+    "lexical": [
+     "L-K05-007"
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Кухня: уточнение количества риса",
+    "extraDistractors": [
+     "Сколько воды?",
+     "Сколько стоит рис?"
+    ]
+   },
+   {
+    "expected": "How much milk?",
+    "meaning": "Сколько молока (объём)?",
+    "wrong": "How much water?",
+    "wrongMeaning": "Сколько воды (объём)?",
+    "lexical": [
+     "L-K05-004"
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Завтрак: уточнение объёма молока",
+    "extraDistractors": [
+     "Сколько сахара?",
+     "Сколько стоит молоко?"
+    ]
+   }
+  ]
+ },
+ "L-R02-008": {
+  "word": "how much",
+  "cases": [
+   {
+    "expected": "How much is the ride?",
+    "meaning": "Сколько стоит поездка?",
+    "wrong": "How much is the ticket?",
+    "wrongMeaning": "Сколько стоит билет?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-A02-007",
+     "L-T01-002"
+    ],
+    "grammar": [
+     "G41.is",
+     "G18.the"
+    ],
+    "scene": "Такси: цена поездки",
+    "extraDistractors": [
+     "Сколько стоит гостиница?",
+     "Сколько поездок?"
+    ]
+   },
+   {
+    "expected": "How much is the jacket?",
+    "meaning": "Сколько стоит куртка?",
+    "wrong": "How much is the coat?",
+    "wrongMeaning": "Сколько стоит пальто?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-A02-007",
+     "L-K08-002"
+    ],
+    "grammar": [
+     "G41.is",
+     "G18.the"
+    ],
+    "scene": "Магазин: цена куртки",
+    "extraDistractors": [
+     "Сколько стоит рубашка?",
+     "Сколько курток?"
+    ]
+   },
+   {
+    "expected": "How much is the ticket?",
+    "meaning": "Сколько стоит билет?",
+    "wrong": "How much is the ride?",
+    "wrongMeaning": "Сколько стоит поездка?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     "L-A02-007",
+     "L-P01-003"
+    ],
+    "grammar": [
+     "G41.is",
+     "G18.the"
+    ],
+    "scene": "Касса: цена одного билета",
+    "extraDistractors": [
+     "Сколько стоит сумка?",
+     "Сколько билетов?"
+    ]
+   }
+  ]
+ },
+ "L-E04-001": {
+  "word": "one",
+  "cases": [
+   {
+    "expected": "The blue one",
+    "meaning": "Синий из двух (сумка)",
+    "wrong": "The red one",
+    "wrongMeaning": "Красный из двух (сумка)",
+    "lexical": [
+     "L-A02-007",
+     "L-S01-002"
+    ],
+    "grammar": [
+     "G69.one",
+     "G21.attr"
+    ],
+    "scene": "Выбор одной сумки; не повторять название предмета",
+    "extraDistractors": [
+     "Чёрный из двух",
+     "Обе сумки"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The blue bag",
+     "The blue"
+    ]
+   },
+   {
+    "expected": "The big one",
+    "meaning": "Большой из двух (стакан)",
+    "wrong": "The small one",
+    "wrongMeaning": "Маленький из двух (стакан)",
+    "lexical": [
+     "L-A02-007",
+     "L-K08-013"
+    ],
+    "grammar": [
+     "G69.one",
+     "G21.attr"
+    ],
+    "scene": "Выбор одного стакана; не повторять название предмета",
+    "extraDistractors": [
+     "Оба стакана",
+     "Ни один стакан"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The big glass",
+     "The big"
+    ]
+   },
+   {
+    "expected": "The long one",
+    "meaning": "Длинная из двух (куртка)",
+    "wrong": "The short one",
+    "wrongMeaning": "Короткая из двух (куртка)",
+    "lexical": [
+     "L-A02-007",
+     "L-S01-009"
+    ],
+    "grammar": [
+     "G69.one",
+     "G21.attr"
+    ],
+    "scene": "Выбор одной куртки; не повторять название предмета",
+    "extraDistractors": [
+     "Обе куртки",
+     "Ни одна куртка"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The long jacket",
+     "The long"
+    ]
+   }
+  ]
+ },
+ "L-E04-002": {
+  "word": "ones",
+  "cases": [
+   {
+    "expected": "The blue ones",
+    "meaning": "Синие из набора (сумки)",
+    "wrong": "The red ones",
+    "wrongMeaning": "Красные из набора (сумки)",
+    "lexical": [
+     "L-A02-007",
+     "L-S01-002"
+    ],
+    "grammar": [
+     "G69.ones",
+     "G21.attr"
+    ],
+    "scene": "Выбор нескольких сумок; не повторять название предмета",
+    "extraDistractors": [
+     "Все сумки",
+     "Одна синяя сумка"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The blue bags"
+    ]
+   },
+   {
+    "expected": "The big ones",
+    "meaning": "Большие из набора (чашки)",
+    "wrong": "The small ones",
+    "wrongMeaning": "Маленькие из набора (чашки)",
+    "lexical": [
+     "L-A02-007",
+     "L-K08-013"
+    ],
+    "grammar": [
+     "G69.ones",
+     "G21.attr"
+    ],
+    "scene": "Выбор нескольких чашек; не повторять название предмета",
+    "extraDistractors": [
+     "Все чашки",
+     "Одна большая чашка"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The big cups"
+    ]
+   },
+   {
+    "expected": "The long ones",
+    "meaning": "Длинные из набора (носки)",
+    "wrong": "The short ones",
+    "wrongMeaning": "Короткие из набора (носки)",
+    "lexical": [
+     "L-A02-007",
+     "L-S01-009"
+    ],
+    "grammar": [
+     "G69.ones",
+     "G21.attr"
+    ],
+    "scene": "Выбор нескольких носков; не повторять название предмета",
+    "extraDistractors": [
+     "Все носки",
+     "Один длинный носок"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "The long socks"
+    ]
+   }
+  ]
+ },
+ "L-E04-003": {
+  "word": "a few",
+  "cases": [
+   {
+    "expected": "A few apples",
+    "meaning": "Несколько яблок (небольшое число)",
+    "wrong": "Too many apples",
+    "wrongMeaning": "Слишком много яблок",
+    "lexical": [
+     {
+      "id": "L-K05-015",
+      "form": "apples"
+     }
+    ],
+    "grammar": [
+     "G70.few",
+     "G16.s"
+    ],
+    "scene": "Рынок: небольшое положительное количество яблок",
+    "extraDistractors": [
+     "Ни одного яблока",
+     "Несколько груш"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some apples"
+    ]
+   },
+   {
+    "expected": "A few tickets",
+    "meaning": "Несколько билетов (небольшое число)",
+    "wrong": "Too many tickets",
+    "wrongMeaning": "Слишком много билетов",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G70.few",
+     "G16.s"
+    ],
+    "scene": "Касса: небольшое число билетов",
+    "extraDistractors": [
+     "Ни одного билета",
+     "Несколько ключей"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some tickets"
+    ]
+   },
+   {
+    "expected": "A few chairs",
+    "meaning": "Несколько стульев (небольшое число)",
+    "wrong": "Too many chairs",
+    "wrongMeaning": "Слишком много стульев",
+    "lexical": [
+     {
+      "id": "L-K04-009",
+      "form": "chairs"
+     }
+    ],
+    "grammar": [
+     "G70.few",
+     "G16.s"
+    ],
+    "scene": "Зал: небольшое число свободных стульев",
+    "extraDistractors": [
+     "Ни одного стула",
+     "Несколько столов"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some chairs"
+    ]
+   }
+  ]
+ },
+ "L-E04-004": {
+  "word": "a little",
+  "cases": [
+   {
+    "expected": "A little water",
+    "meaning": "Немного воды",
+    "wrong": "Too much water",
+    "wrongMeaning": "Слишком много воды",
+    "lexical": [
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G70.little"
+    ],
+    "scene": "Кухня: небольшой объём воды",
+    "extraDistractors": [
+     "Совсем нет воды",
+     "Немного молока"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some water"
+    ]
+   },
+   {
+    "expected": "A little milk",
+    "meaning": "Немного молока",
+    "wrong": "Too much milk",
+    "wrongMeaning": "Слишком много молока",
+    "lexical": [
+     "L-K05-004"
+    ],
+    "grammar": [
+     "G70.little"
+    ],
+    "scene": "Завтрак: небольшой объём молока",
+    "extraDistractors": [
+     "Совсем нет молока",
+     "Немного чая"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some milk"
+    ]
+   },
+   {
+    "expected": "A little time",
+    "meaning": "Немного времени",
+    "wrong": "Too much time",
+    "wrongMeaning": "Слишком много времени",
+    "lexical": [
+     "L-K06-017"
+    ],
+    "grammar": [
+     "G70.little"
+    ],
+    "scene": "Расписание: небольшой доступный промежуток",
+    "extraDistractors": [
+     "Совсем нет времени",
+     "Немного денег"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Some time"
+    ]
+   }
+  ]
+ },
+ "L-E04-005": {
+  "word": "a lot of",
+  "cases": [
+   {
+    "expected": "A lot of luggage",
+    "meaning": "Много багажа",
+    "wrong": "A little luggage",
+    "wrongMeaning": "Немного багажа",
+    "lexical": [
+     "L-A04-010"
+    ],
+    "grammar": [
+     "G70.lot"
+    ],
+    "scene": "Аэропорт: большое количество багажа без оценки избыточности",
+    "extraDistractors": [
+     "Нет багажа",
+     "Много пассажиров"
+    ]
+   },
+   {
+    "expected": "A lot of guests",
+    "meaning": "Много гостей",
+    "wrong": "A few guests",
+    "wrongMeaning": "Несколько гостей",
+    "lexical": [
+     {
+      "id": "L-H01-004",
+      "form": "guests"
+     }
+    ],
+    "grammar": [
+     "G70.lot",
+     "G16.s"
+    ],
+    "scene": "Отель: много гостей без оценки избыточности",
+    "extraDistractors": [
+     "Нет гостей",
+     "Много номеров"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Many guests"
+    ]
+   },
+   {
+    "expected": "A lot of water",
+    "meaning": "Много воды",
+    "wrong": "A little water",
+    "wrongMeaning": "Немного воды",
+    "lexical": [
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G70.lot"
+    ],
+    "scene": "Запасы: большой объём воды",
+    "extraDistractors": [
+     "Нет воды",
+     "Много молока"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Lots of water"
+    ]
+   }
+  ]
+ },
+ "L-E04-006": {
+  "word": "too much",
+  "cases": [
+   {
+    "expected": "Too much sugar",
+    "meaning": "Слишком много сахара",
+    "wrong": "A little sugar",
+    "wrongMeaning": "Немного сахара",
+    "lexical": [
+     "L-R01-013"
+    ],
+    "grammar": [
+     "G70.much"
+    ],
+    "scene": "Напиток: сахара больше, чем нужно",
+    "extraDistractors": [
+     "Достаточно сахара",
+     "Слишком много соли"
+    ]
+   },
+   {
+    "expected": "Too much water",
+    "meaning": "Слишком много воды",
+    "wrong": "A little water",
+    "wrongMeaning": "Немного воды",
+    "lexical": [
+     "L-K05-001"
+    ],
+    "grammar": [
+     "G70.much"
+    ],
+    "scene": "Ёмкость: воды больше требуемого объёма",
+    "extraDistractors": [
+     "Достаточно воды",
+     "Слишком много молока"
+    ]
+   },
+   {
+    "expected": "Too much time",
+    "meaning": "Слишком много времени",
+    "wrong": "A little time",
+    "wrongMeaning": "Немного времени",
+    "lexical": [
+     "L-K06-017"
+    ],
+    "grammar": [
+     "G70.much"
+    ],
+    "scene": "Задача: потрачено больше времени, чем требовалось",
+    "extraDistractors": [
+     "Достаточно времени",
+     "Слишком много денег"
+    ]
+   }
+  ]
+ },
+ "L-E04-007": {
+  "word": "too many",
+  "cases": [
+   {
+    "expected": "Too many tickets",
+    "meaning": "Слишком много билетов",
+    "wrong": "A few tickets",
+    "wrongMeaning": "Несколько билетов",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G70.many",
+     "G16.s"
+    ],
+    "scene": "Покупка: число билетов превышает потребность",
+    "extraDistractors": [
+     "Достаточно билетов",
+     "Слишком много ключей"
+    ]
+   },
+   {
+    "expected": "Too many bags",
+    "meaning": "Слишком много сумок",
+    "wrong": "A few bags",
+    "wrongMeaning": "Несколько сумок",
+    "lexical": [
+     {
+      "id": "L-P04-002",
+      "form": "bags"
+     }
+    ],
+    "grammar": [
+     "G70.many",
+     "G16.s"
+    ],
+    "scene": "Багаж: число сумок превышает допустимое",
+    "extraDistractors": [
+     "Достаточно сумок",
+     "Слишком много коробок"
+    ]
+   },
+   {
+    "expected": "Too many guests",
+    "meaning": "Слишком много гостей",
+    "wrong": "A few guests",
+    "wrongMeaning": "Несколько гостей",
+    "lexical": [
+     {
+      "id": "L-H01-004",
+      "form": "guests"
+     }
+    ],
+    "grammar": [
+     "G70.many",
+     "G16.s"
+    ],
+    "scene": "Зал: гостей больше, чем мест",
+    "extraDistractors": [
+     "Достаточно гостей",
+     "Слишком много стульев"
+    ]
+   }
+  ]
+ },
+ "L-E04-008": {
+  "word": "mine",
+  "cases": [
+   {
+    "expected": "The key is mine",
+    "meaning": "Ключ — принадлежит мне",
+    "wrong": "The key is yours",
+    "wrongMeaning": "Ключ — принадлежит тебе",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-004",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.mine",
+     "G18.the"
+    ],
+    "scene": "Ключ Алисы; ответ от её лица",
+    "extraDistractors": [
+     "Ключ — принадлежит сотруднику гостиницы",
+     "Ключ — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is mine",
+     "It's mine"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The phone is mine",
+    "meaning": "Телефон — принадлежит мне",
+    "wrong": "The phone is yours",
+    "wrongMeaning": "Телефон — принадлежит тебе",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.mine",
+     "G18.the"
+    ],
+    "scene": "Телефон Алисы; ответ от её лица",
+    "extraDistractors": [
+     "Телефон — принадлежит сотруднику гостиницы",
+     "Телефон — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is mine",
+     "It's mine"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The bag is mine",
+    "meaning": "Сумка — принадлежит мне",
+    "wrong": "The bag is yours",
+    "wrongMeaning": "Сумка — принадлежит тебе",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-002",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.mine",
+     "G18.the"
+    ],
+    "scene": "Сумка Алисы; ответ от её лица",
+    "extraDistractors": [
+     "Сумка — принадлежит сотруднику гостиницы",
+     "Сумка — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is mine",
+     "It's mine"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E04-009": {
+  "word": "yours",
+  "cases": [
+   {
+    "expected": "The key is yours",
+    "meaning": "Ключ — принадлежит тебе",
+    "wrong": "The key is mine",
+    "wrongMeaning": "Ключ — принадлежит мне",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-004",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.yours",
+     "G18.the"
+    ],
+    "scene": "Ключ собеседника Алисы",
+    "extraDistractors": [
+     "Ключ — принадлежит сотруднику гостиницы",
+     "Ключ — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is yours",
+     "It's yours"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The ticket is yours",
+    "meaning": "Билет — принадлежит тебе",
+    "wrong": "The ticket is mine",
+    "wrongMeaning": "Билет — принадлежит мне",
+    "lexical": [
+     "L-A02-007",
+     "L-P01-003",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.yours",
+     "G18.the"
+    ],
+    "scene": "Билет водителя, к которому обращается Алиса",
+    "extraDistractors": [
+     "Билет — принадлежит сотруднику гостиницы",
+     "Билет — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is yours",
+     "It's yours"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The bag is yours",
+    "meaning": "Сумка — принадлежит тебе",
+    "wrong": "The bag is mine",
+    "wrongMeaning": "Сумка — принадлежит мне",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-002",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.yours",
+     "G18.the"
+    ],
+    "scene": "Сумка человека напротив Алисы",
+    "extraDistractors": [
+     "Сумка — принадлежит сотруднику гостиницы",
+     "Сумка — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is yours",
+     "It's yours"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E04-010": {
+  "word": "his",
+  "cases": [
+   {
+    "expected": "The coat is his",
+    "meaning": "Пальто — принадлежит ему",
+    "wrong": "The coat is hers",
+    "wrongMeaning": "Пальто — принадлежит ей",
+    "lexical": [
+     "L-A02-007",
+     "L-K08-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.his",
+     "G18.the"
+    ],
+    "scene": "Пальто Бена; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Пальто — принадлежит сотруднику гостиницы",
+     "Пальто — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is his",
+     "It's his"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The phone is his",
+    "meaning": "Телефон — принадлежит ему",
+    "wrong": "The phone is hers",
+    "wrongMeaning": "Телефон — принадлежит ей",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.his",
+     "G18.the"
+    ],
+    "scene": "Телефон отца; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Телефон — принадлежит сотруднику гостиницы",
+     "Телефон — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is his",
+     "It's his"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The key is his",
+    "meaning": "Ключ — принадлежит ему",
+    "wrong": "The key is hers",
+    "wrongMeaning": "Ключ — принадлежит ей",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-004",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.his",
+     "G18.the"
+    ],
+    "scene": "Ключ Тома; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Ключ — принадлежит сотруднику гостиницы",
+     "Ключ — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is his",
+     "It's his"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E04-011": {
+  "word": "hers",
+  "cases": [
+   {
+    "expected": "The bag is hers",
+    "meaning": "Сумка — принадлежит ей",
+    "wrong": "The bag is his",
+    "wrongMeaning": "Сумка — принадлежит ему",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-002",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.hers",
+     "G18.the"
+    ],
+    "scene": "Сумка Анны; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Сумка — принадлежит сотруднику гостиницы",
+     "Сумка — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is hers",
+     "It's hers"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The phone is hers",
+    "meaning": "Телефон — принадлежит ей",
+    "wrong": "The phone is his",
+    "wrongMeaning": "Телефон — принадлежит ему",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.hers",
+     "G18.the"
+    ],
+    "scene": "Телефон сестры; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Телефон — принадлежит сотруднику гостиницы",
+     "Телефон — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is hers",
+     "It's hers"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The ticket is hers",
+    "meaning": "Билет — принадлежит ей",
+    "wrong": "The ticket is his",
+    "wrongMeaning": "Билет — принадлежит ему",
+    "lexical": [
+     "L-A02-007",
+     "L-P01-003",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.hers",
+     "G18.the"
+    ],
+    "scene": "Билет Мии; Алиса уточняет владельца",
+    "extraDistractors": [
+     "Билет — принадлежит сотруднику гостиницы",
+     "Билет — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is hers",
+     "It's hers"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E04-012": {
+  "word": "ours",
+  "cases": [
+   {
+    "expected": "The room is ours",
+    "meaning": "Комната — принадлежит нам",
+    "wrong": "The room is theirs",
+    "wrongMeaning": "Комната — принадлежит им",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-005",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.ours",
+     "G18.the"
+    ],
+    "scene": "Общая комната Алисы и друга",
+    "extraDistractors": [
+     "Комната — принадлежит сотруднику гостиницы",
+     "Комната — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is ours",
+     "It's ours"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The key is ours",
+    "meaning": "Ключ — принадлежит нам",
+    "wrong": "The key is theirs",
+    "wrongMeaning": "Ключ — принадлежит им",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-004",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.ours",
+     "G18.the"
+    ],
+    "scene": "Общий ключ семьи Алисы",
+    "extraDistractors": [
+     "Ключ — принадлежит сотруднику гостиницы",
+     "Ключ — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is ours",
+     "It's ours"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The car is ours",
+    "meaning": "Машина — принадлежит нам",
+    "wrong": "The car is theirs",
+    "wrongMeaning": "Машина — принадлежит им",
+    "lexical": [
+     "L-A02-007",
+     "L-T01-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.ours",
+     "G18.the"
+    ],
+    "scene": "Общая машина Алисы и спутника",
+    "extraDistractors": [
+     "Машина — принадлежит сотруднику гостиницы",
+     "Машина — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is ours",
+     "It's ours"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E04-013": {
+  "word": "theirs",
+  "cases": [
+   {
+    "expected": "The suitcases are theirs",
+    "meaning": "Чемоданы — принадлежит им",
+    "wrong": "The suitcases are ours",
+    "wrongMeaning": "Чемоданы — принадлежит нам",
+    "lexical": [
+     "L-A02-007",
+     {
+      "id": "L-P05-001",
+      "form": "suitcases"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G68.theirs",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Чемоданы других гостей",
+    "extraDistractors": [
+     "Чемоданы — принадлежит сотруднику гостиницы",
+     "Чемоданы — не принадлежит никому"
+    ],
+    "accepted": [
+     "They are theirs",
+     "They're theirs"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The car is theirs",
+    "meaning": "Машина — принадлежит им",
+    "wrong": "The car is ours",
+    "wrongMeaning": "Машина — принадлежит нам",
+    "lexical": [
+     "L-A02-007",
+     "L-T01-001",
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     }
+    ],
+    "grammar": [
+     "G68.theirs",
+     "G18.the"
+    ],
+    "scene": "Машина соседей, не Алисы",
+    "extraDistractors": [
+     "Машина — принадлежит сотруднику гостиницы",
+     "Машина — не принадлежит никому"
+    ],
+    "accepted": [
+     "It is theirs",
+     "It's theirs"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "The tickets are theirs",
+    "meaning": "Билеты — принадлежит им",
+    "wrong": "The tickets are ours",
+    "wrongMeaning": "Билеты — принадлежит нам",
+    "lexical": [
+     "L-A02-007",
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G68.theirs",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Билеты других пассажиров",
+    "extraDistractors": [
+     "Билеты — принадлежит сотруднику гостиницы",
+     "Билеты — не принадлежит никому"
+    ],
+    "accepted": [
+     "They are theirs",
+     "They're theirs"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-001": {
+  "word": "half past",
+  "cases": [
+   {
+    "expected": "Half past six",
+    "meaning": "6:30 (половина седьмого)",
+    "wrong": "Half past seven",
+    "wrongMeaning": "7:30 (половина восьмого)",
+    "lexical": [
+     "L-P10-007"
+    ],
+    "grammar": [
+     "G42.past"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "06:15",
+     "06:45"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Six thirty"
+    ]
+   },
+   {
+    "expected": "Half past nine",
+    "meaning": "9:30 (половина десятого)",
+    "wrong": "Half past eight",
+    "wrongMeaning": "8:30 (половина девятого)",
+    "lexical": [
+     "L-P10-010"
+    ],
+    "grammar": [
+     "G42.past"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "09:15",
+     "09:45"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Nine thirty"
+    ]
+   },
+   {
+    "expected": "Half past two",
+    "meaning": "2:30 (половина третьего)",
+    "wrong": "Half past three",
+    "wrongMeaning": "3:30 (половина четвёртого)",
+    "lexical": [
+     "L-P10-003"
+    ],
+    "grammar": [
+     "G42.past"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "02:15",
+     "02:45"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Two thirty"
+    ]
+   }
+  ]
+ },
+ "L-U05-026": {
+  "word": "quarter to",
+  "cases": [
+   {
+    "expected": "Quarter to nine",
+    "meaning": "8:45 (без четверти девять)",
+    "wrong": "Quarter past nine",
+    "wrongMeaning": "9:15 (четверть десятого)",
+    "lexical": [
+     "L-P10-010"
+    ],
+    "grammar": [
+     "G42.to"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "09:45",
+     "08:15"
+    ],
+    "accepted": [
+     "A quarter to nine"
+    ],
+    "alternatives": [
+     "Eight forty-five"
+    ]
+   },
+   {
+    "expected": "Quarter to eleven",
+    "meaning": "10:45 (без четверти одиннадцать)",
+    "wrong": "Quarter past eleven",
+    "wrongMeaning": "11:15 (четверть двенадцатого)",
+    "lexical": [
+     "L-P11-001"
+    ],
+    "grammar": [
+     "G42.to"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "11:45",
+     "10:15"
+    ],
+    "accepted": [
+     "A quarter to eleven"
+    ],
+    "alternatives": [
+     "Ten forty-five"
+    ]
+   },
+   {
+    "expected": "Quarter to six",
+    "meaning": "5:45 (без четверти шесть)",
+    "wrong": "Quarter past six",
+    "wrongMeaning": "6:15 (четверть седьмого)",
+    "lexical": [
+     "L-P10-007"
+    ],
+    "grammar": [
+     "G42.to"
+    ],
+    "scene": "Часы: уточнение времени",
+    "extraDistractors": [
+     "06:45",
+     "05:15"
+    ],
+    "accepted": [
+     "A quarter to six"
+    ],
+    "alternatives": [
+     "Five forty-five"
+    ]
+   }
+  ]
+ },
  "L-A06-004": {
   "word": "under",
   "cases": [
