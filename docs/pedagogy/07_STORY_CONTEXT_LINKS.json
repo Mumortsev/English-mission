@@ -5,9 +5,9 @@
   "policy": "Use the indicated existing step as a context for supported preparation or review when needed. Never require every listed word in one scene, never infer evidence, never teach a later form early. A09 and 06 remain authoritative; unlinked targets retain original source context pending individual review.",
   "counts": {
     "sourceContextOnlyLexical": 664,
-    "linked": 389,
-    "pending": 275,
-    "groups": 72
+    "linked": 664,
+    "pending": 0,
+    "groups": 173
   },
   "groups": [
     {
@@ -20,12 +20,14 @@
         {
           "key": "L-P02-003",
           "headword": "book now",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "забронировать сейчас"
         },
         {
           "key": "L-P02-004",
           "headword": "departure",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "отправление"
         }
       ]
     },
@@ -39,57 +41,68 @@
         {
           "key": "L-P03-001",
           "headword": "from",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "откуда (поле формы)"
         },
         {
           "key": "L-P03-002",
           "headword": "to",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "куда (поле формы)"
         },
         {
           "key": "L-P03-003",
           "headword": "destination",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "место назначения"
         },
         {
           "key": "L-P03-004",
           "headword": "first name",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "личное имя"
         },
         {
           "key": "L-P03-005",
           "headword": "surname",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "фамилия"
         },
         {
           "key": "L-P03-006",
           "headword": "email",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "электронная почта"
         },
         {
           "key": "L-P03-007",
           "headword": "continue",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "продолжить"
         },
         {
           "key": "L-P03-008",
           "headword": "back",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "назад (кнопка)"
         },
         {
           "key": "L-P03-009",
           "headword": "confirm",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "подтвердить (кнопка)"
         },
         {
           "key": "L-P03-010",
           "headword": "cancel",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "отменить (кнопка)"
         },
         {
           "key": "L-P03-012",
           "headword": "total",
-          "introductionEpisode": "CH00-E1"
+          "introductionEpisode": "CH00-E1",
+          "meaningRu": "итого"
         }
       ]
     },
@@ -103,7 +116,8 @@
         {
           "key": "L-P04-005",
           "headword": "book",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "книга"
         }
       ]
     },
@@ -117,27 +131,32 @@
         {
           "key": "L-P05-002",
           "headword": "wallet",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "кошелёк"
         },
         {
           "key": "L-P05-003",
           "headword": "charger",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "зарядное устройство"
         },
         {
           "key": "L-P05-004",
           "headword": "shirt",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "рубашка"
         },
         {
           "key": "L-P05-005",
           "headword": "T-shirt",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "футболка"
         },
         {
           "key": "L-P05-006",
           "headword": "toothbrush",
-          "introductionEpisode": "CH00-E2"
+          "introductionEpisode": "CH00-E2",
+          "meaningRu": "зубная щётка"
         }
       ]
     },
@@ -151,17 +170,20 @@
         {
           "key": "L-P09-003",
           "headword": "sorry",
-          "introductionEpisode": "CH01-E1"
+          "introductionEpisode": "CH01-E1",
+          "meaningRu": "извините (сожаление)"
         },
         {
           "key": "L-P09-004",
           "headword": "goodbye",
-          "introductionEpisode": "CH01-E1"
+          "introductionEpisode": "CH01-E1",
+          "meaningRu": "до свидания"
         },
         {
           "key": "L-P09-006",
           "headword": "thanks",
-          "introductionEpisode": "CH01-E1"
+          "introductionEpisode": "CH01-E1",
+          "meaningRu": "спасибо"
         }
       ]
     },
@@ -175,17 +197,20 @@
         {
           "key": "L-P11-001",
           "headword": "eleven",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "одиннадцать"
         },
         {
           "key": "L-P11-006",
           "headword": "sixteen",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "шестнадцать"
         },
         {
           "key": "L-P11-009",
           "headword": "nineteen",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "девятнадцать"
         }
       ]
     },
@@ -199,22 +224,26 @@
         {
           "key": "L-P12-004",
           "headword": "sixty",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "шестьдесят"
         },
         {
           "key": "L-P12-005",
           "headword": "seventy",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "семьдесят"
         },
         {
           "key": "L-P12-006",
           "headword": "eighty",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "восемьдесят"
         },
         {
           "key": "L-P12-007",
           "headword": "ninety",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "девяносто"
         }
       ]
     },
@@ -228,7 +257,8 @@
         {
           "key": "L-P13-002",
           "headword": "thousand",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "тысяча"
         }
       ]
     },
@@ -242,17 +272,20 @@
         {
           "key": "L-P14-002",
           "headword": "boarding time",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "время посадки"
         },
         {
           "key": "L-P14-004",
           "headword": "AM",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "до полудня"
         },
         {
           "key": "L-P14-005",
           "headword": "PM",
-          "introductionEpisode": "CH01-E2"
+          "introductionEpisode": "CH01-E2",
+          "meaningRu": "после полудня"
         }
       ]
     },
@@ -266,7 +299,8 @@
         {
           "key": "L-A02-002",
           "headword": "that",
-          "introductionEpisode": "CH02-E1"
+          "introductionEpisode": "CH02-E1",
+          "meaningRu": "тот, то"
         }
       ]
     },
@@ -280,7 +314,8 @@
         {
           "key": "L-A02-004",
           "headword": "those",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "те"
         }
       ]
     },
@@ -294,7 +329,8 @@
         {
           "key": "L-A01-006",
           "headword": "they",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "они"
         }
       ]
     },
@@ -308,27 +344,32 @@
         {
           "key": "L-A03-003",
           "headword": "who",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "кто"
         },
         {
           "key": "L-A03-005",
           "headword": "why",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "почему"
         },
         {
           "key": "L-A03-006",
           "headword": "how",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "как"
         },
         {
           "key": "L-A03-007",
           "headword": "which",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "который из"
         },
         {
           "key": "L-A03-008",
           "headword": "from",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "из, родом из"
         }
       ]
     },
@@ -342,22 +383,26 @@
         {
           "key": "L-A04-005",
           "headword": "seat",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "сиденье, место"
         },
         {
           "key": "L-A04-008",
           "headword": "terminal",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "терминал"
         },
         {
           "key": "L-A04-010",
           "headword": "luggage",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "багаж"
         },
         {
           "key": "L-A04-011",
           "headword": "hour",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "час"
         }
       ]
     },
@@ -371,27 +416,32 @@
         {
           "key": "L-A06-004",
           "headword": "under",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "под"
         },
         {
           "key": "L-A06-005",
           "headword": "there",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "там"
         },
         {
           "key": "L-A06-008",
           "headword": "its",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "его, её (предмета)"
         },
         {
           "key": "L-A06-009",
           "headword": "our",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "наш"
         },
         {
           "key": "L-A06-010",
           "headword": "their",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "их перед существительным"
         }
       ]
     },
@@ -405,17 +455,20 @@
         {
           "key": "L-A07-003",
           "headword": "him",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "его, ему"
         },
         {
           "key": "L-A07-004",
           "headword": "her",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "её, ей"
         },
         {
           "key": "L-A07-007",
           "headword": "them",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "их, им"
         }
       ]
     },
@@ -429,22 +482,26 @@
         {
           "key": "L-A05-003",
           "headword": "arrivals",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "зал прилёта"
         },
         {
           "key": "L-A05-004",
           "headword": "departures",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "зал вылета"
         },
         {
           "key": "L-A05-007",
           "headword": "delayed",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "задержан"
         },
         {
           "key": "L-A05-008",
           "headword": "boarding",
-          "introductionEpisode": "CH02-E2"
+          "introductionEpisode": "CH02-E2",
+          "meaningRu": "посадка"
         }
       ]
     },
@@ -458,17 +515,20 @@
         {
           "key": "L-A08-008",
           "headword": "I don't understand",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "я не понимаю"
         },
         {
           "key": "L-A08-009",
           "headword": "Please repeat",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "повторите, пожалуйста"
         },
         {
           "key": "L-A08-010",
           "headword": "More slowly, please",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "помедленнее, пожалуйста"
         }
       ]
     },
@@ -482,7 +542,8 @@
         {
           "key": "L-A08-006",
           "headword": "there are",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "есть несколько"
         }
       ]
     },
@@ -496,7 +557,8 @@
         {
           "key": "L-A08-011",
           "headword": "Nice to meet you",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "приятно познакомиться"
         }
       ]
     },
@@ -510,37 +572,44 @@
         {
           "key": "L-K01-001",
           "headword": "country",
-          "introductionEpisode": "CH05-E1"
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "страна"
         },
         {
           "key": "L-K01-004",
           "headword": "friend",
-          "introductionEpisode": "CH05-E1"
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "друг"
         },
         {
           "key": "L-K01-005",
           "headword": "neighbour",
-          "introductionEpisode": "CH05-E1"
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "сосед"
         },
         {
           "key": "L-K01-006",
           "headword": "student",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "учащийся"
         },
         {
           "key": "L-K01-007",
           "headword": "teacher",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "преподаватель"
         },
         {
           "key": "L-K01-009",
           "headword": "spell",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "произносить по буквам"
         },
         {
           "key": "L-K01-010",
           "headword": "welcome",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "добро пожаловать"
         }
       ]
     },
@@ -554,57 +623,68 @@
         {
           "key": "L-T01-001",
           "headword": "car",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "машина"
         },
         {
           "key": "L-T01-002",
           "headword": "ride",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "поездка"
         },
         {
           "key": "L-T01-003",
           "headword": "fare",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "стоимость проезда"
         },
         {
           "key": "L-T01-004",
           "headword": "map",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "карта"
         },
         {
           "key": "L-T01-005",
           "headword": "number",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "номер"
         },
         {
           "key": "L-T01-006",
           "headword": "pound",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "фунт"
         },
         {
           "key": "L-T01-008",
           "headword": "euro",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "евро"
         },
         {
           "key": "L-T01-009",
           "headword": "cent",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "цент"
         },
         {
           "key": "L-T01-010",
           "headword": "penny",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "пенни"
         },
         {
           "key": "L-T01-012",
           "headword": "change",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "сдача"
         },
         {
           "key": "L-T01-016",
           "headword": "by card",
-          "introductionEpisode": "CH03-E1"
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "картой"
         }
       ]
     },
@@ -618,32 +698,38 @@
         {
           "key": "L-H01-001",
           "headword": "reservation",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "бронирование"
         },
         {
           "key": "L-H01-002",
           "headword": "reception",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "стойка регистрации"
         },
         {
           "key": "L-H01-003",
           "headword": "receptionist",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "администратор"
         },
         {
           "key": "L-H01-004",
           "headword": "guest",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "гость"
         },
         {
           "key": "L-H01-005",
           "headword": "room number",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "номер комнаты"
         },
         {
           "key": "L-H01-018",
           "headword": "check in",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "заселиться"
         }
       ]
     },
@@ -657,32 +743,38 @@
         {
           "key": "L-H01-008",
           "headword": "hot water",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "горячая вода"
         },
         {
           "key": "L-H01-010",
           "headword": "clean",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "чистый"
         },
         {
           "key": "L-H01-013",
           "headword": "free",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "свободный"
         },
         {
           "key": "L-H01-014",
           "headword": "free",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "бесплатный"
         },
         {
           "key": "L-H01-015",
           "headword": "full",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "полный"
         },
         {
           "key": "L-H01-016",
           "headword": "empty",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "пустой"
         }
       ]
     },
@@ -696,17 +788,20 @@
         {
           "key": "L-K04-002",
           "headword": "pen",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "ручка"
         },
         {
           "key": "L-K04-003",
           "headword": "notebook",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "блокнот"
         },
         {
           "key": "L-K04-004",
           "headword": "glasses",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "очки"
         }
       ]
     },
@@ -720,17 +815,20 @@
         {
           "key": "L-K04-011",
           "headword": "bathroom",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "ванная комната"
         },
         {
           "key": "L-K04-012",
           "headword": "shower",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "душ"
         },
         {
           "key": "L-K04-014",
           "headword": "kitchen",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "кухня"
         }
       ]
     },
@@ -744,77 +842,92 @@
         {
           "key": "L-R01-001",
           "headword": "restaurant",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "ресторан"
         },
         {
           "key": "L-R01-002",
           "headword": "café",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "кафе"
         },
         {
           "key": "L-R01-003",
           "headword": "waiter",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "официант"
         },
         {
           "key": "L-R01-004",
           "headword": "order",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "заказ"
         },
         {
           "key": "L-R01-006",
           "headword": "dish",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "блюдо"
         },
         {
           "key": "L-R01-007",
           "headword": "portion",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "порция"
         },
         {
           "key": "L-R01-009",
           "headword": "orange",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "апельсин"
         },
         {
           "key": "L-R01-010",
           "headword": "potato",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "картофелина"
         },
         {
           "key": "L-R01-011",
           "headword": "tomato",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "помидор"
         },
         {
           "key": "L-R01-012",
           "headword": "salt",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "соль"
         },
         {
           "key": "L-R01-013",
           "headword": "sugar",
-          "introductionEpisode": "CH03-E2"
+          "introductionEpisode": "CH03-E2",
+          "meaningRu": "сахар"
         },
         {
           "key": "L-R01-018",
           "headword": "choose",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "выбирать"
         },
         {
           "key": "L-R01-019",
           "headword": "bring",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "приносить"
         },
         {
           "key": "L-R01-020",
           "headword": "delicious",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "вкусный"
         },
         {
           "key": "L-R01-022",
           "headword": "fresh",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "свежий"
         }
       ]
     },
@@ -828,22 +941,26 @@
         {
           "key": "L-R02-004",
           "headword": "any",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "никакого количества при отрицании"
         },
         {
           "key": "L-R02-006",
           "headword": "how many",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "сколько исчисляемых"
         },
         {
           "key": "L-R02-007",
           "headword": "how much",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "сколько вещества"
         },
         {
           "key": "L-R02-009",
           "headword": "The bill, please",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "счёт, пожалуйста"
         }
       ]
     },
@@ -857,47 +974,56 @@
         {
           "key": "L-K05-005",
           "headword": "juice",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "сок"
         },
         {
           "key": "L-K05-006",
           "headword": "bread",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "хлеб"
         },
         {
           "key": "L-K05-008",
           "headword": "egg",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "яйцо"
         },
         {
           "key": "L-K05-009",
           "headword": "cheese",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "сыр"
         },
         {
           "key": "L-K05-010",
           "headword": "meat",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "мясо"
         },
         {
           "key": "L-K05-011",
           "headword": "fish",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "рыба"
         },
         {
           "key": "L-K05-012",
           "headword": "chicken",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "курица как мясо"
         },
         {
           "key": "L-K05-013",
           "headword": "fruit",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "фрукты"
         },
         {
           "key": "L-K05-014",
           "headword": "vegetables",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "овощи"
         }
       ]
     },
@@ -911,22 +1037,26 @@
         {
           "key": "L-K05-019",
           "headword": "breakfast",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "завтрак"
         },
         {
           "key": "L-K05-020",
           "headword": "lunch",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "обед"
         },
         {
           "key": "L-K05-021",
           "headword": "dinner",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "ужин"
         },
         {
           "key": "L-K05-022",
           "headword": "menu",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "меню"
         }
       ]
     },
@@ -940,7 +1070,8 @@
         {
           "key": "L-K05-023",
           "headword": "bill",
-          "introductionEpisode": "CH07-E1"
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "счёт в ресторане (BrE)"
         }
       ]
     },
@@ -954,7 +1085,8 @@
         {
           "key": "L-Z02-007",
           "headword": "food",
-          "introductionEpisode": "CH09-E2"
+          "introductionEpisode": "CH09-E2",
+          "meaningRu": "еда, продукты питания"
         }
       ]
     },
@@ -968,32 +1100,38 @@
         {
           "key": "L-D01-001",
           "headword": "crossing",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "переход"
         },
         {
           "key": "L-D01-002",
           "headword": "traffic light",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "светофор"
         },
         {
           "key": "L-D01-003",
           "headword": "behind",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "за"
         },
         {
           "key": "L-D01-004",
           "headword": "across from",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "на другой стороне от"
         },
         {
           "key": "L-D01-006",
           "headword": "cross",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "переходить"
         },
         {
           "key": "L-D01-007",
           "headword": "follow",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "следовать"
         }
       ]
     },
@@ -1007,7 +1145,8 @@
         {
           "key": "L-D01-009",
           "headword": "get on",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "садиться в транспорт"
         }
       ]
     },
@@ -1021,32 +1160,38 @@
         {
           "key": "L-D02-001",
           "headword": "entrance",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "вход"
         },
         {
           "key": "L-D02-002",
           "headword": "no entry",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "вход запрещён"
         },
         {
           "key": "L-D02-003",
           "headword": "one way",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "одностороннее движение"
         },
         {
           "key": "L-D02-004",
           "headword": "out of service",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "не работает"
         },
         {
           "key": "L-D02-005",
           "headword": "information",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "информация"
         },
         {
           "key": "L-D02-006",
           "headword": "toilets",
-          "introductionEpisode": "CH04-E1"
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "туалеты"
         }
       ]
     },
@@ -1060,62 +1205,74 @@
         {
           "key": "L-K07-005",
           "headword": "bus stop",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "автобусная остановка"
         },
         {
           "key": "L-K07-006",
           "headword": "platform",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "платформа"
         },
         {
           "key": "L-K07-009",
           "headword": "bridge",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "мост"
         },
         {
           "key": "L-K07-010",
           "headword": "corner",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "угол"
         },
         {
           "key": "L-K07-013",
           "headword": "hospital",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "больница"
         },
         {
           "key": "L-K07-016",
           "headword": "library",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "библиотека"
         },
         {
           "key": "L-K07-017",
           "headword": "museum",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "музей"
         },
         {
           "key": "L-K07-018",
           "headword": "park",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "парк"
         },
         {
           "key": "L-K07-021",
           "headword": "near",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "рядом, возле"
         },
         {
           "key": "L-K07-023",
           "headword": "opposite",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "напротив"
         },
         {
           "key": "L-K07-024",
           "headword": "between",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "между"
         },
         {
           "key": "L-K07-025",
           "headword": "in front of",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "перед"
         }
       ]
     },
@@ -1129,52 +1286,62 @@
         {
           "key": "L-S01-003",
           "headword": "green",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "зелёный"
         },
         {
           "key": "L-S01-004",
           "headword": "white",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "белый"
         },
         {
           "key": "L-S01-005",
           "headword": "black",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "чёрный"
         },
         {
           "key": "L-S01-006",
           "headword": "grey",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "серый"
         },
         {
           "key": "L-S01-007",
           "headword": "brown",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "коричневый"
         },
         {
           "key": "L-S01-008",
           "headword": "yellow",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "жёлтый"
         },
         {
           "key": "L-S01-009",
           "headword": "long",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "длинный"
         },
         {
           "key": "L-S01-010",
           "headword": "short",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "короткий"
         },
         {
           "key": "L-S01-011",
           "headword": "pair",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "пара"
         },
         {
           "key": "L-S01-012",
           "headword": "jeans",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "джинсы"
         }
       ]
     },
@@ -1188,17 +1355,20 @@
         {
           "key": "L-S01-013",
           "headword": "customer",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "покупатель"
         },
         {
           "key": "L-S01-014",
           "headword": "changing room",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "примерочная"
         },
         {
           "key": "L-S01-017",
           "headword": "fit",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "подходить по размеру"
         }
       ]
     },
@@ -1212,12 +1382,14 @@
         {
           "key": "L-S01-015",
           "headword": "discount",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "скидка"
         },
         {
           "key": "L-S01-018",
           "headword": "sell",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "продавать"
         }
       ]
     },
@@ -1231,37 +1403,44 @@
         {
           "key": "L-K08-003",
           "headword": "shoes",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "обувь, туфли"
         },
         {
           "key": "L-K08-004",
           "headword": "trousers",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "брюки (BrE)"
         },
         {
           "key": "L-K08-005",
           "headword": "size",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "размер"
         },
         {
           "key": "L-K08-006",
           "headword": "colour",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "цвет"
         },
         {
           "key": "L-K08-017",
           "headword": "old",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "старый"
         },
         {
           "key": "L-K08-018",
           "headword": "good",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "хороший"
         },
         {
           "key": "L-K08-019",
           "headword": "bad",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "плохой"
         }
       ]
     },
@@ -1275,22 +1454,26 @@
         {
           "key": "L-K08-007",
           "headword": "cash",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "наличные"
         },
         {
           "key": "L-K08-008",
           "headword": "card",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "карта"
         },
         {
           "key": "L-K08-009",
           "headword": "receipt",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "чек"
         },
         {
           "key": "L-K08-015",
           "headword": "busy",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "занятый (о человеке)"
         }
       ]
     },
@@ -1304,12 +1487,14 @@
         {
           "key": "L-K08-022",
           "headword": "hungry",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "голодный"
         },
         {
           "key": "L-K08-023",
           "headword": "thirsty",
-          "introductionEpisode": "CH08-E2"
+          "introductionEpisode": "CH08-E2",
+          "meaningRu": "испытывающий жажду"
         }
       ]
     },
@@ -1323,7 +1508,8 @@
         {
           "key": "L-Z02-010",
           "headword": "better",
-          "introductionEpisode": "CH09-E2"
+          "introductionEpisode": "CH09-E2",
+          "meaningRu": "лучше, сравнительная форма good"
         }
       ]
     },
@@ -1337,42 +1523,50 @@
         {
           "key": "L-M01-002",
           "headword": "toothache",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "зубная боль"
         },
         {
           "key": "L-M01-003",
           "headword": "cough",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "кашель"
         },
         {
           "key": "L-M01-004",
           "headword": "cold",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "простуда"
         },
         {
           "key": "L-M01-005",
           "headword": "pain",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "боль"
         },
         {
           "key": "L-M01-007",
           "headword": "back pain",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "боль в спине"
         },
         {
           "key": "L-M01-011",
           "headword": "temperature",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "температура тела"
         },
         {
           "key": "L-M01-014",
           "headword": "sick",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "больной"
         },
         {
           "key": "L-M01-015",
           "headword": "dizzy",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "испытывающий головокружение"
         }
       ]
     },
@@ -1386,17 +1580,20 @@
         {
           "key": "L-M01-006",
           "headword": "medicine",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "лекарство как категория"
         },
         {
           "key": "L-M01-009",
           "headword": "tablet",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "таблетка"
         },
         {
           "key": "L-M01-010",
           "headword": "pharmacist",
-          "introductionEpisode": "CH04-E2"
+          "introductionEpisode": "CH04-E2",
+          "meaningRu": "фармацевт"
         }
       ]
     },
@@ -1410,7 +1607,8 @@
         {
           "key": "L-M02-003",
           "headword": "Keep out of reach of children",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "хранить в недоступном для детей месте"
         }
       ]
     },
@@ -1424,62 +1622,74 @@
         {
           "key": "L-K03-001",
           "headword": "mother",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "мать"
         },
         {
           "key": "L-K03-002",
           "headword": "father",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "отец"
         },
         {
           "key": "L-K03-003",
           "headword": "parent",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "родитель"
         },
         {
           "key": "L-K03-007",
           "headword": "son",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "сын"
         },
         {
           "key": "L-K03-008",
           "headword": "daughter",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "дочь"
         },
         {
           "key": "L-K03-009",
           "headword": "husband",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "муж"
         },
         {
           "key": "L-K03-010",
           "headword": "wife",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "жена"
         },
         {
           "key": "L-K03-011",
           "headword": "family",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "семья"
         },
         {
           "key": "L-K03-012",
           "headword": "person",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "человек"
         },
         {
           "key": "L-K03-013",
           "headword": "people",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "люди"
         },
         {
           "key": "L-K03-014",
           "headword": "woman",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "женщина"
         },
         {
           "key": "L-K03-015",
           "headword": "man",
-          "introductionEpisode": "CH06-E1"
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "мужчина"
         }
       ]
     },
@@ -1493,62 +1703,74 @@
         {
           "key": "L-K09-006",
           "headword": "study",
-          "introductionEpisode": "CH05-E1"
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "учиться"
         },
         {
           "key": "L-K09-015",
           "headword": "watch",
-          "introductionEpisode": "CH05-E1"
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "смотреть"
         },
         {
           "key": "L-K09-007",
           "headword": "learn",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "изучать, учиться"
         },
         {
           "key": "L-K09-009",
           "headword": "write",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "писать"
         },
         {
           "key": "L-K09-010",
           "headword": "speak",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "говорить"
         },
         {
           "key": "L-K09-013",
           "headword": "swim",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "плавать"
         },
         {
           "key": "L-K09-014",
           "headword": "cook",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "готовить еду"
         },
         {
           "key": "L-K09-016",
           "headword": "play",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "играть"
         },
         {
           "key": "L-K09-017",
           "headword": "visit",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "посещать"
         },
         {
           "key": "L-K09-019",
           "headword": "travel",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "путешествовать"
         },
         {
           "key": "L-K09-020",
           "headword": "arrive",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "прибывать"
         },
         {
           "key": "L-K09-022",
           "headword": "sleep",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "спать"
         }
       ]
     },
@@ -1562,17 +1784,20 @@
         {
           "key": "L-K09-002",
           "headword": "job",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "работа, должность"
         },
         {
           "key": "L-K09-004",
           "headword": "driver",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "водитель"
         },
         {
           "key": "L-K09-005",
           "headword": "nurse",
-          "introductionEpisode": "CH08-E1"
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "медсестра, медбрат"
         }
       ]
     },
@@ -1586,17 +1811,20 @@
         {
           "key": "L-C01-003",
           "headword": "Wednesday",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "среда"
         },
         {
           "key": "L-C01-004",
           "headword": "Thursday",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "четверг"
         },
         {
           "key": "L-C01-006",
           "headword": "Saturday",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "суббота"
         }
       ]
     },
@@ -1610,52 +1838,62 @@
         {
           "key": "L-C02-001",
           "headword": "January",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "январь"
         },
         {
           "key": "L-C02-002",
           "headword": "February",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "февраль"
         },
         {
           "key": "L-C02-003",
           "headword": "March",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "март"
         },
         {
           "key": "L-C02-004",
           "headword": "April",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "апрель"
         },
         {
           "key": "L-C02-007",
           "headword": "July",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "июль"
         },
         {
           "key": "L-C02-008",
           "headword": "August",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "август"
         },
         {
           "key": "L-C02-009",
           "headword": "September",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "сентябрь"
         },
         {
           "key": "L-C02-010",
           "headword": "October",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "октябрь"
         },
         {
           "key": "L-C02-011",
           "headword": "November",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "ноябрь"
         },
         {
           "key": "L-C02-012",
           "headword": "December",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "декабрь"
         }
       ]
     },
@@ -1669,12 +1907,14 @@
         {
           "key": "L-C03-001",
           "headword": "half past",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "половина следующего часа (30 минут после названного)"
         },
         {
           "key": "L-C03-002",
           "headword": "quarter",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "четверть часа"
         }
       ]
     },
@@ -1688,92 +1928,110 @@
         {
           "key": "L-C03-005",
           "headword": "in",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "в месяце, году или периоде"
         },
         {
           "key": "L-C03-009",
           "headword": "fourth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "четвёртый"
         },
         {
           "key": "L-C03-011",
           "headword": "sixth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "шестой"
         },
         {
           "key": "L-C03-012",
           "headword": "seventh",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "седьмой"
         },
         {
           "key": "L-C03-013",
           "headword": "eighth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "восьмой"
         },
         {
           "key": "L-C03-014",
           "headword": "ninth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "девятый"
         },
         {
           "key": "L-C03-015",
           "headword": "tenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "десятый"
         },
         {
           "key": "L-C03-016",
           "headword": "eleventh",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "одиннадцатый"
         },
         {
           "key": "L-C03-017",
           "headword": "twelfth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "двенадцатый"
         },
         {
           "key": "L-C03-018",
           "headword": "thirteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "тринадцатый"
         },
         {
           "key": "L-C03-019",
           "headword": "fourteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "четырнадцатый"
         },
         {
           "key": "L-C03-020",
           "headword": "fifteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "пятнадцатый"
         },
         {
           "key": "L-C03-021",
           "headword": "sixteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "шестнадцатый"
         },
         {
           "key": "L-C03-022",
           "headword": "seventeenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "семнадцатый"
         },
         {
           "key": "L-C03-023",
           "headword": "eighteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "восемнадцатый"
         },
         {
           "key": "L-C03-024",
           "headword": "nineteenth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "девятнадцатый"
         },
         {
           "key": "L-C03-025",
           "headword": "twentieth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "двадцатый"
         },
         {
           "key": "L-C03-026",
           "headword": "thirtieth",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "тридцатый"
         }
       ]
     },
@@ -1787,37 +2045,44 @@
         {
           "key": "L-K06-005",
           "headword": "afternoon",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "день после полудня"
         },
         {
           "key": "L-K06-006",
           "headword": "evening",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "вечер"
         },
         {
           "key": "L-K06-008",
           "headword": "week",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "неделя"
         },
         {
           "key": "L-K06-010",
           "headword": "year",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "год"
         },
         {
           "key": "L-K06-011",
           "headword": "minute",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "минута"
         },
         {
           "key": "L-K06-012",
           "headword": "early",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "рано (наречие)"
         },
         {
           "key": "L-K06-016",
           "headword": "sometimes",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "иногда"
         }
       ]
     },
@@ -1831,7 +2096,8 @@
         {
           "key": "L-K06-018",
           "headword": "price",
-          "introductionEpisode": "CH07-E2"
+          "introductionEpisode": "CH07-E2",
+          "meaningRu": "цена"
         }
       ]
     },
@@ -1845,7 +2111,8 @@
         {
           "key": "L-Z02-008",
           "headword": "never",
-          "introductionEpisode": "CH09-E1"
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "никогда (частота привычного действия)"
         }
       ]
     },
@@ -1859,67 +2126,80 @@
         {
           "key": "L-E01-005",
           "headword": "check",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "проверять информацию"
         },
         {
           "key": "L-E01-002",
           "headword": "change",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "изменять"
         },
         {
           "key": "L-E01-007",
           "headword": "cancel",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "отменять"
         },
         {
           "key": "L-E01-008",
           "headword": "move",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "переезжать"
         },
         {
           "key": "L-E01-010",
           "headword": "mistake",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "ошибка"
         },
         {
           "key": "L-E01-011",
           "headword": "noise",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "шум"
         },
         {
           "key": "L-E01-012",
           "headword": "request",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "просьба"
         },
         {
           "key": "L-E01-013",
           "headword": "service",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "услуга"
         },
         {
           "key": "L-E01-014",
           "headword": "refund",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "возврат денег"
         },
         {
           "key": "L-E01-015",
           "headword": "replacement",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "замена"
         },
         {
           "key": "L-E01-016",
           "headword": "booking",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "бронирование"
         },
         {
           "key": "L-E01-017",
           "headword": "air conditioning",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "кондиционирование"
         },
         {
           "key": "L-E01-019",
           "headword": "available",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "доступный"
         }
       ]
     },
@@ -1933,7 +2213,8 @@
         {
           "key": "L-E03-013",
           "headword": "right",
-          "introductionEpisode": "CH05-E2"
+          "introductionEpisode": "CH05-E2",
+          "meaningRu": "правильный, верный"
         }
       ]
     },
@@ -1947,47 +2228,56 @@
         {
           "key": "L-E03-001",
           "headword": "ingredient",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "ингредиент"
         },
         {
           "key": "L-E03-002",
           "headword": "allergy",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "аллергия"
         },
         {
           "key": "L-E03-004",
           "headword": "meal",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "приём пищи"
         },
         {
           "key": "L-E03-005",
           "headword": "dessert",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "десерт"
         },
         {
           "key": "L-E03-006",
           "headword": "drink",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "напиток"
         },
         {
           "key": "L-E03-007",
           "headword": "option",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "вариант"
         },
         {
           "key": "L-E03-008",
           "headword": "vegetarian",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "вегетарианский"
         },
         {
           "key": "L-E03-009",
           "headword": "vegan",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "веганский"
         },
         {
           "key": "L-E03-011",
           "headword": "allergic",
-          "introductionEpisode": "CH12-E4"
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "имеющий аллергию"
         }
       ]
     },
@@ -2001,22 +2291,26 @@
         {
           "key": "L-E04-002",
           "headword": "ones",
-          "introductionEpisode": "CH12-E2"
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "замена нескольких предметов"
         },
         {
           "key": "L-E04-005",
           "headword": "a lot of",
-          "introductionEpisode": "CH12-E2"
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "много"
         },
         {
           "key": "L-E04-006",
           "headword": "too much",
-          "introductionEpisode": "CH12-E2"
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "слишком много вещества"
         },
         {
           "key": "L-E04-007",
           "headword": "too many",
-          "introductionEpisode": "CH12-E2"
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "слишком много предметов"
         }
       ]
     },
@@ -2030,22 +2324,26 @@
         {
           "key": "L-E04-010",
           "headword": "his",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "его без существительного"
         },
         {
           "key": "L-E04-011",
           "headword": "hers",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "её без существительного"
         },
         {
           "key": "L-E04-012",
           "headword": "ours",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "наш без существительного"
         },
         {
           "key": "L-E04-013",
           "headword": "theirs",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "их без существительного"
         }
       ]
     },
@@ -2059,27 +2357,32 @@
         {
           "key": "L-E08-001",
           "headword": "love",
-          "introductionEpisode": "CH13-E2"
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "очень любить"
         },
         {
           "key": "L-E08-003",
           "headword": "invite",
-          "introductionEpisode": "CH13-E2"
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "приглашать"
         },
         {
           "key": "L-E08-004",
           "headword": "agree",
-          "introductionEpisode": "CH13-E2"
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "соглашаться"
         },
         {
           "key": "L-E08-006",
           "headword": "remember",
-          "introductionEpisode": "CH13-E2"
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "помнить"
         },
         {
           "key": "L-E08-007",
           "headword": "forget",
-          "introductionEpisode": "CH13-E2"
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "забывать"
         }
       ]
     },
@@ -2093,47 +2396,56 @@
         {
           "key": "L-E05-001",
           "headword": "dose",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "доза"
         },
         {
           "key": "L-E05-002",
           "headword": "side effects",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "побочные эффекты"
         },
         {
           "key": "L-E05-003",
           "headword": "prescription",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "рецепт"
         },
         {
           "key": "L-E05-004",
           "headword": "expiry date",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "срок годности"
         },
         {
           "key": "L-E05-005",
           "headword": "before meals",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "перед едой"
         },
         {
           "key": "L-E05-006",
           "headword": "after meals",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "после еды"
         },
         {
           "key": "L-E05-007",
           "headword": "once a day",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "один раз в день"
         },
         {
           "key": "L-E05-008",
           "headword": "twice a day",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "два раза в день"
         },
         {
           "key": "L-E05-009",
           "headword": "for external use only",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "только для наружного применения"
         }
       ]
     },
@@ -2147,37 +2459,44 @@
         {
           "key": "L-E06-001",
           "headword": "hurt",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "болеть"
         },
         {
           "key": "L-E06-002",
           "headword": "feel",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "чувствовать себя"
         },
         {
           "key": "L-E06-005",
           "headword": "take",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "принимать лекарство"
         },
         {
           "key": "L-E06-006",
           "headword": "symptom",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "симптом"
         },
         {
           "key": "L-E06-007",
           "headword": "doctor",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "врач"
         },
         {
           "key": "L-E06-008",
           "headword": "label",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "этикетка"
         },
         {
           "key": "L-E06-009",
           "headword": "emergency",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "экстренная ситуация"
         }
       ]
     },
@@ -2191,27 +2510,32 @@
         {
           "key": "L-E07-002",
           "headword": "rent",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "арендовать"
         },
         {
           "key": "L-E07-003",
           "headword": "landlord",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "арендодатель"
         },
         {
           "key": "L-E07-004",
           "headword": "tenant",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "арендатор"
         },
         {
           "key": "L-E07-005",
           "headword": "contract",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "договор"
         },
         {
           "key": "L-E07-008",
           "headword": "repair",
-          "introductionEpisode": "CH13-E3"
+          "introductionEpisode": "CH13-E3",
+          "meaningRu": "ремонтировать"
         }
       ]
     },
@@ -2225,42 +2549,50 @@
         {
           "key": "L-K13-001",
           "headword": "introduce",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "представлять кого-либо"
         },
         {
           "key": "L-K13-002",
           "headword": "invitation",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "приглашение"
         },
         {
           "key": "L-K13-003",
           "headword": "celebrate",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "праздновать"
         },
         {
           "key": "L-K13-004",
           "headword": "host",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "хозяин, принимающий гостей"
         },
         {
           "key": "L-K13-005",
           "headword": "occasion",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "случай, особое событие"
         },
         {
           "key": "L-K13-006",
           "headword": "surprise",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "сюрприз"
         },
         {
           "key": "L-K13-007",
           "headword": "present",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "подарок"
         },
         {
           "key": "L-K13-008",
           "headword": "wrap",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "заворачивать"
         }
       ]
     },
@@ -2274,57 +2606,68 @@
         {
           "key": "L-K13-009",
           "headword": "tidy",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "приводить в порядок"
         },
         {
           "key": "L-K13-010",
           "headword": "laundry",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "стирка, бельё"
         },
         {
           "key": "L-K13-011",
           "headword": "washing machine",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "стиральная машина"
         },
         {
           "key": "L-K13-012",
           "headword": "dishwasher",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "посудомоечная машина"
         },
         {
           "key": "L-K13-013",
           "headword": "vacuum cleaner",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "пылесос"
         },
         {
           "key": "L-K13-014",
           "headword": "shelf",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "полка"
         },
         {
           "key": "L-K13-015",
           "headword": "drawer",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "выдвижной ящик"
         },
         {
           "key": "L-K13-016",
           "headword": "curtain",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "занавеска"
         },
         {
           "key": "L-K13-017",
           "headword": "blanket",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "одеяло"
         },
         {
           "key": "L-K13-018",
           "headword": "pillow",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "подушка"
         },
         {
           "key": "L-K13-019",
           "headword": "mirror",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "зеркало"
         }
       ]
     },
@@ -2338,72 +2681,86 @@
         {
           "key": "L-K13-020",
           "headword": "comfortable",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "удобный"
         },
         {
           "key": "L-K13-021",
           "headword": "uncomfortable",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "неудобный"
         },
         {
           "key": "L-K13-022",
           "headword": "safe",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "безопасный"
         },
         {
           "key": "L-K13-023",
           "headword": "dangerous",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "опасный"
         },
         {
           "key": "L-K13-024",
           "headword": "strange",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "странный"
         },
         {
           "key": "L-K13-025",
           "headword": "usual",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "обычный"
         },
         {
           "key": "L-K13-026",
           "headword": "different",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "разный, отличающийся"
         },
         {
           "key": "L-K13-027",
           "headword": "similar",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "похожий"
         },
         {
           "key": "L-K13-028",
           "headword": "possible",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "возможный"
         },
         {
           "key": "L-K13-029",
           "headword": "impossible",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "невозможный"
         },
         {
           "key": "L-K13-030",
           "headword": "important",
-          "introductionEpisode": "CH14-E2"
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "важный"
         },
         {
           "key": "L-K13-031",
           "headword": "necessary",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "необходимый"
         },
         {
           "key": "L-K13-032",
           "headword": "useful",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "полезный"
         },
         {
           "key": "L-K13-033",
           "headword": "careful",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "осторожный, внимательный"
         }
       ]
     },
@@ -2417,67 +2774,80 @@
         {
           "key": "L-K13-034",
           "headword": "worried",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "обеспокоенный"
         },
         {
           "key": "L-K13-035",
           "headword": "excited",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "взволнованный в положительном смысле"
         },
         {
           "key": "L-K13-036",
           "headword": "bored",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "испытывающий скуку"
         },
         {
           "key": "L-K13-037",
           "headword": "boring",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "скучный"
         },
         {
           "key": "L-K13-038",
           "headword": "interested in",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "заинтересованный в"
         },
         {
           "key": "L-K13-039",
           "headword": "nearly",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "почти"
         },
         {
           "key": "L-K13-040",
           "headword": "still",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "всё ещё"
         },
         {
           "key": "L-K13-041",
           "headword": "recently",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "недавно"
         },
         {
           "key": "L-K13-042",
           "headword": "soon",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "скоро"
         },
         {
           "key": "L-K13-043",
           "headword": "especially",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "особенно"
         },
         {
           "key": "L-K13-044",
           "headword": "maybe",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "может быть"
         },
         {
           "key": "L-K13-045",
           "headword": "probably",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "вероятно"
         },
         {
           "key": "L-K13-046",
           "headword": "instead of",
-          "introductionEpisode": "CH15-E1"
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "вместо"
         }
       ]
     },
@@ -2491,27 +2861,32 @@
         {
           "key": "L-B01-002",
           "headword": "since",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "с момента"
         },
         {
           "key": "L-B01-003",
           "headword": "although",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "хотя"
         },
         {
           "key": "L-B01-004",
           "headword": "while",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "в то время как"
         },
         {
           "key": "L-B01-010",
           "headword": "go out",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "выходить из дома"
         },
         {
           "key": "L-B01-021",
           "headword": "experience",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "пережитый случай"
         }
       ]
     },
@@ -2525,57 +2900,68 @@
         {
           "key": "L-B01-005",
           "headword": "would",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "бы (гипотетическое условие)"
         },
         {
           "key": "L-B01-011",
           "headword": "manage",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "справляться"
         },
         {
           "key": "L-B01-012",
           "headword": "deal with",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "справляться с"
         },
         {
           "key": "L-B01-013",
           "headword": "solve",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "решать проблему"
         },
         {
           "key": "L-B01-014",
           "headword": "suggest",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "предлагать"
         },
         {
           "key": "L-B01-015",
           "headword": "avoid",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "избегать"
         },
         {
           "key": "L-B01-016",
           "headword": "consider",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "рассматривать"
         },
         {
           "key": "L-B01-018",
           "headword": "reason",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "причина"
         },
         {
           "key": "L-B01-019",
           "headword": "alternative",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "альтернатива"
         },
         {
           "key": "L-B01-020",
           "headword": "decision",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "решение"
         },
         {
           "key": "L-B01-022",
           "headword": "circumstance",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "обстоятельство"
         }
       ]
     },
@@ -2589,23 +2975,2582 @@
         {
           "key": "L-B01-006",
           "headword": "may",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "возможно"
         },
         {
           "key": "L-B01-008",
           "headword": "could",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "возможно"
         },
         {
           "key": "L-B01-017",
           "headword": "arrangement",
-          "introductionEpisode": "CH17-E1"
+          "introductionEpisode": "CH17-E1",
+          "meaningRu": "договорённость"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH03-E2",
+      "step": "S-TAX-03",
+      "cue": "Сверка неверного адреса или детали поездки: отрицательные сокращения is/are.",
+      "targets": [
+        {
+          "key": "L-U05-008",
+          "headword": "isn't",
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "отрицание is not"
+        },
+        {
+          "key": "L-U05-009",
+          "headword": "aren't",
+          "introductionEpisode": "CH03-E1",
+          "meaningRu": "отрицание are not"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z02",
+      "episode": "CH04-E1",
+      "step": "S-HOT-01",
+      "cue": "Возможный состав группы гостей в вымышленной брони.",
+      "targets": [
+        {
+          "key": "L-Z02-002",
+          "headword": "child",
+          "introductionEpisode": "CH04-E1",
+          "meaningRu": "ребёнок"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Действия в повседневном распорядке.",
+      "targets": [
+        {
+          "key": "L-Z01-008",
+          "headword": "do",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "делать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH05-E1",
+      "step": "S-CAF-02",
+      "cue": "Попытка выбрать незнакомое блюдо.",
+      "targets": [
+        {
+          "key": "L-U01-003",
+          "headword": "try",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "пытаться"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH09-E2",
+      "step": "S-HOM-01",
+      "cue": "Бытовое использование кухни и ванной.",
+      "targets": [
+        {
+          "key": "L-U01-005",
+          "headword": "wash",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "мыть"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Разговор о занятиях дома и учёбе.",
+      "targets": [
+        {
+          "key": "L-U03-014",
+          "headword": "TV",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "телевидение, просмотр телевизора"
+        },
+        {
+          "key": "L-U03-016",
+          "headword": "homework",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "домашнее задание"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH05-E2",
+      "step": "S-CAF-03",
+      "cue": "Уточнение отрицательного факта о предложении заведения.",
+      "targets": [
+        {
+          "key": "L-U05-011",
+          "headword": "doesn't",
+          "introductionEpisode": "CH05-E1",
+          "meaningRu": "отрицание does not"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K02",
+      "episode": "CH06-E2",
+      "step": "S-CTY-04",
+      "cue": "Дать маршрут, уточнить мысль и способ объяснения.",
+      "targets": [
+        {
+          "key": "L-K02-006",
+          "headword": "give",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "давать"
+        },
+        {
+          "key": "L-K02-007",
+          "headword": "make",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "делать, создавать"
+        },
+        {
+          "key": "L-K02-009",
+          "headword": "think",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "думать, считать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K02",
+      "episode": "CH06-E1",
+      "step": "S-CTY-02",
+      "cue": "Посмотреть, услышать и понять указание, найти место и использовать карту.",
+      "targets": [
+        {
+          "key": "L-K02-012",
+          "headword": "look",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "смотреть"
+        },
+        {
+          "key": "L-K02-013",
+          "headword": "listen",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "слушать"
+        },
+        {
+          "key": "L-K02-014",
+          "headword": "hear",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "слышать"
+        },
+        {
+          "key": "L-K02-019",
+          "headword": "understand",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "понимать"
+        },
+        {
+          "key": "L-K02-026",
+          "headword": "find",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "находить"
+        },
+        {
+          "key": "L-K02-030",
+          "headword": "use",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "использовать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K02",
+      "episode": "CH06-E1",
+      "step": "S-CTY-01",
+      "cue": "Сообщить, спросить и ответить при запросе пути.",
+      "targets": [
+        {
+          "key": "L-K02-016",
+          "headword": "tell",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "сообщать кому-либо"
+        },
+        {
+          "key": "L-K02-017",
+          "headword": "ask",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "спрашивать"
+        },
+        {
+          "key": "L-K02-018",
+          "headword": "answer",
+          "introductionEpisode": "CH06-E1",
+          "meaningRu": "отвечать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "Время на будильнике с изученным оборотом.",
+      "targets": [
+        {
+          "key": "L-U05-026",
+          "headword": "quarter to",
+          "introductionEpisode": "CH07-E1",
+          "meaningRu": "без четверти"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K10",
+      "episode": "CH08-E1",
+      "step": "S-MED-02",
+      "cue": "Альтернативы и связки при безопасном уточнении, просьба повторить или говорить медленно.",
+      "targets": [
+        {
+          "key": "L-K10-002",
+          "headword": "but",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "но"
+        },
+        {
+          "key": "L-K10-004",
+          "headword": "so",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "поэтому"
+        },
+        {
+          "key": "L-K10-005",
+          "headword": "or",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "или"
+        },
+        {
+          "key": "L-K10-006",
+          "headword": "again",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "снова"
+        },
+        {
+          "key": "L-K10-007",
+          "headword": "slowly",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "медленно"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K10",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Совместные занятия в распорядке.",
+      "targets": [
+        {
+          "key": "L-K10-008",
+          "headword": "together",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "вместе"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K11",
+      "episode": "CH13-E3",
+      "step": "S-SHP-06",
+      "cue": "Количество в списке покупок, различение счётности.",
+      "targets": [
+        {
+          "key": "L-K11-001",
+          "headword": "all",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "все, весь"
+        },
+        {
+          "key": "L-K11-003",
+          "headword": "many",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "много (исчисл.)"
+        },
+        {
+          "key": "L-K11-004",
+          "headword": "much",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "много (неисчисл.)"
+        },
+        {
+          "key": "L-K11-007",
+          "headword": "half",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "половина"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K11",
+      "episode": "CH08-E1",
+      "step": "S-MED-01",
+      "cue": "Степень выраженности вымышленного ощущения как языковой факт.",
+      "targets": [
+        {
+          "key": "L-K11-005",
+          "headword": "very",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "очень"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K11",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Выходные в разговоре о распорядке.",
+      "targets": [
+        {
+          "key": "L-K11-008",
+          "headword": "weekend",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "выходные"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH12-E3",
+      "step": "S-TAX-07",
+      "cue": "Поездка и транспорт до изменённого адреса.",
+      "targets": [
+        {
+          "key": "L-Z01-007",
+          "headword": "take",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "ехать на транспорте, отвезти"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Бег как возможное повседневное занятие.",
+      "targets": [
+        {
+          "key": "L-U01-002",
+          "headword": "run",
+          "introductionEpisode": "CH08-E1",
+          "meaningRu": "бежать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K11",
+      "episode": "CH09-E1",
+      "step": "S-SOC-02",
+      "cue": "Люди, с которыми герой знакомится.",
+      "targets": [
+        {
+          "key": "L-K11-009",
+          "headword": "with",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "с"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH09-E1",
+      "step": "S-SOC-02",
+      "cue": "Поддержанное описание внешности вымышленных персонажей.",
+      "targets": [
+        {
+          "key": "L-K12-001",
+          "headword": "head",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "голова"
+        },
+        {
+          "key": "L-K12-002",
+          "headword": "face",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "лицо"
+        },
+        {
+          "key": "L-K12-003",
+          "headword": "eye",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "глаз"
+        },
+        {
+          "key": "L-K12-004",
+          "headword": "ear",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "ухо"
+        },
+        {
+          "key": "L-K12-005",
+          "headword": "nose",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "нос"
+        },
+        {
+          "key": "L-K12-006",
+          "headword": "mouth",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "рот"
+        },
+        {
+          "key": "L-K12-011",
+          "headword": "hair",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "волосы (неисчисл.)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH14-E1",
+      "step": "S-MED-08",
+      "cue": "Названия частей тела в фиктивной ситуации обращения за помощью, без диагностики.",
+      "targets": [
+        {
+          "key": "L-K12-007",
+          "headword": "hand",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "кисть руки"
+        },
+        {
+          "key": "L-K12-008",
+          "headword": "arm",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "рука от плеча"
+        },
+        {
+          "key": "L-K12-009",
+          "headword": "leg",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "нога"
+        },
+        {
+          "key": "L-K12-010",
+          "headword": "foot",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "ступня"
+        },
+        {
+          "key": "L-K12-012",
+          "headword": "tooth",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "зуб"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Одежда, обувь и то, что носит человек, при выборе альтернативы.",
+      "targets": [
+        {
+          "key": "L-K12-013",
+          "headword": "hat",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "шляпа, головной убор"
+        },
+        {
+          "key": "L-K12-014",
+          "headword": "dress",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "платье"
+        },
+        {
+          "key": "L-K12-015",
+          "headword": "skirt",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "юбка"
+        },
+        {
+          "key": "L-K12-016",
+          "headword": "sock",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "носок"
+        },
+        {
+          "key": "L-K12-017",
+          "headword": "boots",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "ботинки, сапоги"
+        },
+        {
+          "key": "L-K12-018",
+          "headword": "wear",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "носить одежду"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Погода и небо как контекст привычек и планов.",
+      "targets": [
+        {
+          "key": "L-K12-019",
+          "headword": "snow",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "снег"
+        },
+        {
+          "key": "L-K12-020",
+          "headword": "sun",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "солнце"
+        },
+        {
+          "key": "L-K12-021",
+          "headword": "wind",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "ветер"
+        },
+        {
+          "key": "L-K12-023",
+          "headword": "cloud",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "облако"
+        },
+        {
+          "key": "L-K12-024",
+          "headword": "sky",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "небо"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH09-E2",
+      "step": "S-HOM-02",
+      "cue": "Зелёные зоны и окружающие дом объекты.",
+      "targets": [
+        {
+          "key": "L-K12-025",
+          "headword": "tree",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "дерево"
+        },
+        {
+          "key": "L-K12-026",
+          "headword": "flower",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "цветок"
+        },
+        {
+          "key": "L-K12-027",
+          "headword": "garden",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "сад"
+        },
+        {
+          "key": "L-K12-028",
+          "headword": "grass",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "трава"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Животные и природа как возможные темы интересов и прогулок.",
+      "targets": [
+        {
+          "key": "L-K12-029",
+          "headword": "dog",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "собака"
+        },
+        {
+          "key": "L-K12-030",
+          "headword": "cat",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "кошка"
+        },
+        {
+          "key": "L-K12-031",
+          "headword": "bird",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "птица"
+        },
+        {
+          "key": "L-K12-032",
+          "headword": "horse",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "лошадь"
+        },
+        {
+          "key": "L-K12-033",
+          "headword": "beach",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "пляж"
+        },
+        {
+          "key": "L-K12-034",
+          "headword": "sea",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "море"
+        },
+        {
+          "key": "L-K12-035",
+          "headword": "river",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "река"
+        },
+        {
+          "key": "L-K12-036",
+          "headword": "mountain",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "гора"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "K12",
+      "episode": "CH09-E2",
+      "step": "S-HOM-01",
+      "cue": "Дом, его предметы и обстановка.",
+      "targets": [
+        {
+          "key": "L-K12-038",
+          "headword": "house",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "дом"
+        },
+        {
+          "key": "L-K12-039",
+          "headword": "wall",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "стена"
+        },
+        {
+          "key": "L-K12-040",
+          "headword": "picture",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "картинка, фотография"
+        },
+        {
+          "key": "L-K12-041",
+          "headword": "light",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "свет (освещение)"
+        },
+        {
+          "key": "L-K12-042",
+          "headword": "sofa",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "диван"
+        },
+        {
+          "key": "L-K12-044",
+          "headword": "fridge",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "холодильник"
+        },
+        {
+          "key": "L-K12-045",
+          "headword": "plate",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "тарелка"
+        },
+        {
+          "key": "L-K12-046",
+          "headword": "spoon",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "ложка"
+        },
+        {
+          "key": "L-K12-047",
+          "headword": "fork",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "вилка"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Дождь как обстоятельство повседневных планов.",
+      "targets": [
+        {
+          "key": "L-Z01-002",
+          "headword": "rain",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "дождь"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH14-E1",
+      "step": "S-MED-08",
+      "cue": "Часть тела в вымышленном запросе помощи.",
+      "targets": [
+        {
+          "key": "L-Z01-003",
+          "headword": "back",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "спина"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "Последовательность дел в плане дня.",
+      "targets": [
+        {
+          "key": "L-Z01-004",
+          "headword": "last",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "последний"
+        },
+        {
+          "key": "L-Z01-005",
+          "headword": "next",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "следующий"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z01",
+      "episode": "CH11-E2",
+      "step": "S-DIG-03",
+      "cue": "Получение уведомления.",
+      "targets": [
+        {
+          "key": "L-Z01-006",
+          "headword": "get",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "получать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "Z02",
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "Часы и настройка будильника.",
+      "targets": [
+        {
+          "key": "L-Z02-005",
+          "headword": "clock",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "часы"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH09-E1",
+      "step": "S-SOC-01",
+      "cue": "Язык общения при знакомстве.",
+      "targets": [
+        {
+          "key": "L-U03-002",
+          "headword": "English",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "английский язык"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH09-E1",
+      "step": "S-SOC-03",
+      "cue": "Сокращения we are и they are при уточнении сведений о группе.",
+      "targets": [
+        {
+          "key": "L-U05-006",
+          "headword": "we're",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "сокращение we are (мы + связка be)"
+        },
+        {
+          "key": "L-U05-007",
+          "headword": "they're",
+          "introductionEpisode": "CH09-E1",
+          "meaningRu": "сокращение they are (они + связка be)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH10-E1",
+      "step": "S-WRK-02",
+      "cue": "Время смены по часам.",
+      "targets": [
+        {
+          "key": "L-U05-025",
+          "headword": "past",
+          "introductionEpisode": "CH10-E1",
+          "meaningRu": "после (при обозначении минут)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH10-E2",
+      "step": "S-WRK-03",
+      "cue": "Показать, положить, хранить, начать действие в рамках просьбы.",
+      "targets": [
+        {
+          "key": "L-U01-004",
+          "headword": "show",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "показывать"
+        },
+        {
+          "key": "L-U01-010",
+          "headword": "put",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "класть"
+        },
+        {
+          "key": "L-U01-014",
+          "headword": "keep",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "хранить, оставлять у себя"
+        },
+        {
+          "key": "L-U01-015",
+          "headword": "begin",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "начинать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH10-E2",
+      "step": "S-WRK-04",
+      "cue": "Переспросить, уточнить смысл, поговорить, поблагодарить.",
+      "targets": [
+        {
+          "key": "L-U01-008",
+          "headword": "repeat",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "повторять"
+        },
+        {
+          "key": "L-U01-009",
+          "headword": "mean",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "означать"
+        },
+        {
+          "key": "L-U01-011",
+          "headword": "talk",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "разговаривать"
+        },
+        {
+          "key": "L-U01-028",
+          "headword": "thank",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "благодарить"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "Составить план.",
+      "targets": [
+        {
+          "key": "L-U01-006",
+          "headword": "plan",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "планировать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH11-E3",
+      "step": "S-TIM-05",
+      "cue": "Сколько стоит выбор в бюджете.",
+      "targets": [
+        {
+          "key": "L-U01-012",
+          "headword": "cost",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "стоить"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH10-E2",
+      "step": "S-WRK-04",
+      "cue": "Разрешение выполнить действие при запросе помощи.",
+      "targets": [
+        {
+          "key": "L-U01-013",
+          "headword": "let",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "позволять"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH11-E2",
+      "step": "S-DIG-04",
+      "cue": "Поиск канала помощи.",
+      "targets": [
+        {
+          "key": "L-U01-029",
+          "headword": "search",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "искать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH10-E2",
+      "step": "S-WRK-03",
+      "cue": "Пространственные отношения при выполнении просьбы.",
+      "targets": [
+        {
+          "key": "L-U02-003",
+          "headword": "up",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "вверх"
+        },
+        {
+          "key": "L-U02-004",
+          "headword": "down",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "вниз"
+        },
+        {
+          "key": "L-U02-005",
+          "headword": "out",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "наружу"
+        },
+        {
+          "key": "L-U02-007",
+          "headword": "into",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "внутрь"
+        },
+        {
+          "key": "L-U02-009",
+          "headword": "over",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "над"
+        },
+        {
+          "key": "L-U02-016",
+          "headword": "outside",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "снаружи, на улице"
+        },
+        {
+          "key": "L-U02-017",
+          "headword": "inside",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "внутри"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH10-E2",
+      "step": "S-WRK-04",
+      "cue": "Уточнение предмета вопроса и дополнительной информации.",
+      "targets": [
+        {
+          "key": "L-U02-002",
+          "headword": "about",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "о, об"
+        },
+        {
+          "key": "L-U02-006",
+          "headword": "also",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "также"
+        },
+        {
+          "key": "L-U02-008",
+          "headword": "only",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "только"
+        },
+        {
+          "key": "L-U02-013",
+          "headword": "really",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "действительно, очень"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Другой или тот же вариант товара.",
+      "targets": [
+        {
+          "key": "L-U02-011",
+          "headword": "another",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "ещё один, другой"
+        },
+        {
+          "key": "L-U02-012",
+          "headword": "same",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "тот же самый"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "Частота и позднее время в плане.",
+      "targets": [
+        {
+          "key": "L-U02-014",
+          "headword": "often",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "часто"
+        },
+        {
+          "key": "L-U02-018",
+          "headword": "later",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "позже"
+        },
+        {
+          "key": "L-U02-019",
+          "headword": "tonight",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "сегодня вечером, этой ночью"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH12-E2",
+      "step": "S-PKG-08",
+      "cue": "Принадлежность сумки при путанице.",
+      "targets": [
+        {
+          "key": "L-U02-020",
+          "headword": "whose",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "чей"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Темы интересов и языка общения.",
+      "targets": [
+        {
+          "key": "L-U03-001",
+          "headword": "music",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "музыка"
+        },
+        {
+          "key": "L-U03-003",
+          "headword": "Russian",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "русский язык"
+        },
+        {
+          "key": "L-U03-013",
+          "headword": "football",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "футбол"
+        },
+        {
+          "key": "L-U03-015",
+          "headword": "film",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "фильм"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH10-E2",
+      "step": "S-WRK-04",
+      "cue": "Вопрос, непонятное слово и просьба о помощи.",
+      "targets": [
+        {
+          "key": "L-U03-005",
+          "headword": "question",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "вопрос"
+        },
+        {
+          "key": "L-U03-020",
+          "headword": "word",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "слово"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH11-E2",
+      "step": "S-DIG-03",
+      "cue": "Уведомление или сообщение.",
+      "targets": [
+        {
+          "key": "L-U03-006",
+          "headword": "message",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "сообщение"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Знак, место и путь на городской карте.",
+      "targets": [
+        {
+          "key": "L-U03-007",
+          "headword": "sign",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "знак, указатель"
+        },
+        {
+          "key": "L-U03-017",
+          "headword": "town",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "город (обычно небольшой)"
+        },
+        {
+          "key": "L-U03-018",
+          "headword": "place",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "место"
+        },
+        {
+          "key": "L-U03-022",
+          "headword": "way",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "путь, способ"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH12-E4",
+      "step": "S-HOT-07",
+      "cue": "Стойка, лестница и доступ в помещении.",
+      "targets": [
+        {
+          "key": "L-U03-008",
+          "headword": "desk",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "письменный стол, стойка"
+        },
+        {
+          "key": "L-U03-019",
+          "headword": "stairs",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "лестница, ступени"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Рукав при выборе одежды.",
+      "targets": [
+        {
+          "key": "L-U03-009",
+          "headword": "sleeve",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "рукав"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "День рождения, занятие, курс и погода как обстоятельства плана.",
+      "targets": [
+        {
+          "key": "L-U03-010",
+          "headword": "birthday",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "день рождения"
+        },
+        {
+          "key": "L-U03-011",
+          "headword": "course",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "курс обучения"
+        },
+        {
+          "key": "L-U03-012",
+          "headword": "weather",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "погода"
+        },
+        {
+          "key": "L-U03-024",
+          "headword": "class",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "занятие, урок"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH12-E2",
+      "step": "S-AIR-08",
+      "cue": "Потерянная вещь и бланк обращения.",
+      "targets": [
+        {
+          "key": "L-U03-021",
+          "headword": "thing",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "вещь, предмет"
+        },
+        {
+          "key": "L-U03-023",
+          "headword": "form",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "бланк, форма"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH12-E1",
+      "step": "S-TKT-07",
+      "cue": "Очередь в сервисе бронирования: два региональных слова.",
+      "targets": [
+        {
+          "key": "L-U03-026",
+          "headword": "line",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "очередь (AmE)"
+        },
+        {
+          "key": "L-U03-027",
+          "headword": "queue",
+          "introductionEpisode": "CH10-E2",
+          "meaningRu": "очередь (BrE)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "Полдень и полночь на часах.",
+      "targets": [
+        {
+          "key": "L-U03-028",
+          "headword": "noon",
+          "introductionEpisode": "CH11-E1",
+          "meaningRu": "полдень"
+        },
+        {
+          "key": "L-U03-029",
+          "headword": "midnight",
+          "introductionEpisode": "CH11-E1",
+          "meaningRu": "полночь"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH15-E1",
+      "step": "S-HOM-04",
+      "cue": "Лампа как предмет для жилья.",
+      "targets": [
+        {
+          "key": "L-U03-030",
+          "headword": "lamp",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "лампа"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Расстояние на карте обхода.",
+      "targets": [
+        {
+          "key": "L-U03-031",
+          "headword": "mile",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "миля"
+        },
+        {
+          "key": "L-U03-032",
+          "headword": "kilometre",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "километр"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Спорт и учебная аудитория как темы интересов.",
+      "targets": [
+        {
+          "key": "L-U03-033",
+          "headword": "sport",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "спорт"
+        },
+        {
+          "key": "L-U03-056",
+          "headword": "classroom",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "класс, учебная аудитория"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U04",
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "Температура воды и состояние номера, высокое/низкое положение, сильный шум или мокрая вещь.",
+      "targets": [
+        {
+          "key": "L-U04-003",
+          "headword": "hot",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "горячий"
+        },
+        {
+          "key": "L-U04-004",
+          "headword": "high",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "высокий"
+        },
+        {
+          "key": "L-U04-005",
+          "headword": "low",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "низкий"
+        },
+        {
+          "key": "L-U04-006",
+          "headword": "strong",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "сильный"
+        },
+        {
+          "key": "L-U04-007",
+          "headword": "wet",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "мокрый"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U04",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Описание людей, впечатления и оценка.",
+      "targets": [
+        {
+          "key": "L-U04-008",
+          "headword": "beautiful",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "красивый"
+        },
+        {
+          "key": "L-U04-009",
+          "headword": "friendly",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "дружелюбный"
+        },
+        {
+          "key": "L-U04-010",
+          "headword": "kind",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "добрый"
+        },
+        {
+          "key": "L-U04-011",
+          "headword": "great",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "замечательный"
+        },
+        {
+          "key": "L-U04-012",
+          "headword": "young",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "молодой"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH12-E2",
+      "step": "S-PKG-08",
+      "cue": "Наличие или принадлежность вещей в поддержанном контексте; have got не становится продуктивным обязательством.",
+      "targets": [
+        {
+          "key": "L-U05-024",
+          "headword": "have got",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "иметь, иметься"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH12-E1",
+      "step": "S-TKT-08",
+      "cue": "Заполнение формы брони.",
+      "targets": [
+        {
+          "key": "L-U05-031",
+          "headword": "fill in",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "заполнять бланк"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH12-E4",
+      "step": "S-HOT-07",
+      "cue": "Включение и выключение оборудования в поддержанном контексте проблемы номера.",
+      "targets": [
+        {
+          "key": "L-U05-032",
+          "headword": "turn on",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "включать"
+        },
+        {
+          "key": "L-U05-033",
+          "headword": "turn off",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "выключать"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "Источник света, лифт, запрос номера; региональные формы.",
+      "targets": [
+        {
+          "key": "L-U06-009",
+          "headword": "light",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "лампа, источник света"
+        },
+        {
+          "key": "L-U06-010",
+          "headword": "elevator",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "лифт (AmE)"
+        },
+        {
+          "key": "L-U06-022",
+          "headword": "I'd like a room",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "я хотел бы номер"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH15-E1",
+      "step": "S-HOM-05",
+      "cue": "Американское наименование квартиры.",
+      "targets": [
+        {
+          "key": "L-U06-011",
+          "headword": "apartment",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "квартира (AmE)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Американское наименование магазина.",
+      "targets": [
+        {
+          "key": "L-U06-012",
+          "headword": "store",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "магазин (особенно AmE)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Оживлённость места, путь, туалет как возможный ориентир.",
+      "targets": [
+        {
+          "key": "L-U06-018",
+          "headword": "busy",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "оживлённый, многолюдный"
+        },
+        {
+          "key": "L-U06-023",
+          "headword": "get to",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "добраться до места"
+        },
+        {
+          "key": "L-U06-024",
+          "headword": "washroom",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "туалет (AmE/CanE)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH13-E1",
+      "step": "S-CAF-08",
+      "cue": "Американское слово для счёта только за состоявшийся заказ.",
+      "targets": [
+        {
+          "key": "L-U06-016",
+          "headword": "check",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "счёт в ресторане (AmE)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH11-E4",
+      "step": "S-IND-02",
+      "cue": "Число попыток, качество действия, помощь сейчас.",
+      "targets": [
+        {
+          "key": "L-U06-005",
+          "headword": "well",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "хорошо (как выполняется действие)"
+        },
+        {
+          "key": "L-U06-014",
+          "headword": "time",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "раз, случай"
+        },
+        {
+          "key": "L-U06-015",
+          "headword": "help",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "помощь"
+        },
+        {
+          "key": "L-U06-025",
+          "headword": "right now",
+          "introductionEpisode": "CH11-E4",
+          "meaningRu": "прямо сейчас"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E02",
+      "episode": "CH12-E1",
+      "step": "S-TKT-07",
+      "cue": "Сравнение и выбор лучшего из доступных вариантов.",
+      "targets": [
+        {
+          "key": "L-E02-012",
+          "headword": "best",
+          "introductionEpisode": "CH12-E1",
+          "meaningRu": "лучший, превосходная форма good"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH12-E2",
+      "step": "S-PKG-08",
+      "cue": "Отрицание прошлого состояния или действия при выяснении принадлежности.",
+      "targets": [
+        {
+          "key": "L-U05-013",
+          "headword": "wasn't",
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "не был (was not)"
+        },
+        {
+          "key": "L-U05-014",
+          "headword": "weren't",
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "не были (were not)"
+        },
+        {
+          "key": "L-U05-015",
+          "headword": "didn't",
+          "introductionEpisode": "CH12-E2",
+          "meaningRu": "отрицание did not"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E02",
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "Обещание решения, необходимость действия, достаточность условий.",
+      "targets": [
+        {
+          "key": "L-E02-001",
+          "headword": "will",
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "будущее решение или обещание"
+        },
+        {
+          "key": "L-E02-006",
+          "headword": "need to",
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "нужно сделать"
+        },
+        {
+          "key": "L-E02-010",
+          "headword": "enough",
+          "introductionEpisode": "CH12-E4",
+          "meaningRu": "достаточно"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E09",
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Последовательность и обстоятельство пути; определение места/предмета только в рамках освоенных форм.",
+      "targets": [
+        {
+          "key": "L-E09-002",
+          "headword": "after that",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "после этого"
+        },
+        {
+          "key": "L-E09-003",
+          "headword": "finally",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "наконец"
+        },
+        {
+          "key": "L-E09-004",
+          "headword": "when",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "когда (связка предложений)"
+        },
+        {
+          "key": "L-E09-006",
+          "headword": "that",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "который"
+        },
+        {
+          "key": "L-E09-007",
+          "headword": "which",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "который (предмет)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E09",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Определение человека с опорой; продуктивный барьер B1 не переносится в A2.",
+      "targets": [
+        {
+          "key": "L-E09-008",
+          "headword": "who",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "который (человек)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH13-E2",
+      "step": "S-CTY-08",
+      "cue": "Отрицание будущего плана и безопасный бытовой совет при согласовании встречи.",
+      "targets": [
+        {
+          "key": "L-U05-020",
+          "headword": "won't",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "отрицание will not"
+        },
+        {
+          "key": "L-U05-022",
+          "headword": "shouldn't",
+          "introductionEpisode": "CH13-E2",
+          "meaningRu": "не следует (should not)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E09",
+      "episode": "CH14-E2",
+      "step": "S-SOC-08",
+      "cue": "Сроки и обстоятельства встречи.",
+      "targets": [
+        {
+          "key": "L-E09-009",
+          "headword": "until",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "до момента"
+        },
+        {
+          "key": "L-E09-010",
+          "headword": "before",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "до, перед"
+        },
+        {
+          "key": "L-E09-011",
+          "headword": "after",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "после"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E09",
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Опыт и результат в разговоре; точная готовность конструкций сохраняется.",
+      "targets": [
+        {
+          "key": "L-E09-012",
+          "headword": "ever",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "когда-либо"
+        },
+        {
+          "key": "L-E09-013",
+          "headword": "never",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "никогда (опыт)"
+        },
+        {
+          "key": "L-E09-014",
+          "headword": "just",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "только что"
+        },
+        {
+          "key": "L-E09-015",
+          "headword": "already",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "уже"
+        },
+        {
+          "key": "L-E09-016",
+          "headword": "yet",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "ещё, уже (в вопросе)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E09",
+      "episode": "CH16-E1",
+      "step": "S-DIG-07",
+      "cue": "Что произошло, отправка и получение сообщения или возврат заказа.",
+      "targets": [
+        {
+          "key": "L-E09-018",
+          "headword": "happen",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "происходить"
+        },
+        {
+          "key": "L-E09-019",
+          "headword": "send",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "отправлять"
+        },
+        {
+          "key": "L-E09-020",
+          "headword": "receive",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "получать"
+        },
+        {
+          "key": "L-E09-021",
+          "headword": "return",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "возвращаться"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-discourse",
+      "sourceGroup": "E10",
+      "episode": "CH14-E2",
+      "step": "S-SOC-08",
+      "cue": "Естественный переспрос, уточнение смысла и подтверждение договорённости.",
+      "targets": [
+        {
+          "key": "L-E10-001",
+          "headword": "Could you say that again?",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "не могли бы повторить?"
+        },
+        {
+          "key": "L-E10-002",
+          "headword": "What do you mean?",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "что вы имеете в виду?"
+        },
+        {
+          "key": "L-E10-003",
+          "headword": "Could you write it down?",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "не могли бы записать?"
+        },
+        {
+          "key": "L-E10-004",
+          "headword": "I'm not sure",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "я не уверен"
+        },
+        {
+          "key": "L-E10-005",
+          "headword": "Is that right?",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "это верно?"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH16-E1",
+      "step": "S-DIG-07",
+      "cue": "Отрицание результата к настоящему моменту.",
+      "targets": [
+        {
+          "key": "L-U05-017",
+          "headword": "haven't",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "отрицание have not"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH16-E1",
+      "step": "S-DIG-07",
+      "cue": "Вспомогательный have для сообщения о результате; не значение владения.",
+      "targets": [
+        {
+          "key": "L-U06-031",
+          "headword": "have",
+          "introductionEpisode": "CH14-E2",
+          "meaningRu": "вспомогательный have в Present Perfect"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U04",
+      "episode": "CH15-E1",
+      "step": "S-HOM-05",
+      "cue": "Оценка варианта и интерес героя к нему.",
+      "targets": [
+        {
+          "key": "L-U04-014",
+          "headword": "interesting",
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "интересный"
+        },
+        {
+          "key": "L-U04-015",
+          "headword": "interested",
+          "introductionEpisode": "CH15-E1",
+          "meaningRu": "заинтересованный"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH15-E2",
+      "step": "S-WRK-07",
+      "cue": "Описание задачи, действие поднять/держать/строить и предоставление материалов в учебной формулировке рабочего правила.",
+      "targets": [
+        {
+          "key": "L-U01-017",
+          "headword": "describe",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "описывать"
+        },
+        {
+          "key": "L-U01-018",
+          "headword": "raise",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "поднимать"
+        },
+        {
+          "key": "L-U01-025",
+          "headword": "hold",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "держать"
+        },
+        {
+          "key": "L-U01-026",
+          "headword": "build",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "строить"
+        },
+        {
+          "key": "L-U01-027",
+          "headword": "provide",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "предоставлять"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH15-E2",
+      "step": "S-WRK-06",
+      "cue": "Предложение и включение условий при согласовании смены.",
+      "targets": [
+        {
+          "key": "L-U01-019",
+          "headword": "offer",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "предлагать"
+        },
+        {
+          "key": "L-U01-020",
+          "headword": "include",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "включать в состав"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Расходы как параметр выбора альтернативы.",
+      "targets": [
+        {
+          "key": "L-U01-021",
+          "headword": "spend",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "тратить деньги"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U01",
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Мнение, надежда и изменение состояния при объяснении события.",
+      "targets": [
+        {
+          "key": "L-U01-022",
+          "headword": "hope",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "надеяться"
+        },
+        {
+          "key": "L-U01-023",
+          "headword": "become",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "становиться"
+        },
+        {
+          "key": "L-U01-024",
+          "headword": "believe",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "верить"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH15-E2",
+      "step": "S-WRK-07",
+      "cue": "Неопределённые местоимения и распределение условий между сотрудниками.",
+      "targets": [
+        {
+          "key": "L-U02-021",
+          "headword": "something",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "что-то"
+        },
+        {
+          "key": "L-U02-022",
+          "headword": "anything",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "что-нибудь, что-либо"
+        },
+        {
+          "key": "L-U02-023",
+          "headword": "nothing",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "ничего"
+        },
+        {
+          "key": "L-U02-024",
+          "headword": "everything",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "всё"
+        },
+        {
+          "key": "L-U02-025",
+          "headword": "both",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "оба"
+        },
+        {
+          "key": "L-U02-026",
+          "headword": "each",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "каждый по отдельности"
+        },
+        {
+          "key": "L-U02-027",
+          "headword": "even",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "даже"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH16-E3",
+      "step": "S-IND-07",
+      "cue": "Пространственные отношения и движение по маршруту.",
+      "targets": [
+        {
+          "key": "L-U02-028",
+          "headword": "through",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "через, сквозь"
+        },
+        {
+          "key": "L-U02-032",
+          "headword": "around",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "вокруг"
+        },
+        {
+          "key": "L-U02-036",
+          "headword": "away",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "прочь, в отдалении"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH15-E2",
+      "step": "S-WRK-06",
+      "cue": "Временная рамка и роль в рабочей договорённости.",
+      "targets": [
+        {
+          "key": "L-U02-031",
+          "headword": "during",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "во время"
+        },
+        {
+          "key": "L-U02-033",
+          "headword": "as",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "в качестве"
+        },
+        {
+          "key": "L-U02-039",
+          "headword": "once",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "один раз"
+        },
+        {
+          "key": "L-U02-040",
+          "headword": "own",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "собственный"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U02",
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Степень и сравнение при выборе альтернативы.",
+      "targets": [
+        {
+          "key": "L-U02-034",
+          "headword": "quite",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "довольно"
+        },
+        {
+          "key": "L-U02-035",
+          "headword": "actually",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "на самом деле"
+        },
+        {
+          "key": "L-U02-037",
+          "headword": "most",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "наиболее, самый (в превосходной степени)"
+        },
+        {
+          "key": "L-U02-038",
+          "headword": "less",
+          "introductionEpisode": "CH15-E2",
+          "meaningRu": "меньше"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH16-E1",
+      "step": "S-DIG-06",
+      "cue": "Продолжительность записи или ожидания.",
+      "targets": [
+        {
+          "key": "L-U06-021",
+          "headword": "how long",
+          "introductionEpisode": "CH16-E1",
+          "meaningRu": "как долго, сколько времени"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH16-E2",
+      "step": "S-TIM-08",
+      "cue": "Возвращение при изменении плана.",
+      "targets": [
+        {
+          "key": "L-U06-029",
+          "headword": "come back",
+          "introductionEpisode": "CH16-E2",
+          "meaningRu": "возвращаться"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Стоимость, варианты, предложение и идея при выборе альтернативы.",
+      "targets": [
+        {
+          "key": "L-U03-034",
+          "headword": "payment",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "оплата, платёж"
+        },
+        {
+          "key": "L-U03-038",
+          "headword": "suggestion",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "предложение"
+        },
+        {
+          "key": "L-U03-043",
+          "headword": "idea",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "идея"
+        },
+        {
+          "key": "L-U03-051",
+          "headword": "kind",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "вид, разновидность"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH16-E3",
+      "step": "S-IND-08",
+      "cue": "Состав еды и ограничение; безопасное уточнение соуса.",
+      "targets": [
+        {
+          "key": "L-U03-035",
+          "headword": "sauce",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "соус"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Рассказ о событии: учебная практика, задержка, компания, возраст и другие обстоятельства; возможные темы, не обязательные факты.",
+      "targets": [
+        {
+          "key": "L-U03-036",
+          "headword": "training",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "обучение, тренировка"
+        },
+        {
+          "key": "L-U03-037",
+          "headword": "practice",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "практика"
+        },
+        {
+          "key": "L-U03-039",
+          "headword": "delay",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "задержка"
+        },
+        {
+          "key": "L-U03-042",
+          "headword": "company",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "компания, фирма"
+        },
+        {
+          "key": "L-U03-047",
+          "headword": "age",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "возраст"
+        },
+        {
+          "key": "L-U03-048",
+          "headword": "group",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "группа"
+        },
+        {
+          "key": "L-U03-049",
+          "headword": "part",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "часть"
+        },
+        {
+          "key": "L-U03-050",
+          "headword": "end",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "конец"
+        },
+        {
+          "key": "L-U03-052",
+          "headword": "example",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "пример"
+        },
+        {
+          "key": "L-U03-053",
+          "headword": "life",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "жизнь"
+        },
+        {
+          "key": "L-U03-054",
+          "headword": "party",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "вечеринка"
+        },
+        {
+          "key": "L-U03-055",
+          "headword": "fact",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "факт"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U03",
+      "episode": "CH16-E3",
+      "step": "S-IND-07",
+      "cue": "План пути, рынок, район и сторона улицы.",
+      "targets": [
+        {
+          "key": "L-U03-040",
+          "headword": "plan",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "план"
+        },
+        {
+          "key": "L-U03-044",
+          "headword": "market",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "рынок"
+        },
+        {
+          "key": "L-U03-045",
+          "headword": "area",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "район, область"
+        },
+        {
+          "key": "L-U03-046",
+          "headword": "side",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "сторона"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U04",
+      "episode": "CH16-E3",
+      "step": "S-IND-06",
+      "cue": "Действительность документа, особое условие и общественное/местное правило.",
+      "targets": [
+        {
+          "key": "L-U04-016",
+          "headword": "special",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "особенный"
+        },
+        {
+          "key": "L-U04-017",
+          "headword": "valid",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "действительный"
+        },
+        {
+          "key": "L-U04-018",
+          "headword": "local",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "местный"
+        },
+        {
+          "key": "L-U04-019",
+          "headword": "public",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "общественный"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U04",
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Уверенность и возможность при выборе.",
+      "targets": [
+        {
+          "key": "L-U04-020",
+          "headword": "sure",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "уверенный"
+        },
+        {
+          "key": "L-U04-021",
+          "headword": "able",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "способный"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U05",
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Отрицание результата и самостоятельное действие в рассказе.",
+      "targets": [
+        {
+          "key": "L-U05-018",
+          "headword": "hasn't",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "отрицание has not"
+        },
+        {
+          "key": "L-U05-034",
+          "headword": "on my own",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "самостоятельно"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Свободное время, предложение альтернативы.",
+      "targets": [
+        {
+          "key": "L-U06-013",
+          "headword": "free",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "свободный по времени"
+        },
+        {
+          "key": "L-U06-028",
+          "headword": "would you like",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "хотите…? (предложение)"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-core",
+      "sourceGroup": "U06",
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Рассказ о принятом сообщении.",
+      "targets": [
+        {
+          "key": "L-U06-026",
+          "headword": "take a message",
+          "introductionEpisode": "CH16-E3",
+          "meaningRu": "принять сообщение"
         }
       ]
     }
   ],
-  "pendingBySourceContext": {
-    "cross-core": 248,
-    "cross-discourse": 27
-  }
+  "pendingBySourceContext": {}
 }
