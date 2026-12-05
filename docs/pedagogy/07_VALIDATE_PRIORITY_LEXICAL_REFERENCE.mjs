@@ -73,14 +73,14 @@ check('remaining contextual batch: exact source identity, neutral recognition, a
 });
 check('final contextual batch: original IDs, exact base form, receptive relative and fixed greeting',()=>{
  const keys=new Set(["L-A03-008","L-H01-007","L-C04-001","L-K02-009","L-U02-002","L-U02-003","L-E09-008","L-E09-018","L-U03-040","L-U03-051","L-B01-002","L-B01-015","L-K01-010"]), ts=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(ts.length,150);
- for(const t of ts){assert(t.evaluator.expected.toLowerCase().includes(t.target.form.toLowerCase()));if(t.target.id==='L-E09-008')assert(['R','L'].includes(t.target.modality));if(t.target.id==='L-K01-010')assert.equal(t.lexicalTransfer,'fixed_unit_context_only');else assert.equal(t.lexicalTransfer,'explicit_phrase_context');if(t.target.id==='L-U03-040')assert(!t.dependencies.some(d=>d.id==='L-U01-006'));if(t.target.id==='L-U03-051')assert(!t.dependencies.some(d=>d.id==='L-U04-010'));}
+ for(const t of ts){assert(t.evaluator.expected.toLowerCase().includes(t.target.form.toLowerCase()));if(t.target.id==='L-E09-008')assert(['R','L'].includes(t.target.modality));if(t.target.id==='L-K01-010')assert.equal(t.lexicalTransfer,'fixed_unit_context_only');else if(t.target.id==='L-C04-001')assert.equal(t.lexicalTransfer,'contextual_focus_word');else assert.equal(t.lexicalTransfer,'explicit_phrase_context');if(t.target.id==='L-U03-040')assert(!t.dependencies.some(d=>d.id==='L-U01-006'));if(t.target.id==='L-U03-051')assert(!t.dependencies.some(d=>d.id==='L-U04-010'));}
 });
 check('search and hurt use the exact uninflected target in licensed constructions',()=>{
  const keys=new Set(["L-U01-029","L-E06-001"]), ts=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(ts.length,24);
  for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.evaluator.expected.toLowerCase().split(/\W+/).includes(t.target.form));if(t.target.id==='L-U01-029'){assert(t.evaluator.expected.startsWith('Search for '));assert(!t.dependencies.some(d=>['L-U06-003','L-B01-001'].includes(d.id)));}else{assert(t.evaluator.expected.startsWith('Does your ')&&t.evaluator.expected.endsWith(' hurt?'));assert(t.dependencies.some(d=>d.id==='L-A08-001'&&d.form==='does'));if(['S','W'].includes(t.target.modality))assert(t.dependencies.some(d=>d.id==='G27.question'));}}
 });
 check('calendar names and ordinal positions retain original lexical identity and written capitalization',()=>{
- const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&t.lexicalTransfer==='explicit_phrase_context');
+ const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&['explicit_phrase_context','contextual_focus_word'].includes(t.lexicalTransfer));
  assert.equal(new Set(calendar.map(t=>t.target.id)).size,19);
  for(const q of calendar.filter(t=>t.target.modality==='W')){
   const p=seed(q,model.profileAt([],now),now);
