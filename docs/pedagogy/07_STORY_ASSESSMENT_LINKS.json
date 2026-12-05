@@ -1,0 +1,701 @@
+{
+  "version": "0.46",
+  "scope": "Existing story anchors and existing reference contracts only; no new scene, task, credit rule or learner-facing answer.",
+  "source": [
+    "07_STORY_INTEGRATION.json",
+    "07_REFERENCE_OUTCOME_BANK.json",
+    "06_ADAPTIVE_CONTRACT.json"
+  ],
+  "policy": {
+    "activation": "Only after the anchor episode and exact reference task readiness under 06; no compulsory completion, no blanket gate.",
+    "retention": "Reuse the same anchor for a distinct due reference context and fact; 06 outcomeStatus determines retention, at least 24h apart. Never repeat the original fact for credit.",
+    "baseline": "R01/R02 baseline only; no independent registry or credit.",
+    "branch": "Branch references are not complete outcome samples unless their existing contract explicitly satisfies 06.",
+    "fallback": "When a channel is unavailable or help is needed, resume the existing story through support without granting independent credit."
+  },
+  "rows": [
+    {
+      "outcomeId": "R01",
+      "scope": "training_only",
+      "chapter": "CH00",
+      "episode": "CH00-E1",
+      "priorSteps": [
+        "S-TKT-01"
+      ],
+      "purpose": "Профиль героя на экране билета: исходная диагностика чтения и ввода имени.",
+      "referenceCaseIds": [],
+      "branchCaseIds": [],
+      "credit": "baseline_only",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "R02",
+      "scope": "guided_baseline",
+      "chapter": "CH01",
+      "episode": "CH01-E2",
+      "priorSteps": [
+        "S-PKG-01",
+        "S-TIM-01"
+      ],
+      "purpose": "Сверка предмета и числа перед вылетом: только исходная диагностика слуха.",
+      "referenceCaseIds": [],
+      "branchCaseIds": [],
+      "credit": "baseline_only",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "R03",
+      "scope": "foundation",
+      "chapter": "CH01",
+      "episode": "CH01-E1",
+      "priorSteps": [
+        "S-DIG-01"
+      ],
+      "purpose": "После знакомства с профилем героя — приветствие и представление в другом социальном контексте.",
+      "referenceCaseIds": [
+        "R03-07-REF-01",
+        "R03-07-REF-02",
+        "R03-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "R04",
+      "scope": "foundation",
+      "chapter": "CH00",
+      "episode": "CH00-E1",
+      "priorSteps": [
+        "S-TKT-01",
+        "S-TKT-02",
+        "S-TKT-03"
+      ],
+      "purpose": "После оформления первого билета — другое транспортное окно, новая роль и тип билета.",
+      "referenceCaseIds": [
+        "R04-07-REF-01",
+        "R04-07-REF-02",
+        "R04-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A101",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E4",
+      "priorSteps": [
+        "S-AIR-02",
+        "S-IND-01"
+      ],
+      "purpose": "После первой регистрации и переспроса — другой сотрудник запрашивает новые данные.",
+      "referenceCaseIds": [
+        "A101-07-REF-01",
+        "A101-07-REF-02",
+        "A101-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A102",
+      "scope": "core",
+      "chapter": "CH09",
+      "episode": "CH09-E1",
+      "priorSteps": [
+        "S-PKG-02",
+        "S-SOC-02"
+      ],
+      "purpose": "Встреча нового знакомого: представить человека и сообщить принадлежность вещи.",
+      "referenceCaseIds": [
+        "A102-07-REF-01",
+        "A102-07-REF-02",
+        "A102-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A103",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E3",
+      "priorSteps": [
+        "S-TIM-02",
+        "S-TAX-04",
+        "S-TIM-05"
+      ],
+      "purpose": "Сверка услышанных чисел, времени и цены в новых бытовых обстоятельствах.",
+      "referenceCaseIds": [
+        "A103-07-REF-01",
+        "A103-07-REF-02",
+        "A103-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A104",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E1",
+      "priorSteps": [
+        "S-AIR-04",
+        "S-TKT-04"
+      ],
+      "purpose": "Возврат к табло или документу с новым выбранным рядом.",
+      "referenceCaseIds": [
+        "A104-07-REF-01",
+        "A104-07-REF-02",
+        "A104-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A105",
+      "scope": "core",
+      "chapter": "CH05",
+      "episode": "CH05-E1",
+      "priorSteps": [
+        "S-AIR-06",
+        "S-CAF-02"
+      ],
+      "purpose": "От просьбы о предмете к новому заказу с количеством.",
+      "referenceCaseIds": [
+        "A105-07-REF-01",
+        "A105-07-REF-02",
+        "A105-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A106",
+      "scope": "core",
+      "chapter": "CH10",
+      "episode": "CH10-E2",
+      "priorSteps": [
+        "S-PKG-07",
+        "S-WRK-03"
+      ],
+      "purpose": "От действий с вещами к новой услышанной инструкции и наблюдаемому действию.",
+      "referenceCaseIds": [
+        "A106-07-REF-01",
+        "A106-07-REF-02",
+        "A106-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A107",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E4",
+      "priorSteps": [
+        "S-AIR-05",
+        "S-TAX-03",
+        "S-IND-01"
+      ],
+      "purpose": "В другом сервисе неясный факт требует самостоятельного переспроса.",
+      "referenceCaseIds": [
+        "A107-07-REF-01",
+        "A107-07-REF-02",
+        "A107-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A108",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E2",
+      "priorSteps": [
+        "S-DIG-01",
+        "S-AIR-02",
+        "S-DIG-03"
+      ],
+      "purpose": "Заполнение нового бытового профиля после работы с прежними документами.",
+      "referenceCaseIds": [
+        "A108-07-REF-01",
+        "A108-07-REF-02",
+        "A108-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A109",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E3",
+      "priorSteps": [
+        "S-TIM-02",
+        "S-TIM-03"
+      ],
+      "purpose": "Новая договорённость: записать место и время.",
+      "referenceCaseIds": [
+        "A109-07-REF-01",
+        "A109-07-REF-02",
+        "A109-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A110",
+      "scope": "core",
+      "chapter": "CH11",
+      "episode": "CH11-E4",
+      "priorSteps": [
+        "S-CTY-01",
+        "S-IND-02"
+      ],
+      "purpose": "Новый запрос на стойке: отдельная проверка разборчивости, а не количества слов.",
+      "referenceCaseIds": [
+        "A110-07-REF-01",
+        "A110-07-REF-02",
+        "A110-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A201",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-TAX-01",
+        "S-TAX-02",
+        "S-TAX-03",
+        "S-TAX-04",
+        "S-TAX-05",
+        "S-TAX-07"
+      ],
+      "purpose": "Повторный визит к транспортной службе: новый адрес, исправление ошибки, цена и оплата.",
+      "referenceCaseIds": [
+        "A201-07-REF-01",
+        "A201-07-REF-02",
+        "A201-07-REF-03"
+      ],
+      "branchCaseIds": [
+        "A201-07-BRANCH-01",
+        "A201-07-BRANCH-02",
+        "A201-07-BRANCH-03"
+      ],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A202",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-HOT-01",
+        "S-HOT-02",
+        "S-HOT-05",
+        "S-HOT-06",
+        "S-HOT-08"
+      ],
+      "purpose": "Повторное заселение: новая бронь, проблема номера и согласованное решение.",
+      "referenceCaseIds": [
+        "A202-07-REF-01",
+        "A202-07-REF-02",
+        "A202-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A203",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-CAF-02",
+        "S-CAF-05",
+        "S-CAF-06",
+        "S-CAF-07",
+        "S-CAF-08"
+      ],
+      "purpose": "Повторный визит в кафе: новое ограничение и заказ, проверка замены и счёта либо безопасная отмена.",
+      "referenceCaseIds": [
+        "A203-07-REF-01",
+        "A203-07-REF-02",
+        "A203-07-REF-03"
+      ],
+      "branchCaseIds": [
+        "A203-07-BRANCH-01",
+        "A203-07-BRANCH-02",
+        "A203-07-BRANCH-03",
+        "A203-07-BRANCH-04",
+        "A203-07-BRANCH-05",
+        "A203-07-BRANCH-06"
+      ],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A204",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-CTY-01",
+        "S-CTY-02",
+        "S-CTY-03",
+        "S-CTY-07"
+      ],
+      "purpose": "Возврат к карте: другая цель, новые указания, ориентир и наблюдаемое прибытие.",
+      "referenceCaseIds": [
+        "A204-07-REF-01",
+        "A204-07-REF-02",
+        "A204-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A205",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-MED-01",
+        "S-MED-02",
+        "S-MED-05",
+        "S-MED-07",
+        "S-MED-08"
+      ],
+      "purpose": "Повторный визит в учебную аптеку: новый вымышленный симптом и безопасное уточнение, не лечение.",
+      "referenceCaseIds": [
+        "A205-07-REF-01",
+        "A205-07-REF-02",
+        "A205-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A206",
+      "scope": "core",
+      "chapter": "CH12",
+      "episode": "CH12-E1",
+      "priorSteps": [
+        "S-TKT-04",
+        "S-TKT-05",
+        "S-TKT-07",
+        "S-TKT-08"
+      ],
+      "purpose": "Новый транспортный документ и устная проверка цены после изменения поездки.",
+      "referenceCaseIds": [
+        "A206-07-REF-01",
+        "A206-07-REF-02",
+        "A206-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A207",
+      "scope": "core",
+      "chapter": "CH13",
+      "episode": "CH13-E3",
+      "priorSteps": [
+        "S-SHP-01",
+        "S-SHP-04",
+        "S-SHP-05",
+        "S-SHP-08"
+      ],
+      "purpose": "Другой магазин: новые параметры покупки, количество и подтверждение цены.",
+      "referenceCaseIds": [
+        "A207-07-REF-01",
+        "A207-07-REF-02",
+        "A207-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A208",
+      "scope": "core",
+      "chapter": "CH14",
+      "episode": "CH14-E2",
+      "priorSteps": [
+        "S-SOC-04",
+        "S-SOC-05",
+        "S-SOC-06"
+      ],
+      "purpose": "Новый разговор с человеком о личном факте, распорядке и интересах.",
+      "referenceCaseIds": [
+        "A208-07-REF-01",
+        "A208-07-REF-02",
+        "A208-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A209",
+      "scope": "core",
+      "chapter": "CH15",
+      "episode": "CH15-E2",
+      "priorSteps": [
+        "S-WRK-02",
+        "S-WRK-03",
+        "S-WRK-06",
+        "S-WRK-08"
+      ],
+      "purpose": "Другое рабочее поручение: услышать задачу и время, устно подтвердить договорённость.",
+      "referenceCaseIds": [
+        "A209-07-REF-01",
+        "A209-07-REF-02",
+        "A209-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A210",
+      "scope": "core",
+      "chapter": "CH15",
+      "episode": "CH15-E1",
+      "priorSteps": [
+        "S-HOM-03",
+        "S-HOM-06",
+        "S-HOM-07"
+      ],
+      "purpose": "Новая бытовая неисправность: сообщить проблему и адрес, договориться о времени.",
+      "referenceCaseIds": [
+        "A210-07-REF-01",
+        "A210-07-REF-02",
+        "A210-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A211",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E2",
+      "priorSteps": [
+        "S-SOC-07",
+        "S-SOC-08",
+        "S-TIM-07",
+        "S-TIM-08"
+      ],
+      "purpose": "Новая встреча: согласовать занятие, место и время после возможного изменения.",
+      "referenceCaseIds": [
+        "A211-07-REF-01",
+        "A211-07-REF-02",
+        "A211-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A212",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E1",
+      "priorSteps": [
+        "S-DIG-03",
+        "S-DIG-06"
+      ],
+      "purpose": "Новое голосовое сообщение от сервиса: понять тему и существенную деталь.",
+      "referenceCaseIds": [
+        "A212-07-REF-01",
+        "A212-07-REF-02",
+        "A212-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A213",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E1",
+      "priorSteps": [
+        "S-DIG-03",
+        "S-DIG-06"
+      ],
+      "purpose": "Новая бытовая надпись или сообщение: определить цель и существенную деталь.",
+      "referenceCaseIds": [
+        "A213-07-REF-01",
+        "A213-07-REF-02",
+        "A213-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A214",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E1",
+      "priorSteps": [
+        "S-DIG-05",
+        "S-DIG-07",
+        "S-DIG-08"
+      ],
+      "purpose": "Новая переписка о проблеме или изменении: цель, подробность и просьба.",
+      "referenceCaseIds": [
+        "A214-07-REF-01",
+        "A214-07-REF-02",
+        "A214-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A215",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-TKT-08",
+        "S-IND-05"
+      ],
+      "purpose": "Рассказ о новом событии в другом контексте: тема, последовательность и факт.",
+      "referenceCaseIds": [
+        "A215-07-REF-01",
+        "A215-07-REF-02",
+        "A215-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A216",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-AIR-05",
+        "S-TAX-03",
+        "S-IND-01",
+        "S-IND-03"
+      ],
+      "purpose": "Возврат к знакомому механизму переспроса: новый факт и отдельное подтверждение понимания.",
+      "referenceCaseIds": [
+        "A216-07-REF-01",
+        "A216-07-REF-02",
+        "A216-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "A217",
+      "scope": "core",
+      "chapter": "CH16",
+      "episode": "CH16-E3",
+      "priorSteps": [
+        "S-TAX-02",
+        "S-IND-05"
+      ],
+      "purpose": "Новый критический факт в реплике: отдельная проверка разборчивости без зачёта за имитацию.",
+      "referenceCaseIds": [
+        "A217-07-REF-01",
+        "A217-07-REF-02",
+        "A217-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "B101",
+      "scope": "optional",
+      "chapter": "CH17",
+      "episode": "CH17-E1",
+      "priorSteps": [
+        "S-TKT-07",
+        "S-HOT-08",
+        "S-EXT-02"
+      ],
+      "purpose": "Опциональный переговорный контекст: проблема, альтернатива и согласование.",
+      "referenceCaseIds": [
+        "B101-07-REF-01",
+        "B101-07-REF-02",
+        "B101-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "B102",
+      "scope": "optional",
+      "chapter": "CH17",
+      "episode": "CH17-E3",
+      "priorSteps": [
+        "S-SOC-04",
+        "S-IND-05",
+        "S-EXT-01",
+        "S-EXT-08"
+      ],
+      "purpose": "Опциональный рассказ о переменах, причинах и планах.",
+      "referenceCaseIds": [
+        "B102-07-REF-01",
+        "B102-07-REF-02",
+        "B102-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    },
+    {
+      "outcomeId": "B103",
+      "scope": "optional",
+      "chapter": "CH17",
+      "episode": "CH17-E2",
+      "priorSteps": [
+        "S-DIG-03",
+        "S-DIG-07",
+        "S-EXT-05"
+      ],
+      "purpose": "Опциональная передача новой информации своими словами.",
+      "referenceCaseIds": [
+        "B103-07-REF-01",
+        "B103-07-REF-02",
+        "B103-07-REF-03"
+      ],
+      "branchCaseIds": [],
+      "credit": "independent",
+      "storyRequired": false
+    }
+  ]
+}
