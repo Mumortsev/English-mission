@@ -4,6 +4,2013 @@ import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
 
+ "L-A06-004": {
+  "word": "under",
+  "cases": [
+   {
+    "expected": "under the table",
+    "meaning": "под столом",
+    "wrong": "on the table",
+    "wrongMeaning": "на столе",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-008"
+    ],
+    "grammar": [
+     "G15.under",
+     "G18.the"
+    ],
+    "scene": "Сумка: положение относительно стола",
+    "extraDistractors": [
+     "у стола",
+     "под стулом"
+    ]
+   },
+   {
+    "expected": "under the pillow",
+    "meaning": "под подушкой",
+    "wrong": "on the pillow",
+    "wrongMeaning": "на подушке",
+    "lexical": [
+     "L-A02-007",
+     "L-K13-018"
+    ],
+    "grammar": [
+     "G15.under",
+     "G18.the"
+    ],
+    "scene": "Ключ: положение относительно подушки",
+    "extraDistractors": [
+     "рядом с подушкой",
+     "под кроватью"
+    ]
+   },
+   {
+    "expected": "under the chair",
+    "meaning": "под стулом",
+    "wrong": "on the chair",
+    "wrongMeaning": "на стуле",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-009"
+    ],
+    "grammar": [
+     "G15.under",
+     "G18.the"
+    ],
+    "scene": "Кошка: положение относительно стула",
+    "extraDistractors": [
+     "перед стулом",
+     "под столом"
+    ]
+   }
+  ]
+ },
+ "L-A06-007": {
+  "word": "her",
+  "cases": [
+   {
+    "expected": "her bag",
+    "meaning": "её сумка (Анны)",
+    "wrong": "his bag",
+    "wrongMeaning": "его сумка",
+    "lexical": [
+     "L-P04-002"
+    ],
+    "grammar": [
+     "G19.her"
+    ],
+    "scene": "Анна оставила сумку",
+    "extraDistractors": [
+     "моя сумка",
+     "её телефон"
+    ]
+   },
+   {
+    "expected": "her phone",
+    "meaning": "её телефон (мамы)",
+    "wrong": "his phone",
+    "wrongMeaning": "его телефон",
+    "lexical": [
+     "L-P04-001"
+    ],
+    "grammar": [
+     "G19.her"
+    ],
+    "scene": "Мама оставила телефон",
+    "extraDistractors": [
+     "мой телефон",
+     "её сумка"
+    ]
+   },
+   {
+    "expected": "her map",
+    "meaning": "её карта (Мии)",
+    "wrong": "his map",
+    "wrongMeaning": "его карта",
+    "lexical": [
+     "L-T01-004"
+    ],
+    "grammar": [
+     "G19.her"
+    ],
+    "scene": "Мия дала карту",
+    "extraDistractors": [
+     "моя карта",
+     "её ключ"
+    ]
+   }
+  ]
+ },
+ "L-A06-009": {
+  "word": "our",
+  "cases": [
+   {
+    "expected": "our key",
+    "meaning": "наш общий ключ",
+    "wrong": "your key",
+    "wrongMeaning": "ваш ключ",
+    "lexical": [
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G19.our"
+    ],
+    "scene": "Ключ Алисы и друга",
+    "extraDistractors": [
+     "мой личный ключ",
+     "наш билет"
+    ]
+   },
+   {
+    "expected": "our flat",
+    "meaning": "наша общая квартира",
+    "wrong": "your flat",
+    "wrongMeaning": "ваша квартира",
+    "lexical": [
+     "L-K12-037"
+    ],
+    "grammar": [
+     "G19.our"
+    ],
+    "scene": "Семья Алисы снимает квартиру",
+    "extraDistractors": [
+     "моя отдельная квартира",
+     "наш офис"
+    ]
+   },
+   {
+    "expected": "our table",
+    "meaning": "наш столик",
+    "wrong": "your table",
+    "wrongMeaning": "ваш столик",
+    "lexical": [
+     "L-K04-008"
+    ],
+    "grammar": [
+     "G19.our"
+    ],
+    "scene": "Кафе: столик Алисы и спутника",
+    "extraDistractors": [
+     "мой отдельный столик",
+     "наш номер"
+    ]
+   }
+  ]
+ },
+ "L-A06-010": {
+  "word": "their",
+  "cases": [
+   {
+    "expected": "their suitcases",
+    "meaning": "их чемоданы",
+    "wrong": "our suitcases",
+    "wrongMeaning": "наши чемоданы",
+    "lexical": [
+     {
+      "id": "L-P05-001",
+      "form": "suitcases"
+     }
+    ],
+    "grammar": [
+     "G19.their",
+     "G16.s"
+    ],
+    "scene": "Багаж двух других гостей",
+    "extraDistractors": [
+     "мои чемоданы",
+     "их ключи"
+    ]
+   },
+   {
+    "expected": "their keys",
+    "meaning": "их ключи",
+    "wrong": "our keys",
+    "wrongMeaning": "наши ключи",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     }
+    ],
+    "grammar": [
+     "G19.their",
+     "G16.s"
+    ],
+    "scene": "Соседи оставили ключи",
+    "extraDistractors": [
+     "мои ключи",
+     "их билеты"
+    ]
+   },
+   {
+    "expected": "their passports",
+    "meaning": "их паспорта",
+    "wrong": "our passports",
+    "wrongMeaning": "наши паспорта",
+    "lexical": [
+     {
+      "id": "L-P04-003",
+      "form": "passports"
+     }
+    ],
+    "grammar": [
+     "G19.their",
+     "G16.s"
+    ],
+    "scene": "Группа других пассажиров",
+    "extraDistractors": [
+     "мои паспорта",
+     "их сумки"
+    ]
+   }
+  ]
+ },
+ "L-A07-001": {
+  "word": "me",
+  "cases": [
+   {
+    "expected": "Give me the key",
+    "meaning": "Дай мне ключ",
+    "wrong": "Give him the key",
+    "wrongMeaning": "Дай ему ключ",
+    "lexical": [
+     "L-K02-006",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G33.me",
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Говорящий просит передать ключ",
+    "extraDistractors": [
+     "Дай мне билет",
+     "Дай ей ключ"
+    ],
+    "accepted": [
+     "Give the key to me"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "Wait for me",
+    "meaning": "Подожди меня",
+    "wrong": "Wait for him",
+    "wrongMeaning": "Подожди его",
+    "lexical": [
+     "L-K02-021",
+     "L-U06-003"
+    ],
+    "grammar": [
+     "G33.me",
+     "G34.positive"
+    ],
+    "scene": "Водитель у остановки",
+    "extraDistractors": [
+     "Подожди нас",
+     "Позвони мне"
+    ]
+   },
+   {
+    "expected": "Call me",
+    "meaning": "Позвони мне",
+    "wrong": "Call her",
+    "wrongMeaning": "Позвони ей",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G33.me",
+     "G34.positive"
+    ],
+    "scene": "Обмен контактами",
+    "extraDistractors": [
+     "Позвони им",
+     "Подожди меня"
+    ]
+   }
+  ]
+ },
+ "L-A07-002": {
+  "word": "you",
+  "cases": [
+   {
+    "expected": "I wait for you",
+    "meaning": "Я жду тебя",
+    "wrong": "I wait for him",
+    "wrongMeaning": "Я жду его",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-021",
+     "L-U06-003"
+    ],
+    "grammar": [
+     "G33.you",
+     "G22.base"
+    ],
+    "scene": "Друг: регулярное ожидание у входа",
+    "extraDistractors": [
+     "Я жду их",
+     "Ты ждёшь меня"
+    ]
+   },
+   {
+    "expected": "I see you",
+    "meaning": "Я вижу вас",
+    "wrong": "I see him",
+    "wrongMeaning": "Я вижу его",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-011"
+    ],
+    "grammar": [
+     "G33.you",
+     "G22.base"
+    ],
+    "scene": "Водитель и пассажир: нашли друг друга",
+    "extraDistractors": [
+     "Я вижу её",
+     "Вы видите меня"
+    ]
+   },
+   {
+    "expected": "I give you the ticket",
+    "meaning": "Я даю тебе билет",
+    "wrong": "I give him the ticket",
+    "wrongMeaning": "Я даю ему билет",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-006",
+     "L-A02-007",
+     "L-P01-003"
+    ],
+    "grammar": [
+     "G33.you",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передача билета собеседнику",
+    "extraDistractors": [
+     "Я даю тебе ключ",
+     "Я даю ей билет"
+    ],
+    "accepted": [
+     "I give the ticket to you"
+    ]
+   }
+  ]
+ },
+ "L-A07-003": {
+  "word": "him",
+  "cases": [
+   {
+    "expected": "Give him the key",
+    "meaning": "Дай ему ключ",
+    "wrong": "Give her the key",
+    "wrongMeaning": "Дай ей ключ",
+    "lexical": [
+     "L-K02-006",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G33.him",
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Бен ждёт ключ",
+    "extraDistractors": [
+     "Дай ему билет",
+     "Дай мне ключ"
+    ],
+    "accepted": [
+     "Give the key to him"
+    ]
+   },
+   {
+    "expected": "Call him",
+    "meaning": "Позвони ему",
+    "wrong": "Call her",
+    "wrongMeaning": "Позвони ей",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G33.him",
+     "G34.positive"
+    ],
+    "scene": "Нужно связаться с отцом",
+    "extraDistractors": [
+     "Позвони им",
+     "Подожди его"
+    ]
+   },
+   {
+    "expected": "I see him",
+    "meaning": "Я вижу его",
+    "wrong": "I see her",
+    "wrongMeaning": "Я вижу её",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-011"
+    ],
+    "grammar": [
+     "G33.him",
+     "G22.base"
+    ],
+    "scene": "Том в зале ожидания",
+    "extraDistractors": [
+     "Я вижу их",
+     "Он видит меня"
+    ]
+   }
+  ]
+ },
+ "L-A07-004": {
+  "word": "her",
+  "cases": [
+   {
+    "expected": "Give her the map",
+    "meaning": "Дай ей карту",
+    "wrong": "Give him the map",
+    "wrongMeaning": "Дай ему карту",
+    "lexical": [
+     "L-K02-006",
+     "L-A02-007",
+     "L-T01-004"
+    ],
+    "grammar": [
+     "G33.her",
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Анне нужна карта",
+    "extraDistractors": [
+     "Дай ей ключ",
+     "Дай мне карту"
+    ],
+    "accepted": [
+     "Give the map to her"
+    ]
+   },
+   {
+    "expected": "Call her",
+    "meaning": "Позвони ей",
+    "wrong": "Call him",
+    "wrongMeaning": "Позвони ему",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G33.her",
+     "G34.positive"
+    ],
+    "scene": "Нужно связаться с сестрой",
+    "extraDistractors": [
+     "Позвони им",
+     "Подожди её"
+    ]
+   },
+   {
+    "expected": "I see her",
+    "meaning": "Я вижу её",
+    "wrong": "I see him",
+    "wrongMeaning": "Я вижу его",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-011"
+    ],
+    "grammar": [
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Мия в зале ожидания",
+    "extraDistractors": [
+     "Я вижу их",
+     "Она видит меня"
+    ]
+   }
+  ]
+ },
+ "L-A07-005": {
+  "word": "it",
+  "cases": [
+   {
+    "expected": "Give it to me",
+    "meaning": "Дай его мне (билет)",
+    "wrong": "Give them to me",
+    "wrongMeaning": "Дай их мне",
+    "lexical": [
+     "L-K02-006",
+     "L-P03-002",
+     "L-A07-001"
+    ],
+    "grammar": [
+     "G33.it",
+     "G33.me",
+     "G34.positive"
+    ],
+    "scene": "Речь об одном уже названном билете",
+    "extraDistractors": [
+     "Дай его ему",
+     "Покажи его мне"
+    ]
+   },
+   {
+    "expected": "Put it on the table",
+    "meaning": "Положи его на стол (ключ)",
+    "wrong": "Put them on the table",
+    "wrongMeaning": "Положи их на стол",
+    "lexical": [
+     "L-U01-010",
+     "L-A06-002",
+     "L-A02-007",
+     "L-K04-008"
+    ],
+    "grammar": [
+     "G33.it",
+     "G34.positive",
+     "G15.on",
+     "G18.the"
+    ],
+    "scene": "Речь об одном уже названном ключе",
+    "extraDistractors": [
+     "Положи его под стол",
+     "Положи его на стул"
+    ]
+   },
+   {
+    "expected": "I see it",
+    "meaning": "Я вижу её (сумку)",
+    "wrong": "I see them",
+    "wrongMeaning": "Я вижу их",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-011"
+    ],
+    "grammar": [
+     "G33.it",
+     "G22.base"
+    ],
+    "scene": "Речь об одной уже названной сумке",
+    "extraDistractors": [
+     "Я вижу тебя",
+     "Я не вижу её"
+    ]
+   }
+  ]
+ },
+ "L-A07-006": {
+  "word": "us",
+  "cases": [
+   {
+    "expected": "Wait for us",
+    "meaning": "Подожди нас",
+    "wrong": "Wait for them",
+    "wrongMeaning": "Подожди их",
+    "lexical": [
+     "L-K02-021",
+     "L-U06-003"
+    ],
+    "grammar": [
+     "G33.us",
+     "G34.positive"
+    ],
+    "scene": "Друг ждёт Алису и спутника",
+    "extraDistractors": [
+     "Подожди меня",
+     "Позвони нам"
+    ]
+   },
+   {
+    "expected": "Give us the key",
+    "meaning": "Дай нам ключ",
+    "wrong": "Give them the key",
+    "wrongMeaning": "Дай им ключ",
+    "lexical": [
+     "L-K02-006",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G33.us",
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Общий ключ для Алисы и друга",
+    "extraDistractors": [
+     "Дай нам билет",
+     "Дай мне ключ"
+    ],
+    "accepted": [
+     "Give the key to us"
+    ]
+   },
+   {
+    "expected": "Call us",
+    "meaning": "Позвони нам",
+    "wrong": "Call them",
+    "wrongMeaning": "Позвони им",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G33.us",
+     "G34.positive"
+    ],
+    "scene": "Группа с Алисой ждёт звонка",
+    "extraDistractors": [
+     "Позвони мне",
+     "Подожди нас"
+    ]
+   }
+  ]
+ },
+ "L-A07-007": {
+  "word": "them",
+  "cases": [
+   {
+    "expected": "Wait for them",
+    "meaning": "Подожди их",
+    "wrong": "Wait for us",
+    "wrongMeaning": "Подожди нас",
+    "lexical": [
+     "L-K02-021",
+     "L-U06-003"
+    ],
+    "grammar": [
+     "G33.them",
+     "G34.positive"
+    ],
+    "scene": "Водитель ждёт двух других гостей",
+    "extraDistractors": [
+     "Подожди меня",
+     "Позвони им"
+    ]
+   },
+   {
+    "expected": "Give them the tickets",
+    "meaning": "Дай им билеты",
+    "wrong": "Give us the tickets",
+    "wrongMeaning": "Дай нам билеты",
+    "lexical": [
+     "L-K02-006",
+     "L-A02-007",
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G33.them",
+     "G34.positive",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Билеты для других пассажиров",
+    "extraDistractors": [
+     "Дай им ключи",
+     "Дай мне билеты"
+    ],
+    "accepted": [
+     "Give the tickets to them"
+    ]
+   },
+   {
+    "expected": "Call them",
+    "meaning": "Позвони им",
+    "wrong": "Call us",
+    "wrongMeaning": "Позвони нам",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G33.them",
+     "G34.positive"
+    ],
+    "scene": "Нужно связаться с соседями",
+    "extraDistractors": [
+     "Позвони мне",
+     "Подожди их"
+    ]
+   }
+  ]
+ },
+ "L-A01-008": {
+  "word": "here",
+  "cases": [
+   {
+    "expected": "I work here",
+    "meaning": "Я работаю здесь",
+    "wrong": "I work there",
+    "wrongMeaning": "Я работаю там",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Друг спрашивает о месте работы; говорящий на рабочем месте",
+    "extraDistractors": [
+     "Я живу здесь",
+     "Ты работаешь здесь"
+    ]
+   },
+   {
+    "expected": "Wait here",
+    "meaning": "Подожди здесь",
+    "wrong": "Wait there",
+    "wrongMeaning": "Подожди там",
+    "lexical": [
+     "L-K02-021"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Водитель: текущая точка ожидания",
+    "extraDistractors": [
+     "Подожди дома",
+     "Иди сюда"
+    ]
+   },
+   {
+    "expected": "Put it here",
+    "meaning": "Положи это сюда",
+    "wrong": "Put it there",
+    "wrongMeaning": "Положи это туда",
+    "lexical": [
+     "L-U01-010",
+     "L-A07-005"
+    ],
+    "grammar": [
+     "G33.it",
+     "G34.positive"
+    ],
+    "scene": "Посылка: место рядом с говорящим",
+    "extraDistractors": [
+     "Положи это на пол",
+     "Возьми это"
+    ]
+   }
+  ]
+ },
+ "L-A06-005": {
+  "word": "there",
+  "cases": [
+   {
+    "expected": "Wait there",
+    "meaning": "Подожди там",
+    "wrong": "Wait here",
+    "wrongMeaning": "Подожди здесь",
+    "lexical": [
+     "L-K02-021"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Показывают на дальнюю точку у двери",
+    "extraDistractors": [
+     "Иди туда",
+     "Подожди дома"
+    ]
+   },
+   {
+    "expected": "I work there",
+    "meaning": "Я работаю там",
+    "wrong": "I work here",
+    "wrongMeaning": "Я работаю здесь",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Другое место работы на карте",
+    "extraDistractors": [
+     "Ты работаешь там",
+     "Я живу там"
+    ]
+   },
+   {
+    "expected": "Put it there",
+    "meaning": "Положи это туда",
+    "wrong": "Put it here",
+    "wrongMeaning": "Положи это сюда",
+    "lexical": [
+     "L-U01-010",
+     "L-A07-005"
+    ],
+    "grammar": [
+     "G33.it",
+     "G34.positive"
+    ],
+    "scene": "Чемодан: указанная дальняя полка",
+    "extraDistractors": [
+     "Возьми это оттуда",
+     "Положи это на пол"
+    ]
+   }
+  ]
+ },
+ "L-C04-002": {
+  "word": "without",
+  "cases": [
+   {
+    "expected": "coffee without sugar",
+    "meaning": "кофе без сахара",
+    "wrong": "coffee with sugar",
+    "wrongMeaning": "кофе с сахаром",
+    "lexical": [
+     "L-R01-015",
+     "L-R01-013"
+    ],
+    "grammar": [
+     "G18.zero"
+    ],
+    "scene": "Заказ напитка",
+    "extraDistractors": [
+     "чай без сахара",
+     "кофе без молока"
+    ]
+   },
+   {
+    "expected": "go without luggage",
+    "meaning": "ехать без багажа",
+    "wrong": "go with luggage",
+    "wrongMeaning": "ехать с багажом",
+    "lexical": [
+     "L-K02-002",
+     "L-A04-010"
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.zero"
+    ],
+    "scene": "Поездка налегке",
+    "extraDistractors": [
+     "ехать без билета",
+     "ехать с чемоданом"
+    ]
+   },
+   {
+    "expected": "salad without salt",
+    "meaning": "салат без соли",
+    "wrong": "salad with salt",
+    "wrongMeaning": "салат с солью",
+    "lexical": [
+     "L-K05-017",
+     "L-R01-012"
+    ],
+    "grammar": [
+     "G18.zero"
+    ],
+    "scene": "Заказ блюда",
+    "extraDistractors": [
+     "суп без соли",
+     "салат без масла"
+    ]
+   }
+  ]
+ },
+ "L-K07-020": {
+  "word": "straight",
+  "cases": [
+   {
+    "expected": "Go straight",
+    "meaning": "Иди прямо",
+    "wrong": "Turn left",
+    "wrongMeaning": "Поверни налево",
+    "lexical": [
+     "L-K02-002"
+    ],
+    "grammar": [
+     "G45.straight",
+     "G34.positive"
+    ],
+    "scene": "На перекрёстке: без поворота",
+    "extraDistractors": [
+     "Поверни направо",
+     "Иди назад"
+    ]
+   },
+   {
+    "expected": "Go straight on",
+    "meaning": "Продолжай идти прямо",
+    "wrong": "Turn right",
+    "wrongMeaning": "Поверни направо",
+    "lexical": [
+     "L-K02-002",
+     "L-A06-002"
+    ],
+    "grammar": [
+     "G45.straight",
+     "G34.positive"
+    ],
+    "scene": "Маршрут вдоль улицы: продолжить без поворота",
+    "extraDistractors": [
+     "Поверни налево",
+     "Остановись"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "Keep going straight"
+    ]
+   },
+   {
+    "expected": "Walk straight",
+    "meaning": "Иди пешком прямо",
+    "wrong": "Walk back",
+    "wrongMeaning": "Иди пешком назад",
+    "lexical": [
+     "L-K09-011"
+    ],
+    "grammar": [
+     "G45.straight",
+     "G34.positive"
+    ],
+    "scene": "Коридор: направление движения",
+    "extraDistractors": [
+     "Иди налево",
+     "Иди направо"
+    ]
+   }
+  ]
+ },
+ "L-K07-021": {
+  "word": "near",
+  "cases": [
+   {
+    "expected": "near the house",
+    "meaning": "недалеко от дома",
+    "wrong": "far from the house",
+    "wrongMeaning": "далеко от дома",
+    "lexical": [
+     "L-A02-007",
+     "L-K12-038"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Банк на небольшом расстоянии от дома",
+    "extraDistractors": [
+     "в доме",
+     "недалеко от школы"
+    ]
+   },
+   {
+    "expected": "near the station",
+    "meaning": "недалеко от станции",
+    "wrong": "far from the station",
+    "wrongMeaning": "далеко от станции",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-001"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Магазин в нескольких минутах от станции",
+    "extraDistractors": [
+     "внутри станции",
+     "недалеко от парка"
+    ]
+   },
+   {
+    "expected": "near the school",
+    "meaning": "недалеко от школы",
+    "wrong": "far from the school",
+    "wrongMeaning": "далеко от школы",
+    "lexical": [
+     "L-A02-007",
+     "L-U03-004"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Парк вблизи школы",
+    "extraDistractors": [
+     "за школой",
+     "недалеко от вокзала"
+    ]
+   }
+  ]
+ },
+ "L-K07-022": {
+  "word": "next to",
+  "cases": [
+   {
+    "expected": "next to the café",
+    "meaning": "непосредственно рядом с кафе",
+    "wrong": "opposite the café",
+    "wrongMeaning": "напротив кафе",
+    "lexical": [
+     "L-A02-007",
+     "L-R01-002"
+    ],
+    "grammar": [
+     "G45.next",
+     "G18.the"
+    ],
+    "scene": "Аптека соседствует с кафе",
+    "extraDistractors": [
+     "внутри кафе",
+     "рядом с банком"
+    ]
+   },
+   {
+    "expected": "next to the table",
+    "meaning": "непосредственно рядом со столом",
+    "wrong": "under the table",
+    "wrongMeaning": "под столом",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-008"
+    ],
+    "grammar": [
+     "G45.next",
+     "G18.the"
+    ],
+    "scene": "Сумка вплотную к столу",
+    "extraDistractors": [
+     "на столе",
+     "рядом с кроватью"
+    ]
+   },
+   {
+    "expected": "next to the entrance",
+    "meaning": "непосредственно рядом со входом",
+    "wrong": "opposite the entrance",
+    "wrongMeaning": "напротив входа",
+    "lexical": [
+     "L-A02-007",
+     "L-D02-001"
+    ],
+    "grammar": [
+     "G45.next",
+     "G18.the"
+    ],
+    "scene": "Отель у входа на территорию",
+    "extraDistractors": [
+     "за входом",
+     "рядом с выходом"
+    ]
+   }
+  ]
+ },
+ "L-K07-023": {
+  "word": "opposite",
+  "cases": [
+   {
+    "expected": "opposite the museum",
+    "meaning": "напротив музея",
+    "wrong": "next to the museum",
+    "wrongMeaning": "рядом с музеем",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-017"
+    ],
+    "grammar": [
+     "G45.opposite",
+     "G18.the"
+    ],
+    "scene": "Кафе на другой стороне улицы от музея",
+    "extraDistractors": [
+     "в музее",
+     "напротив банка"
+    ]
+   },
+   {
+    "expected": "opposite the door",
+    "meaning": "напротив двери",
+    "wrong": "next to the door",
+    "wrongMeaning": "рядом с дверью",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G45.opposite",
+     "G18.the"
+    ],
+    "scene": "Окно на противоположной стене",
+    "extraDistractors": [
+     "за дверью",
+     "напротив окна"
+    ]
+   },
+   {
+    "expected": "opposite the shop",
+    "meaning": "напротив магазина",
+    "wrong": "next to the shop",
+    "wrongMeaning": "рядом с магазином",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-015"
+    ],
+    "grammar": [
+     "G45.opposite",
+     "G18.the"
+    ],
+    "scene": "Точка на противоположной стороне от магазина",
+    "extraDistractors": [
+     "в магазине",
+     "напротив гостиницы"
+    ]
+   }
+  ]
+ },
+ "L-K07-024": {
+  "word": "between",
+  "cases": [
+   {
+    "expected": "between the shops",
+    "meaning": "между магазинами",
+    "wrong": "next to the shops",
+    "wrongMeaning": "рядом с магазинами",
+    "lexical": [
+     "L-A02-007",
+     {
+      "id": "L-K07-015",
+      "form": "shops"
+     }
+    ],
+    "grammar": [
+     "G45.between",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Банк между двумя магазинами",
+    "extraDistractors": [
+     "внутри магазина",
+     "между банками"
+    ]
+   },
+   {
+    "expected": "between the book and the phone",
+    "meaning": "между книгой и телефоном",
+    "wrong": "under the book",
+    "wrongMeaning": "под книгой",
+    "lexical": [
+     "L-A02-007",
+     "L-P04-005",
+     "L-K10-001",
+     "L-P04-001"
+    ],
+    "grammar": [
+     "G45.between",
+     "G18.the",
+     "G71.and"
+    ],
+    "scene": "Ключ между книгой и телефоном",
+    "extraDistractors": [
+     "на телефоне",
+     "между сумкой и книгой"
+    ]
+   },
+   {
+    "expected": "between the tables",
+    "meaning": "между столами",
+    "wrong": "under the tables",
+    "wrongMeaning": "под столами",
+    "lexical": [
+     "L-A02-007",
+     {
+      "id": "L-K04-008",
+      "form": "tables"
+     }
+    ],
+    "grammar": [
+     "G45.between",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Стул между двумя столами",
+    "extraDistractors": [
+     "на столе",
+     "между кроватями"
+    ]
+   }
+  ]
+ },
+ "L-K07-025": {
+  "word": "in front of",
+  "cases": [
+   {
+    "expected": "in front of the hotel",
+    "meaning": "перед гостиницей",
+    "wrong": "behind the hotel",
+    "wrongMeaning": "за гостиницей",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-014"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Машина перед гостиницей",
+    "extraDistractors": [
+     "в гостинице",
+     "перед банком"
+    ]
+   },
+   {
+    "expected": "in front of the window",
+    "meaning": "перед окном",
+    "wrong": "behind the window",
+    "wrongMeaning": "за окном",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Стул перед окном",
+    "extraDistractors": [
+     "под окном",
+     "перед дверью"
+    ]
+   },
+   {
+    "expected": "in front of the door",
+    "meaning": "перед дверью",
+    "wrong": "behind the door",
+    "wrongMeaning": "за дверью",
+    "lexical": [
+     "L-A02-007",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Человек перед дверью",
+    "extraDistractors": [
+     "рядом с дверью",
+     "перед окном"
+    ]
+   }
+  ]
+ },
+ "L-U02-001": {
+  "word": "by",
+  "cases": [
+   {
+    "expected": "by bus",
+    "meaning": "на автобусе",
+    "wrong": "by train",
+    "wrongMeaning": "на поезде",
+    "lexical": [
+     "L-K07-002"
+    ],
+    "grammar": [
+     "G45.by"
+    ],
+    "scene": "Способ поездки: автобус",
+    "extraDistractors": [
+     "на такси",
+     "пешком"
+    ]
+   },
+   {
+    "expected": "by train",
+    "meaning": "на поезде",
+    "wrong": "by bus",
+    "wrongMeaning": "на автобусе",
+    "lexical": [
+     "L-K07-003"
+    ],
+    "grammar": [
+     "G45.by"
+    ],
+    "scene": "Способ поездки: поезд",
+    "extraDistractors": [
+     "на машине",
+     "пешком"
+    ]
+   },
+   {
+    "expected": "by taxi",
+    "meaning": "на такси",
+    "wrong": "by car",
+    "wrongMeaning": "на машине (не такси)",
+    "lexical": [
+     "L-K07-004"
+    ],
+    "grammar": [
+     "G45.by"
+    ],
+    "scene": "Способ поездки: нанятая машина",
+    "extraDistractors": [
+     "на автобусе",
+     "на поезде"
+    ]
+   }
+  ]
+ },
+ "L-U02-029": {
+  "word": "across",
+  "cases": [
+   {
+    "expected": "across the street",
+    "meaning": "через улицу на другую сторону",
+    "wrong": "along the street",
+    "wrongMeaning": "вдоль улицы",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-007"
+    ],
+    "grammar": [
+     "G45.across",
+     "G18.the"
+    ],
+    "scene": "Пешеход переходит улицу",
+    "extraDistractors": [
+     "по краю улицы",
+     "через реку"
+    ]
+   },
+   {
+    "expected": "across the river",
+    "meaning": "через реку на другой берег",
+    "wrong": "along the river",
+    "wrongMeaning": "вдоль реки",
+    "lexical": [
+     "L-A02-007",
+     "L-K12-035"
+    ],
+    "grammar": [
+     "G45.across",
+     "G18.the"
+    ],
+    "scene": "Переправа на другой берег",
+    "extraDistractors": [
+     "в реке",
+     "через дорогу"
+    ]
+   },
+   {
+    "expected": "across the road",
+    "meaning": "через дорогу на другую сторону",
+    "wrong": "along the road",
+    "wrongMeaning": "вдоль дороги",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-008"
+    ],
+    "grammar": [
+     "G45.across",
+     "G18.the"
+    ],
+    "scene": "Переход с одного края дороги на другой",
+    "extraDistractors": [
+     "по краю дороги",
+     "через реку"
+    ]
+   }
+  ]
+ },
+ "L-U02-030": {
+  "word": "along",
+  "cases": [
+   {
+    "expected": "along the street",
+    "meaning": "вдоль улицы",
+    "wrong": "across the street",
+    "wrongMeaning": "поперёк улицы",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-007"
+    ],
+    "grammar": [
+     "G45.along",
+     "G18.the"
+    ],
+    "scene": "Маршрут параллельно улице",
+    "extraDistractors": [
+     "внутри здания",
+     "вдоль реки"
+    ]
+   },
+   {
+    "expected": "along the river",
+    "meaning": "вдоль реки",
+    "wrong": "across the river",
+    "wrongMeaning": "поперёк реки",
+    "lexical": [
+     "L-A02-007",
+     "L-K12-035"
+    ],
+    "grammar": [
+     "G45.along",
+     "G18.the"
+    ],
+    "scene": "Прогулка по берегу",
+    "extraDistractors": [
+     "на другом берегу",
+     "вдоль стены"
+    ]
+   },
+   {
+    "expected": "along the wall",
+    "meaning": "вдоль стены",
+    "wrong": "across the room",
+    "wrongMeaning": "через комнату",
+    "lexical": [
+     "L-A02-007",
+     "L-K12-039"
+    ],
+    "grammar": [
+     "G45.along",
+     "G18.the"
+    ],
+    "scene": "Маршрут параллельно стене",
+    "extraDistractors": [
+     "за стеной",
+     "вдоль дороги"
+    ]
+   }
+  ]
+ },
+ "L-K06-014": {
+  "word": "always",
+  "cases": [
+   {
+    "expected": "I always work",
+    "meaning": "Я всегда работаю",
+    "wrong": "I sometimes work",
+    "wrongMeaning": "Я иногда работаю",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "График: все оговорённые дни",
+    "extraDistractors": [
+     "Я никогда не работаю",
+     "Я всегда отдыхаю"
+    ]
+   },
+   {
+    "expected": "I always walk",
+    "meaning": "Я всегда хожу пешком",
+    "wrong": "I usually walk",
+    "wrongMeaning": "Я обычно хожу пешком",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-011"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "Путь на работу: каждый раз пешком",
+    "extraDistractors": [
+     "Я иногда хожу пешком",
+     "Я всегда езжу на машине"
+    ]
+   },
+   {
+    "expected": "We always pay",
+    "meaning": "Мы всегда платим",
+    "wrong": "We sometimes pay",
+    "wrongMeaning": "Мы иногда платим",
+    "lexical": [
+     "L-A01-005",
+     "L-K02-029"
+    ],
+    "grammar": [
+     "G22.plural",
+     "G44.verb"
+    ],
+    "scene": "Правило семьи: каждый раз оплачивать",
+    "extraDistractors": [
+     "Мы никогда не платим",
+     "Мы всегда ждём"
+    ]
+   }
+  ]
+ },
+ "L-K06-015": {
+  "word": "usually",
+  "cases": [
+   {
+    "expected": "I usually work",
+    "meaning": "Я обычно работаю",
+    "wrong": "I always work",
+    "wrongMeaning": "Я всегда работаю",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "График: большинство дней",
+    "extraDistractors": [
+     "Я иногда работаю",
+     "Я обычно отдыхаю"
+    ]
+   },
+   {
+    "expected": "I usually walk",
+    "meaning": "Я обычно хожу пешком",
+    "wrong": "I never walk",
+    "wrongMeaning": "Я никогда не хожу пешком",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-011"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "Обычный способ добраться пешком",
+    "extraDistractors": [
+     "Я всегда хожу пешком",
+     "Я обычно езжу на машине"
+    ]
+   },
+   {
+    "expected": "We usually eat breakfast",
+    "meaning": "Мы обычно завтракаем",
+    "wrong": "We sometimes eat breakfast",
+    "wrongMeaning": "Мы иногда завтракаем",
+    "lexical": [
+     "L-A01-005",
+     "L-R01-016",
+     "L-K05-019"
+    ],
+    "grammar": [
+     "G22.plural",
+     "G44.verb",
+     "G18.zero"
+    ],
+    "scene": "Семейная привычка: завтрак в большинство дней",
+    "extraDistractors": [
+     "Мы никогда не завтракаем",
+     "Мы обычно ужинаем"
+    ]
+   }
+  ]
+ },
+ "L-K06-016": {
+  "word": "sometimes",
+  "cases": [
+   {
+    "expected": "I sometimes work",
+    "meaning": "Я иногда работаю",
+    "wrong": "I always work",
+    "wrongMeaning": "Я всегда работаю",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "График: лишь некоторые дни",
+    "extraDistractors": [
+     "Я никогда не работаю",
+     "Я иногда отдыхаю"
+    ]
+   },
+   {
+    "expected": "I sometimes take a taxi",
+    "meaning": "Я иногда езжу на такси",
+    "wrong": "I usually take a taxi",
+    "wrongMeaning": "Я обычно езжу на такси",
+    "lexical": [
+     "L-P06-001",
+     "L-Z01-007",
+     "L-A02-005",
+     "L-K07-004"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb",
+     "G07.a"
+    ],
+    "scene": "Транспорт: такси лишь время от времени",
+    "extraDistractors": [
+     "Я всегда езжу на такси",
+     "Я иногда езжу на автобусе"
+    ]
+   },
+   {
+    "expected": "We sometimes eat breakfast",
+    "meaning": "Мы иногда завтракаем",
+    "wrong": "We never eat breakfast",
+    "wrongMeaning": "Мы никогда не завтракаем",
+    "lexical": [
+     "L-A01-005",
+     "L-R01-016",
+     "L-K05-019"
+    ],
+    "grammar": [
+     "G22.plural",
+     "G44.verb",
+     "G18.zero"
+    ],
+    "scene": "Семейный график: завтрак не каждый день",
+    "extraDistractors": [
+     "Мы всегда завтракаем",
+     "Мы иногда ужинаем"
+    ]
+   }
+  ]
+ },
+ "L-U02-014": {
+  "word": "often",
+  "cases": [
+   {
+    "expected": "I often take a bus",
+    "meaning": "Я часто езжу на автобусе",
+    "wrong": "I sometimes take a bus",
+    "wrongMeaning": "Я иногда езжу на автобусе",
+    "lexical": [
+     "L-P06-001",
+     "L-Z01-007",
+     "L-A02-005",
+     "L-K07-002"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb",
+     "G07.a"
+    ],
+    "scene": "Регулярный маршрут: высокая частота поездок",
+    "extraDistractors": [
+     "Я никогда не езжу на автобусе",
+     "Я часто езжу на такси"
+    ]
+   },
+   {
+    "expected": "I often read",
+    "meaning": "Я часто читаю",
+    "wrong": "I never read",
+    "wrongMeaning": "Я никогда не читаю",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-008"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "Чтение в свободное время",
+    "extraDistractors": [
+     "Я иногда читаю",
+     "Я часто пишу"
+    ]
+   },
+   {
+    "expected": "We often meet",
+    "meaning": "Мы часто встречаемся",
+    "wrong": "We sometimes meet",
+    "wrongMeaning": "Мы иногда встречаемся",
+    "lexical": [
+     "L-A01-005",
+     "L-K01-008"
+    ],
+    "grammar": [
+     "G22.plural",
+     "G44.verb"
+    ],
+    "scene": "Друзья: встречи много раз за месяц",
+    "extraDistractors": [
+     "Мы никогда не встречаемся",
+     "Мы часто звоним"
+    ]
+   }
+  ]
+ },
+ "L-Z02-008": {
+  "word": "never",
+  "cases": [
+   {
+    "expected": "I never work",
+    "meaning": "Я никогда не работаю",
+    "wrong": "I sometimes work",
+    "wrongMeaning": "Я иногда работаю",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-001"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "График на выходных: ни разу не работаю",
+    "extraDistractors": [
+     "Я всегда работаю",
+     "Я никогда не отдыхаю"
+    ]
+   },
+   {
+    "expected": "I never drive",
+    "meaning": "Я никогда не вожу машину",
+    "wrong": "I often drive",
+    "wrongMeaning": "Я часто вожу машину",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-012"
+    ],
+    "grammar": [
+     "G22.base",
+     "G44.verb"
+    ],
+    "scene": "Транспортная привычка: не вожу ни разу",
+    "extraDistractors": [
+     "Я иногда вожу машину",
+     "Я никогда не хожу пешком"
+    ]
+   },
+   {
+    "expected": "We never eat breakfast",
+    "meaning": "Мы никогда не завтракаем",
+    "wrong": "We usually eat breakfast",
+    "wrongMeaning": "Мы обычно завтракаем",
+    "lexical": [
+     "L-A01-005",
+     "L-R01-016",
+     "L-K05-019"
+    ],
+    "grammar": [
+     "G22.plural",
+     "G44.verb",
+     "G18.zero"
+    ],
+    "scene": "Семейная привычка: нулевая частота завтрака",
+    "extraDistractors": [
+     "Мы иногда завтракаем",
+     "Мы никогда не ужинаем"
+    ]
+   }
+  ]
+ },
+ "L-K06-012": {
+  "word": "early",
+  "cases": [
+   {
+    "expected": "I arrive early",
+    "meaning": "Я прихожу рано",
+    "wrong": "I arrive late",
+    "wrongMeaning": "Я прихожу поздно",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-020"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Встреча: до назначенного времени",
+    "extraDistractors": [
+     "Я ухожу рано",
+     "Я прихожу вовремя"
+    ]
+   },
+   {
+    "expected": "I get up early",
+    "meaning": "Я встаю рано",
+    "wrong": "I get up late",
+    "wrongMeaning": "Я встаю поздно",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-023"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Будильник на раннее утро",
+    "extraDistractors": [
+     "Я ложусь спать рано",
+     "Я встаю в полдень"
+    ]
+   },
+   {
+    "expected": "We leave early",
+    "meaning": "Мы уходим рано",
+    "wrong": "We leave late",
+    "wrongMeaning": "Мы уходим поздно",
+    "lexical": [
+     "L-A01-005",
+     "L-K09-021"
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Выезд до привычного времени",
+    "extraDistractors": [
+     "Мы приезжаем рано",
+     "Мы уходим вовремя"
+    ]
+   }
+  ]
+ },
+ "L-K06-013": {
+  "word": "late",
+  "cases": [
+   {
+    "expected": "I arrive late",
+    "meaning": "Я прихожу поздно",
+    "wrong": "I arrive early",
+    "wrongMeaning": "Я прихожу рано",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-020"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Встреча: после назначенного времени",
+    "extraDistractors": [
+     "Я ухожу поздно",
+     "Я прихожу вовремя"
+    ]
+   },
+   {
+    "expected": "I go to bed late",
+    "meaning": "Я ложусь спать поздно",
+    "wrong": "I go to bed early",
+    "wrongMeaning": "Я ложусь спать рано",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-024"
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Поздний отход ко сну",
+    "extraDistractors": [
+     "Я встаю поздно",
+     "Я ложусь спать рано утром"
+    ]
+   },
+   {
+    "expected": "We leave late",
+    "meaning": "Мы уходим поздно",
+    "wrong": "We leave early",
+    "wrongMeaning": "Мы уходим рано",
+    "lexical": [
+     "L-A01-005",
+     "L-K09-021"
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Выезд позже обычного",
+    "extraDistractors": [
+     "Мы приезжаем поздно",
+     "Мы уходим вовремя"
+    ]
+   }
+  ]
+ },
+ "L-K10-009": {
+  "word": "now",
+  "cases": [
+   {
+    "expected": "I need it now",
+    "meaning": "Мне это нужно сейчас",
+    "wrong": "I need it later",
+    "wrongMeaning": "Мне это нужно позже",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-001",
+     "L-A07-005"
+    ],
+    "grammar": [
+     "G08.need",
+     "G33.it"
+    ],
+    "scene": "Текущий запрос: вещь нужна немедленно",
+    "extraDistractors": [
+     "Мне это нужно завтра",
+     "Мне это не нужно"
+    ]
+   },
+   {
+    "expected": "Call now",
+    "meaning": "Позвони сейчас",
+    "wrong": "Call later",
+    "wrongMeaning": "Позвони позже",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Просьба о немедленном звонке",
+    "extraDistractors": [
+     "Позвони завтра",
+     "Подожди сейчас"
+    ]
+   },
+   {
+    "expected": "Pay now",
+    "meaning": "Заплати сейчас",
+    "wrong": "Pay later",
+    "wrongMeaning": "Заплати позже",
+    "lexical": [
+     "L-K02-029"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Расчёт: оплата немедленно",
+    "extraDistractors": [
+     "Заплати завтра",
+     "Не плати"
+    ]
+   }
+  ]
+ },
+ "L-U02-018": {
+  "word": "later",
+  "cases": [
+   {
+    "expected": "Call later",
+    "meaning": "Позвони позже",
+    "wrong": "Call now",
+    "wrongMeaning": "Позвони сейчас",
+    "lexical": [
+     "L-K02-031"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Звонок отложен",
+    "extraDistractors": [
+     "Позвони раньше",
+     "Подожди сейчас"
+    ]
+   },
+   {
+    "expected": "Meet later",
+    "meaning": "Встреться позже",
+    "wrong": "Meet now",
+    "wrongMeaning": "Встреться сейчас",
+    "lexical": [
+     "L-K01-008"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Встреча переносится на более позднее время",
+    "extraDistractors": [
+     "Встреться раньше",
+     "Позвони позже"
+    ]
+   },
+   {
+    "expected": "Pay later",
+    "meaning": "Заплати позже",
+    "wrong": "Pay now",
+    "wrongMeaning": "Заплати сейчас",
+    "lexical": [
+     "L-K02-029"
+    ],
+    "grammar": [
+     "G34.positive"
+    ],
+    "scene": "Согласована отсрочка оплаты",
+    "extraDistractors": [
+     "Заплати раньше",
+     "Не плати вообще"
+    ]
+   }
+  ]
+ },
+
  "L-K12-019": {
   "word": "snow",
   "cases": [
@@ -10943,8 +12950,8 @@ export function makePriorityLexicalReference(source,map,route,model){
   if(!s||!l||s.headword!==r.word||l.forms[0]!==r.word||s.contexts.length!==3||r.cases.length!==3)throw Error('phrase source '+key);
   for(const ch of s.channels)for(let i=0;i<3;i++){
    const c=s.contexts[i],q=r.cases[i],next=r.cases[(i+1)%3],productive=ch==='S'||ch==='W';
-   const dependencies=[...q.lexical.map(id=>({id,modality:ch,form:L.get(id).forms[0]})),...(productive?q.grammar.map(id=>grammarDep(id,ch)):[])];
-   const chapter=Math.max(l.chapter,s.chapter,...q.lexical.map(id=>L.get(id).chapter),...q.grammar.map(id=>M.get(id).chapter));
+   const dependencies=[...q.lexical.map(d=>{const id=typeof d==='string'?d:d.id;return {id,modality:ch,form:typeof d==='string'?L.get(id).forms[0]:d.form};}),...(productive?q.grammar.map(id=>grammarDep(id,ch)):[])];
+   const chapter=Math.max(l.chapter,s.chapter,...q.lexical.map(d=>L.get(typeof d==='string'?d:d.id).chapter),...q.grammar.map(id=>M.get(id).chapter));
    const raw=[q.meaning,q.wrongMeaning,...q.extraDistractors];
    if(new Set(raw).size!==4)throw Error('ambiguous choice '+key);
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
