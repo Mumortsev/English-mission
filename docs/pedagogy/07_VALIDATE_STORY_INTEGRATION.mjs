@@ -69,22 +69,28 @@ function validate(s){
 function initial(s){return {world:Object.fromEntries(Object.entries(s.initialState).map(([k,v])=>[k,{value:v,via:'initial'}])),completed:[],evidence:[]};}
 function advance(t,state,event){
  if(state.completed.includes(t.id)||!t.requires.every(k=>Object.hasOwn(state.world,k)))return null;
- if(!['correct','incorrect','supported','unavailable','safe_cancel','safe_abstain','skip_bill'].includes(event.kind))return null;
+ if(!['correct','incorrect','supported','unavailable','restriction_unknown','safe_cancel','safe_abstain','skip_bill'].includes(event.kind))return null;
  if(event.kind==='incorrect'||event.kind==='unavailable'||event.resolved!==true)return structuredClone(state);
+ if(event.kind==='restriction_unknown'&&t.id!=='S-CAF-06')return null;
  if(event.kind==='safe_cancel'&&t.id!=='S-CAF-07')return null;
+ // A09 F05: unknown composition is a world state, never confirmation.
+ if(t.id==='S-CAF-06'&&event.kind!=='restriction_unknown'&&event.restrictionConfirmed!==true)return null;
+ // A new alternative must itself be confirmed compatible, even if the original
+ // ingredients were known. An unresolved alternative allows cancellation only.
+ if(t.id==='S-CAF-07'&&event.kind!=='safe_cancel'&&event.replacementConfirmed!==true)return null;
  if(event.kind==='safe_abstain'&&!t.branches.safeAbstention)return null;
  const canceled=state.world.foodReplacement?.via==='safe_cancel';
  if(t.id==='S-CAF-08'&&canceled&&event.kind!=='skip_bill')return null;
  if(event.kind==='skip_bill'&&!(t.id==='S-CAF-08'&&canceled))return null;
  const out=structuredClone(state);
- const value=event.kind==='safe_cancel'?'Заказ отменён; еда не заказана':event.kind==='skip_bill'?'Счёт отсутствует, оплата не совершалась':event.kind==='safe_abstain'?'Безопасный отказ от действия, медицинское действие отсутствует':t.result.value;
+ const value=event.kind==='restriction_unknown'?'Состав неизвестен, заказ не сделан':event.kind==='safe_cancel'?'Заказ отменён; еда не заказана':event.kind==='skip_bill'?'Счёт отсутствует, оплата не совершалась':event.kind==='safe_abstain'?'Безопасный отказ от действия, медицинское действие отсутствует':t.result.value;
  out.world[t.result.key]={value,via:event.kind};out.completed.push(t.id);return out;
 }
 const checks=[],report=validate(story);checks.push('all source chapter, episode, situation, language and reference identities preserved');
 const steps=story.chapters.flatMap(c=>c.episodes.flatMap(e=>e.steps)),core=story.chapters.filter(c=>!c.optional).flatMap(c=>c.episodes.flatMap(e=>e.steps));
 function run(list,mode){let state=initial(story);for(const t of list){
  if(mode==='support'){eq(advance(t,state,{kind:'incorrect',resolved:true}),state);eq(advance(t,state,{kind:'unavailable',resolved:true}),state);eq(advance(t,state,{kind:'supported',resolved:false}),state);}
- const next=advance(t,state,{kind:mode==='support'?'supported':'correct',resolved:true});assert(next&&next.completed.length===state.completed.length+1,t.id);assert.equal(advance(t,next,{kind:'correct',resolved:true}),null);state=next;
+ const next=advance(t,state,{kind:mode==='support'?'supported':'correct',resolved:true,restrictionConfirmed:true,replacementConfirmed:true});assert(next&&next.completed.length===state.completed.length+1,t.id);assert.equal(advance(t,next,{kind:'correct',resolved:true}),null);state=next;
  }return state;}
 for(const mode of ['correct','support']){const c=run(core,mode);assert(c.world.mainStoryComplete&&!c.world.extensionComplete);eq(c.completed.length,120);eq(c.evidence,[]);const a=run(steps,mode);assert(a.world.mainStoryComplete&&a.world.extensionComplete);eq(a.completed.length,128);eq(a.evidence,[]);}
 checks.push('main story and optional B1 reachable with completed independent or fully supported world actions, no evidence generated');
@@ -93,10 +99,30 @@ let state=initial(story);
 for(const t of core){
  let kind='correct';if(t.id==='S-CAF-07')kind='safe_cancel';if(t.id==='S-CAF-08'){assert.equal(advance(t,state,{kind:'correct',resolved:true}),null);kind='skip_bill';}
  if(t.branches.safeAbstention)kind='safe_abstain';
- state=advance(t,state,{kind,resolved:true});assert(state,t.id);
+ state=advance(t,state,{kind,resolved:true,restrictionConfirmed:true,replacementConfirmed:true});assert(state,t.id);
 }
 assert(state.world.mainStoryComplete);eq(state.world.foodResolution.via,'skip_bill');eq(state.world.foodResolution.value,'Счёт отсутствует, оплата не совершалась');eq(state.world.pharmacySafe.via,'safe_abstain');eq(state.evidence,[]);
 checks.push('cancellation and safe refusal reach main ending without fictitious bill or medical action');
+const restriction=core.find(t=>t.id==='S-CAF-06'),replacement=core.find(t=>t.id==='S-CAF-07'),bill=core.find(t=>t.id==='S-CAF-08');
+let beforeFood=initial(story);
+for(const t of core.slice(0,core.indexOf(restriction)))beforeFood=advance(t,beforeFood,{kind:'correct',resolved:true});
+assert(beforeFood);
+for(const kind of ['correct','supported']){
+ assert.equal(advance(restriction,beforeFood,{kind,resolved:true}),null);
+ const unknown=advance(restriction,beforeFood,{kind:'restriction_unknown',resolved:true});
+ eq(unknown.world.foodRestriction.value,'Состав неизвестен, заказ не сделан');
+ assert.equal(advance(replacement,unknown,{kind,resolved:true}),null);
+ const known=advance(restriction,beforeFood,{kind,resolved:true,restrictionConfirmed:true});
+ assert.equal(advance(replacement,known,{kind,resolved:true}),null);
+ const replaced=advance(replacement,unknown,{kind,resolved:true,replacementConfirmed:true});
+ assert(replaced&&replaced.world.foodReplacement);
+ assert(advance(bill,replaced,{kind,resolved:true}));
+ const canceled=advance(replacement,unknown,{kind:'safe_cancel',resolved:true});
+ assert.equal(advance(bill,canceled,{kind,resolved:true}),null);
+ assert(advance(bill,canceled,{kind:'skip_bill',resolved:true}));
+ eq(canceled.evidence,[]);
+}
+checks.push('A09 F05 unknown composition blocks unconfirmed replacement in both independent and supported routes; only confirmed alternative or cancellation can proceed');
 const negative=[];
 function reject(name,mutate){const copy=structuredClone(story);mutate(copy);assert.throws(()=>validate(copy));negative.push(name);}
 reject('missing source step',s=>s.chapters[0].episodes[0].steps.pop());
@@ -110,4 +136,4 @@ reject('B1 forced',s=>s.chapters[16].next='CH17');
 reject('assessment as story barrier',s=>s.chapters[16].assessment.anchors[0].storyRequired=true);
 reject('removed food cancellation',s=>delete s.chapters[13].episodes[0].steps[2].branches.priorCancellation);
 reject('lost exit',s=>s.exitPolicy.ids.pop());
-console.log(JSON.stringify({version:'0.43',scope:'educational_story_map_integration_only',...report,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.44',scope:'educational_story_map_integration_only',...report,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
