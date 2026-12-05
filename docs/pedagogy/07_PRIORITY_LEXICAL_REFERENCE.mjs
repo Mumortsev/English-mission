@@ -41328,6 +41328,7 @@ export function makeLexicalReferenceEvaluator(tasks,map,route,model){
   return t.phase!=='review'||s?.independentAt!=null&&at-s.independentAt>=DAY&&at>=s.dueAt;
  }
  function audio(id,p,at,cap,chapter){const t=entries.get(id);return eligible(t,p,at,cap,chapter)?t.delivery.audio:null;}
+ function audioSpec(id,p,at,cap,chapter){const t=entries.get(id);return eligible(t,p,at,cap,chapter)&&t.delivery.audio?{text:t.delivery.audio,...(t.delivery.pronunciation?{pronunciation:structuredClone(t.delivery.pronunciation)}:{})}:null;}
  function grade(id,input,identity,p,cap,chapter){
   const t=entries.get(id);if(!identity?.id||!identity?.attemptId||!Number.isFinite(identity.at)||!eligible(t,p,identity.at,cap,chapter))return null;
   if(input?.trustedAdapter!==true||input.presentedTaskId!==id||input.support!=='H0'||input.answerLeak||input.linguisticHint||input.copy||input.imitation||input.sameTrainingAnswer)return null;
@@ -41336,10 +41337,10 @@ export function makeLexicalReferenceEvaluator(tasks,map,route,model){
    if(ch==='R'||ch==='L'){
     const observed=input.stimulusId===t.delivery.stimulusId&&input.firstCommitted===true&&input.actualAction===true&&t.visible.choices.some(c=>c.id===input.selected);
     const delivered=ch==='R'?input.readingDisplayed===true:input.audioPlayed===true&&input.transcriptDisplayed!==true&&input.responseAfterAudio===true;
-    if(observed&&delivered){semantic=input.selected===k.choiceId?'correct':'incorrect';targetForm=semantic;}
+    if(observed&&delivered&&(!k.pronunciation||ch!=='L'||input.audioPronunciation===k.pronunciation.ipa)){semantic=input.selected===k.choiceId?'correct':'incorrect';targetForm=semantic;}
    }else{
     if(ch==='W'&&input.actualTyping===true)answer=norm(input.text);
-    if(ch==='S'&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
+    if(ch==='S'&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true&&(!k.pronunciation||input.pronunciationVerified===true))answer=norm(input.transcript);
     if(answer){
      if(k.accepted.some(x=>norm(x)===answer)){semantic='correct';const calendarWriting=ch==='W'&&/^L-C0[12]-/.test(t.target.id);const literal=String(input.text??'').normalize('NFKC').replace(/’/g,"'").trim();targetForm=calendarWriting&&!literal.includes(t.target.form)?'incorrect':'correct';}
      else if(k.meaningAlternatives.some(x=>norm(x)===answer)){semantic='correct';targetForm='incorrect';}
@@ -41348,7 +41349,8 @@ export function makeLexicalReferenceEvaluator(tasks,map,route,model){
     }
    }
   }
+  if(ch==='S'&&k.pronunciation&&semantic==='correct'&&input.targetPronunciation!==k.pronunciation.ipa)targetForm='incorrect';
   return {type:'evidence',schemaVersion:1,id:identity.id,attemptId:identity.attemptId,at:identity.at,itemId:id,contextKey:t.contextKey,factKey:t.factKey,targetId:t.target.id,form:t.target.form,modality:ch,phase:t.phase,fresh:true,support:'H0',verification:semantic==='unverified'?'unverified':'verified',semantic,targetForm,answerHidden:true,trustedAdapter:true,actualMode:t.delivery.mode,audioPlayed:input.audioPlayed===true,calibratedVerifier:input.calibratedVerifier===true};
  }
- return {tasks,view,eligible,audio,grade};
+ return {tasks,view,eligible,audio,audioSpec,grade};
 }
