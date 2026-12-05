@@ -65,6 +65,7 @@ const lateGrammarPlacement=verify('07_VALIDATE_LATE_GRAMMAR_PLACEMENT.mjs');
 const grammarReference=verify('07_VALIDATE_GRAMMAR_REFERENCE.mjs');
 const foundationReference=verify('07_VALIDATE_CH00_REFERENCE.mjs');
 const priorityLexical=verify('07_VALIDATE_PRIORITY_LEXICAL_REFERENCE.mjs');
+const storyIntegration=verify('07_VALIDATE_STORY_INTEGRATION.mjs');
 const componentComplete=componentTest.complete===true&&componentTest.sourceLateCasesResolved===report.counts.componentLaterCases&&componentTest.checks.includes('every source case respects the original readiness lower bound and existing route')&&componentTest.reviewedComponents===113&&componentTest.totalComponents===113&&componentTest.reviewedCases===339&&componentTest.totalCases===339&&componentTest.checks.includes('all 53 skills require every original component and retained observations')&&componentTest.checks.includes('six repair cases require ordered natural repair and a verified follow-up');
 const independent=d['06_ADAPTIVE_CONTRACT.json'].outcomes.filter(o=>o.credit==='independent');
 const approved=independent.filter(o=>{
@@ -87,6 +88,6 @@ const liveBlockers=report.blockers.map(b=>b.id==='B07-01'?{...b,reason:'Original
  reviewedFamilies:approved.length,requiredFamilies:independent.length,reviewedContracts:bank.contracts.length
 }:b.id==='B07-05'?{...b,status:phonologyComplete&&diagnosticComplete?'closed_author_design':'open',diagnosticAxes:8,diagnosticReferenceTasks:diagnosticTest.diagnostics,reviewedPhonologyCases:phonologyTest.reviewedPhonologyCases,reviewedPhonologyTargets:phonologyTest.reviewedTargets,reason:phonologyComplete&&diagnosticComplete?'All eight baseline axes and fifteen phonology targets have reference contracts, exact readiness, current-route checkpoints, unavailable-channel and delayed-transfer tests. Production calibration remains later-stage work.':'Diagnostic/phonology design acceptance incomplete.'}:b.id==='B07-06'?{...b,status:overlayComplete?'closed_author_design':'open',reviewedReferenceOverlayIds:overlayTest.reviewedOverlayIds,sourceCandidateIds:source.tasks.length,reason:overlayComplete?'All 45 source IDs activated in a compatible stage07 project registry; ordered positive/negative 06 replay, hidden branches, readiness and same-context freshness checked. Production registry and ASR are later-stage work.':'Reference registry acceptance incomplete.'}:b);
 const closed=liveBlockers.filter(b=>b.status==='closed_author_design').length;
-const live={version:'0.42-live',scope:'author_design_only',closedBlockers:closed,totalBlockers:liveBlockers.length,remainingBlockers:liveBlockers.length-closed,blockers:liveBlockers,stageAccepted:closed===liveBlockers.length,productionSpeechVerified:false};
+const live={version:'0.43-live',scope:'author_design_only',storyMap:storyIntegration,closedBlockers:closed,totalBlockers:liveBlockers.length,remainingBlockers:liveBlockers.length-closed,blockers:liveBlockers,stageAccepted:closed===liveBlockers.length,productionSpeechVerified:false};
 console.log(JSON.stringify(live,null,2));
 if(process.argv.includes('--require-accepted')&&!live.stageAccepted)process.exitCode=1;
