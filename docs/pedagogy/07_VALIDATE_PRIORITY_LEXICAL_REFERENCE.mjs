@@ -9,9 +9,9 @@ function check(n,f){f();checks.push(n)}
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
-check('exact existing 421 lexical keys, 1684 channel obligations and 1263 shared source facts',()=>{
- assert.equal(bank.tasks.length,5052);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,5052);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,421);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,1263);
+check('exact existing 475 lexical keys, 1848 channel obligations and 1425 shared source facts',()=>{
+ assert.equal(bank.tasks.length,5544);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,5544);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,475);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,1425);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
@@ -19,7 +19,7 @@ check('exact existing 421 lexical keys, 1684 channel obligations and 1263 shared
  assert(!t.dependencies.some(d=>d.id===t.target.id));function dep(d){const x=L.get(d.id)??M.get(d.id);assert(x.channels.includes(d.modality)&&t.chapter>=x.chapter);if(L.has(d.id))assert(x.forms.includes(d.form));else {assert(x.requiresAll.every(z=>d.prerequisites[z]?.id===z));Object.values(d.prerequisites).forEach(dep);}}t.dependencies.forEach(dep);
  const v=bank.view(t.id);assert(!('evaluator' in v)&&!('delivery' in v));
  if(t.target.modality==='L'||t.target.modality==='S'||t.target.modality==='W')assert(!JSON.stringify(v).toLowerCase().includes(t.evaluator.expected.toLowerCase()),t.id);
- if(t.target.modality==='R'||t.target.modality==='L'){const c=t.visible.choices.find(x=>x.id===t.evaluator.choiceId);assert(c);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item===c.item));assert(t.visible.choices.some(x=>x.owner===c.owner&&x.item!==c.item));assert.equal(t.visible.choices.length,4);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item!==c.item));for(const row of t.visible.choices){assert.equal(t.visible.choices.filter(x=>x.owner===row.owner).length,2);assert.equal(t.visible.choices.filter(x=>x.item===row.item).length,2);}}
+ if(t.target.modality==='R'||t.target.modality==='L'){const c=t.visible.choices.find(x=>x.id===t.evaluator.choiceId);assert(c);if(t.lexicalTransfer==='fixed_unit_context_only'){assert.equal(t.visible.choices.length,4);assert.equal(new Set(t.visible.choices.map(x=>x.item)).size,4);assert.equal(t.evaluator.expected,t.target.form);continue;}assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item===c.item));assert(t.visible.choices.some(x=>x.owner===c.owner&&x.item!==c.item));assert.equal(t.visible.choices.length,4);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item!==c.item));for(const row of t.visible.choices){assert.equal(t.visible.choices.filter(x=>x.owner===row.owner).length,2);assert.equal(t.visible.choices.filter(x=>x.item===row.item).length,2);}}
  }
  for(const [key,prefix,dep] of [['L-K07-007','on the','L-A06-002'],['L-K07-008','on the','L-A06-002'],['L-K07-009','on the','L-A06-002'],['L-K12-034','in the','L-A06-001'],['L-U03-045','in the','L-A06-001']]){
  const ts=bank.tasks.filter(x=>x.target.id===key&&x.id.endsWith('-1'));assert.equal(ts.length,4);for(const q of ts){assert(q.evaluator.expected.startsWith(prefix+' '));assert(q.dependencies.some(x=>x.id===dep&&x.modality===q.target.modality));}
@@ -34,9 +34,9 @@ check('exact existing 421 lexical keys, 1684 channel obligations and 1263 shared
   assert(q.dependencies.some(d=>d.form&&q.evaluator.expected.endsWith(' '+d.form)&&d.id!==q.target.id));
   if(q.visible.choices)assert(q.visible.choices.every(c=>c.item.includes('Объект: ')));
  }
- assert.equal(groups.size,1684);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+ assert.equal(groups.size,1848);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
-check('all 1684 obligations replay independent and delayed retained through stage06',()=>{
+check('all 1848 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
  const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -47,7 +47,7 @@ check('all 1684 obligations replay independent and delayed retained through stag
 check('exact owner and object, no answer leaks, actual channel, independent observations and distinct meaning/form',()=>{
  for(const t of bank.tasks.filter(t=>t.phase==='independent')){
  const p=seed(t,model.profileAt([],now),now),good=fixture(t);
- assert(!bank.eligible(t,model.profileAt([],now),now,cap,t.chapter));assert(!bank.eligible(t,p,now,cap,t.chapter-1));
+ if(t.dependencies.length)assert(!bank.eligible(t,model.profileAt([],now),now,cap,t.chapter));else assert.equal(t.lexicalTransfer,'fixed_unit_context_only');assert(!bank.eligible(t,p,now,cap,t.chapter-1));
  for(const patch of [{support:'H3'},{trustedAdapter:false},{presentedTaskId:'wrong'},{answerLeak:true},{copy:true},{imitation:true},{sameTrainingAnswer:true}])assert.equal(grade(t,p,now,{...good,...patch}),null,t.id);
  if(t.target.modality==='R'||t.target.modality==='L'){
   for(const c of t.visible.choices.filter(x=>x.id!==t.evaluator.choiceId))assert.equal(model.classify(grade(t,p,now,{...good,selected:c.id})),'incorrect',t.id);
@@ -64,4 +64,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.56',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.57',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
