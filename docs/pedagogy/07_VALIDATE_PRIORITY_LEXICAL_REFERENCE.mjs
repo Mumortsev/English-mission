@@ -77,7 +77,7 @@ check('final contextual batch: original IDs, exact base form, receptive relative
 });
 check('search and hurt use the exact uninflected target in licensed constructions',()=>{
  const keys=new Set(["L-U01-029","L-E06-001"]), ts=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(ts.length,24);
- for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.evaluator.expected.toLowerCase().split(/\\W+/).includes(t.target.form));if(t.target.id==='L-U01-029'){assert(t.evaluator.expected.startsWith('Search for '));assert(!t.dependencies.some(d=>['L-U06-003','L-B01-001'].includes(d.id)));}else{assert(t.evaluator.expected.startsWith('Does your ')&&t.evaluator.expected.endsWith(' hurt?'));assert(t.dependencies.some(d=>d.id==='L-A08-001'&&d.form==='does'));if(['S','W'].includes(t.target.modality))assert(t.dependencies.some(d=>d.id==='G27.question'));}}
+ for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.evaluator.expected.toLowerCase().split(/\W+/).includes(t.target.form));if(t.target.id==='L-U01-029'){assert(t.evaluator.expected.startsWith('Search for '));assert(!t.dependencies.some(d=>['L-U06-003','L-B01-001'].includes(d.id)));}else{assert(t.evaluator.expected.startsWith('Does your ')&&t.evaluator.expected.endsWith(' hurt?'));assert(t.dependencies.some(d=>d.id==='L-A08-001'&&d.form==='does'));if(['S','W'].includes(t.target.modality))assert(t.dependencies.some(d=>d.id==='G27.question'));}}
 });
 check('calendar names and ordinal positions retain original lexical identity and written capitalization',()=>{
  const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&t.lexicalTransfer==='explicit_phrase_context');
