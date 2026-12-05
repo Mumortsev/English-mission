@@ -34,7 +34,7 @@ check('exact original 286 forms and 1144 source channel obligations; original ta
   const k=model.key(t.target.id,t.target.modality,t.target.form);(groups.get(k)??groups.set(k,[]).get(k)).push(t);
  }
  assert.equal(groups.size,1144);
- const held=bank.tasks.filter(t=>!t.authorValidated);assert.equal(held.length,12);assert(held.every(t=>t.target.id==='L-C03-002'&&!t.fresh&&t.hold));
+ assert(bank.tasks.every(t=>t.authorValidated&&t.fresh&&!t.hold));
 });
 check('distinct actual group or quantity facts and context; no reused source teaching phrase; protected answers',()=>{
  for(const a of groups.values()){
@@ -48,7 +48,9 @@ check('distinct actual group or quantity facts and context; no reused source tea
    if(ch==='L'||ch==='S'||ch==='W')assert(!JSON.stringify(v).toLowerCase().includes(k.expected.toLowerCase()),t.id);
    if(ch==='R'||ch==='L'){
     assert(t.visible.choices.length>=3&&t.visible.choices.some(c=>c.id===k.choiceId));
-    if(['money_value','individual_coins'].includes(k.fact.rule)){
+    if(t.target.id==='L-C03-002'){
+     const selected=t.visible.choices.find(c=>c.id===k.choiceId);assert(selected.label.startsWith(String(k.fact.quantity*15)+' минут'));assert(k.expected.endsWith(' quarters of an hour'));assert(t.visible.choices.some(c=>c.id!==k.choiceId&&c.label.startsWith(String(k.fact.quantity)+' полных часа')));assert(t.dependencies.some(d=>d.id==='L-R02-005'&&d.form==='of'));
+    }else if(['money_value','individual_coins'].includes(k.fact.rule)){
      const selected=t.visible.choices.find(c=>c.id===k.choiceId);assert(selected.label.includes(String(k.fact.quantity)));
      assert(t.visible.choices.some(c=>c.id!==k.choiceId&&c.label.includes(String(k.fact.quantity))),t.id+' wrong kind contrast');
     }else{
@@ -60,9 +62,9 @@ check('distinct actual group or quantity facts and context; no reused source tea
   }
   approved.push(a[0]);
  }
- assert.equal(approved.length,1140);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,bank.tasks.length);
+ assert.equal(approved.length,1144);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,bank.tasks.length);
 });
-check('all 1140 reviewed plural form-channel obligations replay two fresh independent and one delayed observation through actual 06',()=>{
+check('all 1144 reviewed plural form-channel obligations replay two fresh independent and one delayed observation through actual 06',()=>{
  for(const a of groups.values()){
   const [x,y,z]=a;if(!x.authorValidated)continue;
   const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
