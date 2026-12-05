@@ -3862,7 +3862,7 @@ const explicitPhraseReviews={
     "wrongMeaning": "каждую пятницу (день №5)",
     "extraDistractors": [
      "каждую субботу (день №6)",
-     "каждый воскресенье (день №7)"
+     "каждое воскресенье (день №7)"
     ],
     "lexical": [
      "L-K11-002"
@@ -3898,7 +3898,7 @@ const explicitPhraseReviews={
     "wrongMeaning": "в эту пятницу (колонка 5)",
     "extraDistractors": [
      "в эту субботу (колонка 6)",
-     "в этот воскресенье (колонка 7)"
+     "в это воскресенье (колонка 7)"
     ],
     "lexical": [
      "L-A02-001"
@@ -3921,7 +3921,7 @@ const explicitPhraseReviews={
     "wrong": "every Saturday",
     "wrongMeaning": "каждую субботу (день №6)",
     "extraDistractors": [
-     "каждый воскресенье (день №7)",
+     "каждое воскресенье (день №7)",
      "каждый понедельник (день №1)"
     ],
     "lexical": [
@@ -3957,7 +3957,7 @@ const explicitPhraseReviews={
     "wrong": "this Saturday",
     "wrongMeaning": "в эту субботу (колонка 6)",
     "extraDistractors": [
-     "в этот воскресенье (колонка 7)",
+     "в это воскресенье (колонка 7)",
      "в этот понедельник (колонка 1)"
     ],
     "lexical": [
@@ -3979,7 +3979,7 @@ const explicitPhraseReviews={
     "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
     "meaning": "каждую субботу (день №6)",
     "wrong": "every Sunday",
-    "wrongMeaning": "каждый воскресенье (день №7)",
+    "wrongMeaning": "каждое воскресенье (день №7)",
     "extraDistractors": [
      "каждый понедельник (день №1)",
      "каждый вторник (день №2)"
@@ -4015,7 +4015,7 @@ const explicitPhraseReviews={
     "scene": "Календарь текущей недели: понедельник в первой колонке",
     "meaning": "в эту субботу (колонка 6)",
     "wrong": "this Sunday",
-    "wrongMeaning": "в этот воскресенье (колонка 7)",
+    "wrongMeaning": "в это воскресенье (колонка 7)",
     "extraDistractors": [
      "в этот понедельник (колонка 1)",
      "в этот вторник (колонка 2)"
@@ -4037,7 +4037,7 @@ const explicitPhraseReviews={
    {
     "expected": "every Sunday",
     "scene": "Повторяющееся недельное расписание: неделя начинается с понедельника",
-    "meaning": "каждый воскресенье (день №7)",
+    "meaning": "каждое воскресенье (день №7)",
     "wrong": "every Monday",
     "wrongMeaning": "каждый понедельник (день №1)",
     "extraDistractors": [
@@ -4073,7 +4073,7 @@ const explicitPhraseReviews={
    {
     "expected": "this Sunday",
     "scene": "Календарь текущей недели: понедельник в первой колонке",
-    "meaning": "в этот воскресенье (колонка 7)",
+    "meaning": "в это воскресенье (колонка 7)",
     "wrong": "this Monday",
     "wrongMeaning": "в этот понедельник (колонка 1)",
     "extraDistractors": [
