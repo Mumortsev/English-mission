@@ -66,7 +66,7 @@ export function makeGrammarReference(early,later,map,route,model){
   const g=M.get(id);if(!g.channels.includes(ch))throw Error(id);
   const deps=[];for(const [key,form] of info.lex)addLex(deps,key,form,ch);
   for(const z of [...new Set([...g.requiresAll,...(g.requiresAny[0]??[]),...(info.extraGrammar??[])])])deps.push(dep(z,ch));
-  const chapter=Math.max(g.chapter,sourceMinimum,...deps.map(d=>L.get(d.id)?.chapter??M.get(d.id)?.chapter??0));
+  const chapter=Math.max(g.chapter,sourceMinimum,info.floor??0,...deps.map(d=>L.get(d.id)?.chapter??M.get(d.id)?.chapter??0));
   const sample=i%3,phase=sample===2?'review':'independent';
   const factKey='G07-fact:'+id+':'+info.fact,contextKey='G07-context:'+id+':'+ch+':'+info.context;
   if(!info.prompt||!info.expected||!info.fact)throw Error('missing semantic contract '+source);
@@ -123,6 +123,63 @@ export function makeGrammarReference(early,later,map,route,model){
     wrong:[subject+' is '+other+' '+word],
     lex:[[near?'L-A02-001':'L-A02-002',subject.toLowerCase()],['L-A01-007','is'],[near?'L-P06-003':'L-P06-004',owner],[key,word]],
     checkpoint,storyStep
+   });
+  }
+ }
+
+
+ // Existing G07-G09 rows: review article/ownership/need contrasts in the actual packing,
+ // check-in, city and shopping route. No additional source IDs or mandatory story screens.
+ const nouns={
+ key:['L-P04-004','ключ'],book:['L-P04-005','книга'],passport:['L-P04-003','паспорт'],
+ wallet:['L-P05-002','кошелёк'],suitcase:['L-P05-001','чемодан'],shirt:['L-P05-004','рубашка'],
+ ticket:['L-P01-003','билет'],bag:['L-P04-002','сумка'],phone:['L-P04-001','телефон'],
+ charger:['L-P05-003','зарядное устройство'],address:['L-K01-002','адрес'],
+ exit:['L-A04-009','выход'],orange:['L-R01-009','апельсин'],egg:['L-K05-008','яйцо'],
+ hour:['L-A04-011','час'],airport:['L-A04-001','аэропорт'],answer:['L-K02-018','ответ']
+ };
+ const reviewedArticlePossession={
+  'G07.a':['key','book','passport','wallet','suitcase','shirt'],
+  'G07.an':['exit','address','answer','egg','hour','airport'],
+  'G08.need':['key','book','charger','wallet','suitcase','shirt'],
+  'G08.have':['book','charger','wallet','suitcase','shirt','ticket'],
+  'G08.want':['passport','wallet','suitcase','shirt','ticket','charger'],
+  'G09.need':['book','passport','wallet','suitcase','shirt','charger'],
+  'G09.have':['passport','wallet','suitcase','shirt','charger','bag'],
+  'G09.want':['wallet','suitcase','shirt','charger','book','phone']
+ };
+ const slots=[
+  [2,'CH02-E1','S-PKG-03','Сверка вещей перед вылетом'],
+  [2,'CH02-E1','S-PKG-04','Отдельная карточка содержимого чемодана'],
+  [2,'CH02-E4','S-AIR-07','Новая сверка личных вещей после прилёта'],
+  [2,'CH02-E1','S-PKG-03','Сообщение помощнику перед сбором вещей'],
+  [2,'CH02-E2','S-AIR-02','Письменное уточнение на стойке'],
+  [2,'CH02-E4','S-AIR-07','Новое сообщение о вещах после перелёта']
+ ];
+ const anSlots=[
+  [2,'CH02-E3','S-AIR-04','На табло ищешь один выход, ещё не конкретный'],
+  [6,'CH06-E1','S-CTY-01','На карте ищешь один адрес, ещё не конкретный'],
+  [6,'CH06-E2','S-CTY-04','При уточнении маршрута нужен один ответ, ещё не конкретный'],
+  [7,'CH07-E1','S-SHP-01','В карточке покупки указана одна единица продукта'],
+  [11,'CH11-E3','S-TIM-03','В ежедневнике отмечена длительность в один час'],
+  [11,'CH11-E4','S-IND-02','В новой поездке нужно обозначить один аэропорт, ещё не конкретный']
+ ];
+ for(const [id,words] of Object.entries(reviewedArticlePossession)){
+  for(let i=0;i<6;i++){
+   const ch=i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1));if(!source)throw Error(id);
+   const word=words[i],[key,ru]=nouns[word],isArticle=id.startsWith('G07.'),poss=id.startsWith('G08.'),verb=isArticle?null:id.split('.')[1],det=id==='G07.an'?'an':poss?'my':'a';
+   const [floor,checkpoint,storyStep,scene]=id==='G07.an'?anSlots[i]:slots[i];
+   const expected=[...(isArticle?[]:['I',verb]),det,word].join(' ');
+   const [detKey,verbKey]=[det==='an'?'L-A02-006':det==='a'?'L-A02-005':'L-P06-003',verb==='need'?'L-P07-001':verb==='have'?'L-P07-002':'L-P07-003'];
+   const action=isArticle?'Назови один неопределённый предмет или единицу с неопределённым артиклем.':verb==='need'?'Сообщи о необходимости':verb==='have'?'Сообщи о наличии':'Сообщи о желании получить';
+   const prompt=scene+'. '+action+(isArticle?'':poss?' именно своей вещи.':' одного неопределённого предмета, не уже известной вещи.')+' '+(ch==='S'?'Скажи':'Напиши')+' по-английски. Предмет или единица: '+ru+'.';
+   const wrongWord=det==='an'?(word==='exit'?'answer':'exit'):(word==='key'?'book':'key');
+   add(id,ch,i,source.id,source.minimumChapter,{
+    floor,checkpoint,storyStep,prompt,context:checkpoint+' / '+storyStep+' / '+(ch==='S'?'разговор':'сообщение')+' / '+word,
+    fact:(verb??'one')+'|'+det+'|'+word,expected,
+    alternatives:isArticle?[word,'one '+word]:[[ 'I',verb,word].join(' ')],
+    wrong:[[...(isArticle?[]:['I',verb]),det,wrongWord].join(' ')],
+    lex:[...(isArticle?[]:[['L-P06-001','I'],[verbKey,verb]]),[detKey,det],[key,word]]
    });
   }
  }
