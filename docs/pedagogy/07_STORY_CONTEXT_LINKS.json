@@ -2,7 +2,7 @@
   "version": "0.44",
   "scope": "Supported contextual application in existing story only, no new mandatory action, no independent credit; introduction position and original channel/form requirements unchanged.",
   "source": "07_STORY_INTEGRATION.json + 07_CAMPAIGN_MAP.json",
-  "policy": "Use the indicated existing step as a context for supported preparation or review when needed. Never require every listed word in one scene, never infer evidence, never teach a later form early. A09 and 06 remain authoritative; unlinked targets retain original source context pending individual review.",
+  "policy": "Use the indicated existing step as a context for supported preparation or review when needed. Never require every listed word in one scene, never infer evidence, never teach a later form early. A09 and 06 remain authoritative; unlinked targets retain original source context pending individual review. Grammar rows preserve exact source channels and scope, and use the original 02 example only as source trace, never a fresh probe.",
   "counts": {
     "sourceContextOnlyLexical": 664,
     "linked": 664,
@@ -5552,5 +5552,2594 @@
       ]
     }
   ],
-  "pendingBySourceContext": {}
+  "pendingBySourceContext": {},
+  "grammarGroups": [
+    {
+      "episode": "CH01-E2",
+      "step": "S-TIM-01",
+      "cue": "Тысячи в числовых данных поездки.",
+      "targets": [
+        {
+          "id": "F07.thousand",
+          "introductionEpisode": "CH01-E2",
+          "sourcePurpose": "Назвать телефон и прочитать цену",
+          "sourceExample": "Two thousand.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH02-E1",
+      "step": "S-PKG-03",
+      "cue": "Удалённая вещь и потребность в предмете при сборах.",
+      "targets": [
+        {
+          "id": "G06.that",
+          "introductionEpisode": "CH02-E1",
+          "sourcePurpose": "Опознать ближний/дальний предмет",
+          "sourceExample": "That is your phone.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G09.want",
+          "introductionEpisode": "CH02-E1",
+          "sourcePurpose": "Запросить предмет или услугу",
+          "sourceExample": "I want a ticket.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Описание группы вымышленных пассажиров.",
+      "targets": [
+        {
+          "id": "G05.they",
+          "introductionEpisode": "CH02-E2",
+          "sourcePurpose": "Описать местонахождение группы",
+          "sourceExample": "They are here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH03-E2",
+      "step": "S-TAX-03",
+      "cue": "Состояние и готовность участников, отрицательные и короткие ответы при сверке поездки.",
+      "targets": [
+        {
+          "id": "G10.is",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Сообщить отсутствие или состояние",
+          "sourceExample": "He isn't here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G10.are",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Сообщить отсутствие или состояние",
+          "sourceExample": "You aren't ready.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G11.am",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Уточнить состояние",
+          "sourceExample": "Am I ready?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G12.nois",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Подтвердить отсутствие",
+          "sourceExample": "No, he isn't.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G12.noare",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Подтвердить отсутствие",
+          "sourceExample": "No, you aren't.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E3",
+      "step": "S-TAX-08",
+      "cue": "Местоположение потерянной вещи под другой вещью.",
+      "targets": [
+        {
+          "id": "G15.under",
+          "introductionEpisode": "CH03-E1",
+          "sourcePurpose": "Указать местонахождение",
+          "sourceExample": "Under my bag.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH04-E1",
+      "step": "S-HOT-01",
+      "cue": "Группа гостей и принадлежность номера/ключа.",
+      "targets": [
+        {
+          "id": "G16.irreg",
+          "introductionEpisode": "CH04-E1",
+          "sourcePurpose": "Посчитать предметы",
+          "sourceExample": "Children.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G19.our",
+          "introductionEpisode": "CH04-E1",
+          "sourcePurpose": "Уточнить принадлежность",
+          "sourceExample": "Our room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G19.their",
+          "introductionEpisode": "CH04-E1",
+          "sourcePurpose": "Уточнить принадлежность",
+          "sourceExample": "Their room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH04-E1",
+      "step": "S-HOT-02",
+      "cue": "Удалённые ключи/вещи и принадлежность элемента помещению.",
+      "targets": [
+        {
+          "id": "G17.those",
+          "introductionEpisode": "CH04-E1",
+          "sourcePurpose": "Опознать несколько предметов",
+          "sourceExample": "Those are your bags.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G19.its",
+          "introductionEpisode": "CH04-E1",
+          "sourcePurpose": "Уточнить принадлежность",
+          "sourceExample": "Its door.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E2",
+      "step": "S-PKG-08",
+      "cue": "Принадлежность человеку при путанице вещей.",
+      "targets": [
+        {
+          "id": "G20.s",
+          "introductionEpisode": "CH04-E2",
+          "sourcePurpose": "Назвать владельца",
+          "sourceExample": "Anna's bag.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-04",
+      "cue": "Факты, отрицание, вопрос и короткий ответ о проживании/работе персонажей.",
+      "targets": [
+        {
+          "id": "G22.plural",
+          "introductionEpisode": "CH04-E2",
+          "sourcePurpose": "Рассказать базовый факт",
+          "sourceExample": "We work here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G24.plural",
+          "introductionEpisode": "CH05-E1",
+          "sourcePurpose": "Отказаться от ненужного",
+          "sourceExample": "We don't work here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G25.doesnt",
+          "introductionEpisode": "CH05-E1",
+          "sourcePurpose": "Отрицать факт о другом",
+          "sourceExample": "She doesn't work here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G26.plural",
+          "introductionEpisode": "CH05-E1",
+          "sourcePurpose": "Уточнить потребность",
+          "sourceExample": "Do they work here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G27.short",
+          "introductionEpisode": "CH05-E1",
+          "sourcePurpose": "Узнать факт о другом",
+          "sourceExample": "No, she doesn't.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Повседневные действия другого человека, точные формы глаголов третьего лица.",
+      "targets": [
+        {
+          "id": "G23.es",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Рассказать о другом человеке",
+          "sourceExample": "He watches TV.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G23.ies",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Рассказать о другом человеке",
+          "sourceExample": "She studies.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G23.has",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Рассказать о другом человеке",
+          "sourceExample": "He has my ticket.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G23.goes",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Рассказать о другом человеке",
+          "sourceExample": "He goes home.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G23.does",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Рассказать о другом человеке",
+          "sourceExample": "He does homework.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-04",
+      "cue": "Где живёт/работает персонаж и что ему нужно.",
+      "targets": [
+        {
+          "id": "G29.where",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Узнать сведения о третьем лице",
+          "sourceExample": "Where does she work?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G29.what",
+          "introductionEpisode": "CH05-E2",
+          "sourcePurpose": "Узнать сведения о третьем лице",
+          "sourceExample": "What does he need?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH06-E2",
+      "step": "S-CTY-04",
+      "cue": "Указание адресата/лица в поддержанном объяснении дороги.",
+      "targets": [
+        {
+          "id": "G33.him",
+          "introductionEpisode": "CH06-E1",
+          "sourcePurpose": "Уточнить адресата действия",
+          "sourceExample": "I know him.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G33.her",
+          "introductionEpisode": "CH06-E1",
+          "sourcePurpose": "Уточнить адресата действия",
+          "sourceExample": "I know her.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G33.them",
+          "introductionEpisode": "CH06-E1",
+          "sourcePurpose": "Уточнить адресата действия",
+          "sourceExample": "I know them.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E2",
+      "step": "S-HOM-01",
+      "cue": "Наличие нескольких предметов жилья.",
+      "targets": [
+        {
+          "id": "G35.plural",
+          "introductionEpisode": "CH06-E2",
+          "sourcePurpose": "Описать наличие предметов",
+          "sourceExample": "There are two chairs.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E2",
+      "step": "S-HOM-02",
+      "cue": "Вопрос о наличии и отрицание наличия одного или нескольких предметов.",
+      "targets": [
+        {
+          "id": "G36.areq",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Узнать наличие услуги",
+          "sourceExample": "Are there two beds?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G36.isnot",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Узнать наличие услуги",
+          "sourceExample": "There isn't a lift.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G36.arenot",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Узнать наличие услуги",
+          "sourceExample": "There aren't two beds.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E3",
+      "step": "S-SHP-06",
+      "cue": "Отсутствие продукта и количества счётных/несчётных объектов.",
+      "targets": [
+        {
+          "id": "G38.anyneg",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Проверить наличие еды/воды",
+          "sourceExample": "I don't have any water.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G40.many",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Узнать количество",
+          "sourceExample": "How many bags?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G40.much",
+          "introductionEpisode": "CH07-E1",
+          "sourcePurpose": "Узнать количество",
+          "sourceExample": "How much water?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "Чтение часов при настройке будильника.",
+      "targets": [
+        {
+          "id": "G42.past",
+          "introductionEpisode": "CH07-E2",
+          "sourcePurpose": "Прочитать время и поставить будильник",
+          "sourceExample": "Half past six.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G42.to",
+          "introductionEpisode": "CH07-E2",
+          "sourcePurpose": "Прочитать время и поставить будильник",
+          "sourceExample": "Quarter to six.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Положение напротив и между ориентирами.",
+      "targets": [
+        {
+          "id": "G45.opposite",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Спросить и понять дорогу",
+          "sourceExample": "Opposite the hotel.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G45.between",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Спросить и понять дорогу",
+          "sourceExample": "Between the bank and the hotel.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-03",
+      "cue": "Текущее действие, единственное/множественное число, окончания -ing и отрицание.",
+      "targets": [
+        {
+          "id": "G46.sing",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Сообщить, что происходит сейчас",
+          "sourceExample": "He is waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G46.plural",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Сообщить, что происходит сейчас",
+          "sourceExample": "They are working.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G46.drop-e",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Сообщить, что происходит сейчас",
+          "sourceExample": "Making.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G46.double",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Сообщить, что происходит сейчас",
+          "sourceExample": "Sitting.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G47.negative",
+          "introductionEpisode": "CH08-E1",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "I'm not waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH11-E3",
+      "step": "S-TIM-04",
+      "cue": "Месяц в календарной дате.",
+      "targets": [
+        {
+          "id": "G43.in",
+          "introductionEpisode": "CH08-E2",
+          "sourcePurpose": "Понять дату и время билета",
+          "sourceExample": "In May.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Частотность и порядок слов с be.",
+      "targets": [
+        {
+          "id": "G44.be",
+          "introductionEpisode": "CH08-E2",
+          "sourcePurpose": "Рассказать о привычках",
+          "sourceExample": "He is always here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-01",
+      "cue": "Происхождение героя/персонажа, идентификация человека.",
+      "targets": [
+        {
+          "id": "G03.origin",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Назвать себя и узнать собеседника",
+          "sourceExample": "I'm from Russia.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G13.who",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Уточнить имя",
+          "sourceExample": "Who is that?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-03",
+      "cue": "Короткие ответы, сокращения be и подтверждение/отрицание состояния.",
+      "targets": [
+        {
+          "id": "G47.short",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "Yes, I am.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G05.short",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Описать местонахождение группы",
+          "sourceExample": "We're ready.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G04.short",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Указать человека, распознать погоду как готовый контекст",
+          "sourceExample": "She's ready.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G11.yesis",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Уточнить состояние",
+          "sourceExample": "Yes, he is.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G11.yesare",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Уточнить состояние",
+          "sourceExample": "Yes, they are.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G12.nothey",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Подтвердить отсутствие",
+          "sourceExample": "No, they aren't.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Привычное и текущее действие, время начала и способ добраться.",
+      "targets": [
+        {
+          "id": "G48.contrast",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Различить привычку и текущий момент",
+          "sourceExample": "I work here. / I'm working now.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G28.when",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "When do you work?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G28.how",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "How do you get there?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E1",
+      "step": "S-SOC-04",
+      "cue": "Вопрос о возможности/умении и короткий ответ.",
+      "targets": [
+        {
+          "id": "G30.q",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Сообщить возможность",
+          "sourceExample": "Can you swim?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G30.answer",
+          "introductionEpisode": "CH09-E1",
+          "sourcePurpose": "Сообщить возможность",
+          "sourceExample": "Yes, I can.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH09-E2",
+      "step": "S-HOM-03",
+      "cue": "Сравнение вариантов жилья.",
+      "targets": [
+        {
+          "id": "G49.more",
+          "introductionEpisode": "CH09-E2",
+          "sourcePurpose": "Сравнить две вещи",
+          "sourceExample": "The room is more expensive than the other room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G49.better",
+          "introductionEpisode": "CH09-E2",
+          "sourcePurpose": "Сравнить две вещи",
+          "sourceExample": "This room is better.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E2",
+      "step": "S-PKG-08",
+      "cue": "Местоположение нескольких вещей при путанице.",
+      "targets": [
+        {
+          "id": "G14.plural",
+          "introductionEpisode": "CH09-E2",
+          "sourcePurpose": "Спросить, где вещь",
+          "sourceExample": "Where are my keys?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH10-E1",
+      "step": "S-WRK-02",
+      "cue": "Время начала смены по часам.",
+      "targets": [
+        {
+          "id": "G42.quarterpast",
+          "introductionEpisode": "CH10-E1",
+          "sourcePurpose": "Прочитать время и поставить будильник",
+          "sourceExample": "Quarter past six.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH10-E2",
+      "step": "S-WRK-03",
+      "cue": "Множественное число сотрудников и объектов; irregular men/women, -ies в подходящем объекте.",
+      "targets": [
+        {
+          "id": "G16.y",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Посчитать предметы",
+          "sourceExample": "Cities.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G16.men",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Посчитать предметы",
+          "sourceExample": "Two men.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G16.women",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Посчитать предметы",
+          "sourceExample": "Two women.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Общие предпочтения с нулевым артиклем.",
+      "targets": [
+        {
+          "id": "G18.zero",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Уточнить конкретную вещь",
+          "sourceExample": "I like tea.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G18.zeroplural",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Уточнить конкретную вещь",
+          "sourceExample": "I like apples.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E3",
+      "step": "S-SHP-06",
+      "cue": "Наличие или отсутствие предметов и продуктов.",
+      "targets": [
+        {
+          "id": "G38.someplural",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Проверить наличие еды/воды",
+          "sourceExample": "I have some apples.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G38.anypluralneg",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Проверить наличие еды/воды",
+          "sourceExample": "I don't have any tickets.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH10-E2",
+      "step": "S-WRK-05",
+      "cue": "Уточнение текущего действия коллеги, вопрос и отрицание.",
+      "targets": [
+        {
+          "id": "G47.otherq",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "Is she waiting?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G47.otherneg",
+          "introductionEpisode": "CH10-E2",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "She isn't waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH11-E1",
+      "step": "S-TKT-05",
+      "cue": "Альтернативы и выбор нужного билета.",
+      "targets": [
+        {
+          "id": "G71.or",
+          "introductionEpisode": "CH11-E1",
+          "sourcePurpose": "Объединить сведения и альтернативы",
+          "sourceExample": "Tea or coffee?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G13.which",
+          "introductionEpisode": "CH11-E1",
+          "sourcePurpose": "Уточнить имя",
+          "sourceExample": "Which bus?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "AM/PM, полдень и полночь на часах.",
+      "targets": [
+        {
+          "id": "G42.ampm",
+          "introductionEpisode": "CH11-E1",
+          "sourcePurpose": "Прочитать время и поставить будильник",
+          "sourceExample": "8 a.m. = 08:00",
+          "channels": [
+            "R",
+            "L"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G42.noon",
+          "introductionEpisode": "CH11-E1",
+          "sourcePurpose": "Прочитать время и поставить будильник",
+          "sourceExample": "Noon = 12:00 / midnight = 00:00",
+          "channels": [
+            "R",
+            "L"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E1",
+      "step": "S-CAF-06",
+      "cue": "Отрицание наличия несчётного ингредиента только после проверки состава.",
+      "targets": [
+        {
+          "id": "G36.massneg",
+          "introductionEpisode": "CH11-E4",
+          "sourcePurpose": "Узнать наличие услуги",
+          "sourceExample": "There isn't any water.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E3",
+      "step": "S-TAX-08",
+      "cue": "Уточнение текущего действия группы при поиске вещи.",
+      "targets": [
+        {
+          "id": "G47.pluralq",
+          "introductionEpisode": "CH11-E4",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "Are they waiting?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G47.pluralneg",
+          "introductionEpisode": "CH11-E4",
+          "sourcePurpose": "Уточнить текущее действие",
+          "sourceExample": "They aren't waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH11-E4",
+      "step": "S-IND-02",
+      "cue": "Поддержанное узнавание have got и просьба о помощи; каналы исходного контракта неизменны.",
+      "targets": [
+        {
+          "id": "G08.havegot",
+          "introductionEpisode": "CH11-E4",
+          "sourcePurpose": "Собрать вещи, сообщить о потребности",
+          "sourceExample": "I've got a ticket.",
+          "channels": [
+            "R",
+            "L"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G31.help",
+          "introductionEpisode": "CH11-E4",
+          "sourcePurpose": "Попросить предмет или помощь",
+          "sourceExample": "I need help, please.",
+          "channels": [
+            "S",
+            "W",
+            "I-oral",
+            "I-text"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E1",
+      "step": "S-TKT-07",
+      "cue": "Сравнение трёх вариантов билета: -est, most, best.",
+      "targets": [
+        {
+          "id": "G50.est",
+          "introductionEpisode": "CH12-E1",
+          "sourcePurpose": "Выбрать вариант из трёх",
+          "sourceExample": "The cheapest ticket.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G50.most",
+          "introductionEpisode": "CH12-E1",
+          "sourcePurpose": "Выбрать вариант из трёх",
+          "sourceExample": "The most expensive room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G50.best",
+          "introductionEpisode": "CH12-E1",
+          "sourcePurpose": "Выбрать вариант из трёх",
+          "sourceExample": "The best room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "План действия сотрудника гостиницы.",
+      "targets": [
+        {
+          "id": "G58.other",
+          "introductionEpisode": "CH12-E1",
+          "sourcePurpose": "Сообщить о плане",
+          "sourceExample": "He is going to call.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E2",
+      "step": "S-AIR-08",
+      "cue": "Прошлые обстоятельства и действия при обращении по поводу багажа; ответы на was/were и did.",
+      "targets": [
+        {
+          "id": "G52.were",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Сказать, где был",
+          "sourceExample": "You were here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G53.neg",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить прошлое обстоятельство",
+          "sourceExample": "I wasn't here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G53.negplural",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить прошлое обстоятельство",
+          "sourceExample": "You weren't here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G53.question",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить прошлое обстоятельство",
+          "sourceExample": "Were you here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G53.wasq",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить прошлое обстоятельство",
+          "sourceExample": "Was he here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G53.answer",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить прошлое обстоятельство",
+          "sourceExample": "No, I wasn't.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G56.neg",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить действие в прошлом",
+          "sourceExample": "I didn't book a room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G56.answer",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Уточнить действие в прошлом",
+          "sourceExample": "Yes, I did.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G57.what",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Выяснить обстоятельства",
+          "sourceExample": "What did you buy?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Завершённое действие: формы -d, -ied и удвоение согласной в регулярных глаголах.",
+      "targets": [
+        {
+          "id": "G54.d",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Сообщить завершённое действие",
+          "sourceExample": "I lived here.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G54.ied",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Сообщить завершённое действие",
+          "sourceExample": "I studied.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G54.double",
+          "introductionEpisode": "CH12-E2",
+          "sourcePurpose": "Сообщить завершённое действие",
+          "sourceExample": "I stopped.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "Достаточность условий номера.",
+      "targets": [
+        {
+          "id": "G51.enough",
+          "introductionEpisode": "CH12-E4",
+          "sourcePurpose": "Описать проблему с условиями",
+          "sourceExample": "It's warm enough.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E2",
+      "step": "S-CTY-08",
+      "cue": "Планы участников, вопрос, отрицание, обещание, необходимость и безопасный совет о встрече.",
+      "targets": [
+        {
+          "id": "G58.plural",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Сообщить о плане",
+          "sourceExample": "We are going to call.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G59.q",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Согласовать план",
+          "sourceExample": "Are you going to call?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G59.neg",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Согласовать план",
+          "sourceExample": "I'm not going to call.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G60.wont",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Сообщить решение/обещание",
+          "sourceExample": "I won't go.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G62.has",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Понять необходимость действия",
+          "sourceExample": "She has to wait.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G64.shouldnt",
+          "introductionEpisode": "CH13-E2",
+          "sourcePurpose": "Понять бытовой совет",
+          "sourceExample": "You shouldn't go.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Вежливая просьба о разрешении и необходимость действия при выборе товара.",
+      "targets": [
+        {
+          "id": "G61.i",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Попросить помощь вежливо",
+          "sourceExample": "Could I sit here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G65.need",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Объяснить необходимое действие",
+          "sourceExample": "I need to call.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH13-E3",
+      "step": "S-SHP-08",
+      "cue": "Владелец вещи; самостоятельные притяжательные местоимения.",
+      "targets": [
+        {
+          "id": "G68.his",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Опознать владельца",
+          "sourceExample": "This bag is his.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G68.hers",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Опознать владельца",
+          "sourceExample": "This bag is hers.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G68.ours",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Опознать владельца",
+          "sourceExample": "This room is ours.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G68.theirs",
+          "introductionEpisode": "CH13-E3",
+          "sourcePurpose": "Опознать владельца",
+          "sourceExample": "This room is theirs.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E1",
+      "step": "S-HOM-04",
+      "cue": "Количество бытовых предметов/материалов и достаточность; не дозирование.",
+      "targets": [
+        {
+          "id": "G70.lot",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Уточнить достаточность и количество",
+          "sourceExample": "A lot of water.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G70.much",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Уточнить достаточность и количество",
+          "sourceExample": "Too much water.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G70.many",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Уточнить достаточность и количество",
+          "sourceExample": "Too many bags.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH14-E2",
+      "step": "S-SOC-08",
+      "cue": "Причина переноса встречи через so.",
+      "targets": [
+        {
+          "id": "G72.so",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Объяснить причину",
+          "sourceExample": "I'm late, so I need a taxi.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Прошлый фон и прерванное событие.",
+      "targets": [
+        {
+          "id": "G74.was",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Описать фон события",
+          "sourceExample": "I was waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G74.were",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Описать фон события",
+          "sourceExample": "You were waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G75.when",
+          "introductionEpisode": "CH14-E1",
+          "sourcePurpose": "Объяснить прерванное событие",
+          "sourceExample": "I was waiting when she called.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E1",
+      "step": "S-HOM-04",
+      "cue": "Выбор альтернативного предмета из группы.",
+      "targets": [
+        {
+          "id": "G69.ones",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Выбрать альтернативный товар",
+          "sourceExample": "The blue ones.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E1",
+      "step": "S-HOM-05",
+      "cue": "Сопоставление характеристик через but.",
+      "targets": [
+        {
+          "id": "G71.but",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Объединить сведения и альтернативы",
+          "sourceExample": "It's small but cheap.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E1",
+      "step": "S-DIG-07",
+      "cue": "Проблема, результат к настоящему моменту, вопрос, отрицание и just/already/yet.",
+      "targets": [
+        {
+          "id": "G76.has",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "He has lost his key.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.q",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "Have you lost your key?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.neg",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I haven't booked a room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.just",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I've just called.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.already",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I've already booked a room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.yet",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I haven't called yet.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH14-E2",
+      "step": "S-SOC-06",
+      "cue": "Опыт посещения места: been, ever, never.",
+      "targets": [
+        {
+          "id": "G76.been",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "I've been to this hotel.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.ever",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "Have you ever been here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.never",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I've never been here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Различение завершённого прошлого и результата к настоящему моменту.",
+      "targets": [
+        {
+          "id": "G77.contrast",
+          "introductionEpisode": "CH14-E2",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "I called yesterday. / I've called.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-07",
+      "cue": "Распознавание определения магазина на карте с опорой; без самостоятельного барьера G79.",
+      "targets": [
+        {
+          "id": "G79.receptive",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Понять определение с опорой или построить его в расширении",
+          "sourceExample": "The shop that sells food.",
+          "channels": [
+            "R",
+            "L"
+          ],
+          "scope": "support_only"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E1",
+      "step": "S-HOM-06",
+      "cue": "Принадлежность вещей нескольким вымышленным владельцам в условиях жилья.",
+      "targets": [
+        {
+          "id": "G20.plural",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Назвать владельца",
+          "sourceExample": "The students' books.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E1",
+      "step": "S-HOM-05",
+      "cue": "Оценка впечатления и объекта, -ed/-ing.",
+      "targets": [
+        {
+          "id": "G21.ed",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Описать вещь",
+          "sourceExample": "I'm bored.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G21.ing",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Описать вещь",
+          "sourceExample": "The film is boring.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Интерес к занятию, цель действия и привычное предпочтение.",
+      "targets": [
+        {
+          "id": "G21.prep",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Описать вещь",
+          "sourceExample": "I'm interested in music.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G65.purpose",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Объяснить необходимое действие",
+          "sourceExample": "I went to the shop to buy food.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G67.like-to",
+          "introductionEpisode": "CH15-E1",
+          "sourcePurpose": "Рассказать об интересах",
+          "sourceExample": "I like to walk.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E2",
+      "step": "S-WRK-06",
+      "cue": "Сроки и время смены: until/before/after с существительным.",
+      "targets": [
+        {
+          "id": "G80.until",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Понять сроки и инструкции",
+          "sourceExample": "Wait until six.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G80.before",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Понять сроки и инструкции",
+          "sourceExample": "Before lunch.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G80.after",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Понять сроки и инструкции",
+          "sourceExample": "After lunch.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E2",
+      "step": "S-WRK-07",
+      "cue": "Причина потребности, вопрос о субъекте и состояние вместо прогрессивной формы.",
+      "targets": [
+        {
+          "id": "G28.why",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "Why do you need a taxi?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G29.subject",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Узнать сведения о третьем лице",
+          "sourceExample": "Who works here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G46.stative",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить, что происходит сейчас",
+          "sourceExample": "I know the answer.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Звучание -ed и формы неправильных глаголов в рассказе о прошлом; вопрос о причине.",
+      "targets": [
+        {
+          "id": "G54.ed-sound",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить завершённое действие",
+          "sourceExample": "Booked / called / wanted.",
+          "channels": [
+            "L"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G55.get",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить завершённое прошлое действие с изученными неправильными формами",
+          "sourceExample": "I got a ticket.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G55.come",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить завершённое прошлое действие с изученными неправильными формами",
+          "sourceExample": "She came home.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G55.see",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить завершённое прошлое действие с изученными неправильными формами",
+          "sourceExample": "I saw Anna.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G55.take",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить завершённое прошлое действие с изученными неправильными формами",
+          "sourceExample": "I took a taxi.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G57.why",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Выяснить обстоятельства",
+          "sourceExample": "Why did you call?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH15-E2",
+      "step": "S-WRK-08",
+      "cue": "Вопрос о будущем обещании или решении.",
+      "targets": [
+        {
+          "id": "G60.q",
+          "introductionEpisode": "CH15-E2",
+          "sourcePurpose": "Сообщить решение/обещание",
+          "sourceExample": "Will you call?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E1",
+      "step": "S-DIG-06",
+      "cue": "Сколько времени нужно ждать записи.",
+      "targets": [
+        {
+          "id": "G28.howlong",
+          "introductionEpisode": "CH16-E1",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "How long do I have to wait?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E1",
+      "step": "S-DIG-07",
+      "cue": "Сделанная покупка как актуальный результат.",
+      "targets": [
+        {
+          "id": "G76.bought",
+          "introductionEpisode": "CH16-E1",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "I've bought a ticket.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E2",
+      "step": "S-TIM-07",
+      "cue": "Нехватка времени/предметов, частота действий в плане.",
+      "targets": [
+        {
+          "id": "G70.notmuch",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Уточнить достаточность и количество",
+          "sourceExample": "I don't have much time.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G70.notmany",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Уточнить достаточность и количество",
+          "sourceExample": "I don't have many books.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G28.howoften",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "How often do you work?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E2",
+      "step": "S-TIM-08",
+      "cue": "Условия до/после события и отсутствие необходимости при изменении плана.",
+      "targets": [
+        {
+          "id": "G80.before-clause",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Понять сроки и инструкции",
+          "sourceExample": "Call before you leave.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G80.after-clause",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Понять сроки и инструкции",
+          "sourceExample": "Call after you arrive.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G62.doesnt",
+          "introductionEpisode": "CH16-E2",
+          "sourcePurpose": "Понять необходимость действия",
+          "sourceExample": "She doesn't have to wait.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-05",
+      "cue": "Результат и опыт: причастия, вопрос и отрицание третьего лица, taken/done/gone.",
+      "targets": [
+        {
+          "id": "G76.participle",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "I've seen Anna.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.hasq",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "Has she lost her key?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.hasneg",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "She hasn't called.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G76.taken",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "I've taken a taxi.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G76.done",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сообщить о проблеме сейчас",
+          "sourceExample": "I've done the work.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G77.gone",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Уточнить опыт или результат",
+          "sourceExample": "He has gone to the hotel.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-04",
+      "cue": "Принадлежность вещи, предложение помощи, неопределённые местоимения, сравнение (удвоение согласной, worse, worst).",
+      "targets": [
+        {
+          "id": "G13.whose",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Уточнить имя",
+          "sourceExample": "Whose bag is this?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G31.offer",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Попросить предмет или помощь",
+          "sourceExample": "Can I help?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G38.anything",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Проверить наличие еды/воды",
+          "sourceExample": "Do you need anything?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G38.something",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Проверить наличие еды/воды",
+          "sourceExample": "I need something.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G49.double",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сравнить две вещи",
+          "sourceExample": "This bag is bigger.",
+          "channels": [
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G49.worse",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сравнить две вещи",
+          "sourceExample": "This room is worse.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G50.worst",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Выбрать вариант из трёх",
+          "sourceExample": "The worst room.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-07",
+      "cue": "Расстояние и вопрос о способе прошлой поездки.",
+      "targets": [
+        {
+          "id": "G28.howfar",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Узнать место и потребность",
+          "sourceExample": "How far is the hotel?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        },
+        {
+          "id": "G57.how",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Выяснить обстоятельства",
+          "sourceExample": "How did you get here?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH16-E3",
+      "step": "S-IND-08",
+      "cue": "Предложение еды/напитка с учётом известного ограничения, без обязательного заказа.",
+      "targets": [
+        {
+          "id": "G32.offer",
+          "introductionEpisode": "CH16-E3",
+          "sourcePurpose": "Сделать заказ",
+          "sourceExample": "Would you like some tea?",
+          "channels": [
+            "S",
+            "W",
+            "I-oral",
+            "I-text"
+          ],
+          "scope": "core"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E1",
+      "step": "S-EXT-01",
+      "cue": "Опыт проживания с since и определения людей/мест только в B1.",
+      "targets": [
+        {
+          "id": "G79.who",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Понять определение с опорой или построить его в расширении",
+          "sourceExample": "The person who works here.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G79.which",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Понять определение с опорой или построить его в расширении",
+          "sourceExample": "The bus which goes to the hotel.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G79.that",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Понять определение с опорой или построить его в расширении",
+          "sourceExample": "The shop that sells food.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G82.since",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Рассказать, как долго живёт в городе",
+          "sourceExample": "I've lived here since May.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E1",
+      "step": "S-EXT-02",
+      "cue": "Типы планов, договорённости и спонтанное решение.",
+      "targets": [
+        {
+          "id": "G83.contrast",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Согласовать разные типы планов",
+          "sourceExample": "I'm going to call. / I'm meeting Anna tomorrow. / I'll help.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E1",
+      "step": "S-EXT-03",
+      "cue": "Прежние привычки и обстоятельства, уступка/одновременность, отрицание used to.",
+      "targets": [
+        {
+          "id": "G84.although",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Объяснить обстоятельства",
+          "sourceExample": "Although it was cold, I went out.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G84.while",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Объяснить обстоятельства",
+          "sourceExample": "I called while she was waiting.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G89.neg",
+          "introductionEpisode": "CH17-E1",
+          "sourcePurpose": "Сравнить прежнюю и нынешнюю жизнь",
+          "sourceExample": "I didn't use to walk.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E2",
+      "step": "S-EXT-06",
+      "cue": "Вежливый вложенный вопрос о месте или статусе.",
+      "targets": [
+        {
+          "id": "G81.embedded",
+          "introductionEpisode": "CH17-E2",
+          "sourcePurpose": "Вежливо запросить информацию по соответствующему маршруту",
+          "sourceExample": "Could you tell me where the hotel is?",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E2",
+      "step": "S-EXT-05",
+      "cue": "Передача актуального сообщения другого человека.",
+      "targets": [
+        {
+          "id": "G87.say-now",
+          "introductionEpisode": "CH17-E2",
+          "sourcePurpose": "Передать сообщение другого",
+          "sourceExample": "She said the hotel is open.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    },
+    {
+      "episode": "CH17-E3",
+      "step": "S-EXT-07",
+      "cue": "Возможность будущего изменения через may/could.",
+      "targets": [
+        {
+          "id": "G88.may",
+          "introductionEpisode": "CH17-E3",
+          "sourcePurpose": "Обсудить возможное изменение условий",
+          "sourceExample": "It may rain.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        },
+        {
+          "id": "G88.could",
+          "introductionEpisode": "CH17-E3",
+          "sourcePurpose": "Обсудить возможное изменение условий",
+          "sourceExample": "It could rain.",
+          "channels": [
+            "S",
+            "W"
+          ],
+          "scope": "optional"
+        }
+      ]
+    }
+  ],
+  "grammarCounts": {
+    "sourceContextOnlyGrammar": 188,
+    "linked": 188,
+    "pending": 0,
+    "groups": 74
+  }
 }
