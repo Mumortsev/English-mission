@@ -79,9 +79,10 @@ check('reviewed overlay registry agrees exactly with original candidate identity
 });
 check('reference registry fails closed on draft, wrong path/version/branch, bad context and duplicate ID',()=>{
  const i=data.contracts.findIndex(t=>t.overlayCaseId);assert(i>=0);
- for(const patch of [{authorValidated:false},{registryStatus:'draft'},{pathId:'A204'},{outcomeId:'A204'},{overlayVersion:'wrong'},{branch:'unsupported'},{contextKey:'other'},{overlayCaseId:'foreign'}]){
+ for(const patch of [{authorValidated:false},{registryStatus:'draft'},{pathId:'A204'},{outcomeId:'A204'},{overlayVersion:'wrong'},{branch:'unsupported'},{contextKey:'other'},{overlayCaseId:'foreign'},{overlayCaseId:'07-A09-A201-not-a-real-candidate'},{factKey:'A201|{}'},{contextKey:'A201|wrong-context'}]){
   const d=structuredClone(data);Object.assign(d.contracts[i],patch);assert.throws(()=>referenceSpec(spec,d,read('07_OVERLAY_CANDIDATES.json')),/Invalid stage 07 reference overlay/);
  }
+ assert.throws(()=>referenceSpec(spec,data),/Missing stage 07 source overlay registry/);
  const dup=structuredClone(data);dup.branchCases.push(structuredClone(dup.contracts[i]));assert.throws(()=>referenceSpec(spec,dup,read('07_OVERLAY_CANDIDATES.json')),/Invalid stage 07 reference overlay/);
 });
 console.log(JSON.stringify({version:data.version,passed:checks.length,checks,authorReviewedReferenceContracts:96,referenceFamilies:32,productionSpeechVerified:false,stageAccepted:false},null,2));
