@@ -11,8 +11,8 @@ const now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVer
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.exactForm){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter,suffix=''){return bank.grade(t.id,input,{id:t.id+':'+at+suffix,attemptId:t.id+':'+at+suffix,at},p,cap,chapter);}
-check('237 existing source cases for 79 declared target/channel obligations',()=>{
- assert.equal(bank.tasks.length,237);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,237);
+check('369 existing source cases for 123 declared target/channel obligations',()=>{
+ assert.equal(bank.tasks.length,369);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,369);
  for(const t of bank.tasks){const k=t.target.id+'|'+t.target.modality;const a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const m=M.get(t.target.id);assert(m.channels.includes(t.target.modality));assert(t.chapter>=m.chapter&&t.chapter>=t.sourceMinimum);assert(route.chapters[t.chapter].episodes.some(e=>e.id===t.checkpoint));
  assert(!t.dependencies.some(d=>d.id===m.id));assert(m.requiresAll.every(id=>t.dependencies.some(d=>d.id===id)));
@@ -22,7 +22,7 @@ check('237 existing source cases for 79 declared target/channel obligations',()=
  const old=bindings.get(t.id);if(old)assert(t.chapter>=old.candidateMinimumChapter,t.id);
  assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');
  assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');}
- assert.equal(groups.size,79);
+ assert.equal(groups.size,123);
  for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
 });
 check('G06 existing source IDs, exact lexical surfaces, fresh facts and story steps',()=>{
@@ -50,7 +50,11 @@ check('new G13-G21 source IDs, actual story steps and number-form separation',()
   if(t.target.id.startsWith('G16.')){const k=t.evaluator.lexicalTarget;assert(k&&k.base!==k.form&&t.dependencies.some(d=>d.id===k.key&&d.form===k.base)&&!t.dependencies.some(d=>d.id===k.key&&d.form===k.form),t.id);}
  }
 });
-check('all 79 obligations replay independent and delayed retained on 06',()=>{
+check('B07-01 remaining productive early A1 exact source IDs and existing scenes',()=>{
+ const ids=new Set(["G10.am","G10.is","G10.are","G11.am","G11.is","G11.are","G04.it","G13.what","G15.in","G15.on","G15.under","G15.at","G15.clause","G19.its","G20.s","G03.origin","G04.itref","G05.short","G04.short","G13.who","G18.zero","G18.zeroplural"]),rows=bank.tasks.filter(t=>ids.has(t.target.id));assert.equal(rows.length,132);const story=read('07_STORY_INTEGRATION.json');
+ for(const t of rows){const source=early.items.find(x=>x.id===t.id);assert(source&&source.targetId===t.target.id&&source.channel===t.target.modality,t.id);assert(story.chapters[t.chapter].episodes.find(e=>e.id===t.checkpoint)?.steps.some(s=>s.id===t.storyStep),t.id);assert(t.evaluator.wrong.every(w=>!t.evaluator.accepted.some(a=>norm(w)===norm(a))),t.id);}
+});
+check('all 123 obligations replay independent and delayed retained on 06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const p0=seed(x,model.profileAt([],now),now),e1=grade(x,p0,now);assert(e1&&model.classify(e1)==='correct',x.id);
  const p1=seed(y,model.profileAt([e1],now+1),now+1),e2=grade(y,p1,now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -72,4 +76,4 @@ check('wrong fact, unknown alternatives, full/contraction distinction and exact 
  else assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical');
  }
 });
-console.log(JSON.stringify({version:'0.48',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.49',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality]),stageAccepted:false},null,2));
