@@ -1,0 +1,593 @@
+{
+  "version": "0.33-component-corrections",
+  "status": "partial_semantic_review_not_accepted",
+  "sourceBlob": "14abc354385e7a7bbc441f82ca77f8a8207c1a92",
+  "policy": "Corrections to existing cases only. No new tasks, no credit, no automatic approval. Recompile readiness and retest before independent activation.",
+  "count": 12,
+  "rows": [
+    {
+      "id": "C07-C042-detail-V2-1",
+      "sourceContextId": "CCTX07-C042-detail-1",
+      "sourceFactId": "CFACT07-C042-detail-1",
+      "modality": "L",
+      "patch": {
+        "visible": {
+          "roleRu": "Вчерашний утренний звонок: установи время.",
+          "audioScript": "I called at nine."
+        },
+        "evaluatorOnly": {
+          "expectedMeaning": "09:00"
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "G54.ed",
+            "G42.at"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "I",
+              "key": "L-P06-001"
+            },
+            {
+              "surface": "called",
+              "key": "L-K02-031"
+            },
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "nine",
+              "key": "L-P10-010"
+            }
+          ]
+        }
+      },
+      "reason": "Past event detail, not future plan; morning fixed by context.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C042-detail-V2-3",
+      "sourceContextId": "CCTX07-C042-detail-3",
+      "sourceFactId": "CFACT07-C042-detail-3",
+      "modality": "L",
+      "patch": {
+        "visible": {
+          "roleRu": "Вчерашний утренний звонок: установи время.",
+          "audioScript": "I called at eleven."
+        },
+        "evaluatorOnly": {
+          "expectedMeaning": "11:00"
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "G54.ed",
+            "G42.at"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "I",
+              "key": "L-P06-001"
+            },
+            {
+              "surface": "called",
+              "key": "L-K02-031"
+            },
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "eleven",
+              "key": "L-P11-001"
+            }
+          ]
+        }
+      },
+      "reason": "Past event detail, not future plan; morning fixed by context.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C042-detail-V2-2",
+      "sourceContextId": "CCTX07-C042-detail-2",
+      "sourceFactId": "CFACT07-C042-detail-2",
+      "modality": "L",
+      "patch": {
+        "visible": {
+          "roleRu": "Вчерашняя поездка: установи место назначения.",
+          "audioScript": "I went to the hotel."
+        },
+        "evaluatorOnly": {
+          "expectedMeaning": "hotel"
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "G55.go",
+            "G18.the"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "I",
+              "key": "L-P06-001"
+            },
+            {
+              "surface": "went",
+              "key": "L-K02-002"
+            },
+            {
+              "surface": "to",
+              "key": "L-U06-001"
+            },
+            {
+              "surface": "the",
+              "key": "L-A02-007"
+            },
+            {
+              "surface": "hotel",
+              "key": "L-K07-014"
+            }
+          ]
+        }
+      },
+      "reason": "Past movement detail.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C043-time-V2-1",
+      "sourceContextId": "CCTX07-C043-time-1",
+      "sourceFactId": "CFACT07-C043-time-1",
+      "modality": "S",
+      "patch": {
+        "source": {
+          "pathId": "S-SOC-08",
+          "slot": "new_time"
+        },
+        "visible": {
+          "roleRu": "Предложенное время не подходит. Договорись на 19:00.",
+          "audioScript": "At six?"
+        },
+        "evaluatorOnly": {
+          "model": "No, at seven in the evening, please.",
+          "expectedMeaning": {
+            "rejectOldTime": true,
+            "newTime": "19:00"
+          }
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "F02.yesno",
+            "F02.please",
+            "G42.at",
+            "G43.in"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "six",
+              "key": "L-P10-007"
+            }
+          ],
+          "answerBindings": [
+            {
+              "surface": "no",
+              "key": "L-P08-006"
+            },
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "seven",
+              "key": "L-P10-008"
+            },
+            {
+              "surface": "in",
+              "key": "L-C03-005"
+            },
+            {
+              "surface": "the",
+              "key": "L-A02-007"
+            },
+            {
+              "surface": "evening",
+              "key": "L-K06-006"
+            },
+            {
+              "surface": "please",
+              "key": "L-P09-001"
+            }
+          ]
+        }
+      },
+      "reason": "Actual rescheduling; remove R/L-only am/pm from required S answer.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C043-time-V2-2",
+      "sourceContextId": "CCTX07-C043-time-2",
+      "sourceFactId": "CFACT07-C043-time-2",
+      "modality": "S",
+      "patch": {
+        "source": {
+          "pathId": "S-SOC-08",
+          "slot": "new_time"
+        },
+        "visible": {
+          "roleRu": "Предложенное время не подходит. Договорись на 10:00.",
+          "audioScript": "At nine?"
+        },
+        "evaluatorOnly": {
+          "model": "No, at ten in the morning, please.",
+          "expectedMeaning": {
+            "rejectOldTime": true,
+            "newTime": "10:00"
+          }
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "F02.yesno",
+            "F02.please",
+            "G42.at",
+            "G43.in"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "nine",
+              "key": "L-P10-010"
+            }
+          ],
+          "answerBindings": [
+            {
+              "surface": "no",
+              "key": "L-P08-006"
+            },
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "ten",
+              "key": "L-P10-011"
+            },
+            {
+              "surface": "in",
+              "key": "L-C03-005"
+            },
+            {
+              "surface": "the",
+              "key": "L-A02-007"
+            },
+            {
+              "surface": "morning",
+              "key": "L-K06-004"
+            },
+            {
+              "surface": "please",
+              "key": "L-P09-001"
+            }
+          ]
+        }
+      },
+      "reason": "Actual rescheduling; remove R/L-only am/pm from required S answer.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C043-time-V2-3",
+      "sourceContextId": "CCTX07-C043-time-3",
+      "sourceFactId": "CFACT07-C043-time-3",
+      "modality": "S",
+      "patch": {
+        "source": {
+          "pathId": "S-SOC-08",
+          "slot": "new_time"
+        },
+        "visible": {
+          "roleRu": "Предложенное время не подходит. Договорись на 17:00.",
+          "audioScript": "At four?"
+        },
+        "evaluatorOnly": {
+          "model": "No, at five in the evening, please.",
+          "expectedMeaning": {
+            "rejectOldTime": true,
+            "newTime": "17:00"
+          }
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "F02.yesno",
+            "F02.please",
+            "G42.at",
+            "G43.in"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "four",
+              "key": "L-P10-005"
+            }
+          ],
+          "answerBindings": [
+            {
+              "surface": "no",
+              "key": "L-P08-006"
+            },
+            {
+              "surface": "at",
+              "key": "L-C03-003"
+            },
+            {
+              "surface": "five",
+              "key": "L-P10-006"
+            },
+            {
+              "surface": "in",
+              "key": "L-C03-005"
+            },
+            {
+              "surface": "the",
+              "key": "L-A02-007"
+            },
+            {
+              "surface": "evening",
+              "key": "L-K06-006"
+            },
+            {
+              "surface": "please",
+              "key": "L-P09-001"
+            }
+          ]
+        }
+      },
+      "reason": "Actual rescheduling; remove R/L-only am/pm from required S answer.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C048-confirmation-V2-2",
+      "sourceContextId": "CCTX07-C048-confirmation-2",
+      "sourceFactId": "CFACT07-C048-confirmation-2",
+      "modality": "L",
+      "patch": {
+        "visible": {
+          "roleRu": "Вымышленная роль избегает орехов; оцени только явно сообщённый состав.",
+          "audioScript": "No nuts."
+        },
+        "evaluatorOnly": {
+          "expectedMeaning": "suitable in fictional scenario on stated ingredient only"
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "F02.yesno"
+          ],
+          "stimulusBindings": [
+            {
+              "surface": "no",
+              "key": "L-P08-006"
+            },
+            {
+              "surface": "nuts",
+              "key": "L-E03-003"
+            }
+          ]
+        }
+      },
+      "reason": "Contrast explicit absence with presence and uncertainty; no real-world safety guarantee.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C053-status-V2-3",
+      "sourceContextId": "CCTX07-C053-status-3",
+      "sourceFactId": "CFACT07-C053-status-3",
+      "modality": "S",
+      "patch": {
+        "visible": {
+          "roleRu": "Дверь починили вчера; исполнитель неизвестен."
+        },
+        "evaluatorOnly": {
+          "model": "The door was repaired yesterday.",
+          "expectedMeaning": "The door was repaired yesterday."
+        },
+        "readiness": {
+          "candidateMicroIds": [
+            "G86.past",
+            "G54.ed",
+            "G18.the"
+          ],
+          "answerBindings": [
+            {
+              "surface": "the",
+              "key": "L-A02-007"
+            },
+            {
+              "surface": "door",
+              "key": "L-K04-006"
+            },
+            {
+              "surface": "was",
+              "key": "L-U06-033"
+            },
+            {
+              "surface": "repaired",
+              "key": "L-E07-008"
+            },
+            {
+              "surface": "yesterday",
+              "key": "L-K06-003"
+            }
+          ]
+        }
+      },
+      "reason": "Unambiguous past passive event, not adjectival state.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C009-date-V2-1",
+      "sourceContextId": "CCTX07-C009-date-1",
+      "sourceFactId": "CFACT07-C009-date-1",
+      "modality": "L",
+      "patch": {
+        "readiness": {
+          "stimulusBindings": [
+            {
+              "surface": "June",
+              "key": "L-C02-006",
+              "candidates": [
+                "L-C02-006"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "twenty",
+              "key": "L-P11-010",
+              "candidates": [
+                "L-P11-010"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "first",
+              "key": "L-C03-006"
+            }
+          ]
+        }
+      },
+      "reason": "Correct contextual lexical sense, not homograph or other part of speech.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C030-availability-V2-1",
+      "sourceContextId": "CCTX07-C030-availability-1",
+      "sourceFactId": "CFACT07-C030-availability-1",
+      "modality": "L",
+      "patch": {
+        "readiness": {
+          "stimulusBindings": [
+            {
+              "surface": "Sorry",
+              "key": "L-P09-003"
+            },
+            {
+              "surface": "we",
+              "key": "L-A01-005",
+              "candidates": [
+                "L-A01-005"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "don't",
+              "key": "L-U05-010",
+              "candidates": [
+                "L-U05-010"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "have",
+              "key": "L-P07-002",
+              "candidates": [
+                "L-P07-002",
+                "L-U06-031"
+              ],
+              "selection": "context_rule_candidate"
+            },
+            {
+              "surface": "any",
+              "key": "L-R02-004",
+              "candidates": [
+                "L-R02-003",
+                "L-R02-004"
+              ],
+              "selection": "context_rule_candidate"
+            },
+            {
+              "surface": "tea",
+              "key": "L-Z01-009",
+              "candidates": [
+                "L-R01-014",
+                "L-Z01-009"
+              ],
+              "selection": "context_rule_candidate"
+            }
+          ]
+        }
+      },
+      "reason": "Correct contextual lexical sense, not homograph or other part of speech.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C037-request-V2-2",
+      "sourceContextId": "CCTX07-C037-request-2",
+      "sourceFactId": "CFACT07-C037-request-2",
+      "modality": "S",
+      "patch": {
+        "readiness": {
+          "answerBindings": [
+            {
+              "surface": "I",
+              "key": "L-P06-001",
+              "candidates": [
+                "L-P06-001"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "need",
+              "key": "L-P07-001",
+              "candidates": [
+                "L-P07-001"
+              ],
+              "selection": "unique_form"
+            },
+            {
+              "surface": "help",
+              "key": "L-U06-015"
+            },
+            {
+              "surface": "please",
+              "key": "L-P09-001",
+              "candidates": [
+                "L-P09-001"
+              ],
+              "selection": "unique_form"
+            }
+          ]
+        }
+      },
+      "reason": "Correct contextual lexical sense, not homograph or other part of speech.",
+      "authorValidated": false,
+      "credit": false
+    },
+    {
+      "id": "C07-C036-fitting-V2-1",
+      "sourceContextId": "CCTX07-C036-fitting-1",
+      "sourceFactId": "CFACT07-C036-fitting-1",
+      "modality": "S",
+      "patch": {
+        "hold": "Separated phrasal verb try ... on cannot use calendar-preposition key L-C03-004. Resolve as phrasal verb with exact surface realization before credit."
+      },
+      "reason": "Explicit unresolved binding; no false approval.",
+      "authorValidated": false,
+      "credit": false
+    }
+  ]
+}
