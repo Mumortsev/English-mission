@@ -11,8 +11,8 @@ const now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVer
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.exactForm){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusDisplayed:true,stimulusId:t.delivery.stimulusId,repairIntentVerified:true,maskedInput:true,repairInitiated:true,followupAfterRepair:true,followupStimulusId:t.id+':followup',actualTyping:true,selected:answer,firstCommitted:true,actualAction:true,audioPlayed:true,responseAfterAudio:true,actualExchange:true,responseTo:t.delivery.responseTo,consequenceId:t.delivery.consequenceId,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter,suffix=''){return bank.grade(t.id,input,{id:t.id+':'+at+suffix,attemptId:t.id+':'+at+suffix,at},p,cap,chapter);}
-check('591 existing source cases for 197 declared target/channel obligations',()=>{
- assert.equal(bank.tasks.length,591);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,591);
+check('1263 existing source cases for 421 declared target/channel obligations',()=>{
+ assert.equal(bank.tasks.length,1263);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,1263);
  for(const t of bank.tasks){const k=t.target.id+'|'+t.target.modality;const a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const m=M.get(t.target.id);assert(m.channels.includes(t.target.modality));assert(t.chapter>=m.chapter&&t.chapter>=t.sourceMinimum);assert(route.chapters[t.chapter].episodes.some(e=>e.id===t.checkpoint));
  assert(!t.dependencies.some(d=>d.id===m.id));assert(m.requiresAll.every(id=>t.dependencies.some(d=>d.id===id)));
@@ -22,7 +22,7 @@ check('591 existing source cases for 197 declared target/channel obligations',()
  const old=bindings.get(t.id);if(old)assert(t.chapter>=old.candidateMinimumChapter,t.id);
  if(!t.evaluator.fixedShortAnswer&&!t.evaluator.fixedFormula&&!t.evaluator.recognition){assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');}
  if(!t.evaluator.recognition&&!t.evaluator.fixedFormula)assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');else {assert(!('evaluator' in bank.view(t.id)));assert(!JSON.stringify(bank.view(t.id)).includes('choiceId'));if(t.target.modality==='L'){const v=bank.view(t.id);assert(!('stimulus' in v.visible)&&!('audioScript'in v.visible)&&!('transcript'in v.visible));if(!t.evaluator.sourceReview)assert(!JSON.stringify(v).includes(t.delivery.audioScript));}}}
- assert.equal(groups.size,197);
+ assert.equal(groups.size,421);
  for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);if(!a[0].evaluator.fixedShortAnswer&&!a[0].evaluator.fixedFormula)assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);else if(a[0].evaluator.fixedShortAnswer){assert(a.every(t=>t.evaluator.fixedShortAnswer));assert.equal(new Set(a.map(t=>t.visible.stimulus)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.stimulusFact.card)).size,3);}assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
 });
 check('G06 existing source IDs, exact lexical surfaces, fresh facts and story steps',()=>{
@@ -88,7 +88,8 @@ check('all remaining 162 original foundation IDs, real modalities and fixed form
   if(k.exchange?.repair){assert(!JSON.stringify(bank.view(t.id)).includes(k.exchange.followup));assert.equal(bank.repairFollowup(t.id,{trustedAdapter:true,presentedTaskId:t.id,repairInitiated:false,verifiedRepair:true},p,now,cap,t.chapter),null);assert.equal(bank.repairFollowup(t.id,{trustedAdapter:true,presentedTaskId:t.id,repairInitiated:true,verifiedRepair:true},p,now,cap,t.chapter).script,k.exchange.followup);assert.equal(model.classify(grade(t,p,now,{...u,followupAfterRepair:false})),'technical');}
  }
 });
-check('all 197 obligations replay independent and delayed retained on 06',()=>{
+check('all 690 original later A1 IDs with reviewed facts',()=>{const rows=bank.tasks.filter(t=>t.id.startsWith('G07-B1-'));assert.equal(rows.length,690);for(const [id,src] of Object.entries(later.targets))for(const [j,r] of src.entries()){const ch=M.get(id).channels[Math.floor(j/3)],key='G07-B1-'+id+'-'+ch+'-'+(j%3+1),t=rows.find(x=>x.id===key);assert(t,key);if(r.referenceDecision){assert.equal(t.evaluator.exactForm,r.referenceDecision.info.expected);assert.equal(t.evaluator.semanticFact,r.referenceDecision.info.fact);assert(t.evaluator.wrong.length);}}});
+check('all 421 obligations replay independent and delayed retained on 06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const p0=seed(x,model.profileAt([],now),now),e1=grade(x,p0,now);assert(e1&&model.classify(e1)==='correct',x.id);
  const p1=seed(y,model.profileAt([e1],now+1),now+1),e2=grade(y,p1,now+1);assert(e2&&model.classify(e2)==='correct',y.id);
