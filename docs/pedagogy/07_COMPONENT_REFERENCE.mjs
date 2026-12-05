@@ -20,7 +20,7 @@ export function makeComponentReference(data,decisions,map,spec,route){
  }
  function flattenDep(d){return [d,...Object.values(d.prerequisites??{}).flatMap(flattenDep)];}
  function bind(b,ch,t,role,stimulus){
-  if(b.generator){const name=['GEN-NAMES','GEN-PLACE-NAMES'].includes(b.generator)&&role.toLowerCase().includes(b.surface.toLowerCase());const code=ch==='R'&&b.generator==='GEN-FLIGHT-CODE_REVIEW'&&/^[A-Z]{2}$/.test(b.surface)&&new RegExp('(?:^|\\\\s)'+b.surface+'[0-9]{2,4}(?:$|\\\\s|/)').test(stimulus??'');const number=ch==='R'&&b.generator==='GEN-NUMBERS_OR_TIME_REVIEW'&&/^([0-9]{1,4}|[0-9]{2}:[0-9]{2})$/.test(b.surface)&&(stimulus??'').includes(b.surface);must(name||code||number,'generator not supplied '+t.id+' '+b.surface);return null;}
+  if(b.generator){const name=['GEN-NAMES','GEN-PLACE-NAMES'].includes(b.generator)&&role.toLowerCase().includes(b.surface.toLowerCase());const code=ch==='R'&&b.generator==='GEN-FLIGHT-CODE_REVIEW'&&/^[A-Z]{2}$/.test(b.surface)&&(stimulus??'').split(' / ').some(part=>part.startsWith(b.surface)&&/^[0-9]{2,4}$/.test(part.slice(b.surface.length)));const number=ch==='R'&&b.generator==='GEN-NUMBERS_OR_TIME_REVIEW'&&/^([0-9]{1,4}|[0-9]{2}:[0-9]{2})$/.test(b.surface)&&(stimulus??'').includes(b.surface);must(name||code||number,'generator not supplied '+t.id+' '+b.surface);return null;}
   const l=L.get(b.key),form=l?.forms.find(f=>norm(f)===norm(b.surface));
   must(l&&form&&l.channels.includes(ch),'form/channel '+t.id+' '+b.key+' '+b.surface+' '+ch);
   return {id:l.key,modality:ch,form};
