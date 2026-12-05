@@ -1,6 +1,10 @@
 // Reference design only: trusted instrumentation/verifier are injected. No production ASR or registry activation.
-export function referenceSpec(spec,data){
+export function referenceSpec(spec,data,source){
  const copy=structuredClone(spec),seen=new Set();
+ if(!Array.isArray(source?.tasks))throw Error('Missing stage 07 source overlay registry');
+ const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
+ const sourceById=new Map(source.tasks.map(x=>[x.id,x]));
+ if(sourceById.size!==source.tasks.length)throw Error('Duplicate source overlay ID');
  for(const t of [...data.contracts,...(data.branchCases??[])])if(t.overlayCaseId){
   // The reference registry must never admit a draft, foreign path, or unsupported branch.
   const key=t.pathId+"|"+t.overlayCaseId;
@@ -10,6 +14,12 @@ export function referenceSpec(spec,data){
      !allowed[t.pathId]?.includes(t.branch)||typeof t.contextKey!=="string"||
      !t.contextKey.startsWith(t.pathId+"|")||!t.overlayCaseId.startsWith("07-A09-"+t.pathId+"-")||seen.has(key))
    throw Error("Invalid stage 07 reference overlay: "+t.overlayCaseId);
+  const candidate=sourceById.get(t.overlayCaseId);
+  let fact;try{fact=JSON.parse(t.factKey.slice(t.pathId.length+1));}catch{throw Error('Invalid stage 07 reference overlay: '+t.overlayCaseId);}
+  if(!candidate||candidate.pathId!==t.pathId||candidate.branch!==t.branch||candidate.overlayVersion!==t.overlayVersion||
+     t.contextKey!==t.pathId+'|'+candidate.visibleKey||!t.factKey.startsWith(t.pathId+'|')||
+     JSON.stringify(canonical(fact))!==JSON.stringify(canonical(candidate.truth)))
+   throw Error('Invalid stage 07 reference overlay: '+t.overlayCaseId);
   seen.add(key);
   const a=copy.overlayCases[t.pathId]??=[];
   const visibleKey=t.contextKey.slice(t.pathId.length+1),existing=a.find(x=>x.id===t.overlayCaseId);
