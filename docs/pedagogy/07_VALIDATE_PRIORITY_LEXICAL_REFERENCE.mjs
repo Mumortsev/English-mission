@@ -1,0 +1,54 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+import {makeModel,DAY} from './06_ADAPTIVE_ENGINE.mjs';
+import {makePriorityLexicalReference} from './07_PRIORITY_LEXICAL_REFERENCE.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
+const source=read('07_PRIORITY_DOMAIN_LEXICAL_CONTEXTS.json'),map=read('07_CAMPAIGN_MAP.json'),route=read('07_EDUCATIONAL_ROUTE.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),model=makeModel(spec),bank=makePriorityLexicalReference(source,map,route,model);
+const index=new Map(read('07_LEXICAL_HEADWORD_COVERAGE_INDEX.json').rows.map(x=>[x.key,x])),L=new Map(map.lexical.map(x=>[x.key,x])),M=new Map(map.micro.map(x=>[x.id,x]));
+const groups=new Map(),checks=[],now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
+function check(n,f){f();checks.push(n)}
+function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
+function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
+function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
+check('exact existing 14 lexical keys, 56 channel obligations and 42 shared source facts',()=>{
+ assert.equal(bank.tasks.length,168);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,168);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,14);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,42);
+ for(const t of bank.tasks){
+ const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
+ const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
+ assert(row.factGroups.includes(t.factKey)&&row.contextIds.includes(t.contextKey));assert(t.chapter>=row.chapter&&route.chapters[t.chapter].episodes.some(e=>e.id===t.checkpoint));
+ assert(!t.dependencies.some(d=>d.id===t.target.id));function dep(d){const x=L.get(d.id)??M.get(d.id);assert(x.channels.includes(d.modality)&&t.chapter>=x.chapter);if(L.has(d.id))assert(x.forms.includes(d.form));else {assert(x.requiresAll.every(z=>d.prerequisites[z]?.id===z));Object.values(d.prerequisites).forEach(dep);}}t.dependencies.forEach(dep);
+ const v=bank.view(t.id);assert(!('evaluator' in v)&&!('delivery' in v));
+ if(t.target.modality==='L'||t.target.modality==='S'||t.target.modality==='W')assert(!JSON.stringify(v).toLowerCase().includes(t.evaluator.expected.toLowerCase()),t.id);
+ if(t.target.modality==='R'||t.target.modality==='L'){const c=t.visible.choices.find(x=>x.id===t.evaluator.choiceId);assert(c);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item===c.item));assert(t.visible.choices.some(x=>x.owner===c.owner&&x.item!==c.item));}
+ }
+ assert.equal(groups.size,56);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+});
+check('all 56 obligations replay independent and delayed retained through stage06',()=>{
+ for(const a of groups.values()){const [x,y,z]=a;
+ const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
+ const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
+ const k=model.key(z.target.id,z.target.modality,z.target.form),p2=seed(z,model.profileAt([e1,e2],now+1),now+1);assert.equal(p2.skills[k].status,'independent');assert(!bank.eligible(z,p2,now+1,cap,z.chapter));
+ const at=now+1+DAY,p3=seed(z,model.profileAt([e1,e2],at),at),e3=grade(z,p3,at);assert(e3&&model.classify(e3)==='correct',z.id);assert.equal(model.profileAt([e1,e2,e3],at).skills[k].status,'retained');
+ assert(!bank.eligible(x,seed(x,model.profileAt([e1,e2,e3],at),at),at,cap,x.chapter));}
+});
+check('exact owner and object, no answer leaks, actual channel, independent observations and distinct meaning/form',()=>{
+ for(const t of bank.tasks.filter(t=>t.phase==='independent')){
+ const p=seed(t,model.profileAt([],now),now),good=fixture(t);
+ assert(!bank.eligible(t,model.profileAt([],now),now,cap,t.chapter));assert(!bank.eligible(t,p,now,cap,t.chapter-1));
+ for(const patch of [{support:'H3'},{trustedAdapter:false},{presentedTaskId:'wrong'},{answerLeak:true},{copy:true},{imitation:true},{sameTrainingAnswer:true}])assert.equal(grade(t,p,now,{...good,...patch}),null,t.id);
+ if(t.target.modality==='R'||t.target.modality==='L'){
+  for(const c of t.visible.choices.filter(x=>x.id!==t.evaluator.choiceId))assert.equal(model.classify(grade(t,p,now,{...good,selected:c.id})),'incorrect',t.id);
+  for(const patch of [{stimulusId:'wrong'},{firstCommitted:false},{actualAction:false}])assert.equal(model.classify(grade(t,p,now,{...good,...patch})),'technical',t.id);
+  if(t.target.modality==='R')assert.equal(model.classify(grade(t,p,now,{...good,readingDisplayed:false})),'technical',t.id);
+  else {assert.equal(bank.audio(t.id,p,now,cap,t.chapter),t.evaluator.expected);assert.equal(bank.audio(t.id,p,now,{...cap,audio:false},t.chapter),null);for(const patch of [{audioPlayed:false},{transcriptDisplayed:true},{responseAfterAudio:false}])assert.equal(model.classify(grade(t,p,now,{...good,...patch})),'technical',t.id);}
+ }else {
+  for(const w of t.evaluator.wrong){const e=grade(t,p,now,fixture(t,w));assert.equal(e.semantic,'incorrect',t.id);assert.equal(e.targetForm,'incorrect');}
+  for(const a of t.evaluator.accepted)assert.equal(model.classify(grade(t,p,now,fixture(t,a))),'correct',t.id);
+  for(const a of t.evaluator.meaningAlternatives){const e=grade(t,p,now,fixture(t,a));assert.equal(e.semantic,'correct',t.id);assert.equal(e.targetForm,'incorrect');}
+  assert.equal(model.classify(grade(t,p,now,fixture(t,'zzzz unknown'))),'technical');
+  if(t.target.modality==='S'){assert(!bank.eligible(t,p,now,{...cap,microphone:false},t.chapter));for(const patch of [{recordedSpeech:false},{calibratedVerifier:false},{verifierRecordingId:'different'},{verifierTaskId:'different'}])assert.equal(model.classify(grade(t,p,now,{...good,...patch})),'technical',t.id);}
+  else assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical',t.id);
+ }
+ }
+});
+console.log(JSON.stringify({version:'0.42',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,stageAccepted:false},null,2));
