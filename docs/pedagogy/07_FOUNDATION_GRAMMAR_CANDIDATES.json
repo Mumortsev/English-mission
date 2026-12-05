@@ -7335,6 +7335,73 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F03.labels-R-1",
+        "target": {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P01-002",
+            "modality": "R",
+            "form": "city"
+          },
+          {
+            "id": "L-P01-001",
+            "modality": "R",
+            "form": "name"
+          },
+          {
+            "id": "L-P01-004",
+            "modality": "R",
+            "form": "date"
+          }
+        ],
+        "contextKey": "CH00-G-F03.labels-0",
+        "factKey": "CH00-G-F03.labels-0",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Автобусная форма",
+          "role": "В анкете автобусного пассажира выбери поле для личного имени.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "City"
+            },
+            {
+              "id": "opt1",
+              "label": "Name"
+            },
+            {
+              "id": "opt2",
+              "label": "Date"
+            }
+          ],
+          "englishStimulus": "City / Name / Date"
+        },
+        "evaluator": {
+          "choiceId": "opt1",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -7456,6 +7523,73 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F03.labels-R-2",
+        "target": {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P01-001",
+            "modality": "R",
+            "form": "name"
+          },
+          {
+            "id": "L-P01-004",
+            "modality": "R",
+            "form": "date"
+          },
+          {
+            "id": "L-P01-002",
+            "modality": "R",
+            "form": "city"
+          }
+        ],
+        "contextKey": "CH00-G-F03.labels-1",
+        "factKey": "CH00-G-F03.labels-1",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Форма библиотеки",
+          "role": "В анкете библиотеки выбери поле населённого пункта.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "Name"
+            },
+            {
+              "id": "opt1",
+              "label": "Date"
+            },
+            {
+              "id": "opt2",
+              "label": "City"
+            }
+          ],
+          "englishStimulus": "Name / Date / City"
+        },
+        "evaluator": {
+          "choiceId": "opt2",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -7577,6 +7711,73 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F03.labels-R-3",
+        "target": {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "review",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P01-004",
+            "modality": "R",
+            "form": "date"
+          },
+          {
+            "id": "L-P01-003",
+            "modality": "R",
+            "form": "ticket"
+          },
+          {
+            "id": "L-P01-002",
+            "modality": "R",
+            "form": "city"
+          }
+        ],
+        "contextKey": "CH00-G-F03.labels-2",
+        "factKey": "CH00-G-F03.labels-2",
+        "minimumHoursAfterIndependent": 24,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Форма брони",
+          "role": "В заявке на проживание выбери поле календарной даты.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "Date"
+            },
+            {
+              "id": "opt1",
+              "label": "Ticket"
+            },
+            {
+              "id": "opt2",
+              "label": "City"
+            }
+          ],
+          "englishStimulus": "Date / Ticket / City"
+        },
+        "evaluator": {
+          "choiceId": "opt0",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -7683,6 +7884,68 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F04.type-R-1",
+        "target": {
+          "id": "F04.type",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P02-001",
+            "modality": "R",
+            "form": "one way"
+          },
+          {
+            "id": "L-P02-002",
+            "modality": "R",
+            "form": "return ticket"
+          },
+          {
+            "id": "F03.labels",
+            "modality": "R"
+          }
+        ],
+        "contextKey": "CH00-G-F04.type-0",
+        "factKey": "CH00-G-F04.type-0",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Автобус",
+          "role": "Туда и обратно на автобусе: выезд утром, возвращение вечером.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "One way"
+            },
+            {
+              "id": "opt1",
+              "label": "Return ticket"
+            }
+          ],
+          "englishStimulus": "One way / Return ticket"
+        },
+        "evaluator": {
+          "choiceId": "opt1",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -7789,6 +8052,68 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F04.type-R-2",
+        "target": {
+          "id": "F04.type",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P02-001",
+            "modality": "R",
+            "form": "one way"
+          },
+          {
+            "id": "L-P02-002",
+            "modality": "R",
+            "form": "return ticket"
+          },
+          {
+            "id": "F03.labels",
+            "modality": "R"
+          }
+        ],
+        "contextKey": "CH00-G-F04.type-1",
+        "factKey": "CH00-G-F04.type-1",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Поезд",
+          "role": "Переезд на поезде без обратной поездки.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "Return ticket"
+            },
+            {
+              "id": "opt1",
+              "label": "One way"
+            }
+          ],
+          "englishStimulus": "Return ticket / One way"
+        },
+        "evaluator": {
+          "choiceId": "opt1",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -7895,6 +8220,68 @@
           }
         ],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F04.type-R-3",
+        "target": {
+          "id": "F04.type",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "review",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [
+          {
+            "id": "L-P02-001",
+            "modality": "R",
+            "form": "one way"
+          },
+          {
+            "id": "L-P02-002",
+            "modality": "R",
+            "form": "return ticket"
+          },
+          {
+            "id": "F03.labels",
+            "modality": "R"
+          }
+        ],
+        "contextKey": "CH00-G-F04.type-2",
+        "factKey": "CH00-G-F04.type-2",
+        "minimumHoursAfterIndependent": 24,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Паром",
+          "role": "Паром на остров в пятницу и обратно в воскресенье.",
+          "choices": [
+            {
+              "id": "opt0",
+              "label": "Return ticket"
+            },
+            {
+              "id": "opt1",
+              "label": "One way"
+            }
+          ],
+          "englishStimulus": "Return ticket / One way"
+        },
+        "evaluator": {
+          "choiceId": "opt0",
+          "orderedMatch": null,
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -11874,6 +12261,78 @@
         },
         "dependencyBindings": [],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F07.alphabet-R-1",
+        "target": {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [],
+        "contextKey": "CH00-G-F07.alphabet-0",
+        "factKey": "CH00-G-F07.alphabet-0",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Регистрация",
+          "role": "Соотнеси каждую прописную букву со строчной.",
+          "choices": null,
+          "englishStimulus": null,
+          "matching": {
+            "source": [
+              "D",
+              "M",
+              "S",
+              "B",
+              "A",
+              "T",
+              "F",
+              "H",
+              "K"
+            ],
+            "options": [
+              "s",
+              "d",
+              "t",
+              "m",
+              "a",
+              "b",
+              "k",
+              "h",
+              "f"
+            ]
+          }
+        },
+        "evaluator": {
+          "choiceId": null,
+          "orderedMatch": [
+            "d",
+            "m",
+            "s",
+            "b",
+            "a",
+            "t",
+            "f",
+            "h",
+            "k"
+          ],
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -11957,6 +12416,78 @@
         },
         "dependencyBindings": [],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F07.alphabet-R-2",
+        "target": {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "independent",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [],
+        "contextKey": "CH00-G-F07.alphabet-1",
+        "factKey": "CH00-G-F07.alphabet-1",
+        "minimumHoursAfterIndependent": 0,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Пропуск",
+          "role": "Соотнеси каждую строчную букву с прописной.",
+          "choices": null,
+          "englishStimulus": null,
+          "matching": {
+            "source": [
+              "g",
+              "n",
+              "e",
+              "p",
+              "q",
+              "r",
+              "j",
+              "l",
+              "c"
+            ],
+            "options": [
+              "P",
+              "C",
+              "Q",
+              "N",
+              "G",
+              "E",
+              "L",
+              "J",
+              "R"
+            ]
+          }
+        },
+        "evaluator": {
+          "choiceId": null,
+          "orderedMatch": [
+            "G",
+            "N",
+            "E",
+            "P",
+            "Q",
+            "R",
+            "J",
+            "L",
+            "C"
+          ],
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
@@ -12040,6 +12571,75 @@
         },
         "dependencyBindings": [],
         "reviewState": "author_content_edited_exact_delivery_defined_pending_freshness_and_registry"
+      },
+      "referenceTask": {
+        "id": "G07-F07.alphabet-R-3",
+        "target": {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        "band": "R",
+        "chapter": 0,
+        "phase": "review",
+        "channels": [
+          "R"
+        ],
+        "dependencies": [],
+        "contextKey": "CH00-G-F07.alphabet-2",
+        "factKey": "CH00-G-F07.alphabet-2",
+        "minimumHoursAfterIndependent": 24,
+        "fresh": true,
+        "exactDependenciesComplete": true,
+        "authorValidated": true,
+        "visible": {
+          "scene": "Форма",
+          "role": "Соотнеси каждую прописную букву со строчной.",
+          "choices": null,
+          "englishStimulus": null,
+          "matching": {
+            "source": [
+              "I",
+              "O",
+              "U",
+              "V",
+              "W",
+              "X",
+              "Y",
+              "Z"
+            ],
+            "options": [
+              "v",
+              "i",
+              "z",
+              "o",
+              "w",
+              "u",
+              "y",
+              "x"
+            ]
+          }
+        },
+        "evaluator": {
+          "choiceId": null,
+          "orderedMatch": [
+            "i",
+            "o",
+            "u",
+            "v",
+            "w",
+            "x",
+            "y",
+            "z"
+          ],
+          "scope": "target_micro_only"
+        },
+        "delivery": {
+          "mode": "reading_observation",
+          "hideEvaluator": true,
+          "noCopy": true,
+          "requireActualObservation": true
+        },
+        "reviewScope": "author_reference_only"
       }
     },
     {
