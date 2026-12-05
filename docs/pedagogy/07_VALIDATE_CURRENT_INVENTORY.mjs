@@ -56,6 +56,7 @@ const verify=n=>JSON.parse(execFileSync(process.execPath,[path.join(dir,n)],{enc
 const bank=parse('07_REFERENCE_OUTCOME_BANK.json'),source=parse('07_OVERLAY_CANDIDATES.json');
 const outcomeTest=verify('07_VALIDATE_REFERENCE_OUTCOMES.mjs');
 const diagnosticTest=verify('07_VALIDATE_DIAGNOSTIC_CONTRACTS.mjs');
+const overlayTest=verify('07_VALIDATE_OVERLAY_REFERENCE_REGISTRY.mjs');
 const independent=d['06_ADAPTIVE_CONTRACT.json'].outcomes.filter(o=>o.credit==='independent');
 const approved=independent.filter(o=>{
  const cases=bank.contracts.filter(t=>t.outcomeId===o.id);
@@ -68,13 +69,13 @@ const referenceComplete=approved.length===independent.length&&independent.length
  outcomeTest.referenceFamilies===approved.length&&outcomeTest.authorReviewedReferenceContracts===bank.contracts.length&&
  outcomeTest.checks.includes('all 96 exact reference task routes and actual 06 complete grading')&&
  outcomeTest.checks.includes('actual 06 retention uses distinct context and fact at least 24h apart');
-const reviewedOverlays=new Set([...bank.contracts,...bank.branchCases].filter(t=>t.overlayCaseId&&t.authorValidated).map(t=>t.overlayCaseId));
+const overlayComplete=overlayTest.reviewedOverlayIds===source.tasks.length&&source.tasks.length===45&&overlayTest.referenceRegistryOnly===true&&overlayTest.checks.includes('all 45 ordered routes and branch-specific results; no full C credit')&&overlayTest.checks.includes('branch identity and future sequence concealed; no readiness-based hidden answer');
 const liveBlockers=report.blockers.map(b=>b.id==='B07-04'?{
  ...b,status:referenceComplete?'closed_author_design':'open',
  reason:referenceComplete?'All 32 independent outcomes have three author-reviewed reference contracts, exact modality/dependency checks, fresh facts and contexts, and positive/negative 06 replay. Historical candidates are not approved or used for credit. Final cross-catalog semantic acceptance stays B07-07.':'Reference outcome design remains incomplete.',
  reviewedFamilies:approved.length,requiredFamilies:independent.length,reviewedContracts:bank.contracts.length
-}:b.id==='B07-05'?{...b,diagnosticAxes:8,diagnosticReferenceTasks:diagnosticTest.diagnostics,phonologyCandidates:diagnosticTest.phonologyCandidates,reason:'Diagnostic reference replay verified; author review and execution contracts for phonology and full route readiness remain.'}:b.id==='B07-06'?{...b,reviewedReferenceOverlayIds:reviewedOverlays.size,sourceCandidateIds:source.tasks.length,reason:'Exact source-linked reference registry checked. Remaining candidate dispositions and active registry acceptance are open.'}:b);
+}:b.id==='B07-05'?{...b,diagnosticAxes:8,diagnosticReferenceTasks:diagnosticTest.diagnostics,phonologyCandidates:diagnosticTest.phonologyCandidates,reason:'Diagnostic reference replay verified; author review and execution contracts for phonology and full route readiness remain.'}:b.id==='B07-06'?{...b,status:overlayComplete?'closed_author_design':'open',reviewedReferenceOverlayIds:overlayTest.reviewedOverlayIds,sourceCandidateIds:source.tasks.length,reason:overlayComplete?'All 45 source IDs activated in a compatible stage07 project registry; ordered positive/negative 06 replay, hidden branches, readiness and same-context freshness checked. Production registry and ASR are later-stage work.':'Reference registry acceptance incomplete.'}:b);
 const closed=liveBlockers.filter(b=>b.status==='closed_author_design').length;
-const live={version:'0.31-live',scope:'author_design_only',closedBlockers:closed,totalBlockers:liveBlockers.length,remainingBlockers:liveBlockers.length-closed,blockers:liveBlockers,stageAccepted:closed===liveBlockers.length,productionSpeechVerified:false};
+const live={version:'0.32-live',scope:'author_design_only',closedBlockers:closed,totalBlockers:liveBlockers.length,remainingBlockers:liveBlockers.length-closed,blockers:liveBlockers,stageAccepted:closed===liveBlockers.length,productionSpeechVerified:false};
 console.log(JSON.stringify(live,null,2));
 if(process.argv.includes('--require-accepted')&&!live.stageAccepted)process.exitCode=1;
