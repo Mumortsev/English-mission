@@ -3,6 +3,721 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
+
+ "L-K12-019": {
+  "word": "snow",
+  "cases": [
+   {
+    "expected": "some snow",
+    "meaning": "немного снега",
+    "wrong": "some rain",
+    "wrongMeaning": "немного дождя",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ],
+    "scene": "Погода: количество выпавших осадков",
+    "extraDistractors": [
+     "много снега",
+     "немного песка"
+    ]
+   },
+   {
+    "expected": "snow on the car",
+    "meaning": "снег на машине",
+    "wrong": "ice on the car",
+    "wrongMeaning": "лёд на машине",
+    "lexical": [
+     "L-A06-002",
+     "L-A02-007",
+     "L-T01-001"
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the",
+     "G18.zero"
+    ],
+    "scene": "Стоянка: осадки на кузове",
+    "extraDistractors": [
+     "снег под машиной",
+     "грязь на машине"
+    ]
+   },
+   {
+    "expected": "snow on the road",
+    "meaning": "снег на дороге",
+    "wrong": "water on the road",
+    "wrongMeaning": "вода на дороге",
+    "lexical": [
+     "L-A06-002",
+     "L-A02-007",
+     "L-K07-008"
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the",
+     "G18.zero"
+    ],
+    "scene": "Зимний маршрут: покрытие дороги",
+    "extraDistractors": [
+     "снег рядом с дорогой",
+     "лёд на дороге"
+    ]
+   }
+  ]
+ },
+ "L-K12-020": {
+  "word": "sun",
+  "cases": [
+   {
+    "expected": "the sun",
+    "meaning": "солнце как дневное светило",
+    "wrong": "the moon",
+    "wrongMeaning": "луна",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Дневная схема погоды: источник естественного света",
+    "extraDistractors": [
+     "звезда в ночном небе",
+     "облако"
+    ]
+   },
+   {
+    "expected": "the sun in the sky",
+    "meaning": "солнце в небе",
+    "wrong": "a cloud in the sky",
+    "wrongMeaning": "облако в небе",
+    "lexical": [
+     "L-A02-007",
+     "L-A06-001",
+     "L-K12-024"
+    ],
+    "grammar": [
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Вид из окна: небесные объекты",
+    "extraDistractors": [
+     "луна в небе",
+     "самолёт в небе"
+    ]
+   },
+   {
+    "expected": "the warm sun",
+    "meaning": "тёплое солнце",
+    "wrong": "the cold wind",
+    "wrongMeaning": "холодный ветер",
+    "lexical": [
+     "L-A02-007",
+     "L-Z02-004"
+    ],
+    "grammar": [
+     "G18.the",
+     "G21.attr"
+    ],
+    "scene": "Прогулка: ощущение тепла от дневного света",
+    "extraDistractors": [
+     "жаркое солнце",
+     "тёплый ветер"
+    ]
+   }
+  ]
+ },
+ "L-K12-021": {
+  "word": "wind",
+  "cases": [
+   {
+    "expected": "the wind",
+    "meaning": "ветер, о котором идёт речь",
+    "wrong": "the rain",
+    "wrongMeaning": "дождь, о котором идёт речь",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Прогноз: движение воздуха",
+    "extraDistractors": [
+     "снег",
+     "туман"
+    ]
+   },
+   {
+    "expected": "strong wind",
+    "meaning": "сильный ветер",
+    "wrong": "heavy rain",
+    "wrongMeaning": "сильный дождь",
+    "lexical": [
+     "L-U04-006"
+    ],
+    "grammar": [
+     "G21.attr",
+     "G18.zero"
+    ],
+    "scene": "Улица: порывы качают деревья",
+    "extraDistractors": [
+     "слабый ветер",
+     "мокрый снег"
+    ]
+   },
+   {
+    "expected": "cold wind",
+    "meaning": "холодный ветер",
+    "wrong": "cold rain",
+    "wrongMeaning": "холодный дождь",
+    "lexical": [
+     "L-Z01-001"
+    ],
+    "grammar": [
+     "G21.attr",
+     "G18.zero"
+    ],
+    "scene": "Прогулка: холодный поток воздуха",
+    "extraDistractors": [
+     "тёплый ветер",
+     "холодная вода"
+    ]
+   }
+  ]
+ },
+ "L-K12-024": {
+  "word": "sky",
+  "cases": [
+   {
+    "expected": "the sky",
+    "meaning": "небо над землёй",
+    "wrong": "the sea",
+    "wrongMeaning": "море",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Пейзаж: выделенная область над горизонтом",
+    "extraDistractors": [
+     "земля",
+     "дорога"
+    ]
+   },
+   {
+    "expected": "the sky in the picture",
+    "meaning": "небо на картине",
+    "wrong": "the house in the picture",
+    "wrongMeaning": "дом на картине",
+    "lexical": [
+     "L-A02-007",
+     "L-A06-001",
+     "L-K12-040"
+    ],
+    "grammar": [
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Картина: выделенная часть пейзажа",
+    "extraDistractors": [
+     "дерево на картине",
+     "дорога на картине"
+    ]
+   },
+   {
+    "expected": "the black sky",
+    "meaning": "чёрное ночное небо",
+    "wrong": "the blue sky",
+    "wrongMeaning": "голубое небо",
+    "lexical": [
+     "L-A02-007",
+     "L-S01-005"
+    ],
+    "grammar": [
+     "G18.the",
+     "G21.attr"
+    ],
+    "scene": "Ночь: цвет пространства над городом",
+    "extraDistractors": [
+     "белое облако",
+     "серое море"
+    ]
+   }
+  ]
+ },
+ "L-Z01-002": {
+  "word": "rain",
+  "cases": [
+   {
+    "expected": "some rain",
+    "meaning": "небольшое количество дождя",
+    "wrong": "some snow",
+    "wrongMeaning": "немного снега",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ],
+    "scene": "Прогноз: небольшое количество жидких осадков",
+    "extraDistractors": [
+     "сильный дождь",
+     "немного тумана"
+    ]
+   },
+   {
+    "expected": "the rain",
+    "meaning": "дождь, о котором идёт речь",
+    "wrong": "the wind",
+    "wrongMeaning": "ветер, о котором идёт речь",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Вид из окна: текущие осадки",
+    "extraDistractors": [
+     "снег",
+     "туман"
+    ]
+   },
+   {
+    "expected": "heavy rain",
+    "meaning": "сильный дождь",
+    "wrong": "heavy snow",
+    "wrongMeaning": "сильный снегопад",
+    "lexical": [
+     "L-U04-002"
+    ],
+    "grammar": [
+     "G21.attr",
+     "G18.zero"
+    ],
+    "scene": "Предупреждение о погоде: обильные жидкие осадки",
+    "extraDistractors": [
+     "слабый дождь",
+     "сильный ветер"
+    ]
+   }
+  ]
+ },
+ "L-E07-001": {
+  "word": "rent",
+  "cases": [
+   {
+    "expected": "my rent",
+    "meaning": "моя арендная плата",
+    "wrong": "my bill",
+    "wrongMeaning": "мой счёт",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Личный бюджет: ежемесячный платёж за квартиру",
+    "extraDistractors": [
+     "ваша арендная плата",
+     "моя зарплата"
+    ]
+   },
+   {
+    "expected": "your rent",
+    "meaning": "ваша арендная плата",
+    "wrong": "your deposit",
+    "wrongMeaning": "ваш залог",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ],
+    "scene": "Обсуждение договора с жильцом: регулярный платёж",
+    "extraDistractors": [
+     "моя арендная плата",
+     "ваш счёт за электричество"
+    ]
+   },
+   {
+    "expected": "the rent",
+    "meaning": "арендная плата за обсуждаемое жильё",
+    "wrong": "the deposit",
+    "wrongMeaning": "залог за обсуждаемое жильё",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Договор на комнату: сумма регулярного платежа",
+    "extraDistractors": [
+     "комиссия агента",
+     "разовый штраф"
+    ]
+   }
+  ]
+ },
+ "L-Z02-003": {
+  "word": "home",
+  "cases": [
+   {
+    "expected": "my home",
+    "meaning": "мой дом как место, где я живу",
+    "wrong": "my office",
+    "wrongMeaning": "мой офис",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Личная карточка героя: место проживания",
+    "extraDistractors": [
+     "ваш дом",
+     "мой автомобиль"
+    ]
+   },
+   {
+    "expected": "your home",
+    "meaning": "ваш дом как место проживания",
+    "wrong": "your hotel",
+    "wrongMeaning": "ваша гостиница",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ],
+    "scene": "Беседа с местным жителем: постоянное жилище собеседника",
+    "extraDistractors": [
+     "мой дом",
+     "ваше рабочее место"
+    ]
+   },
+   {
+    "expected": "his home",
+    "meaning": "его дом как место проживания",
+    "wrong": "his school",
+    "wrongMeaning": "его школа",
+    "lexical": [
+     "L-A06-006"
+    ],
+    "grammar": [
+     "G19.his"
+    ],
+    "scene": "Анкета Макса: место постоянного проживания",
+    "extraDistractors": [
+     "мой дом",
+     "его офис"
+    ]
+   }
+  ]
+ },
+ "L-U03-019": {
+  "word": "stairs",
+  "cases": [
+   {
+    "expected": "the stairs",
+    "meaning": "лестница со ступенями, о которой говорим",
+    "wrong": "the lift",
+    "wrongMeaning": "лифт",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Вход в здание: способ подъёма пешком",
+    "extraDistractors": [
+     "коридор",
+     "эскалатор"
+    ]
+   },
+   {
+    "expected": "the stairs in the house",
+    "meaning": "лестница в доме",
+    "wrong": "the door in the house",
+    "wrongMeaning": "дверь в доме",
+    "lexical": [
+     "L-A02-007",
+     "L-A06-001",
+     "L-K12-038"
+    ],
+    "grammar": [
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Дом: переход между этажами",
+    "extraDistractors": [
+     "окно в доме",
+     "лестница на улице"
+    ]
+   },
+   {
+    "expected": "the stairs at the door",
+    "meaning": "ступени у двери",
+    "wrong": "the mat at the door",
+    "wrongMeaning": "коврик у двери",
+    "lexical": [
+     "L-A02-007",
+     "L-A06-003",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Вход: ступени прямо у двери",
+    "extraDistractors": [
+     "ступени на другом этаже",
+     "ключ у двери"
+    ]
+   }
+  ]
+ },
+ "L-U06-009": {
+  "word": "light",
+  "cases": [
+   {
+    "expected": "a light",
+    "meaning": "один осветительный прибор",
+    "wrong": "a window",
+    "wrongMeaning": "одно окно",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Инвентаризация: один источник искусственного света",
+    "extraDistractors": [
+     "два светильника",
+     "одна розетка"
+    ]
+   },
+   {
+    "expected": "the light on the wall",
+    "meaning": "светильник на стене",
+    "wrong": "the picture on the wall",
+    "wrongMeaning": "картина на стене",
+    "lexical": [
+     "L-A02-007",
+     "L-A06-002",
+     "L-K12-039"
+    ],
+    "grammar": [
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Осмотр помещения: настенный осветительный прибор",
+    "extraDistractors": [
+     "светильник на потолке",
+     "часы на стене"
+    ]
+   },
+   {
+    "expected": "a new light",
+    "meaning": "новый светильник",
+    "wrong": "an old light",
+    "wrongMeaning": "старый светильник",
+    "lexical": [
+     "L-A02-005",
+     "L-K08-016"
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ],
+    "scene": "Замена оборудования: один новый осветительный прибор",
+    "extraDistractors": [
+     "два новых светильника",
+     "новое окно"
+    ]
+   }
+  ]
+ },
+ "L-U06-016": {
+  "word": "check",
+  "cases": [
+   {
+    "expected": "my check",
+    "meaning": "мой ресторанный счёт",
+    "wrong": "my menu",
+    "wrongMeaning": "моё меню",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Американское кафе: отдельный счёт говорящего",
+    "extraDistractors": [
+     "ваш ресторанный счёт",
+     "мой заказ"
+    ]
+   },
+   {
+    "expected": "your check",
+    "meaning": "ваш ресторанный счёт",
+    "wrong": "your order",
+    "wrongMeaning": "ваш заказ",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ],
+    "scene": "Американский ресторан: официант обращается к гостю",
+    "extraDistractors": [
+     "мой ресторанный счёт",
+     "ваше меню"
+    ]
+   },
+   {
+    "expected": "the check",
+    "meaning": "ресторанный счёт, о котором говорим",
+    "wrong": "the receipt",
+    "wrongMeaning": "чек после оплаты",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Американский ресторан: документ до расчёта",
+    "extraDistractors": [
+     "меню",
+     "номер столика"
+    ]
+   }
+  ]
+ },
+ "L-U06-017": {
+  "word": "room",
+  "cases": [
+   {
+    "expected": "my room",
+    "meaning": "мой гостиничный номер",
+    "wrong": "my key",
+    "wrongMeaning": "мой ключ",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Гостиница: номер говорящего после заселения",
+    "extraDistractors": [
+     "ваш гостиничный номер",
+     "мой билет"
+    ]
+   },
+   {
+    "expected": "your room",
+    "meaning": "ваш гостиничный номер",
+    "wrong": "your reservation",
+    "wrongMeaning": "ваше бронирование",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ],
+    "scene": "Ресепшен: номер, выделенный гостю",
+    "extraDistractors": [
+     "мой гостиничный номер",
+     "ваш ключ"
+    ]
+   },
+   {
+    "expected": "a quiet room",
+    "meaning": "тихий гостиничный номер",
+    "wrong": "a small room",
+    "wrongMeaning": "маленький гостиничный номер",
+    "lexical": [
+     "L-A02-005",
+     "L-K08-014"
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ],
+    "scene": "Бронирование: условие отсутствия шума",
+    "extraDistractors": [
+     "шумный гостиничный номер",
+     "большой гостиничный номер"
+    ]
+   }
+  ]
+ },
+ "L-E01-011": {
+  "word": "noise",
+  "cases": [
+   {
+    "expected": "the noise",
+    "meaning": "шум, о котором говорим",
+    "wrong": "the music",
+    "wrongMeaning": "музыка, о которой говорим",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Гостиница: мешающие посторонние звуки",
+    "extraDistractors": [
+     "разговор",
+     "тишина"
+    ]
+   },
+   {
+    "expected": "noise in the street",
+    "meaning": "шум на улице",
+    "wrong": "music in the street",
+    "wrongMeaning": "музыка на улице",
+    "lexical": [
+     "L-A06-001",
+     "L-A02-007",
+     "L-K07-007"
+    ],
+    "grammar": [
+     "G15.in",
+     "G18.the",
+     "G18.zero"
+    ],
+    "scene": "Город: источник неприятного звука снаружи",
+    "extraDistractors": [
+     "шум в помещении",
+     "тишина на улице"
+    ]
+   },
+   {
+    "expected": "noise in the room",
+    "meaning": "шум в комнате",
+    "wrong": "music in the room",
+    "wrongMeaning": "музыка в комнате",
+    "lexical": [
+     "L-A06-001",
+     "L-A02-007",
+     "L-K04-005"
+    ],
+    "grammar": [
+     "G15.in",
+     "G18.the",
+     "G18.zero"
+    ],
+    "scene": "Помещение: звук мешает спать",
+    "extraDistractors": [
+     "шум на улице",
+     "тишина в комнате"
+    ]
+   }
+  ]
+ },
  "L-T01-012": {
   "word": "change",
   "cases": [
