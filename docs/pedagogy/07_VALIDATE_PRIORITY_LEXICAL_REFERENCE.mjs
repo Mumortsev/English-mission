@@ -9,9 +9,9 @@ function check(n,f){f();checks.push(n)}
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
-check('exact existing 244 lexical keys, 976 channel obligations and 732 shared source facts',()=>{
- assert.equal(bank.tasks.length,2928);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,2928);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,244);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,732);
+check('exact existing 261 lexical keys, 1044 channel obligations and 783 shared source facts',()=>{
+ assert.equal(bank.tasks.length,3132);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,3132);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,261);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,783);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
@@ -21,9 +21,12 @@ check('exact existing 244 lexical keys, 976 channel obligations and 732 shared s
  if(t.target.modality==='L'||t.target.modality==='S'||t.target.modality==='W')assert(!JSON.stringify(v).toLowerCase().includes(t.evaluator.expected.toLowerCase()),t.id);
  if(t.target.modality==='R'||t.target.modality==='L'){const c=t.visible.choices.find(x=>x.id===t.evaluator.choiceId);assert(c);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item===c.item));assert(t.visible.choices.some(x=>x.owner===c.owner&&x.item!==c.item));assert.equal(t.visible.choices.length,4);assert(t.visible.choices.some(x=>x.owner!==c.owner&&x.item!==c.item));for(const row of t.visible.choices){assert.equal(t.visible.choices.filter(x=>x.owner===row.owner).length,2);assert.equal(t.visible.choices.filter(x=>x.item===row.item).length,2);}}
  }
- assert.equal(groups.size,976);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+ for(const [key,prefix,dep] of [['L-K07-007','on the','L-A06-002'],['L-K07-008','on the','L-A06-002'],['L-K07-009','on the','L-A06-002'],['L-K12-034','in the','L-A06-001'],['L-U03-045','in the','L-A06-001']]){
+ const ts=bank.tasks.filter(x=>x.target.id===key&&x.id.endsWith('-1'));assert.equal(ts.length,4);for(const q of ts){assert(q.evaluator.expected.startsWith(prefix+' '));assert(q.dependencies.some(x=>x.id===dep&&x.modality===q.target.modality));}
+ }
+ assert.equal(groups.size,1044);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
-check('all 976 obligations replay independent and delayed retained through stage06',()=>{
+check('all 1044 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
  const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -51,4 +54,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.53',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.54',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
