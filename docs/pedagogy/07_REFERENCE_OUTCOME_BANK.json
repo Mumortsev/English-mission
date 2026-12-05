@@ -1,5 +1,5 @@
 {
-  "version": "0.28",
+  "version": "0.29",
   "status": "nine_author_reviewed_reference_contracts_not_production",
   "policy": "Реестр авторской проектной приёмки конкретных девяти контрактов R03/R04/A104. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
   "contracts": [
@@ -7143,6 +7143,6942 @@
         "allowSharedFunctionalLabels": true
       },
       "notes": "Самостоятельный рассказ по карточке фактов, не чтение образца; оценивается связный смысл, последовательность и факт по отдельности. Модели и критерии скрыты. В отличие от двух исходных 04 коротких бронирований/звонков здесь три действия и самостоятельный дополнительный факт."
+    },
+    {
+      "id": "A206-07-REF-01",
+      "outcomeId": "A206",
+      "band": "A2",
+      "chapter": 12,
+      "contextKey": "CTX07-A206-1-V2-reviewed",
+      "factKey": "FACT07-A206-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "L",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-C02-006",
+          "form": "June",
+          "modality": "R"
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-008",
+          "form": "eighteen",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-008",
+          "form": "eighteen",
+          "modality": "S"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Железнодорожный вокзал",
+        "role": "Нужен рейс в Bath 14 June. Найди запись, выпиши её время и проверь цену устно.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "route",
+            "mode": "R"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "destination"
+          },
+          {
+            "modality": "R",
+            "slot": "date"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "route",
+            "mode": "R",
+            "visible": {
+              "document": [
+                {
+                  "id": "row-0",
+                  "cells": [
+                    "Bath",
+                    "14 June",
+                    "09:20"
+                  ]
+                },
+                {
+                  "id": "row-1",
+                  "cells": [
+                    "York",
+                    "14 June",
+                    "10:55"
+                  ]
+                },
+                {
+                  "id": "row-2",
+                  "cells": [
+                    "Bath",
+                    "15 June",
+                    "17:25"
+                  ]
+                }
+              ],
+              "prompt": "Выбери запись нужного рейса и укажи её время."
+            },
+            "expected": {
+              "destination": "Bath",
+              "date": "14 June",
+              "time": "09:20"
+            },
+            "rowSelection": {
+              "rows": [
+                [
+                  "Bath",
+                  "14 June",
+                  "09:20"
+                ],
+                [
+                  "York",
+                  "14 June",
+                  "10:55"
+                ],
+                [
+                  "Bath",
+                  "15 June",
+                  "17:25"
+                ]
+              ],
+              "expectedRow": 0
+            }
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни стоимость."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$18"
+            },
+            "audio": "eighteen dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди цену."
+            },
+            "expected": {
+              "price": "$18"
+            },
+            "model": "eighteen dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ кассира."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A206",
+        "sourceCandidate": "O07-A206-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Три строки: отдельные ловушки на место и дату. Правильная запись и время проверяются раздельно. Цена звучит лишь после запроса."
+    },
+    {
+      "id": "A206-07-REF-02",
+      "outcomeId": "A206",
+      "band": "A2",
+      "chapter": 12,
+      "contextKey": "CTX07-A206-2-V2-reviewed",
+      "factKey": "FACT07-A206-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "L",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-C02-007",
+          "form": "July",
+          "modality": "R"
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-002",
+          "form": "twelve",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-002",
+          "form": "twelve",
+          "modality": "S"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Междугородний автобус",
+        "role": "Нужен рейс в York 8 July. Найди запись, выпиши её время и проверь цену устно.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "route",
+            "mode": "R"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "destination"
+          },
+          {
+            "modality": "R",
+            "slot": "date"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "route",
+            "mode": "R",
+            "visible": {
+              "document": [
+                {
+                  "id": "row-0",
+                  "cells": [
+                    "Bath",
+                    "8 July",
+                    "10:55"
+                  ]
+                },
+                {
+                  "id": "row-1",
+                  "cells": [
+                    "York",
+                    "9 July",
+                    "17:25"
+                  ]
+                },
+                {
+                  "id": "row-2",
+                  "cells": [
+                    "York",
+                    "8 July",
+                    "14:10"
+                  ]
+                }
+              ],
+              "prompt": "Выбери запись нужного рейса и укажи её время."
+            },
+            "expected": {
+              "destination": "York",
+              "date": "8 July",
+              "time": "14:10"
+            },
+            "rowSelection": {
+              "rows": [
+                [
+                  "Bath",
+                  "8 July",
+                  "10:55"
+                ],
+                [
+                  "York",
+                  "9 July",
+                  "17:25"
+                ],
+                [
+                  "York",
+                  "8 July",
+                  "14:10"
+                ]
+              ],
+              "expectedRow": 2
+            }
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни стоимость."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$12"
+            },
+            "audio": "twelve dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди цену."
+            },
+            "expected": {
+              "price": "$12"
+            },
+            "model": "twelve dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ кассира."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A206",
+        "sourceCandidate": "O07-A206-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Три строки: отдельные ловушки на место и дату. Правильная запись и время проверяются раздельно. Цена звучит лишь после запроса."
+    },
+    {
+      "id": "A206-07-REF-03",
+      "outcomeId": "A206",
+      "band": "A2",
+      "chapter": 12,
+      "contextKey": "CTX07-A206-3-V2-reviewed",
+      "factKey": "FACT07-A206-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "L",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-C02-005",
+          "form": "May",
+          "modality": "R"
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-006",
+          "form": "five",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-006",
+          "form": "five",
+          "modality": "S"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Паром",
+        "role": "Нужен рейс в Dover 23 May. Найди запись, выпиши её время и проверь цену устно.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "route",
+            "mode": "R"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "destination"
+          },
+          {
+            "modality": "R",
+            "slot": "date"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "route",
+            "mode": "R",
+            "visible": {
+              "document": [
+                {
+                  "id": "row-0",
+                  "cells": [
+                    "Dover",
+                    "24 May",
+                    "17:25"
+                  ]
+                },
+                {
+                  "id": "row-1",
+                  "cells": [
+                    "Dover",
+                    "23 May",
+                    "16:40"
+                  ]
+                },
+                {
+                  "id": "row-2",
+                  "cells": [
+                    "York",
+                    "23 May",
+                    "10:55"
+                  ]
+                }
+              ],
+              "prompt": "Выбери запись нужного рейса и укажи её время."
+            },
+            "expected": {
+              "destination": "Dover",
+              "date": "23 May",
+              "time": "16:40"
+            },
+            "rowSelection": {
+              "rows": [
+                [
+                  "Dover",
+                  "24 May",
+                  "17:25"
+                ],
+                [
+                  "Dover",
+                  "23 May",
+                  "16:40"
+                ],
+                [
+                  "York",
+                  "23 May",
+                  "10:55"
+                ]
+              ],
+              "expectedRow": 1
+            }
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни стоимость."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$25"
+            },
+            "audio": "twenty-five dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди цену."
+            },
+            "expected": {
+              "price": "$25"
+            },
+            "model": "twenty-five dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ кассира."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A206",
+        "sourceCandidate": "O07-A206-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Три строки: отдельные ловушки на место и дату. Правильная запись и время проверяются раздельно. Цена звучит лишь после запроса."
+    },
+    {
+      "id": "A207-07-REF-01",
+      "outcomeId": "A207",
+      "band": "A2",
+      "chapter": 13,
+      "contextKey": "CTX07-A207-1-V2-reviewed",
+      "factKey": "FACT07-A207-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A08-001",
+          "form": "do",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-002",
+          "form": "you",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-002",
+          "form": "have",
+          "modality": "S"
+        },
+        {
+          "id": "L-R02-003",
+          "form": "any",
+          "modality": "S"
+        },
+        {
+          "id": "L-K08-012",
+          "form": "small",
+          "modality": "S"
+        },
+        {
+          "id": "L-P05-005",
+          "form": "T-shirts",
+          "modality": "S"
+        },
+        {
+          "id": "G26.question",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "G38.anyplural",
+          "modality": "S",
+          "prerequisites": {
+            "G37.count": {
+              "id": "G37.count",
+              "modality": "R",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                },
+                "G16.s": {
+                  "id": "G16.s",
+                  "modality": "S"
+                }
+              }
+            },
+            "G26.question": {
+              "id": "G26.question",
+              "modality": "S",
+              "prerequisites": {
+                "G22.base": {
+                  "id": "G22.base",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G16.s",
+          "modality": "S"
+        },
+        {
+          "id": "G21.attr",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-003",
+          "form": "two",
+          "modality": "S"
+        },
+        {
+          "id": "G31.have",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "S"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Магазин одежды",
+        "role": "Нужны две маленькие футболки. Спроси наличие, оформи заказ, уточни общую цену.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "availability",
+            "mode": "S"
+          },
+          {
+            "id": "available",
+            "mode": "L"
+          },
+          {
+            "id": "order",
+            "mode": "S"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "S",
+            "slot": "item"
+          },
+          {
+            "modality": "S",
+            "slot": "size"
+          },
+          {
+            "modality": "S",
+            "slot": "quantity"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "availability",
+            "mode": "S",
+            "visible": {
+              "prompt": "Спроси наличие."
+            },
+            "expected": {
+              "intent": "ask availability"
+            },
+            "model": "Do you have any small T-shirts?",
+            "uncredited": true
+          },
+          {
+            "id": "available",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "availability"
+          },
+          {
+            "id": "order",
+            "mode": "S",
+            "visible": {
+              "prompt": "Закажи товар с размером и количеством."
+            },
+            "expected": {
+              "item": "T-shirts",
+              "size": "small",
+              "quantity": "2"
+            },
+            "model": "Can I have two small T-shirts?"
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни общую цену."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$20"
+            },
+            "audio": "twenty dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди общую стоимость."
+            },
+            "expected": {
+              "price": "$20"
+            },
+            "model": "twenty dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A207",
+        "sourceCandidate": "O07-A207-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Запрос наличия и цены обязателен для диалога, но не даёт лишних кредитов. Размер, количество и предмет — отдельные наблюдения."
+    },
+    {
+      "id": "A207-07-REF-02",
+      "outcomeId": "A207",
+      "band": "A2",
+      "chapter": 13,
+      "contextKey": "CTX07-A207-2-V2-reviewed",
+      "factKey": "FACT07-A207-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A08-001",
+          "form": "do",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-002",
+          "form": "you",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-002",
+          "form": "have",
+          "modality": "S"
+        },
+        {
+          "id": "L-K08-003",
+          "form": "shoes",
+          "modality": "S"
+        },
+        {
+          "id": "L-K08-005",
+          "form": "size",
+          "modality": "S"
+        },
+        {
+          "id": "L-P12-001",
+          "form": "thirty",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-010",
+          "form": "nine",
+          "modality": "S"
+        },
+        {
+          "id": "G26.question",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-002",
+          "form": "one",
+          "modality": "S"
+        },
+        {
+          "id": "L-S01-011",
+          "form": "pair",
+          "modality": "S"
+        },
+        {
+          "id": "L-R02-005",
+          "form": "of",
+          "modality": "S"
+        },
+        {
+          "id": "G31.have",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G39.unit",
+          "modality": "S",
+          "prerequisites": {
+            "G37.mass": {
+              "id": "G37.mass",
+              "modality": "R"
+            },
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P12-001",
+          "form": "thirty",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Спортмагазин",
+        "role": "Нужны одна пара обуви размера 39. Спроси наличие, оформи заказ, уточни общую цену.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "availability",
+            "mode": "S"
+          },
+          {
+            "id": "available",
+            "mode": "L"
+          },
+          {
+            "id": "order",
+            "mode": "S"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "S",
+            "slot": "item"
+          },
+          {
+            "modality": "S",
+            "slot": "size"
+          },
+          {
+            "modality": "S",
+            "slot": "quantity"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "availability",
+            "mode": "S",
+            "visible": {
+              "prompt": "Спроси наличие."
+            },
+            "expected": {
+              "intent": "ask availability"
+            },
+            "model": "Do you have shoes, size thirty-nine?",
+            "uncredited": true
+          },
+          {
+            "id": "available",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "availability"
+          },
+          {
+            "id": "order",
+            "mode": "S",
+            "visible": {
+              "prompt": "Закажи товар с размером и количеством."
+            },
+            "expected": {
+              "item": "shoes",
+              "size": "39",
+              "quantity": "1 pair"
+            },
+            "model": "Can I have one pair of shoes, size thirty-nine?"
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни общую цену."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$30"
+            },
+            "audio": "thirty dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди общую стоимость."
+            },
+            "expected": {
+              "price": "$30"
+            },
+            "model": "thirty dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A207",
+        "sourceCandidate": "O07-A207-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Запрос наличия и цены обязателен для диалога, но не даёт лишних кредитов. Размер, количество и предмет — отдельные наблюдения."
+    },
+    {
+      "id": "A207-07-REF-03",
+      "outcomeId": "A207",
+      "band": "A2",
+      "chapter": 13,
+      "contextKey": "CTX07-A207-3-V2-reviewed",
+      "factKey": "FACT07-A207-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A08-001",
+          "form": "do",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-002",
+          "form": "you",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-002",
+          "form": "have",
+          "modality": "S"
+        },
+        {
+          "id": "L-R02-003",
+          "form": "any",
+          "modality": "S"
+        },
+        {
+          "id": "L-U04-013",
+          "form": "large",
+          "modality": "S"
+        },
+        {
+          "id": "L-P04-002",
+          "form": "bags",
+          "modality": "S"
+        },
+        {
+          "id": "G26.question",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "G38.anyplural",
+          "modality": "S",
+          "prerequisites": {
+            "G37.count": {
+              "id": "G37.count",
+              "modality": "R",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                },
+                "G16.s": {
+                  "id": "G16.s",
+                  "modality": "S"
+                }
+              }
+            },
+            "G26.question": {
+              "id": "G26.question",
+              "modality": "S",
+              "prerequisites": {
+                "G22.base": {
+                  "id": "G22.base",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G16.s",
+          "modality": "S"
+        },
+        {
+          "id": "G21.attr",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-004",
+          "form": "three",
+          "modality": "S"
+        },
+        {
+          "id": "G31.have",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-T01-018",
+          "form": "How much is it?",
+          "modality": "S"
+        },
+        {
+          "id": "G41.is",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-005",
+          "form": "four",
+          "modality": "L"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-010",
+          "form": "twenty",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-005",
+          "form": "four",
+          "modality": "S"
+        },
+        {
+          "id": "L-T01-007",
+          "form": "dollars",
+          "modality": "S"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Рынок",
+        "role": "Нужны три большие сумки. Спроси наличие, оформи заказ, уточни общую цену.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "availability",
+            "mode": "S"
+          },
+          {
+            "id": "available",
+            "mode": "L"
+          },
+          {
+            "id": "order",
+            "mode": "S"
+          },
+          {
+            "id": "ask",
+            "mode": "S"
+          },
+          {
+            "id": "price",
+            "mode": "L"
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "price"
+          },
+          {
+            "modality": "S",
+            "slot": "item"
+          },
+          {
+            "modality": "S",
+            "slot": "size"
+          },
+          {
+            "modality": "S",
+            "slot": "quantity"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "price"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "availability",
+            "mode": "S",
+            "visible": {
+              "prompt": "Спроси наличие."
+            },
+            "expected": {
+              "intent": "ask availability"
+            },
+            "model": "Do you have any large bags?",
+            "uncredited": true
+          },
+          {
+            "id": "available",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "availability"
+          },
+          {
+            "id": "order",
+            "mode": "S",
+            "visible": {
+              "prompt": "Закажи товар с размером и количеством."
+            },
+            "expected": {
+              "item": "bags",
+              "size": "large",
+              "quantity": "3"
+            },
+            "model": "Can I have three large bags?"
+          },
+          {
+            "id": "ask",
+            "mode": "S",
+            "visible": {
+              "prompt": "Уточни общую цену."
+            },
+            "expected": {
+              "intent": "ask price"
+            },
+            "model": "How much is it?",
+            "uncredited": true
+          },
+          {
+            "id": "price",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи цену цифрами и знак доллара."
+            },
+            "expected": {
+              "price": "$24"
+            },
+            "audio": "twenty-four dollars."
+          },
+          {
+            "id": "confirm",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди общую стоимость."
+            },
+            "expected": {
+              "price": "$24"
+            },
+            "model": "twenty-four dollars?",
+            "responseTo": "price"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ продавца."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "confirm"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A207",
+        "sourceCandidate": "O07-A207-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Запрос наличия и цены обязателен для диалога, но не даёт лишних кредитов. Размер, количество и предмет — отдельные наблюдения."
+    },
+    {
+      "id": "A210-07-REF-01",
+      "outcomeId": "A210",
+      "band": "A2",
+      "chapter": 15,
+      "contextKey": "CTX07-A210-1-V2-reviewed",
+      "factKey": "FACT07-A210-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "W",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "S"
+        },
+        {
+          "id": "L-U06-009",
+          "form": "light",
+          "modality": "S"
+        },
+        {
+          "id": "L-U05-008",
+          "form": "is not",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-001",
+          "form": "working",
+          "modality": "S"
+        },
+        {
+          "id": "L-K07-007",
+          "form": "street",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G47.negative",
+          "modality": "S",
+          "prerequisites": {
+            "G46.ing": {
+              "id": "G46.ing",
+              "modality": "S",
+              "prerequisites": {
+                "G03.am": {
+                  "id": "G03.am",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            },
+            "G10.am": {
+              "id": "G10.am",
+              "modality": "S",
+              "prerequisites": {
+                "G03.am": {
+                  "id": "G03.am",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G46.sing",
+          "modality": "S",
+          "prerequisites": {
+            "G04.he": {
+              "id": "G04.he",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            },
+            "G46.ing": {
+              "id": "G46.ing",
+              "modality": "S",
+              "prerequisites": {
+                "G03.am": {
+                  "id": "G03.am",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-003",
+          "form": "come",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "L"
+        },
+        {
+          "id": "L-C01-001",
+          "form": "Monday",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-011",
+          "form": "ten",
+          "modality": "L"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "L",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G01.subject",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "S"
+        },
+        {
+          "id": "L-C01-001",
+          "form": "Monday",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-011",
+          "form": "ten",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "G43.on",
+          "modality": "S"
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-003",
+          "form": "Wednesday",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-P11-001",
+          "form": "eleven",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P11-002",
+          "form": "twelve",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Квартира",
+        "role": "Не работает лампа; адрес 12 Park Street. Договорись с диспетчером. Устные договорённости относятся к утреннему времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "problem",
+            "mode": "S"
+          },
+          {
+            "id": "offer",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal"
+          },
+          {
+            "id": "note",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "problem"
+          },
+          {
+            "modality": "S",
+            "slot": "address"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "problem",
+            "mode": "S",
+            "visible": {
+              "prompt": "Сообщи неисправность и адрес."
+            },
+            "expected": {
+              "problem": "lamp not working",
+              "address": "12 Park Street"
+            },
+            "model": "The light is not working. twelve Park Street."
+          },
+          {
+            "id": "offer",
+            "mode": "L",
+            "visible": {
+              "prompt": "Выслушай предложение о визите."
+            },
+            "expected": {},
+            "audio": "I can come on Monday at ten."
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди время."
+            },
+            "expected": {
+              "time": "Monday 10:00"
+            },
+            "model": "Yes. On Monday at ten.",
+            "responseTo": "offer"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ диспетчера."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "day": "среда",
+                "time": "11:00"
+              },
+              "prompt": "Мастер предложил новое время. Напиши его."
+            },
+            "expected": {}
+          },
+          {
+            "id": "note",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши день и новое время; допустимы цифры."
+            },
+            "expected": {
+              "time": "Wednesday 11:00"
+            },
+            "model": "On Wednesday at 11:00."
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A210",
+        "sourceCandidate": "O07-A210-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Адрес произносится словами; письменный факт отличается от устного. Период суток задан сценой. Новая карточка только после диалога."
+    },
+    {
+      "id": "A210-07-REF-02",
+      "outcomeId": "A210",
+      "band": "A2",
+      "chapter": 15,
+      "contextKey": "CTX07-A210-2-V2-reviewed",
+      "factKey": "FACT07-A210-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "W",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "S"
+        },
+        {
+          "id": "L-K04-006",
+          "form": "door",
+          "modality": "S"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "S"
+        },
+        {
+          "id": "L-E01-018",
+          "form": "broken",
+          "modality": "S"
+        },
+        {
+          "id": "L-K07-008",
+          "form": "road",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G21.pred",
+          "modality": "S",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "S",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-003",
+          "form": "come",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "L"
+        },
+        {
+          "id": "L-C01-002",
+          "form": "Tuesday",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-004",
+          "form": "three",
+          "modality": "L"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "L",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G01.subject",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "S"
+        },
+        {
+          "id": "L-C01-002",
+          "form": "Tuesday",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-004",
+          "form": "three",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "G43.on",
+          "modality": "S"
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-004",
+          "form": "Thursday",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-P10-010",
+          "form": "nine",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P10-006",
+          "form": "five",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Дом",
+        "role": "Сломалась дверь; адрес 5 Green Road. Договорись с диспетчером. Устные договорённости относятся к дневному времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "problem",
+            "mode": "S"
+          },
+          {
+            "id": "offer",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal"
+          },
+          {
+            "id": "note",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "problem"
+          },
+          {
+            "modality": "S",
+            "slot": "address"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "problem",
+            "mode": "S",
+            "visible": {
+              "prompt": "Сообщи неисправность и адрес."
+            },
+            "expected": {
+              "problem": "Сломалась дверь",
+              "address": "5 Green Road"
+            },
+            "model": "The door is broken. five Green Road."
+          },
+          {
+            "id": "offer",
+            "mode": "L",
+            "visible": {
+              "prompt": "Выслушай предложение о визите."
+            },
+            "expected": {},
+            "audio": "I can come on Tuesday at three."
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди время."
+            },
+            "expected": {
+              "time": "Tuesday 15:00"
+            },
+            "model": "Yes. On Tuesday at three.",
+            "responseTo": "offer"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ диспетчера."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "day": "четверг",
+                "time": "09:00"
+              },
+              "prompt": "Мастер предложил новое время. Напиши его."
+            },
+            "expected": {}
+          },
+          {
+            "id": "note",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши день и новое время; допустимы цифры."
+            },
+            "expected": {
+              "time": "Thursday 09:00"
+            },
+            "model": "On Thursday at 09:00."
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A210",
+        "sourceCandidate": "O07-A210-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Адрес произносится словами; письменный факт отличается от устного. Период суток задан сценой. Новая карточка только после диалога."
+    },
+    {
+      "id": "A210-07-REF-03",
+      "outcomeId": "A210",
+      "band": "A2",
+      "chapter": 15,
+      "contextKey": "CTX07-A210-3-V2-reviewed",
+      "factKey": "FACT07-A210-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "W",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A08-005",
+          "form": "there is",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-006",
+          "form": "no",
+          "modality": "S"
+        },
+        {
+          "id": "L-H01-008",
+          "form": "hot water",
+          "modality": "S"
+        },
+        {
+          "id": "L-K07-007",
+          "form": "street",
+          "modality": "S"
+        },
+        {
+          "id": "G36.massneg",
+          "modality": "S",
+          "prerequisites": {
+            "G35.mass": {
+              "id": "G35.mass",
+              "modality": "S",
+              "prerequisites": {
+                "G38.some": {
+                  "id": "G38.some",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G37.mass": {
+                      "id": "G37.mass",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            },
+            "G38.anyneg": {
+              "id": "G38.anyneg",
+              "modality": "S",
+              "prerequisites": {
+                "G37.mass": {
+                  "id": "G37.mass",
+                  "modality": "R"
+                },
+                "G24.dont": {
+                  "id": "G24.dont",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G22.base": {
+                      "id": "G22.base",
+                      "modality": "S",
+                      "prerequisites": {
+                        "G01.subject": {
+                          "id": "G01.subject",
+                          "modality": "R"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-003",
+          "form": "come",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "L"
+        },
+        {
+          "id": "L-C01-005",
+          "form": "Friday",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-010",
+          "form": "nine",
+          "modality": "L"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "L",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G01.subject",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "S"
+        },
+        {
+          "id": "L-C01-005",
+          "form": "Friday",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-010",
+          "form": "nine",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "G43.on",
+          "modality": "S"
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-006",
+          "form": "Saturday",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-P10-003",
+          "form": "two",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Съёмная комната",
+        "role": "Нет горячей воды; адрес 9 King Street. Договорись с диспетчером. Устные договорённости относятся к утреннему времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "problem",
+            "mode": "S"
+          },
+          {
+            "id": "offer",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal"
+          },
+          {
+            "id": "note",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "problem"
+          },
+          {
+            "modality": "S",
+            "slot": "address"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "problem",
+            "mode": "S",
+            "visible": {
+              "prompt": "Сообщи неисправность и адрес."
+            },
+            "expected": {
+              "problem": "Нет горячей воды",
+              "address": "9 King Street"
+            },
+            "model": "There is no hot water. nine King Street."
+          },
+          {
+            "id": "offer",
+            "mode": "L",
+            "visible": {
+              "prompt": "Выслушай предложение о визите."
+            },
+            "expected": {},
+            "audio": "I can come on Friday at nine."
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди время."
+            },
+            "expected": {
+              "time": "Friday 09:00"
+            },
+            "model": "Yes. On Friday at nine.",
+            "responseTo": "offer"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ диспетчера."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          },
+          {
+            "id": "new-visit",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "day": "суббота",
+                "time": "14:00"
+              },
+              "prompt": "Мастер предложил новое время. Напиши его."
+            },
+            "expected": {}
+          },
+          {
+            "id": "note",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши день и новое время; допустимы цифры."
+            },
+            "expected": {
+              "time": "Saturday 14:00"
+            },
+            "model": "On Saturday at 14:00."
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A210",
+        "sourceCandidate": "O07-A210-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Адрес произносится словами; письменный факт отличается от устного. Период суток задан сценой. Новая карточка только после диалога."
+    },
+    {
+      "id": "A211-07-REF-01",
+      "outcomeId": "A211",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A211-1-V2-reviewed",
+      "factKey": "FACT07-A211-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-E02-008",
+          "form": "I'd like to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-015",
+          "form": "watch",
+          "modality": "S"
+        },
+        {
+          "id": "L-A02-005",
+          "form": "a",
+          "modality": "S"
+        },
+        {
+          "id": "L-U03-015",
+          "form": "film",
+          "modality": "S"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "S"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "S"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-007",
+          "form": "six",
+          "modality": "S"
+        },
+        {
+          "id": "G66.to",
+          "modality": "S",
+          "prerequisites": {
+            "G32.noun": {
+              "id": "G32.noun",
+              "modality": "S"
+            },
+            "G65.want": {
+              "id": "G65.want",
+              "modality": "S",
+              "prerequisites": {
+                "G08.want": {
+                  "id": "G08.want",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    },
+                    "G02.my": {
+                      "id": "G02.my",
+                      "modality": "S"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G07.a",
+          "modality": "S"
+        },
+        {
+          "id": "G30.q",
+          "modality": "S",
+          "prerequisites": {
+            "G30.can": {
+              "id": "G30.can",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G15.at",
+          "modality": "S"
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can't",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-003",
+          "form": "come",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-007",
+          "form": "six",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "L"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-008",
+          "form": "seven",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-008",
+          "form": "seven",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Кино",
+        "role": "Предложи посмотреть фильм; встретиться у City Cinema в 18:00. Собеседник может изменить время. Весь разговор о вечернем времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "propose",
+            "mode": "S"
+          },
+          {
+            "id": "change",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "time"
+          },
+          {
+            "modality": "S",
+            "slot": "activity"
+          },
+          {
+            "modality": "S",
+            "slot": "place"
+          },
+          {
+            "modality": "S",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "propose",
+            "mode": "S",
+            "visible": {
+              "prompt": "Предложи занятие, место и время."
+            },
+            "expected": {
+              "activity": "film",
+              "place": "City Cinema",
+              "time": "18:00"
+            },
+            "model": "I'd like to watch a film. Can we meet at City Cinema at six?"
+          },
+          {
+            "id": "change",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи новое время на часах (24-часовой формат)."
+            },
+            "expected": {
+              "time": "19:00"
+            },
+            "audio": "I can't come at six. Can we meet at seven?"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди новое время."
+            },
+            "expected": {
+              "time": "19:00"
+            },
+            "model": "Yes. At seven.",
+            "responseTo": "change"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ собеседника."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A211",
+        "sourceCandidate": "O07-A211-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Исходный и изменённый час различны. Период суток задан сценой; отдельно проверяются предложение, понимание и принятие."
+    },
+    {
+      "id": "A211-07-REF-02",
+      "outcomeId": "A211",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A211-2-V2-reviewed",
+      "factKey": "FACT07-A211-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A08-004",
+          "form": "I'd like",
+          "modality": "S"
+        },
+        {
+          "id": "L-Z01-010",
+          "form": "coffee",
+          "modality": "S"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "S"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "S"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-R01-002",
+          "form": "café",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-011",
+          "form": "ten",
+          "modality": "S"
+        },
+        {
+          "id": "G32.noun",
+          "modality": "S"
+        },
+        {
+          "id": "G30.q",
+          "modality": "S",
+          "prerequisites": {
+            "G30.can": {
+              "id": "G30.can",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G15.at",
+          "modality": "S"
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P10-011",
+          "form": "ten",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "L"
+        },
+        {
+          "id": "L-E02-009",
+          "form": "too",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-019",
+          "form": "early",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "L"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P11-001",
+          "form": "eleven",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-P11-001",
+          "form": "eleven",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Кофе",
+        "role": "Предложи выпить кофе в Park Café в 10:00. Собеседник может изменить время. Весь разговор о утреннем времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "propose",
+            "mode": "S"
+          },
+          {
+            "id": "change",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "time"
+          },
+          {
+            "modality": "S",
+            "slot": "activity"
+          },
+          {
+            "modality": "S",
+            "slot": "place"
+          },
+          {
+            "modality": "S",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "propose",
+            "mode": "S",
+            "visible": {
+              "prompt": "Предложи занятие, место и время."
+            },
+            "expected": {
+              "activity": "coffee",
+              "place": "Park Café",
+              "time": "10:00"
+            },
+            "model": "I'd like coffee. Can we meet at Park Café at ten?"
+          },
+          {
+            "id": "change",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи новое время на часах (24-часовой формат)."
+            },
+            "expected": {
+              "time": "11:00"
+            },
+            "audio": "Ten is too early. Can we meet at eleven?"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди новое время."
+            },
+            "expected": {
+              "time": "11:00"
+            },
+            "model": "Yes. At eleven.",
+            "responseTo": "change"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ собеседника."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A211",
+        "sourceCandidate": "O07-A211-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Исходный и изменённый час различны. Период суток задан сценой; отдельно проверяются предложение, понимание и принятие."
+    },
+    {
+      "id": "A211-07-REF-03",
+      "outcomeId": "A211",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A211-3-V2-reviewed",
+      "factKey": "FACT07-A211-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L",
+        "S",
+        "I-oral"
+      ],
+      "dependencies": [
+        {
+          "id": "L-E02-008",
+          "form": "I'd like to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-011",
+          "form": "walk",
+          "modality": "S"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "S"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "S"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "S"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "S"
+        },
+        {
+          "id": "L-K07-001",
+          "form": "station",
+          "modality": "S"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-005",
+          "form": "four",
+          "modality": "S"
+        },
+        {
+          "id": "G66.to",
+          "modality": "S",
+          "prerequisites": {
+            "G32.noun": {
+              "id": "G32.noun",
+              "modality": "S"
+            },
+            "G65.want": {
+              "id": "G65.want",
+              "modality": "S",
+              "prerequisites": {
+                "G08.want": {
+                  "id": "G08.want",
+                  "modality": "S",
+                  "prerequisites": {
+                    "G01.subject": {
+                      "id": "G01.subject",
+                      "modality": "R"
+                    },
+                    "G02.my": {
+                      "id": "G02.my",
+                      "modality": "S"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G15.at",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G42.at",
+          "modality": "S",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G30.q",
+          "modality": "S",
+          "prerequisites": {
+            "G30.can": {
+              "id": "G30.can",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "L"
+        },
+        {
+          "id": "L-K08-015",
+          "form": "busy",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-005",
+          "form": "four",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "L"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-006",
+          "form": "five",
+          "modality": "L"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "S"
+        },
+        {
+          "id": "L-P10-006",
+          "form": "five",
+          "modality": "S"
+        },
+        {
+          "id": "F02.yesno",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-005",
+          "form": "yes",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Прогулка",
+        "role": "Предложи прогулку; встретиться у станции в 16:00. Собеседник может изменить время. Весь разговор о дневном времени.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "propose",
+            "mode": "S"
+          },
+          {
+            "id": "change",
+            "mode": "L"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral"
+          },
+          {
+            "id": "ack",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "time"
+          },
+          {
+            "modality": "S",
+            "slot": "activity"
+          },
+          {
+            "modality": "S",
+            "slot": "place"
+          },
+          {
+            "modality": "S",
+            "slot": "time"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "time"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "propose",
+            "mode": "S",
+            "visible": {
+              "prompt": "Предложи занятие, место и время."
+            },
+            "expected": {
+              "activity": "walk",
+              "place": "station",
+              "time": "16:00"
+            },
+            "model": "I'd like to walk. Can we meet at the station at four?"
+          },
+          {
+            "id": "change",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи новое время на часах (24-часовой формат)."
+            },
+            "expected": {
+              "time": "17:00"
+            },
+            "audio": "I'm busy at four. Can we meet at five?"
+          },
+          {
+            "id": "accept",
+            "mode": "I-oral",
+            "visible": {
+              "prompt": "Подтверди новое время."
+            },
+            "expected": {
+              "time": "17:00"
+            },
+            "model": "Yes. At five.",
+            "responseTo": "change"
+          },
+          {
+            "id": "ack",
+            "mode": "L",
+            "visible": {
+              "prompt": "Ответ собеседника."
+            },
+            "expected": {},
+            "audio": "Yes.",
+            "ackFor": "accept"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A211",
+        "sourceCandidate": "O07-A211-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Исходный и изменённый час различны. Период суток задан сценой; отдельно проверяются предложение, понимание и принятие."
+    },
+    {
+      "id": "A214-07-REF-01",
+      "outcomeId": "A214",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A214-1-V2-reviewed",
+      "factKey": "FACT07-A214-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W",
+        "I-text"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "W"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can't",
+          "modality": "W"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-P10-007",
+          "form": "six",
+          "modality": "W"
+        },
+        {
+          "id": "L-E02-003",
+          "form": "have to",
+          "modality": "W"
+        },
+        {
+          "id": "L-K09-001",
+          "form": "work",
+          "modality": "W"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "W"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "W"
+        },
+        {
+          "id": "L-U02-018",
+          "form": "later",
+          "modality": "W"
+        },
+        {
+          "id": "G30.cant",
+          "modality": "W",
+          "prerequisites": {
+            "G30.can": {
+              "id": "G30.can",
+              "modality": "W",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G62.have",
+          "modality": "W",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "W",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G30.q",
+          "modality": "W",
+          "prerequisites": {
+            "G30.can": {
+              "id": "G30.can",
+              "modality": "W",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-A03-001",
+          "form": "what",
+          "modality": "R"
+        },
+        {
+          "id": "L-K06-017",
+          "form": "time",
+          "modality": "R"
+        },
+        {
+          "id": "L-P10-009",
+          "form": "eight",
+          "modality": "W"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Сообщение другу",
+        "role": "Перенеси встречу в 18:00 из-за работы и попроси другое время. Вся переписка о вечерней встрече.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "message",
+            "mode": "W"
+          },
+          {
+            "id": "question",
+            "mode": "R"
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal"
+          },
+          {
+            "id": "reply",
+            "mode": "I-text"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "purpose"
+          },
+          {
+            "modality": "W",
+            "slot": "detail"
+          },
+          {
+            "modality": "W",
+            "slot": "request"
+          },
+          {
+            "modality": "I-text",
+            "slot": "detail"
+          },
+          {
+            "modality": "I-text",
+            "slot": "request"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "message",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши первое сообщение."
+            },
+            "expected": {
+              "purpose": "reschedule meeting",
+              "detail": "work / 18:00",
+              "request": "meet later"
+            },
+            "model": "I can't meet at six. I have to work. Can we meet later?"
+          },
+          {
+            "id": "question",
+            "mode": "R",
+            "visible": {
+              "prompt": "Прочитай ответ.",
+              "document": "What time?"
+            },
+            "expected": {},
+            "npcText": true
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "time": "20:00"
+              },
+              "prompt": "Теперь доступна новая информация для ответа."
+            },
+            "expected": {}
+          },
+          {
+            "id": "reply",
+            "mode": "I-text",
+            "visible": {
+              "prompt": "Ответь собеседнику по новой информации."
+            },
+            "expected": {
+              "detail": "20:00",
+              "request": "meet at 20:00"
+            },
+            "model": "Can we meet at 20:00?",
+            "responseTo": "question"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A214",
+        "sourceCandidate": "O07-A214-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ответ нельзя подготовить по первой карточке. Новая информация после вопроса NPC. Станция заменяет entrance (только рецептивные каналы)."
+    },
+    {
+      "id": "A214-07-REF-02",
+      "outcomeId": "A214",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A214-2-V2-reviewed",
+      "factKey": "FACT07-A214-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W",
+        "I-text"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "W"
+        },
+        {
+          "id": "L-K02-027",
+          "form": "lost",
+          "modality": "W"
+        },
+        {
+          "id": "L-P06-003",
+          "form": "my",
+          "modality": "W"
+        },
+        {
+          "id": "L-P04-004",
+          "form": "key",
+          "modality": "W"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "W"
+        },
+        {
+          "id": "L-P07-002",
+          "form": "have",
+          "modality": "W"
+        },
+        {
+          "id": "L-U02-011",
+          "form": "another",
+          "modality": "W"
+        },
+        {
+          "id": "G55.lose",
+          "modality": "W",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "W",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G02.my",
+          "modality": "W"
+        },
+        {
+          "id": "G31.have",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "L-A03-002",
+          "form": "where",
+          "modality": "R"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "R"
+        },
+        {
+          "id": "L-P06-002",
+          "form": "you",
+          "modality": "R"
+        },
+        {
+          "id": "L-Z01-006",
+          "form": "get",
+          "modality": "R"
+        },
+        {
+          "id": "L-A07-005",
+          "form": "it",
+          "modality": "R"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-H01-002",
+          "form": "reception",
+          "modality": "W"
+        },
+        {
+          "id": "L-P09-001",
+          "form": "please",
+          "modality": "W"
+        },
+        {
+          "id": "G15.at",
+          "modality": "W"
+        },
+        {
+          "id": "F02.please",
+          "modality": "W"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Сообщение хозяину",
+        "role": "Сообщи хозяину, что потерял ключ, и попроси другой.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "message",
+            "mode": "W"
+          },
+          {
+            "id": "question",
+            "mode": "R"
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal"
+          },
+          {
+            "id": "reply",
+            "mode": "I-text"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "purpose"
+          },
+          {
+            "modality": "W",
+            "slot": "detail"
+          },
+          {
+            "modality": "W",
+            "slot": "request"
+          },
+          {
+            "modality": "I-text",
+            "slot": "detail"
+          },
+          {
+            "modality": "I-text",
+            "slot": "request"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "message",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши первое сообщение."
+            },
+            "expected": {
+              "purpose": "lost key",
+              "detail": "key missing",
+              "request": "another key"
+            },
+            "model": "I lost my key. Can I have another key?"
+          },
+          {
+            "id": "question",
+            "mode": "R",
+            "visible": {
+              "prompt": "Прочитай ответ.",
+              "document": "Where can you get it?"
+            },
+            "expected": {},
+            "npcText": true
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "place": "стойка регистрации"
+              },
+              "prompt": "Теперь доступна новая информация для ответа."
+            },
+            "expected": {}
+          },
+          {
+            "id": "reply",
+            "mode": "I-text",
+            "visible": {
+              "prompt": "Ответь собеседнику по новой информации."
+            },
+            "expected": {
+              "detail": "reception",
+              "request": "leave at reception"
+            },
+            "model": "At reception, please.",
+            "responseTo": "question"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A214",
+        "sourceCandidate": "O07-A214-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ответ нельзя подготовить по первой карточке. Новая информация после вопроса NPC. Станция заменяет entrance (только рецептивные каналы)."
+    },
+    {
+      "id": "A214-07-REF-03",
+      "outcomeId": "A214",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "CTX07-A214-3-V2-reviewed",
+      "factKey": "FACT07-A214-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W",
+        "I-text"
+      ],
+      "dependencies": [
+        {
+          "id": "L-U05-019",
+          "form": "I'll",
+          "modality": "W"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "be",
+          "modality": "W"
+        },
+        {
+          "id": "L-P11-005",
+          "form": "fifteen",
+          "modality": "W"
+        },
+        {
+          "id": "L-K06-011",
+          "form": "minutes",
+          "modality": "W"
+        },
+        {
+          "id": "L-U06-020",
+          "form": "late",
+          "modality": "W"
+        },
+        {
+          "id": "L-P09-001",
+          "form": "please",
+          "modality": "W"
+        },
+        {
+          "id": "L-K02-021",
+          "form": "wait",
+          "modality": "W"
+        },
+        {
+          "id": "G60.will",
+          "modality": "W"
+        },
+        {
+          "id": "F05.say",
+          "modality": "W",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G16.s",
+          "modality": "W"
+        },
+        {
+          "id": "G21.pred",
+          "modality": "W",
+          "prerequisites": {
+            "G18.the": {
+              "id": "G18.the",
+              "modality": "W",
+              "prerequisites": {
+                "G07.a": {
+                  "id": "G07.a",
+                  "modality": "W"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G34.positive",
+          "modality": "W"
+        },
+        {
+          "id": "L-A03-002",
+          "form": "where",
+          "modality": "R"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "R"
+        },
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "R"
+        },
+        {
+          "id": "L-K02-021",
+          "form": "wait",
+          "modality": "R"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-001",
+          "form": "station",
+          "modality": "W"
+        },
+        {
+          "id": "G18.the",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G15.at",
+          "modality": "W"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Сообщение коллеге",
+        "role": "Сообщи коллеге, что опаздываешь на 15 минут; попроси подождать.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "message",
+            "mode": "W"
+          },
+          {
+            "id": "question",
+            "mode": "R"
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal"
+          },
+          {
+            "id": "reply",
+            "mode": "I-text"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "purpose"
+          },
+          {
+            "modality": "W",
+            "slot": "detail"
+          },
+          {
+            "modality": "W",
+            "slot": "request"
+          },
+          {
+            "modality": "I-text",
+            "slot": "detail"
+          },
+          {
+            "modality": "I-text",
+            "slot": "request"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "message",
+            "mode": "W",
+            "visible": {
+              "prompt": "Напиши первое сообщение."
+            },
+            "expected": {
+              "purpose": "delay",
+              "detail": "15 minutes",
+              "request": "wait"
+            },
+            "model": "I'll be fifteen minutes late. Please wait."
+          },
+          {
+            "id": "question",
+            "mode": "R",
+            "visible": {
+              "prompt": "Прочитай ответ.",
+              "document": "Where can I wait?"
+            },
+            "expected": {},
+            "npcText": true
+          },
+          {
+            "id": "new-fact",
+            "mode": "reveal",
+            "visible": {
+              "role": {
+                "place": "станция"
+              },
+              "prompt": "Теперь доступна новая информация для ответа."
+            },
+            "expected": {}
+          },
+          {
+            "id": "reply",
+            "mode": "I-text",
+            "visible": {
+              "prompt": "Ответь собеседнику по новой информации."
+            },
+            "expected": {
+              "detail": "station",
+              "request": "wait at station"
+            },
+            "model": "Please wait at the station.",
+            "responseTo": "question"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "A214",
+        "sourceCandidate": "O07-A214-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ответ нельзя подготовить по первой карточке. Новая информация после вопроса NPC. Станция заменяет entrance (только рецептивные каналы)."
+    },
+    {
+      "id": "B102-07-REF-01",
+      "outcomeId": "B102",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B102-1-V2-reviewed",
+      "factKey": "FACT07-B102-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "L"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-B01-009",
+          "form": "used to",
+          "modality": "S"
+        },
+        {
+          "id": "L-Z02-006",
+          "form": "live",
+          "modality": "S"
+        },
+        {
+          "id": "L-A06-001",
+          "form": "in",
+          "modality": "S"
+        },
+        {
+          "id": "L-A02-005",
+          "form": "a",
+          "modality": "S"
+        },
+        {
+          "id": "L-K08-012",
+          "form": "small",
+          "modality": "S"
+        },
+        {
+          "id": "L-U03-017",
+          "form": "town",
+          "modality": "S"
+        },
+        {
+          "id": "L-E01-008",
+          "form": "moved",
+          "modality": "S"
+        },
+        {
+          "id": "L-K10-003",
+          "form": "because",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-003",
+          "form": "wanted",
+          "modality": "S"
+        },
+        {
+          "id": "L-K08-016",
+          "form": "new",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-002",
+          "form": "job",
+          "modality": "S"
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "S"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "S"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "S"
+        },
+        {
+          "id": "L-K03-013",
+          "form": "people",
+          "modality": "S"
+        },
+        {
+          "id": "G89.used",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G15.in",
+          "modality": "S",
+          "prerequisites": {
+            "G02.my": {
+              "id": "G02.my",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G21.attr",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G07.a",
+          "modality": "S"
+        },
+        {
+          "id": "G54.ed",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G72.because",
+          "modality": "S",
+          "prerequisites": {
+            "G71.and": {
+              "id": "G71.and",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G58.plan",
+          "modality": "S",
+          "prerequisites": {
+            "G03.am": {
+              "id": "G03.am",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G09.want",
+          "modality": "S",
+          "prerequisites": {
+            "G01.subject": {
+              "id": "G01.subject",
+              "modality": "R"
+            },
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "L"
+        },
+        {
+          "id": "L-K09-017",
+          "form": "visit",
+          "modality": "L"
+        },
+        {
+          "id": "L-P06-003",
+          "form": "my",
+          "modality": "L"
+        },
+        {
+          "id": "L-K03-011",
+          "form": "family",
+          "modality": "L"
+        },
+        {
+          "id": "L-Z01-005",
+          "form": "next",
+          "modality": "L"
+        },
+        {
+          "id": "L-K06-009",
+          "form": "month",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Переезд",
+        "role": "Раньше жил в маленьком городе; переехал ради работы; планируешь завести друзей. Услышь отдельный план другого человека.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "story",
+            "mode": "S"
+          },
+          {
+            "id": "other-plan",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "sequence"
+          },
+          {
+            "modality": "S",
+            "slot": "reason"
+          },
+          {
+            "modality": "S",
+            "slot": "plan"
+          },
+          {
+            "modality": "L",
+            "slot": "plan"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "story",
+            "mode": "S",
+            "visible": {
+              "prompt": "Расскажи о прошлом, причине перемен и плане."
+            },
+            "expected": {
+              "sequence": "old town > moved",
+              "reason": "work",
+              "plan": "meet new people"
+            },
+            "model": "I used to live in a small town. I moved because I wanted a new job. I'm going to meet new people."
+          },
+          {
+            "id": "other-plan",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи план собеседника и время."
+            },
+            "expected": {
+              "plan": "visit family next month"
+            },
+            "audio": "I'm going to visit my family next month.",
+            "options": {
+              "plan": [
+                "visit family next month",
+                "study in January",
+                "change job in May"
+              ]
+            }
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B102",
+        "sourceCandidate": "O07-B102-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Независимое понимание другого плана после собственного рассказа. B1 только по выбору."
+    },
+    {
+      "id": "B102-07-REF-02",
+      "outcomeId": "B102",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B102-2-V2-reviewed",
+      "factKey": "FACT07-B102-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "L"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-B01-009",
+          "form": "used to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-001",
+          "form": "work",
+          "modality": "S"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "S"
+        },
+        {
+          "id": "L-C04-004",
+          "form": "home",
+          "modality": "S"
+        },
+        {
+          "id": "L-E01-002",
+          "form": "changed",
+          "modality": "S"
+        },
+        {
+          "id": "L-P06-003",
+          "form": "my",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-002",
+          "form": "job",
+          "modality": "S"
+        },
+        {
+          "id": "L-K10-003",
+          "form": "because",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-003",
+          "form": "wanted",
+          "modality": "S"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "S"
+        },
+        {
+          "id": "L-K03-013",
+          "form": "people",
+          "modality": "S"
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "S"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-017",
+          "form": "visit",
+          "modality": "S"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "S"
+        },
+        {
+          "id": "L-P01-002",
+          "form": "city",
+          "modality": "S"
+        },
+        {
+          "id": "G89.used",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G15.at",
+          "modality": "S"
+        },
+        {
+          "id": "G54.ed",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G02.my",
+          "modality": "S"
+        },
+        {
+          "id": "G72.because",
+          "modality": "S",
+          "prerequisites": {
+            "G71.and": {
+              "id": "G71.and",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G65.want",
+          "modality": "S",
+          "prerequisites": {
+            "G08.want": {
+              "id": "G08.want",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                },
+                "G02.my": {
+                  "id": "G02.my",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G58.plan",
+          "modality": "S",
+          "prerequisites": {
+            "G03.am": {
+              "id": "G03.am",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "L"
+        },
+        {
+          "id": "L-K09-006",
+          "form": "study",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-005",
+          "form": "in",
+          "modality": "L"
+        },
+        {
+          "id": "L-C02-001",
+          "form": "January",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Новая работа",
+        "role": "Раньше работал дома; сменил работу ради общения; планируешь изучить город.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "story",
+            "mode": "S"
+          },
+          {
+            "id": "other-plan",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "sequence"
+          },
+          {
+            "modality": "S",
+            "slot": "reason"
+          },
+          {
+            "modality": "S",
+            "slot": "plan"
+          },
+          {
+            "modality": "L",
+            "slot": "plan"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "story",
+            "mode": "S",
+            "visible": {
+              "prompt": "Расскажи о прошлом, причине перемен и плане."
+            },
+            "expected": {
+              "sequence": "work at home > changed job",
+              "reason": "meet people",
+              "plan": "visit city"
+            },
+            "model": "I used to work at home. I changed my job because I wanted to meet people. I'm going to visit the city."
+          },
+          {
+            "id": "other-plan",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи план собеседника и время."
+            },
+            "expected": {
+              "plan": "study in January"
+            },
+            "audio": "I'm going to study in January.",
+            "options": {
+              "plan": [
+                "visit family next month",
+                "study in January",
+                "change job in May"
+              ]
+            }
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B102",
+        "sourceCandidate": "O07-B102-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Независимое понимание другого плана после собственного рассказа. B1 только по выбору."
+    },
+    {
+      "id": "B102-07-REF-03",
+      "outcomeId": "B102",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B102-3-V2-reviewed",
+      "factKey": "FACT07-B102-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "L"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "S"
+        },
+        {
+          "id": "L-B01-009",
+          "form": "used to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-006",
+          "form": "study",
+          "modality": "S"
+        },
+        {
+          "id": "L-U03-002",
+          "form": "English",
+          "modality": "S"
+        },
+        {
+          "id": "L-U05-034",
+          "form": "on my own",
+          "modality": "S"
+        },
+        {
+          "id": "L-K02-022",
+          "form": "started",
+          "modality": "S"
+        },
+        {
+          "id": "L-A02-005",
+          "form": "a",
+          "modality": "S"
+        },
+        {
+          "id": "L-U03-011",
+          "form": "course",
+          "modality": "S"
+        },
+        {
+          "id": "L-K10-003",
+          "form": "because",
+          "modality": "S"
+        },
+        {
+          "id": "L-P07-003",
+          "form": "wanted",
+          "modality": "S"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-010",
+          "form": "speak",
+          "modality": "S"
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "S"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "S"
+        },
+        {
+          "id": "L-K09-019",
+          "form": "travel",
+          "modality": "S"
+        },
+        {
+          "id": "G89.used",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G54.ed",
+          "modality": "S",
+          "prerequisites": {
+            "G22.base": {
+              "id": "G22.base",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G07.a",
+          "modality": "S"
+        },
+        {
+          "id": "G72.because",
+          "modality": "S",
+          "prerequisites": {
+            "G71.and": {
+              "id": "G71.and",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "G65.want",
+          "modality": "S",
+          "prerequisites": {
+            "G08.want": {
+              "id": "G08.want",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                },
+                "G02.my": {
+                  "id": "G02.my",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G58.plan",
+          "modality": "S",
+          "prerequisites": {
+            "G03.am": {
+              "id": "G03.am",
+              "modality": "S",
+              "prerequisites": {
+                "G01.subject": {
+                  "id": "G01.subject",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-U05-001",
+          "form": "I'm",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-002",
+          "form": "going",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-004",
+          "form": "to",
+          "modality": "L"
+        },
+        {
+          "id": "L-E01-002",
+          "form": "change",
+          "modality": "L"
+        },
+        {
+          "id": "L-P06-003",
+          "form": "my",
+          "modality": "L"
+        },
+        {
+          "id": "L-K09-002",
+          "form": "job",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-005",
+          "form": "in",
+          "modality": "L"
+        },
+        {
+          "id": "L-C02-005",
+          "form": "May",
+          "modality": "L"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Учёба",
+        "role": "Раньше учил английский один; начал курс ради практики; планируешь поездку.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "story",
+            "mode": "S"
+          },
+          {
+            "id": "other-plan",
+            "mode": "L"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "sequence"
+          },
+          {
+            "modality": "S",
+            "slot": "reason"
+          },
+          {
+            "modality": "S",
+            "slot": "plan"
+          },
+          {
+            "modality": "L",
+            "slot": "plan"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "story",
+            "mode": "S",
+            "visible": {
+              "prompt": "Расскажи о прошлом, причине перемен и плане."
+            },
+            "expected": {
+              "sequence": "study alone > course",
+              "reason": "speak English",
+              "plan": "travel"
+            },
+            "model": "I used to study English on my own. I started a course because I wanted to speak English. I'm going to travel."
+          },
+          {
+            "id": "other-plan",
+            "mode": "L",
+            "visible": {
+              "prompt": "Укажи план собеседника и время."
+            },
+            "expected": {
+              "plan": "change job in May"
+            },
+            "audio": "I'm going to change my job in May.",
+            "options": {
+              "plan": [
+                "visit family next month",
+                "study in January",
+                "change job in May"
+              ]
+            }
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B102",
+        "sourceCandidate": "O07-B102-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Независимое понимание другого плана после собственного рассказа. B1 только по выбору."
+    },
+    {
+      "id": "B103-07-REF-01",
+      "outcomeId": "B103",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B103-1-V2-reviewed",
+      "factKey": "FACT07-B103-1-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "R"
+        },
+        {
+          "id": "L-U03-024",
+          "form": "class",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-001",
+          "form": "Monday",
+          "modality": "R"
+        },
+        {
+          "id": "L-U06-033",
+          "form": "is",
+          "modality": "R"
+        },
+        {
+          "id": "L-E01-007",
+          "form": "cancelled",
+          "modality": "R"
+        },
+        {
+          "id": "L-Z01-005",
+          "form": "next",
+          "modality": "R"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-002",
+          "form": "Tuesday",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "R"
+        },
+        {
+          "id": "L-P10-008",
+          "form": "seven",
+          "modality": "R"
+        },
+        {
+          "id": "L-P14-005",
+          "form": "PM",
+          "modality": "R"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "R",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-U03-024",
+          "form": "class",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-002",
+          "form": "Tuesday",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-P10-008",
+          "form": "seven",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-008",
+          "form": "not",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-001",
+          "form": "Monday",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Письмо от клуба",
+        "role": "Прочитай сообщение о занятии и передай другу главную мысль и важную деталь своими словами.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "source",
+            "mode": "R"
+          },
+          {
+            "id": "relay",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "gist"
+          },
+          {
+            "modality": "R",
+            "slot": "fact"
+          },
+          {
+            "modality": "W",
+            "slot": "gist"
+          },
+          {
+            "modality": "W",
+            "slot": "fact"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "source",
+            "mode": "R",
+            "visible": {
+              "document": "The class on Monday is cancelled. Next class is on Tuesday at seven pm.",
+              "prompt": "Определи главную мысль и важную деталь."
+            },
+            "expected": {
+              "gist": "class schedule change",
+              "fact": "Tuesday 19:00"
+            },
+            "options": {
+              "gist": [
+                "class schedule change",
+                "bus stop change",
+                "temporary water outage"
+              ],
+              "fact": [
+                "Tuesday 19:00",
+                "Monday 19:00",
+                "Tuesday 07:00"
+              ]
+            }
+          },
+          {
+            "id": "relay",
+            "mode": "W",
+            "visible": {
+              "prompt": "Передай содержание своими словами; исходный текст уже закрыт."
+            },
+            "expected": {
+              "gist": "class schedule change",
+              "fact": "Tuesday 19:00"
+            },
+            "model": "Class on Tuesday at 19:00, not Monday.",
+            "hideSource": true,
+            "requireParaphrase": true
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B103",
+        "sourceCandidate": "O07-B103-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Передача смысла после закрытия исходника. Копирование и дословное воспроизведение не засчитываются."
+    },
+    {
+      "id": "B103-07-REF-02",
+      "outcomeId": "B103",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B103-2-V2-reviewed",
+      "factKey": "FACT07-B103-2-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "R"
+        },
+        {
+          "id": "L-K07-002",
+          "form": "bus",
+          "modality": "R"
+        },
+        {
+          "id": "L-E02-001",
+          "form": "will",
+          "modality": "R"
+        },
+        {
+          "id": "L-T01-013",
+          "form": "stop",
+          "modality": "R"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "R"
+        },
+        {
+          "id": "L-K07-016",
+          "form": "library",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-005",
+          "form": "Friday",
+          "modality": "R"
+        },
+        {
+          "id": "L-A02-008",
+          "form": "not",
+          "modality": "R"
+        },
+        {
+          "id": "L-K07-001",
+          "form": "station",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-005",
+          "form": "Friday",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-002",
+          "form": "bus",
+          "modality": "W"
+        },
+        {
+          "id": "L-U05-020",
+          "form": "won't",
+          "modality": "W"
+        },
+        {
+          "id": "L-T01-013",
+          "form": "stop",
+          "modality": "W"
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-001",
+          "form": "station",
+          "modality": "W"
+        },
+        {
+          "id": "L-A01-003",
+          "form": "it",
+          "modality": "W"
+        },
+        {
+          "id": "L-E02-001",
+          "form": "will",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-016",
+          "form": "library",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G18.the",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G60.wont",
+          "modality": "W",
+          "prerequisites": {
+            "G60.will": {
+              "id": "G60.will",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G60.will",
+          "modality": "W"
+        },
+        {
+          "id": "G15.at",
+          "modality": "W"
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Объявление транспорта",
+        "role": "Прочитай сообщение транспорта и передай соседу суть и конкретную деталь своими словами.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "source",
+            "mode": "R"
+          },
+          {
+            "id": "relay",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "gist"
+          },
+          {
+            "modality": "R",
+            "slot": "fact"
+          },
+          {
+            "modality": "W",
+            "slot": "gist"
+          },
+          {
+            "modality": "W",
+            "slot": "fact"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "source",
+            "mode": "R",
+            "visible": {
+              "document": "The bus will stop at the library on Friday, not at the station.",
+              "prompt": "Определи главную мысль и важную деталь."
+            },
+            "expected": {
+              "gist": "bus stop change",
+              "fact": "library Friday"
+            },
+            "options": {
+              "gist": [
+                "class schedule change",
+                "bus stop change",
+                "temporary water outage"
+              ],
+              "fact": [
+                "library Friday",
+                "station Friday",
+                "library Thursday"
+              ]
+            }
+          },
+          {
+            "id": "relay",
+            "mode": "W",
+            "visible": {
+              "prompt": "Передай содержание своими словами; исходный текст уже закрыт."
+            },
+            "expected": {
+              "gist": "bus stop change",
+              "fact": "library Friday"
+            },
+            "model": "On Friday the bus won't stop at the station. It will stop at the library.",
+            "hideSource": true,
+            "requireParaphrase": true
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B103",
+        "sourceCandidate": "O07-B103-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Передача смысла после закрытия исходника. Копирование и дословное воспроизведение не засчитываются."
+    },
+    {
+      "id": "B103-07-REF-03",
+      "outcomeId": "B103",
+      "band": "B1",
+      "chapter": 17,
+      "contextKey": "CTX07-B103-3-V2-reviewed",
+      "factKey": "FACT07-B103-3-V2-reviewed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "dependencies": [
+        {
+          "id": "L-P08-006",
+          "form": "no",
+          "modality": "R"
+        },
+        {
+          "id": "L-K05-001",
+          "form": "water",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-004",
+          "form": "Thursday",
+          "modality": "R"
+        },
+        {
+          "id": "L-K06-004",
+          "form": "morning",
+          "modality": "R"
+        },
+        {
+          "id": "L-E02-001",
+          "form": "will",
+          "modality": "R"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "be",
+          "modality": "R"
+        },
+        {
+          "id": "L-E01-019",
+          "form": "available",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "R"
+        },
+        {
+          "id": "L-U03-028",
+          "form": "noon",
+          "modality": "R"
+        },
+        {
+          "id": "G42.noon",
+          "modality": "R",
+          "prerequisites": {
+            "G42.ampm": {
+              "id": "G42.ampm",
+              "modality": "R",
+              "prerequisites": {
+                "F05.say": {
+                  "id": "F05.say",
+                  "modality": "S",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    },
+                    "F05.teens": {
+                      "id": "F05.teens",
+                      "modality": "R",
+                      "prerequisites": {
+                        "F05.digits": {
+                          "id": "F05.digits",
+                          "modality": "R"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-P08-006",
+          "form": "no",
+          "modality": "W"
+        },
+        {
+          "id": "L-K05-001",
+          "form": "water",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "W"
+        },
+        {
+          "id": "L-C01-004",
+          "form": "Thursday",
+          "modality": "W"
+        },
+        {
+          "id": "L-E09-009",
+          "form": "until",
+          "modality": "W"
+        },
+        {
+          "id": "L-U03-028",
+          "form": "noon",
+          "modality": "W"
+        },
+        {
+          "id": "G43.on",
+          "modality": "W"
+        },
+        {
+          "id": "G80.until",
+          "modality": "W",
+          "prerequisites": {
+            "G42.at": {
+              "id": "G42.at",
+              "modality": "W",
+              "prerequisites": {
+                "F05.say": {
+                  "id": "F05.say",
+                  "modality": "W",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    },
+                    "F05.teens": {
+                      "id": "F05.teens",
+                      "modality": "R",
+                      "prerequisites": {
+                        "F05.digits": {
+                          "id": "F05.digits",
+                          "modality": "R"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "visible": {
+        "setting": "Письмо о квартире",
+        "role": "Прочитай сообщение о квартире, передай главную мысль и время.",
+        "instruction": "Пройди последовательность событий; подсказки и ответы скрыты.",
+        "events": [
+          {
+            "id": "source",
+            "mode": "R"
+          },
+          {
+            "id": "relay",
+            "mode": "W"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "gist"
+          },
+          {
+            "modality": "R",
+            "slot": "fact"
+          },
+          {
+            "modality": "W",
+            "slot": "gist"
+          },
+          {
+            "modality": "W",
+            "slot": "fact"
+          }
+        ],
+        "sequence": [
+          {
+            "id": "source",
+            "mode": "R",
+            "visible": {
+              "document": "No water on Thursday morning. Water will be available at noon.",
+              "prompt": "Определи главную мысль и важную деталь."
+            },
+            "expected": {
+              "gist": "temporary water outage",
+              "fact": "Thursday until noon"
+            },
+            "options": {
+              "gist": [
+                "class schedule change",
+                "bus stop change",
+                "temporary water outage"
+              ],
+              "fact": [
+                "Thursday until noon",
+                "Friday until noon",
+                "Thursday until midnight"
+              ]
+            }
+          },
+          {
+            "id": "relay",
+            "mode": "W",
+            "visible": {
+              "prompt": "Передай содержание своими словами; исходный текст уже закрыт."
+            },
+            "expected": {
+              "gist": "temporary water outage",
+              "fact": "Thursday until noon"
+            },
+            "model": "No water on Thursday until noon.",
+            "hideSource": true,
+            "requireParaphrase": true
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "eventProtocol": "ordered_reference_v1",
+        "actualPresentation": true,
+        "independentInput": true,
+        "semanticVerifierBoundToInput": true,
+        "onlyReferenceNotProduction": true
+      },
+      "freshness": {
+        "sourcePath": "B103",
+        "sourceCandidate": "O07-B103-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Передача смысла после закрытия исходника. Копирование и дословное воспроизведение не засчитываются."
     }
   ]
 }
