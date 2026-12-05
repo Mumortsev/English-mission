@@ -64,13 +64,13 @@ export function makeGrammarReference(early,later,map,route,model){
  function dep(id,ch){const g=M.get(id);if(!g)throw Error(id);const modality=g.channels.includes(ch)?ch:g.channels.includes('R')?'R':g.channels.includes('L')?'L':null;if(!modality)throw Error('no dependency channel '+id+' '+ch);const required=[...g.requiresAll,...(g.requiresAny[0]??[])];return {id,modality,prerequisites:Object.fromEntries([...new Set(required)].map(z=>[z,dep(z,modality)]))};}
  function add(id,ch,i,source,sourceMinimum,info){
   const g=M.get(id);if(!g.channels.includes(ch))throw Error(id);
-  const deps=[];for(const [key,form] of info.lex)addLex(deps,key,form,ch);for(const [key,form] of info.readingLex??[])addLex(deps,key,form,'R');
-  for(const z of [...new Set([...g.requiresAll,...(g.requiresAny[0]??[]),...(info.extraGrammar??[])])])deps.push(dep(z,ch));
+  const outputChannel=ch==='I-oral'?'S':ch==='I-text'?'W':ch;const deps=[];for(const [key,form] of info.lex)addLex(deps,key,form,outputChannel);for(const [key,form] of info.readingLex??[])addLex(deps,key,form,'R');for(const [key,form] of info.listeningLex??[])addLex(deps,key,form,'L');
+  for(const z of [...new Set([...g.requiresAll,...(g.requiresAny[0]??[])])])deps.push(dep(z,ch));for(const z of info.extraGrammar??[])if(!deps.some(d=>d.id===z))deps.push(dep(z,outputChannel));
   const chapter=Math.max(g.chapter,sourceMinimum,info.floor??0,...deps.map(d=>L.get(d.id)?.chapter??M.get(d.id)?.chapter??0));
   const sample=i%3,phase=sample===2?'review':'independent';
   const factKey='G07-fact:'+id+':'+info.fact,contextKey='G07-context:'+id+':'+ch+':'+info.context;
   if(!info.prompt||!info.expected||!info.fact)throw Error('missing semantic contract '+source);
-  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{}),...(info.stimulus?{stimulus:info.stimulus}: {})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact,...(info.fixedShortAnswer?{fixedShortAnswer:true,stimulusFact:info.stimulusFact}:{})},delivery:{mode:ch==='S'?'recorded_speech':'authored_text',...(info.stimulus?{stimulusId:source+':question',requireReading:true}:{})},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
+  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{}),...(info.stimulus?{stimulus:info.stimulus}: {}),...(info.choices?{choices:info.choices}: {})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact,...(info.fixedShortAnswer?{fixedShortAnswer:true,stimulusFact:info.stimulusFact}:{}),...(info.recognition?{recognition:true,choiceId:info.choiceId}:{}),...(info.exchange?{exchange:info.exchange}:{})},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='I-text'?'text_exchange':ch==='S'||ch==='I-oral'?'recorded_speech':'authored_text',...(info.stimulus?{stimulusId:source+':question',requireReading:true}:{}),...(info.audio?{audioScript:info.audio,stimulusId:source+':audio'}:{}),...(info.exchange?{responseTo:source+':question',consequenceId:source+':commit'}:{})},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
  }
  for(const [id,ns] of Object.entries(names)){
   for(let i=0;i<6;i++){
@@ -578,6 +578,47 @@ export function makeGrammarReference(early,later,map,route,model){
   });
  }
 
+
+ // The last 18 existing G03-G21 source rows: time/destination and receptive possession.
+ const routePlans=[
+ ['six','L-P10-007','18:00','после работы'],['seven','L-P10-008','19:00','после встречи'],['eight','L-P10-009','20:00','после занятия'],
+ ['nine','L-P10-010','09:00','после утреннего дела'],['ten','L-P10-011','10:00','после встречи'],['five','L-P10-006','17:00','после работы'],
+ ['four','L-P10-005','16:00','после смены'],['six','L-P10-007','06:00','после ночной смены'],['eight','L-P10-009','08:00','после утреннего занятия'],
+ ['two','L-P10-003','14:00','после покупки'],['three','L-P10-004','15:00','после посещения офиса'],['five','L-P10-006','05:00','после ночной смены']];
+ for(const [j,ch] of ['S','W','I-oral','I-text'].entries()){
+  for(let i=0;i<3;i++){
+   const id='G18.places',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i+1)),[hour,hk,time,occasion]=routePlans[3*j+i];
+   const exchange=ch.startsWith('I-'),q='Where do you go at '+hour+'?',full='I go home at '+hour;
+   const qlex=[['L-A03-002','where'],['L-A08-001','do'],['L-P06-002','you'],['L-K02-002','go'],['L-C03-003','at'],[hk,hour]];
+   const checkpoint=ch==='I-text'?'CH11-E2':'CH11-E3',storyStep=ch==='I-text'?'S-DIG-04':'S-TIM-03';
+   add(id,ch,i,source.id,source.minimumChapter,{floor:11,checkpoint,storyStep,
+    prompt:'В карточке твоего распорядка: '+time+', '+occasion+', возвращение домой. '+(exchange?'Собеседник сверяет твой маршрут. Ответь на его вопрос полным английским сообщением о месте и времени; сообщение обновит запись маршрута.':(ch==='S'?'Сообщи':'Запиши')+' полный факт о том, куда и во сколько обычно направляешься в указанный день.'),
+    context:checkpoint+' / '+source.context+' / '+time+' / '+occasion,fact:'habitual_destination|home|'+time+'|'+occasion,expected:full,
+    lex:[['L-P06-001','I'],['L-K02-002','go'],['L-C04-004','home'],['L-C03-003','at'],[hk,hour]],extraGrammar:['G22.base','G42.at'],
+    ...(ch==='I-text'?{stimulus:q,readingLex:qlex}:ch==='I-oral'?{audio:q,listeningLex:qlex}:{}),
+    ...(exchange?{exchange:{question:q,destination:'home',time:hour,committedFact:'home|'+hour}}:{}),
+    alternatives:['I go to home at '+hour,'home at '+hour],wrong:['I go to work at '+hour,'I go home at '+(hour==='six'?'seven':'six')]});
+  }
+ }
+ const haveRows=[
+ ['I','bag','L-P04-002','сумка','говорящий','женщина','паспорт'],
+ ['She','key','L-P04-004','ключ','женщина','мужчина','билет'],
+ ['We','ticket','L-P01-003','билет','группа говорящего','другая группа','телефон'],
+ ['He','book','L-P04-005','книга','мужчина','женщина','сумка'],
+ ['They','phone','L-P04-001','телефон','другая группа','группа говорящего','ключ'],
+ ['I','passport','L-P04-003','паспорт','говорящий','женщина','книга']];
+ const got={I:"I've got",She:"She's got",We:"We've got",He:"He's got",They:"They've got"};
+ for(let i=0;i<6;i++){
+  const id='G08.havegot',ch=i<3?'R':'L',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1)),[sub,word,key,ru,owner,other,wrongItem]=haveRows[i];
+  const full=got[sub]+' a '+word+'.',correct=owner+' — есть '+ru,options=[correct,other+' — есть '+ru,owner+' — есть '+wrongItem,owner+' — просит '+ru];
+  const shift=i%4,choices=options.map((_,j)=>({id:'c'+j,label:options[(j+shift)%4]})),choiceId=choices.find(o=>o.label===correct).id;
+  add(id,ch,i,source.id,source.minimumChapter,{floor:11,checkpoint:'CH11-E2',storyStep:'S-DIG-03',
+   prompt:'Новая сверка наличия вещей. '+(ch==='R'?'Прочитай сообщение.':'Прослушай сообщение без расшифровки.')+' Выбери запись, точно передающую владельца, предмет и значение наличия.',
+   context:'CH11-E2 / '+source.context+' / '+sub+' / '+word,fact:'possesses|'+sub+'|'+word,expected:choiceId,
+   lex:[['L-U05-024',got[sub].toLowerCase()=== "i've got"?"I've got":got[sub].toLowerCase()],['L-A02-005','a'],[key,word],[subjects[sub],sub==='I'?'I':sub.toLowerCase()]],
+   ...(ch==='R'?{stimulus:full}:{audio:full}),recognition:true,choices,choiceId,alternatives:[],wrong:choices.filter(o=>o.id!==choiceId).map(o=>o.id)});
+ }
+
  for(const [id,rows] of Object.entries(present)){
   for(let i=0;i<6;i++){
    const ch=i<3?'S':'W',j=i%3+1,source=later.targets[id]?.[i];if(!source)throw Error(id);
@@ -596,7 +637,7 @@ export function makeGrammarReference(early,later,map,route,model){
  }
  for(const t of tasks)t.checkpoint=t.checkpoint??route.chapters[t.chapter].episodes.at(-1).id;
  const entries=new Map(tasks.map(t=>[t.id,t]));if(entries.size!==tasks.length)throw Error('duplicate task');
- function view(id){const t=entries.get(id);return t?{id,visible:structuredClone(t.visible),channels:t.channels}:null;}
+ function view(id){const t=entries.get(id);return t?{id,visible:structuredClone(t.visible),channels:t.channels,...(t.delivery.stimulusId?{stimulusId:t.delivery.stimulusId}:{}),audioRequired:!!t.delivery.audioScript}:null;}
  function eligible(t,profile,at,cap,chapter){
   if(!t||chapter<t.chapter||!model.taskReady(t,profile,at,cap))return false;
   const s=profile.skills[model.key(t.target.id,t.target.modality)];
@@ -607,9 +648,12 @@ export function makeGrammarReference(early,later,map,route,model){
   if(input?.trustedAdapter!==true||input.presentedTaskId!==id||input.support!=='H0'||input.answerLeak||input.linguisticHint||input.copy||input.imitation||input.sameTrainingAnswer)return null;
   const ch=t.target.modality,k=t.evaluator;
   let answer=null,semantic='unverified',targetForm='not_targeted';
-  if(!input.technicalFailure&&(!t.delivery.requireReading||input.stimulusDisplayed===true&&input.stimulusId===t.delivery.stimulusId)){
-   if(ch==='W'&&input.actualTyping===true)answer=norm(input.text);
-   if(ch==='S'&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
+  const inputReady=(!t.delivery.requireReading||input.stimulusDisplayed===true&&input.stimulusId===t.delivery.stimulusId)&&(!t.delivery.audioScript||input.audioPlayed===true&&input.stimulusId===t.delivery.stimulusId&&input.transcriptDisplayed!==true&&input.responseAfterAudio===true);
+  const exchangeReady=!k.exchange||input.actualExchange===true&&input.responseTo===t.delivery.responseTo&&input.firstCommitted===true&&input.consequenceId===t.delivery.consequenceId;
+  if(!input.technicalFailure&&inputReady&&exchangeReady){
+   if(k.recognition&&input.firstCommitted===true&&input.actualAction===true&&t.visible.choices.some(o=>o.id===input.selected)){semantic=input.selected===k.choiceId?'correct':'incorrect';targetForm=semantic;}
+   if((ch==='W'||ch==='I-text')&&input.actualTyping===true)answer=norm(input.text);
+   if((ch==='S'||ch==='I-oral')&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
    if(answer){
     if(k.accepted.some(x=>norm(x)===answer)){semantic='correct';targetForm='correct';}
     else if(k.meaningAlternatives.some(x=>norm(x)===answer)){semantic='correct';targetForm='incorrect';}
@@ -617,7 +661,8 @@ export function makeGrammarReference(early,later,map,route,model){
     else if(input.semanticReviewVerified===true&&input.semanticReviewTaskId===id&&['correct','incorrect'].includes(input.semantic)){semantic=input.semantic;targetForm='incorrect';}
    }
   }
-  return {type:'evidence',schemaVersion:1,id:identity.id,attemptId:identity.attemptId,at:identity.at,itemId:id,contextKey:t.contextKey,factKey:t.factKey,targetId:t.target.id,modality:ch,phase:t.phase,fresh:true,support:'H0',verification:semantic==='unverified'?'unverified':'verified',semantic,targetForm,answerHidden:true,trustedAdapter:true,actualMode:t.delivery.mode,calibratedVerifier:input.calibratedVerifier===true};
+  return {type:'evidence',schemaVersion:1,id:identity.id,attemptId:identity.attemptId,at:identity.at,itemId:id,contextKey:t.contextKey,factKey:t.factKey,targetId:t.target.id,modality:ch,phase:t.phase,fresh:true,support:'H0',verification:semantic==='unverified'?'unverified':'verified',semantic,targetForm,answerHidden:true,trustedAdapter:true,actualMode:t.delivery.mode,calibratedVerifier:input.calibratedVerifier===true,audioPlayed:input.audioPlayed===true,...(k.exchange?{consequentialExchange:exchangeReady&&inputReady}: {})};
  }
- return {tasks,view,eligible,grade};
+ function audio(id,p,at,cap,chapter){const t=entries.get(id);return eligible(t,p,at,cap,chapter)?t.delivery.audioScript??null:null;}
+ return {tasks,view,eligible,grade,audio};
 }
