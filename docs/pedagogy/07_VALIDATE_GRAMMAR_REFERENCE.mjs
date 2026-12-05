@@ -72,4 +72,4 @@ check('wrong fact, unknown alternatives, full/contraction distinction and exact 
  else assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical');
  }
 });
-console.log(JSON.stringify({version:'0.48',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.48',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality]),stageAccepted:false},null,2));
