@@ -57,7 +57,7 @@ const present={
  ['She','play','plays','L-K09-016',null,null,'Женщина регулярно играет. Сообщи о ней, не уточняя игру.']
  ]
 };
-export function makeGrammarReference(early,later,map,route,model){
+export function makeGrammarReference(early,later,map,route,model,foundation=null){
  const M=new Map(map.micro.map(x=>[x.id,x])),L=new Map(map.lexical.map(x=>[x.key,x]));
  const tasks=[];
  const addLex=(deps,id,form,ch)=>{const l=L.get(id);if(!l||!l.forms.includes(form)||!l.channels.includes(ch))throw Error('invalid lexical dependency '+id+' '+form+' '+ch);if(!deps.some(d=>d.id===id&&d.form===form&&d.modality===ch))deps.push({id,form,modality:ch});};
@@ -70,7 +70,7 @@ export function makeGrammarReference(early,later,map,route,model){
   const sample=i%3,phase=sample===2?'review':'independent';
   const factKey='G07-fact:'+id+':'+info.fact,contextKey='G07-context:'+id+':'+ch+':'+info.context;
   if(!info.prompt||!info.expected||!info.fact)throw Error('missing semantic contract '+source);
-  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{}),...(info.stimulus?{stimulus:info.stimulus}: {}),...(info.choices?{choices:info.choices}: {})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact,...(info.fixedShortAnswer?{fixedShortAnswer:true,stimulusFact:info.stimulusFact}:{}),...(info.recognition?{recognition:true,choiceId:info.choiceId}:{}),...(info.exchange?{exchange:info.exchange}:{})},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='I-text'?'text_exchange':ch==='S'||ch==='I-oral'?'recorded_speech':'authored_text',...(info.stimulus?{stimulusId:source+':question',requireReading:true}:{}),...(info.audio?{audioScript:info.audio,stimulusId:source+':audio'}:{}),...(info.exchange?{responseTo:source+':question',consequenceId:source+':commit'}:{})},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
+  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{}),...(info.stimulus?{stimulus:info.stimulus}: {}),...(info.choices?{choices:info.choices}: {})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact,...(info.fixedShortAnswer?{fixedShortAnswer:true,stimulusFact:info.stimulusFact}:{}),...(info.fixedFormula?{fixedFormula:true}:{}),...(info.generatedFact?{generatedFact:info.generatedFact}:{}),...(info.repairIntent?{repairIntent:true}:{}),...(info.sourceReview?{sourceReview:info.sourceReview}:{}),...(info.recognition?{recognition:true,choiceId:info.choiceId}:{}),...(info.exchange?{exchange:info.exchange}:{})},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='I-text'?'text_exchange':ch==='S'||ch==='I-oral'?'recorded_speech':'authored_text',...(info.stimulus?{stimulusId:source+':question',requireReading:true}:{}),...(info.audio?{audioScript:info.audio,stimulusId:source+':audio'}:{}),...(info.exchange?{responseTo:source+':question',consequenceId:source+':commit'}:{})},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
  }
  for(const [id,ns] of Object.entries(names)){
   for(let i=0;i<6;i++){
@@ -619,6 +619,117 @@ export function makeGrammarReference(early,later,map,route,model){
    ...(ch==='R'?{stimulus:full}:{audio:full}),recognition:true,choices,choiceId,alternatives:[],wrong:choices.filter(o=>o.id!==choiceId).map(o=>o.id)});
  }
 
+
+ // Remaining original foundation rows. The three chapter-zero groups already
+ // accepted in CH00 remain there. No new IDs, goal, or required story screens.
+ if(foundation){
+  const ruObject={phone:'телефон',bag:'сумка',passport:'паспорт',key:'ключ',book:'книга',suitcase:'чемодан',wallet:'кошелёк',charger:'зарядное устройство',shirt:'рубашка',toothbrush:'зубная щётка',ticket:'билет'};
+  const recognition=new Set(['F05.digits','F05.teens','F06.tens','F07.letter-names','G01.subject']);
+  const numberTargets=new Set(['F05.say','F06.compound','F06.hundred','F07.hundreds','F07.thousand','F07.phone']);
+  const formulaTargets=new Set(['F01.hello','F01.bye','F01.thanks','F02.yesno','F02.repair','F06.hundred']);
+  const namesForRoles=['Ирина','Лев','Марта','Олег','Вера','Роман'];
+  const numWord=['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+  const choose=(options,correct,source)=>{const a=options.map((label,j)=>({id:source+':option:'+j,label}));const o=a.find(x=>x.label===correct);if(!o)throw Error('wrong choice '+source);return {choices:a,choiceId:o.id};};
+  const getLex=(binding,ch)=>binding.filter(x=>x.key).map(x=>{
+   const l=L.get(x.key),form=l?.forms.find(f=>norm(f)===norm(x.form));if(!form||!l.channels.includes(ch))throw Error('foundation surface '+x.key+' '+x.form+' '+ch);return [x.key,form];
+  });
+  const wordKey=(w,ch)=>{const l=map.lexical.find(x=>x.forms.length===1&&x.forms[0]===w&&x.key.startsWith('L-P1')&&x.channels.includes(ch));if(!l)throw Error('number '+w);return [l.key,w];};
+  for(const s of foundation.cases){
+   if(s.referenceTask)continue;
+   const id=s.targetId,ch=s.channel,i=Number(s.id.at(-1))-1,inter=ch.startsWith('I-'),out=ch==='I-oral'?'S':ch==='I-text'?'W':ch,rec=recognition.has(id),t=s.taskContract;
+   const groupIndex=foundation.cases.filter(x=>x.targetId===id).findIndex(x=>x.id===s.id);
+   let lex=[],readingLex=[],listeningLex=[],expected=s.hiddenAnswer,accepted=[expected],alternatives=[],wrong=[],prompt=s.role,stimulus,audio,card,choices,choiceId,exchange,generatedFact,repairIntent=false;
+   let fixedFormula=formulaTargets.has(id),fact=s.context+'|'+s.role;
+   if(rec){
+    const optionLabels=s.options;
+    if(id==='G01.subject'){
+     const pair=[namesForRoles[groupIndex],namesForRoles[(groupIndex+1)%6]],label=s.hiddenAnswer==='speaker'?pair[0]:pair[1];
+     card={speaker:pair[0],listener:pair[1]};prompt='На карточке '+pair[0]+' говорит с '+pair[1]+'. Выбери, кого обозначает '+(ch==='L'?'услышанное':'прочитанное')+' местоимение.';
+     ({choices,choiceId}=choose(pair,label,s.id));fact='pronoun|'+s.stimulus+'|'+pair.join('|');
+    }else{
+     ({choices,choiceId}=choose(optionLabels,s.hiddenAnswer,s.id));
+     fact='recognize|'+s.context+'|'+s.stimulus+'|'+s.hiddenAnswer;
+    }
+    const input=s.stimulus;expected=choiceId;accepted=[choiceId];wrong=choices.filter(x=>x.id!==choiceId).map(x=>x.id);
+    if(ch==='R')stimulus=input;else audio=input;
+    lex=getLex(s.lexicalBindings,ch);generatedFact={source:s.stimulus,correct:s.hiddenAnswer};
+   }else if(numberTargets.has(id)){
+    let value=s.stimulus;const words=s.hiddenAnswer.split(' / ');
+    if(id==='F06.hundred'){expected='one hundred';accepted=['one hundred','a hundred'];wrong=['two hundred','one thousand'];lex=[['L-P10-002','one'],['L-P13-001','hundred']];}
+    else{
+     // A compound's spelling is a written observation; standard hyphens are
+     // required in writing, while spoken transcript segmentation is neutral.
+     expected=words[0].replace(/(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety) (one|two|three|four|five|six|seven|eight|nine)\b/g,'$1-$2');
+     accepted=[expected,...(out==='S'&&expected!==words[0]?[words[0]]:[])];
+     lex=getLex(s.lexicalBindings,out);
+     if(id==='F07.hundreds')accepted.push(...accepted.map(x=>x.replace(' hundred ',' hundred and ')));
+     const n=Number(value);
+     if(id==='F07.phone'){
+      const d=String(value).split('').map(Number);wrong=[numWord[(d[0]+1)%10]+' '+numWord[d[1]]+' '+numWord[d[2]]];
+      if(out==='S'&&d.includes(0))accepted.push(expected.replace(/\bzero\b/g,'oh'));
+     }else wrong=[n===100?'two hundred':'one hundred'];
+    }
+    if(id==='F07.hundred')throw Error('unknown foundation target');
+    if(id==='F06.compound'&&out==='W')alternatives=[words[0]];
+    if(id==='F07.hundreds'&&out==='W'&&expected.includes('-'))alternatives=[words[0],words[0].replace(' hundred ',' hundred and ')];
+    card={digits:value,referent:s.context};prompt=s.role;fact='numeric|'+s.context+'|'+value;generatedFact={value,rule:id};
+   }else if(id==='F07.letters'){
+    card={name:s.stimulus,referent:s.context};expected=s.hiddenAnswer;accepted=[expected,expected.replaceAll('-',' ')];wrong=[expected.split('-').reverse().join('-')];fact='spelling|'+s.stimulus;generatedFact={name:s.stimulus,rule:'ordered_letter_names'};
+   }else if(id==='G02.my'||id==='G02.your'){
+    let word=s.stimulus.imageConcept;
+    // Replace two source teaching models in their original IDs. Both roles
+    // require a new owned object, not a familiar phrase repeated from teaching.
+    if(id==='G02.my'&&word==='phone')word='charger';
+    if(id==='G02.your'&&word==='bag')word='book';
+    if(id==='G02.your'&&word==='passport')word='wallet';
+    const own=id==='G02.my'?'my':'your',other=own==='my'?'your':'my',key=map.lexical.find(x=>x.forms[0]===word&&x.key.startsWith('L-P')).key;
+    card={object:ruObject[word],owner:own==='my'?'герой':'собеседник'};prompt='В карточке предмет «'+ruObject[word]+'» принадлежит '+(own==='my'?'тебе':'собеседнику')+'. Назови принадлежность и предмет.';
+    expected=own+' '+word;accepted=[expected];alternatives=[word];wrong=[other+' '+word];lex=[[own==='my'?'L-P06-003':'L-P06-004',own],[key,word]];fact='ownership|'+own+'|'+word;
+   }else if(id==='F01.intro'){
+    expected=s.hiddenAnswer;accepted=[expected];alternatives=[expected.replace("I'm","My name is"),expected.replace("I'm","I am")];wrong=["I'm Alex"];
+    const name=expected.slice(4);card={name};prompt='В карточке твоего персонажа имя '+name+'. Представься '+(out==='S'?'голосом':'письменно')+'.';
+    lex=getLex(s.lexicalBindings.slice(0,1),out);fact='introduce|'+name;
+   }else if(id==='F02.please'){
+    const word=s.hiddenAnswer.split(',')[0];expected=word+', please';accepted=[expected,'please, '+word,word+' please','please '+word];alternatives=[word];wrong=[(word==='key'?'book':'key')+', please'];lex=getLex(s.lexicalBindings.slice(0,2),out);
+    card={desiredObject:ruObject[word]};prompt='Тебе нужен предмет: '+ruObject[word]+'. Попроси его короткой вежливой фразой.';fact='courtesy_request|'+word+'|'+s.context;
+   }else if(id==='F02.yesno'){
+    const yes=s.hiddenAnswer==='Yes',word=s.stimulus.replace(/[?]/g,'').toLowerCase();
+    card={objects:yes?[ruObject[word]]:['другой предмет']};prompt=inter?'Посмотри на карточку, затем ответь на вопрос собеседника.':'В карточке '+(yes?'есть ':'нет ')+ruObject[word]+'. Дай краткое подтверждение или отрицание по этому факту.';
+    expected=yes?'Yes':'No';accepted=[expected];wrong=[yes?'No':'Yes'];lex=getLex(s.lexicalBindings.filter(x=>x.form==='yes'||x.form==='no'),out);fact='presence|'+word+'|'+yes+'|'+s.context;
+   }else if(id==='F01.hello'){
+    expected='Hello';accepted=['Hello','Hi'];wrong=['Bye','No'];lex=getLex(s.lexicalBindings,out);
+    card={person:s.context,contact:'начало новой встречи'};fact='new_contact|'+s.context;
+   }else if(id==='F01.bye'){
+    expected='Bye';accepted=['Bye'];alternatives=['Goodbye','See you'];wrong=['Hello','Hi'];lex=getLex(s.lexicalBindings,out);card={person:s.context,contact:'завершение встречи'};fact='end_contact|'+s.context;
+   }else if(id==='F01.thanks'){
+    expected='Thank you';accepted=['Thank you'];alternatives=['Thanks'];wrong=['Bye','No'];lex=getLex(s.lexicalBindings.slice(0,1),out);card={event:s.context,action:s.role};fact='gratitude|'+s.context+'|'+s.role;
+   }else if(id==='F02.repair'){
+    expected='Sorry?';accepted=['Sorry?'];alternatives=['Pardon?','Could you repeat?'];wrong=['Yes','No'];lex=getLex(s.lexicalBindings.slice(0,1),out);repairIntent=true;card={event:s.context,unresolvedField:i===0?'название предмета':i===1?'слово в сообщении':'короткий ответ'};fact='repair|'+s.context+'|'+i;
+   }else throw Error('unreviewed foundation target '+id);
+   if(inter){
+    const inp=t?.input,script=id==='F01.intro'?'Hello!':inp?.script;if(!script)throw Error('missing actual turn '+s.id);
+    if(t)for(const d of t.dependencyBindings??[]){
+     if(d.channels.includes('R'))readingLex.push(...getLex([d],'R'));
+     if(d.channels.includes('L'))listeningLex.push(...getLex([d],'L'));
+    }else if(id==='F01.intro'){
+     if(ch==='I-oral')listeningLex=[['L-P08-001','hello']];else readingLex=[['L-P08-001','hello']];
+    }
+    if(id==='F02.repair'){
+     // The original masked stimulus stays opaque. The clear input is released
+     // only after an observed, verified request, never used as initial audio.
+     if(ch==='I-oral')audio='[masked_word]';else stimulus='[неразборчивое слово]';
+     exchange={question:'masked',committedFact:'repair|'+script,repair:true,followup:script};
+    }else{
+     if(ch==='I-oral')audio=script;else stimulus=script;
+     exchange={question:script,committedFact:fact};
+    }
+   }
+   const floor=Math.max(s.minimumChapter,...[...lex,...readingLex,...listeningLex].map(([key])=>L.get(key).chapter));
+   const context=s.context+' / '+(rec?'наблюдение':inter?'реальный обмен':'самостоятельный ответ')+' / '+(i+1);
+   add(id,ch,i,s.id,s.minimumChapter,{floor,prompt,context,fact,expected,accepted,alternatives,wrong,lex,readingLex,listeningLex,stimulus,audio,card,recognition:rec,choices,choiceId,exchange,fixedFormula,generatedFact,repairIntent,sourceReview:'foundation_original_contract'});
+  }
+ }
+
  for(const [id,rows] of Object.entries(present)){
   for(let i=0;i<6;i++){
    const ch=i<3?'S':'W',j=i%3+1,source=later.targets[id]?.[i];if(!source)throw Error(id);
@@ -649,13 +760,13 @@ export function makeGrammarReference(early,later,map,route,model){
   const ch=t.target.modality,k=t.evaluator;
   let answer=null,semantic='unverified',targetForm='not_targeted';
   const inputReady=(!t.delivery.requireReading||input.stimulusDisplayed===true&&input.stimulusId===t.delivery.stimulusId)&&(!t.delivery.audioScript||input.audioPlayed===true&&input.stimulusId===t.delivery.stimulusId&&input.transcriptDisplayed!==true&&input.responseAfterAudio===true);
-  const exchangeReady=!k.exchange||input.actualExchange===true&&input.responseTo===t.delivery.responseTo&&input.firstCommitted===true&&input.consequenceId===t.delivery.consequenceId;
+  const exchangeReady=!k.exchange||input.actualExchange===true&&input.responseTo===t.delivery.responseTo&&input.firstCommitted===true&&input.consequenceId===t.delivery.consequenceId&&(!k.exchange.repair||input.maskedInput===true&&input.repairInitiated===true&&input.followupAfterRepair===true&&input.followupStimulusId===id+':followup');
   if(!input.technicalFailure&&inputReady&&exchangeReady){
    if(k.recognition&&input.firstCommitted===true&&input.actualAction===true&&t.visible.choices.some(o=>o.id===input.selected)){semantic=input.selected===k.choiceId?'correct':'incorrect';targetForm=semantic;}
    if((ch==='W'||ch==='I-text')&&input.actualTyping===true)answer=norm(input.text);
    if((ch==='S'||ch==='I-oral')&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
    if(answer){
-    if(k.accepted.some(x=>norm(x)===answer)){semantic='correct';targetForm='correct';}
+    if(k.accepted.some(x=>norm(x)===answer)){if(!k.repairIntent||((ch==='S'||ch==='I-oral')?input.repairIntentVerified===true:/\?\s*$/.test(input.text))){semantic='correct';targetForm='correct';}}
     else if(k.meaningAlternatives.some(x=>norm(x)===answer)){semantic='correct';targetForm='incorrect';}
     else if(k.wrong.some(x=>norm(x)===answer)){semantic='incorrect';targetForm='incorrect';}
     else if(input.semanticReviewVerified===true&&input.semanticReviewTaskId===id&&['correct','incorrect'].includes(input.semantic)){semantic=input.semantic;targetForm='incorrect';}
@@ -664,5 +775,6 @@ export function makeGrammarReference(early,later,map,route,model){
   return {type:'evidence',schemaVersion:1,id:identity.id,attemptId:identity.attemptId,at:identity.at,itemId:id,contextKey:t.contextKey,factKey:t.factKey,targetId:t.target.id,modality:ch,phase:t.phase,fresh:true,support:'H0',verification:semantic==='unverified'?'unverified':'verified',semantic,targetForm,answerHidden:true,trustedAdapter:true,actualMode:t.delivery.mode,calibratedVerifier:input.calibratedVerifier===true,audioPlayed:input.audioPlayed===true,...(k.exchange?{consequentialExchange:exchangeReady&&inputReady}: {})};
  }
  function audio(id,p,at,cap,chapter){const t=entries.get(id);return eligible(t,p,at,cap,chapter)?t.delivery.audioScript??null:null;}
- return {tasks,view,eligible,grade,audio};
+ function repairFollowup(id,request,p,at,cap,chapter){const t=entries.get(id);if(!eligible(t,p,at,cap,chapter)||!t.evaluator.exchange?.repair||request?.trustedAdapter!==true||request.presentedTaskId!==id||request.repairInitiated!==true||request.verifiedRepair!==true||request.answerLeak||request.imitation)return null;return {stimulusId:id+':followup',script:t.evaluator.exchange.followup};}
+ return {tasks,view,eligible,grade,audio,repairFollowup};
 }
