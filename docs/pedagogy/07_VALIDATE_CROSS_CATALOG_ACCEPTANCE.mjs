@@ -139,6 +139,30 @@ function actualReplay(optionalB1){
  return {optionalB1,targets:targetKeys.size,independent,reviewed,retained,waves,events:events.length,failures:failures.slice(0,20),remaining:[...targetKeys].filter(k=>!selected.has(k)).slice(0,20),noSeededPrerequisites:true};
 }
 const replay=missingGroups.length===0&&operational.every(x=>x.inaccessible===0)?[actualReplay(false),actualReplay(true)]:[];
-const report={version:'0.85',scope:'all_catalog_author_design_audit_not_final_semantic_acceptance',sourcePositions:allPositions.size,sourceDispositions:dispositions,canonicalSenseObligations:canonical.size,grammarObligations:grammarTargets.size,exactIndependentReferenceTargets:directKeys.size,executableReferenceCases:ids.size,catalogCounts,contextualRolePositions:contextRoles.length,reviewedContextualRolePositions:contextRoles.length-pending.length,remainingContextualRolePositions:pending.length,remainingUsedContextualRolePositions:pending.filter(x=>x.usedAsPrerequisite).length,excludedRolePositions:excluded.length,roleSummary,actualEmptyProfileReplay:replay,coreReachableTargets:core.known.size,allReachableTargets:full.known.size,unreachableReferenceGroups:missingGroups.length,missingDependencyIdentities:missing.length,missingDependencyIdentitiesWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).length,operational,dependencyErrors:depErrors.length,coreLate:coreLate.length,semanticFindings:semanticFindings.length,lexicalDependencyReferences:lexicalReferences,roleEvidenceIsNotAdditionalLearnerCredit:true,independentSemanticAcceptance:false,stageAccepted:false};
+
+/* Independent consistency review of the authored semantic contracts, not merely
+   successful replay of the same expected answers. Inspect actual delivery,
+   accepted/rejected sets, and exact form in each source-language observation. */
+const normalize=s=>typeof s==='string'?s.normalize('NFKC').replace(/[’‘]/g,"'").replace(/[‐‑–-]/g,' ').toLowerCase().replace(/[^\p{L}\p{N}' ]/gu,' ').replace(/\s+/g,' ').trim():'';
+const includesForm=(answer,form)=>(' '+normalize(answer)+' ').includes(' '+normalize(form)+' ');
+const semanticAudit={checked:0,lexicalFormChecks:0,choiceChecks:0,answerSeparationChecks:0,viewChecks:0,findings:[]};
+function semanticIssue(catalog,t,reason,detail){semanticAudit.findings.push({catalog,id:t.id,reason,detail});}
+for(const [catalog,bank] of bankList)for(const t of bank.tasks){
+ const k=t.evaluator??{},v=bank.view(t.id),expected=k.expected??k.exactForm,good=[expected,...(k.accepted??[]),...(k.acceptedTypedForms??[])].filter(x=>typeof x==='string'),wrong=[...(k.wrong??[]),...(k.rejected??[])].filter(x=>typeof x==='string'),alt=[...(k.meaningAlternatives??[]),...(k.alternatives??[])].filter(x=>typeof x==='string');
+ semanticAudit.checked++;
+ if(!v||Object.hasOwn(v,'evaluator')||Object.hasOwn(v,'delivery'))semanticIssue(catalog,t,'private contract exposed','view');
+ else semanticAudit.viewChecks++;
+ if(good.length&&wrong.length){semanticAudit.answerSeparationChecks++;const a=new Set(good.map(normalize)),b=new Set(wrong.map(normalize));for(const x of b)if(a.has(x)||alt.some(y=>normalize(y)===x))semanticIssue(catalog,t,'rejected response is also a valid response',x);}
+ if(L.has(t.target.id)&&typeof expected==='string'){semanticAudit.lexicalFormChecks++;if(!includesForm(expected,t.target.form))semanticIssue(catalog,t,'expected observation lacks exact source form',{form:t.target.form,expected});}
+ const choices=v?.visible?.choices;
+ if(Array.isArray(choices)&&k.choiceId!=null){semanticAudit.choiceChecks++;const ids=choices.map(x=>typeof x==='object'?x.id:x);if(ids.filter(x=>x===k.choiceId).length!==1||new Set(ids).size!==ids.length)semanticIssue(catalog,t,'ambiguous or missing correct option',{choiceId:k.choiceId,ids});}
+ if(t.target.modality==='L'&&typeof expected==='string'&&L.has(t.target.id)){
+  const audio=t.delivery?.audio??t.delivery?.audioScript;
+  if(typeof audio==='string'&&normalize(audio)!==normalize(expected))semanticIssue(catalog,t,'listening delivery does not match authored observation',{audio,expected});
+ }
+}
+semanticAudit.findingCount=semanticAudit.findings.length;
+semanticAudit.findings=semanticAudit.findings.slice(0,120);
+const report={version:'0.86',scope:'all_catalog_author_design_audit_not_final_semantic_acceptance',sourcePositions:allPositions.size,sourceDispositions:dispositions,canonicalSenseObligations:canonical.size,grammarObligations:grammarTargets.size,exactIndependentReferenceTargets:directKeys.size,executableReferenceCases:ids.size,catalogCounts,contextualRolePositions:contextRoles.length,reviewedContextualRolePositions:contextRoles.length-pending.length,remainingContextualRolePositions:pending.length,remainingUsedContextualRolePositions:pending.filter(x=>x.usedAsPrerequisite).length,excludedRolePositions:excluded.length,roleSummary,actualEmptyProfileReplay:replay,semanticContractAudit:semanticAudit,coreReachableTargets:core.known.size,allReachableTargets:full.known.size,unreachableReferenceGroups:missingGroups.length,missingDependencyIdentities:missing.length,missingDependencyIdentitiesWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).length,operational,dependencyErrors:depErrors.length,coreLate:coreLate.length,semanticFindings:semanticFindings.length,lexicalDependencyReferences:lexicalReferences,roleEvidenceIsNotAdditionalLearnerCredit:true,independentSemanticAcceptance:false,stageAccepted:false};
 const details={report,coreByChapter:core.byChapter,fullByChapter:full.byChapter,missingDependencies:missing,unreachableGroups:missingGroups,remainingContextualRoles:pending,excludedContextualRoles:excluded,dependencyErrors:depErrors,coreLate,semanticFindings};
 console.log(JSON.stringify(process.argv.includes('--details')?details:{...report,topMissingDependencies:missing.slice(0,20),topMissingWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).slice(0,25),rootDiagnostics},null,2));
