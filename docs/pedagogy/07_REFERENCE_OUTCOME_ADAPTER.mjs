@@ -22,6 +22,20 @@ export function makeReferenceBank(data,model){
    if(displayed&&input.actualSelection===true&&input.firstCommittedSelection===true){
     for(const slot of keys){const selected=input.selections?.[slot];if(t.visible.controls.options[slot].some(c=>c.id===selected))observations.push(ev(ch,slot,selected===e.answers[slot]?"correct":"incorrect",ch==="L"?{actualMode:"audio_observation",audioPlayed:true}:{actualMode:"reading_observation"}));}
    }
+  }else if(t.outcomeId==="A101"){
+   const heard=input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true;
+   if(heard&&input.actualSelection===true&&input.firstCommittedSelection===true&&t.visible.controls.choices.some(c=>c.id===input.selected))observations.push(ev("L","requested_fact",input.selected===e.field?"correct":"incorrect",{actualMode:"audio_observation",audioPlayed:true}));
+   if(heard&&input.actualSelection===true&&input.firstCommittedSelection===true&&input.replyAfterAudio===true&&input.replyRecorded===true&&input.replyImitated!==true&&input.calibratedVerifier===true&&input.verifierRecordingId===input.replyRecordingId&&typeof input.replyRecordingId==="string"&&input.replyRecordingId&&["correct","incorrect"].includes(input.reply))observations.push(ev("I-oral","requested_fact",input.reply,{actualMode:"recorded_speech",calibratedVerifier:true,audioPlayed:true,consequentialExchange:true}));
+  }else if(t.outcomeId==="A102"){
+   if(input.recorded===true&&input.imitated!==true&&input.calibratedVerifier===true&&input.verifierRecordingId===input.recordingId&&typeof input.recordingId==="string"&&input.recordingId){
+    for(const slot of ["identity","ownership"])if(["correct","incorrect"].includes(input.semantic?.[slot]))observations.push(ev("S",slot,input.semantic[slot],{actualMode:"recorded_speech",calibratedVerifier:true}));
+   }
+  }else if(t.outcomeId==="A103"){
+   const slotKeys=["number","time","price"];
+   for(const slot of slotKeys)if(input.played?.[slot]===true&&input.audioMatches?.[slot]===true&&input.transcriptShown!==true&&input.listeningLocked===true&&typeof input.entries?.[slot]==="string"&&input.entries[slot].trim())observations.push(ev("L",slot,input.entries[slot].trim()===e.heard[slot]?"correct":"incorrect",{actualMode:"audio_observation",audioPlayed:true}));
+   if(input.listeningLocked===true&&input.newCardAfterListening===true&&input.cardMatchesTask===true&&input.calibratedVerifier===true&&input.imitated!==true&&new Set(Object.values(input.recordings??{})).size===3){
+    for(const slot of slotKeys)if(typeof input.recordings?.[slot]==="string"&&input.recordings[slot]&&input.verifierRecordingIds?.[slot]===input.recordings[slot]&&["correct","incorrect"].includes(input.spoken?.[slot]))observations.push(ev("S",slot,input.spoken[slot],{actualMode:"recorded_speech",calibratedVerifier:true}));
+   }
   }else if(t.outcomeId==="A106"){
    const a=input.action,allowed=t.visible.controls.actions;
    if(input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true&&input.firstCommittedAction===true&&input.stateTransition===true&&a&&allowed.some(x=>x.verb===a.verb&&x.object===a.object&&x.destination===a.destination)){
