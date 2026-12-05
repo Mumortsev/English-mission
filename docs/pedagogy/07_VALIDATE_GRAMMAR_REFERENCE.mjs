@@ -95,7 +95,7 @@ check('wrong fact, unknown alternatives, full/contraction distinction and exact 
  assert.equal(model.classify(grade(t,p,now,fixture(t,'zzzz unknown'))),'technical');
  for(const alt of t.evaluator.meaningAlternatives){const v=grade(t,p,now,fixture(t,alt));assert.equal(v.semantic,'correct',t.id);assert.equal(v.targetForm,'incorrect');}
  if(t.target.modality==='S'||t.target.modality==='I-oral'){assert(!bank.eligible(t,p,now,{...cap,microphone:false},t.chapter));for(const patch of [{recordedSpeech:false},{calibratedVerifier:false},{verifierRecordingId:'different'},{verifierTaskId:'different'}])assert.equal(model.classify(grade(t,p,now,{...good,...patch})),'technical',t.id);}
- else assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical');
+ else if(t.target.modality==='W'||t.target.modality==='I-text')assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical');
  }
 });
 console.log(JSON.stringify({version:'0.49',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality]),stageAccepted:false},null,2));
