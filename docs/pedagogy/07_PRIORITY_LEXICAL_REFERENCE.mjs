@@ -41309,6 +41309,10 @@ export function makePriorityLexicalReference(source,map,route,model){
    tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'explicit_phrase_context',visible,evaluator:{expected:q.expected,accepted:[q.expected,...(q.accepted??[])],meaningAlternatives:q.alternatives??[],wrong:[q.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?q.expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
+ return makeLexicalReferenceEvaluator(tasks,map,route,model);
+}
+// Shared exact-form reference evaluator; no change to headword scoring.
+export function makeLexicalReferenceEvaluator(tasks,map,route,model){
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
  for(const a of groups.values()){if(a.length!==3)throw Error('incomplete group');a[2].chapter=Math.max(...a.map(t=>t.chapter));a[2].band=map.chapters[a[2].chapter].band;}
  for(const t of tasks)t.checkpoint=route.chapters[t.chapter].episodes.at(-1).id;
