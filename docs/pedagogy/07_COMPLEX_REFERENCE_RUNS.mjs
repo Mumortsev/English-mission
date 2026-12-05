@@ -7,7 +7,7 @@ export function referenceSpec(spec,data){
  }
  return copy;
 }
-const canon=v=>typeof v==="string"?v.trim().toLowerCase().replace(/\\s+/g," ").replace(/^0(\\d:)/,"$1"):Array.isArray(v)?v.map(canon):v;
+const canon=v=>typeof v==="string"?v.trim().toLowerCase().replace(/\s+/g," ").replace(/^0(\d:)/,"$1"):Array.isArray(v)?v.map(canon):v;
 const equal=(a,b)=>typeof b==="number"&&typeof a==="string"&&a.trim()!==""&&Number.isFinite(Number(a))?Number(a)===b:JSON.stringify(canon(a))===JSON.stringify(canon(b));
 export function makeComplexReference(t,input,ev){
  const seq=t.evaluatorOnly.complexSequence,logs=input.events??[],done=new Map(),recordings=new Set(),observations=[];
