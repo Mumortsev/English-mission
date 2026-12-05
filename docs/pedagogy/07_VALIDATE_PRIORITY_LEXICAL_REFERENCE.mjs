@@ -9,9 +9,9 @@ function check(n,f){f();checks.push(n)}
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
 function fixture(t,answer=t.evaluator.expected){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusId:t.delivery.stimulusId,firstCommitted:true,actualAction:true,selected:t.evaluator.choiceId,readingDisplayed:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter){return bank.grade(t.id,input,{id:t.id+':'+at,attemptId:t.id+':'+at,at},p,cap,chapter);}
-check('exact existing 646 lexical keys, 2532 channel obligations and 1938 shared source facts',()=>{
- assert.equal(bank.tasks.length,7596);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,7596);
- assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,646);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,1938);
+check('exact existing 654 lexical keys, 2564 channel obligations and 1962 shared source facts',()=>{
+ assert.equal(bank.tasks.length,7692);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,7692);
+ assert.equal(new Set(bank.tasks.map(t=>t.target.id)).size,654);assert.equal(new Set(bank.tasks.map(t=>t.factKey)).size,1962);
  for(const t of bank.tasks){
  const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const row=index.get(t.target.id),l=L.get(t.target.id);assert(row.channels.includes(t.target.modality)&&l.forms.includes(t.target.form)&&row.headword===t.target.form);
@@ -34,7 +34,7 @@ check('exact existing 646 lexical keys, 2532 channel obligations and 1938 shared
   assert(q.dependencies.some(d=>d.form&&q.evaluator.expected.endsWith(' '+d.form)&&d.id!==q.target.id));
   if(q.visible.choices)assert(q.visible.choices.every(c=>c.item.includes('Объект: ')));
  }
- assert.equal(groups.size,2532);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
+ assert.equal(groups.size,2564);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);if(a.every(t=>t.lexicalTransfer==='fixed_unit_context_only')){assert.equal(new Set(a.map(t=>t.visible.scene)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,1);if(['S','W'].includes(a[0].target.modality))assert.equal(new Set(a.map(t=>t.visible.prompt)).size,3);assert(a.every(t=>t.target.form===t.evaluator.expected&&t.dependencies.length===0));}else assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
 check('explicit contextual contrasts and mixed-channel grammar prerequisite identity',()=>{
  for(const t of bank.tasks.filter(x=>x.lexicalTransfer==='explicit_phrase_context')){
@@ -60,6 +60,11 @@ check('time prepositions retain temporal sense, neutral recognition and exact de
  const ts=bank.tasks.filter(t=>pairs.has(t.target.id));assert.equal(ts.length,72);
  for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.evaluator.expected.toLowerCase().startsWith(t.target.form+' '));assert(t.dependencies.some(d=>d.form&&d.id!==t.target.id));if(['S','W'].includes(t.target.modality))assert(t.dependencies.some(d=>d.id===pairs.get(t.target.id)));else{assert(!('card' in t.visible));assert(!/\\d/.test(t.visible.scene));const peer=ts.find(x=>x.target.id===t.target.id&&x.factKey===t.factKey&&x.target.modality==='W');assert(peer&&peer.visible.scene!==t.visible.scene);}}
 });
+check('modal and infinitive lexical senses retain exact request, promise, duty, advice and intention',()=>{
+ const pairs=new Map([['L-E02-001','G60.will'],['L-E02-002','G61.you'],['L-E02-003','G62.have'],['L-E02-004','G63.must'],['L-E02-005','G64.should'],['L-E02-006','G65.need'],['L-E02-007','G65.want'],['L-E02-008','G66.to']]);
+ const ts=bank.tasks.filter(t=>pairs.has(t.target.id));assert.equal(ts.length,96);
+ for(const t of ts){assert.equal(t.lexicalTransfer,'explicit_phrase_context');assert(t.evaluator.expected.toLowerCase().includes(t.target.form.toLowerCase()));if(['S','W'].includes(t.target.modality))assert(t.dependencies.some(d=>d.id===pairs.get(t.target.id)));else{assert(!('card' in t.visible));const peer=ts.find(x=>x.target.id===t.target.id&&x.factKey===t.factKey&&x.target.modality==='W');assert(peer&&peer.visible.scene!==t.visible.scene);}if(t.target.id==='L-E02-002')assert(t.evaluator.expected.startsWith('Could you ')&&t.evaluator.expected.endsWith('?'));}
+});
 check('calendar names and ordinal positions retain original lexical identity and written capitalization',()=>{
  const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&t.lexicalTransfer==='explicit_phrase_context');
  assert.equal(new Set(calendar.map(t=>t.target.id)).size,19);
@@ -71,7 +76,7 @@ check('calendar names and ordinal positions retain original lexical identity and
  assert.equal(new Set(ordinal.map(t=>t.target.id)).size,21);
  for(const q of ordinal){assert(q.evaluator.expected.includes('the '+q.target.form+' '));assert(q.dependencies.some(d=>d.id==='L-A02-007'));if(['S','W'].includes(q.target.modality))assert(q.dependencies.some(d=>d.id==='G43.ordinal'));}
 });
-check('all 2532 obligations replay independent and delayed retained through stage06',()=>{
+check('all 2564 obligations replay independent and delayed retained through stage06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const e1=grade(x,seed(x,model.profileAt([],now),now),now);assert(e1&&model.classify(e1)==='correct',x.id);
  const e2=grade(y,seed(y,model.profileAt([e1],now+1),now+1),now+1);assert(e2&&model.classify(e2)==='correct',y.id);
@@ -99,4 +104,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.63',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.64',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));

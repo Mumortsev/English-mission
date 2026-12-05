@@ -3,6 +3,650 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
+
+ "L-E02-001": {
+  "word": "will",
+  "cases": [
+   {
+    "expected": "I will help her",
+    "meaning": "Я ей помогу (обещание)",
+    "wrong": "I will call her",
+    "wrongMeaning": "Я ей позвоню",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-020",
+     "L-A07-004"
+    ],
+    "grammar": [
+     "G60.will",
+     "G33.her"
+    ],
+    "scene": "Герой обещает помочь Анне",
+    "recognitionScene": "Разговор о дальнейших действиях",
+    "extraDistractors": [
+     "Я ему помогу",
+     "Я ему позвоню"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I'll help her"
+    ]
+   },
+   {
+    "expected": "We will pay",
+    "meaning": "Мы заплатим (решение сейчас)",
+    "wrong": "We will wait",
+    "wrongMeaning": "Мы подождём",
+    "lexical": [
+     "L-A01-005",
+     "L-K02-029"
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "В кафе герой и спутник решают оплатить счёт",
+    "recognitionScene": "Разговор в кафе",
+    "extraDistractors": [
+     "Мы уйдём",
+     "Мы уже заплатили"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "We'll pay"
+    ]
+   },
+   {
+    "expected": "I will call him",
+    "meaning": "Я ему позвоню (обещание)",
+    "wrong": "I will help him",
+    "wrongMeaning": "Я ему помогу",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-031",
+     "L-A07-003"
+    ],
+    "grammar": [
+     "G60.will",
+     "G33.him"
+    ],
+    "scene": "Герой обещает позвонить Максу",
+    "recognitionScene": "Разговор о связи с другом",
+    "extraDistractors": [
+     "Я ей позвоню",
+     "Я ей помогу"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I'll call him"
+    ]
+   }
+  ]
+ },
+ "L-E02-002": {
+  "word": "could",
+  "cases": [
+   {
+    "expected": "Could you close the door?",
+    "meaning": "Не могли бы вы закрыть дверь?",
+    "wrong": "Could you open the door?",
+    "wrongMeaning": "Не могли бы вы открыть дверь?",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-025",
+     "L-A02-007",
+     "L-K04-006"
+    ],
+    "grammar": [
+     "G61.you",
+     "G18.the"
+    ],
+    "scene": "Сквозняк: вежливо попроси закрыть дверь",
+    "recognitionScene": "Разговор в помещении",
+    "extraDistractors": [
+     "Не могли бы вы закрыть окно?",
+     "Не могли бы вы открыть окно?"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Could you check the address?",
+    "meaning": "Не могли бы вы проверить адрес?",
+    "wrong": "Could you change the address?",
+    "wrongMeaning": "Не могли бы вы изменить адрес?",
+    "lexical": [
+     "L-P06-002",
+     "L-E01-005",
+     "L-A02-007",
+     "L-K01-002"
+    ],
+    "grammar": [
+     "G61.you",
+     "G18.the"
+    ],
+    "scene": "При оформлении заказа попроси сотрудника сверить адрес",
+    "recognitionScene": "Разговор об оформлении заказа",
+    "extraDistractors": [
+     "Не могли бы вы проверить номер?",
+     "Не могли бы вы изменить номер?"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Could you repeat the question?",
+    "meaning": "Не могли бы вы повторить вопрос?",
+    "wrong": "Could you answer the question?",
+    "wrongMeaning": "Не могли бы вы ответить на вопрос?",
+    "lexical": [
+     "L-P06-002",
+     "L-U01-008",
+     "L-A02-007",
+     "L-U03-005"
+    ],
+    "grammar": [
+     "G61.you",
+     "G18.the"
+    ],
+    "scene": "На встрече не расслышали вопрос: попроси повторить его",
+    "recognitionScene": "Разговор на встрече",
+    "extraDistractors": [
+     "Не могли бы вы повторить номер?",
+     "Не могли бы вы ответить на звонок?"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E02-003": {
+  "word": "have to",
+  "cases": [
+   {
+    "expected": "I have to show the ticket",
+    "meaning": "Я обязан показать билет (по правилам)",
+    "wrong": "I have to buy the ticket",
+    "wrongMeaning": "Я обязан купить билет",
+    "lexical": [
+     "L-P06-001",
+     "L-U01-004",
+     "L-A02-007",
+     "L-P01-003"
+    ],
+    "grammar": [
+     "G62.have",
+     "G18.the"
+    ],
+    "scene": "Перед посадкой правила требуют предъявить билет",
+    "recognitionScene": "Разговор о правилах поездки",
+    "extraDistractors": [
+     "Я обязан показать паспорт",
+     "Я обязан купить паспорт"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I must show the ticket"
+    ]
+   },
+   {
+    "expected": "We have to leave",
+    "meaning": "Мы обязаны уйти (по условиям)",
+    "wrong": "We have to stay",
+    "wrongMeaning": "Мы обязаны остаться",
+    "lexical": [
+     "L-A01-005",
+     "L-K09-021"
+    ],
+    "grammar": [
+     "G62.have"
+    ],
+    "scene": "Помещение закрывается: по правилам нужно уйти вместе со спутником",
+    "recognitionScene": "Разговор о режиме работы",
+    "extraDistractors": [
+     "Мы можем уйти",
+     "Мы можем остаться"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "We must leave"
+    ]
+   },
+   {
+    "expected": "I have to return the key",
+    "meaning": "Я обязан вернуть ключ",
+    "wrong": "I have to return the book",
+    "wrongMeaning": "Я обязан вернуть книгу",
+    "lexical": [
+     "L-P06-001",
+     "L-E09-021",
+     "L-A02-007",
+     "L-P04-004"
+    ],
+    "grammar": [
+     "G62.have",
+     "G18.the"
+    ],
+    "scene": "При выезде договор требует вернуть ключ",
+    "recognitionScene": "Разговор об условиях выезда",
+    "extraDistractors": [
+     "Я обязан купить ключ",
+     "Я обязан купить книгу"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I must return the key"
+    ]
+   }
+  ]
+ },
+ "L-E02-004": {
+  "word": "must",
+  "cases": [
+   {
+    "expected": "You must wait",
+    "meaning": "Вы обязаны ждать (строгое правило)",
+    "wrong": "You must leave",
+    "wrongMeaning": "Вы обязаны уйти",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-021"
+    ],
+    "grammar": [
+     "G63.must"
+    ],
+    "scene": "Сотрудник сообщает о строгом требовании оставаться в ожидании",
+    "recognitionScene": "Разговор с сотрудником",
+    "extraDistractors": [
+     "Вы можете ждать",
+     "Вы можете уйти"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You have to wait"
+    ]
+   },
+   {
+    "expected": "You must show the passport",
+    "meaning": "Вы обязаны предъявить паспорт",
+    "wrong": "You must show the ticket",
+    "wrongMeaning": "Вы обязаны предъявить билет",
+    "lexical": [
+     "L-P06-002",
+     "L-U01-004",
+     "L-A02-007",
+     "L-P04-003"
+    ],
+    "grammar": [
+     "G63.must",
+     "G18.the"
+    ],
+    "scene": "Правила контроля: сотрудник требует показать паспорт",
+    "recognitionScene": "Разговор у контрольного пункта",
+    "extraDistractors": [
+     "Вы можете предъявить паспорт",
+     "Вы можете предъявить билет"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You have to show the passport"
+    ]
+   },
+   {
+    "expected": "You must close the window",
+    "meaning": "Вы обязаны закрыть окно",
+    "wrong": "You must open the window",
+    "wrongMeaning": "Вы обязаны открыть окно",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-025",
+     "L-A02-007",
+     "L-K04-007"
+    ],
+    "grammar": [
+     "G63.must",
+     "G18.the"
+    ],
+    "scene": "Перед уходом обязательное правило помещения — закрыть окно",
+    "recognitionScene": "Разговор о правилах помещения",
+    "extraDistractors": [
+     "Вы можете закрыть окно",
+     "Вы можете открыть окно"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You have to close the window"
+    ]
+   }
+  ]
+ },
+ "L-E02-005": {
+  "word": "should",
+  "cases": [
+   {
+    "expected": "You should check the number",
+    "meaning": "Вам следует проверить номер (совет)",
+    "wrong": "You should change the number",
+    "wrongMeaning": "Вам следует изменить номер",
+    "lexical": [
+     "L-P06-002",
+     "L-E01-005",
+     "L-A02-007",
+     "L-T01-005"
+    ],
+    "grammar": [
+     "G64.should",
+     "G18.the"
+    ],
+    "scene": "Друг сомневается в номере брони; посоветуй сверить номер",
+    "recognitionScene": "Разговор о бронировании",
+    "extraDistractors": [
+     "Вам следует проверить адрес",
+     "Вам следует изменить адрес"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You ought to check the number"
+    ]
+   },
+   {
+    "expected": "You should call him",
+    "meaning": "Вам стоит позвонить ему",
+    "wrong": "You should call her",
+    "wrongMeaning": "Вам стоит позвонить ей",
+    "lexical": [
+     "L-P06-002",
+     "L-K02-031",
+     "L-A07-003"
+    ],
+    "grammar": [
+     "G64.should",
+     "G33.him"
+    ],
+    "scene": "Макс знает ответ: посоветуй позвонить Максу",
+    "recognitionScene": "Разговор о связи с другом",
+    "extraDistractors": [
+     "Вам стоит подождать его",
+     "Вам стоит подождать её"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You ought to call him"
+    ]
+   },
+   {
+    "expected": "You should read the message",
+    "meaning": "Вам следует прочитать сообщение",
+    "wrong": "You should write the message",
+    "wrongMeaning": "Вам следует написать сообщение",
+    "lexical": [
+     "L-P06-002",
+     "L-K09-008",
+     "L-A02-007",
+     "L-U03-006"
+    ],
+    "grammar": [
+     "G64.should",
+     "G18.the"
+    ],
+    "scene": "Пришло важное сообщение: посоветуй прочитать его",
+    "recognitionScene": "Разговор о сообщениях",
+    "extraDistractors": [
+     "Вам следует прочитать книгу",
+     "Вам следует написать книгу"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "You ought to read the message"
+    ]
+   }
+  ]
+ },
+ "L-E02-006": {
+  "word": "need to",
+  "cases": [
+   {
+    "expected": "I need to change the booking",
+    "meaning": "Мне нужно изменить бронь",
+    "wrong": "I need to cancel the booking",
+    "wrongMeaning": "Мне нужно отменить бронь",
+    "lexical": [
+     "L-P06-001",
+     "L-E01-002",
+     "L-A02-007",
+     "L-E01-016"
+    ],
+    "grammar": [
+     "G65.need",
+     "G18.the"
+    ],
+    "scene": "Изменились планы: сообщи о необходимости изменить бронь",
+    "recognitionScene": "Разговор о планах",
+    "extraDistractors": [
+     "Мне нужно изменить адрес",
+     "Мне нужно отменить поездку"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I have to change the booking"
+    ]
+   },
+   {
+    "expected": "We need to find the station",
+    "meaning": "Нам нужно найти вокзал",
+    "wrong": "We need to find the hotel",
+    "wrongMeaning": "Нам нужно найти гостиницу",
+    "lexical": [
+     "L-A01-005",
+     "L-K02-026",
+     "L-A02-007",
+     "L-K07-001"
+    ],
+    "grammar": [
+     "G65.need",
+     "G18.the"
+    ],
+    "scene": "Герой со спутником ищут вокзал: сообщи о необходимости найти его",
+    "recognitionScene": "Разговор о маршруте",
+    "extraDistractors": [
+     "Нам нужно найти аптеку",
+     "Нам нужно найти остановку"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "We have to find the station"
+    ]
+   },
+   {
+    "expected": "I need to write the address",
+    "meaning": "Мне нужно записать адрес",
+    "wrong": "I need to read the address",
+    "wrongMeaning": "Мне нужно прочитать адрес",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-009",
+     "L-A02-007",
+     "L-K01-002"
+    ],
+    "grammar": [
+     "G65.need",
+     "G18.the"
+    ],
+    "scene": "Для анкеты необходимо записать адрес",
+    "recognitionScene": "Разговор об анкете",
+    "extraDistractors": [
+     "Мне нужно записать номер",
+     "Мне нужно прочитать номер"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I have to write the address"
+    ]
+   }
+  ]
+ },
+ "L-E02-007": {
+  "word": "want to",
+  "cases": [
+   {
+    "expected": "I want to visit the museum",
+    "meaning": "Я хочу посетить музей",
+    "wrong": "I want to visit the park",
+    "wrongMeaning": "Я хочу посетить парк",
+    "lexical": [
+     "L-P06-001",
+     "L-K09-017",
+     "L-A02-007",
+     "L-K07-017"
+    ],
+    "grammar": [
+     "G65.want",
+     "G18.the"
+    ],
+    "scene": "Выбор досуга: герой хочет пойти в музей",
+    "recognitionScene": "Разговор о досуге",
+    "extraDistractors": [
+     "Я хочу посетить библиотеку",
+     "Я хочу посетить рынок"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I'd like to visit the museum"
+    ]
+   },
+   {
+    "expected": "We want to buy a ticket",
+    "meaning": "Мы хотим купить билет",
+    "wrong": "We want to buy a book",
+    "wrongMeaning": "Мы хотим купить книгу",
+    "lexical": [
+     "L-A01-005",
+     "L-K02-028",
+     "L-A02-005",
+     "L-P01-003"
+    ],
+    "grammar": [
+     "G65.want",
+     "G07.a"
+    ],
+    "scene": "Герой и спутник намерены купить билет",
+    "recognitionScene": "Разговор о покупках",
+    "extraDistractors": [
+     "Мы хотим купить сумку",
+     "Мы хотим купить карту"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "We would like to buy a ticket"
+    ]
+   },
+   {
+    "expected": "I want to meet my friend",
+    "meaning": "Я хочу встретиться со своим другом",
+    "wrong": "I want to call my friend",
+    "wrongMeaning": "Я хочу позвонить своему другу",
+    "lexical": [
+     "L-P06-001",
+     "L-K01-008",
+     "L-P06-003",
+     "L-K01-004"
+    ],
+    "grammar": [
+     "G65.want",
+     "G02.my"
+    ],
+    "scene": "Герой хочет лично увидеться с другом",
+    "recognitionScene": "Разговор о встрече",
+    "extraDistractors": [
+     "Я хочу встретиться с учителем",
+     "Я хочу позвонить учителю"
+    ],
+    "accepted": [],
+    "alternatives": [
+     "I'd like to meet my friend"
+    ]
+   }
+  ]
+ },
+ "L-E02-008": {
+  "word": "I'd like to",
+  "cases": [
+   {
+    "expected": "I'd like to book a room",
+    "meaning": "Я хотел бы забронировать номер",
+    "wrong": "I'd like to see a room",
+    "wrongMeaning": "Я хотел бы посмотреть номер",
+    "lexical": [
+     "L-E01-001",
+     "L-A02-005",
+     "L-U06-017"
+    ],
+    "grammar": [
+     "G66.to",
+     "G07.a"
+    ],
+    "scene": "У стойки гостиницы вежливо сообщи о желании забронировать номер",
+    "recognitionScene": "Разговор с администратором",
+    "extraDistractors": [
+     "Я хотел бы забронировать билет",
+     "Я хотел бы посмотреть билет"
+    ],
+    "accepted": [
+     "I would like to book a room"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "I'd like to change my address",
+    "meaning": "Я хотел бы изменить свой адрес",
+    "wrong": "I'd like to check my address",
+    "wrongMeaning": "Я хотел бы проверить свой адрес",
+    "lexical": [
+     "L-E01-002",
+     "L-P06-003",
+     "L-K01-002"
+    ],
+    "grammar": [
+     "G66.to",
+     "G02.my"
+    ],
+    "scene": "В службе поддержки вежливо сообщи о желании изменить адрес",
+    "recognitionScene": "Разговор со службой поддержки",
+    "extraDistractors": [
+     "Я хотел бы изменить свой номер",
+     "Я хотел бы проверить свой номер"
+    ],
+    "accepted": [
+     "I would like to change my address"
+    ],
+    "alternatives": []
+   },
+   {
+    "expected": "I'd like to ask a question",
+    "meaning": "Я хотел бы задать вопрос",
+    "wrong": "I'd like to answer a question",
+    "wrongMeaning": "Я хотел бы ответить на вопрос",
+    "lexical": [
+     "L-K02-017",
+     "L-A02-005",
+     "L-U03-005"
+    ],
+    "grammar": [
+     "G66.to",
+     "G07.a"
+    ],
+    "scene": "На встрече вежливо сообщи о желании задать вопрос",
+    "recognitionScene": "Разговор на встрече",
+    "extraDistractors": [
+     "Я хотел бы задать ещё один вопрос",
+     "Я хотел бы ответить на два вопроса"
+    ],
+    "accepted": [
+     "I would like to ask a question"
+    ],
+    "alternatives": []
+   }
+  ]
+ },
  "L-C03-003": {
   "word": "at",
   "cases": [
