@@ -9,10 +9,10 @@ const norm=s=>s?.trim().toLowerCase().replace(/’/g,"'").replace(/[.!?]+$/,'');
 const checks=[];function check(n,f){f();checks.push(n)}
 const now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
 function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
-function fixture(t,answer=t.evaluator.exactForm){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
+function fixture(t,answer=t.evaluator.exactForm){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusDisplayed:true,stimulusId:t.delivery.stimulusId,actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
 function grade(t,p,at,input=fixture(t),chapter=t.chapter,suffix=''){return bank.grade(t.id,input,{id:t.id+':'+at+suffix,attemptId:t.id+':'+at+suffix,at},p,cap,chapter);}
-check('369 existing source cases for 123 declared target/channel obligations',()=>{
- assert.equal(bank.tasks.length,369);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,369);
+check('411 existing source cases for 137 declared target/channel obligations',()=>{
+ assert.equal(bank.tasks.length,411);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,411);
  for(const t of bank.tasks){const k=t.target.id+'|'+t.target.modality;const a=groups.get(k)??[];a.push(t);groups.set(k,a);
  const m=M.get(t.target.id);assert(m.channels.includes(t.target.modality));assert(t.chapter>=m.chapter&&t.chapter>=t.sourceMinimum);assert(route.chapters[t.chapter].episodes.some(e=>e.id===t.checkpoint));
  assert(!t.dependencies.some(d=>d.id===m.id));assert(m.requiresAll.every(id=>t.dependencies.some(d=>d.id===id)));
@@ -20,10 +20,10 @@ check('369 existing source cases for 123 declared target/channel obligations',()
  t.dependencies.forEach(validate);
  const k2=t.evaluator.lexicalTarget;if(k2){assert(L.get(k2.key).forms.includes(k2.base));assert(L.get(k2.key).forms.includes(k2.form));}
  const old=bindings.get(t.id);if(old)assert(t.chapter>=old.candidateMinimumChapter,t.id);
- assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');
+ if(!t.evaluator.fixedShortAnswer){assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');}
  assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');}
- assert.equal(groups.size,123);
- for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
+ assert.equal(groups.size,137);
+ for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);if(!a[0].evaluator.fixedShortAnswer)assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);else {assert(a.every(t=>t.evaluator.fixedShortAnswer));assert.equal(new Set(a.map(t=>t.visible.stimulus)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.stimulusFact.card)).size,3);}assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
 });
 check('G06 existing source IDs, exact lexical surfaces, fresh facts and story steps',()=>{
  const rows=bank.tasks.filter(t=>['G06.this','G06.that'].includes(t.target.id));assert.equal(rows.length,12);
@@ -54,7 +54,17 @@ check('B07-01 remaining productive early A1 exact source IDs and existing scenes
  const ids=new Set(["G10.am","G10.is","G10.are","G11.am","G11.is","G11.are","G04.it","G13.what","G15.in","G15.on","G15.under","G15.at","G15.clause","G19.its","G20.s","G03.origin","G04.itref","G05.short","G04.short","G13.who","G18.zero","G18.zeroplural"]),rows=bank.tasks.filter(t=>ids.has(t.target.id));assert.equal(rows.length,132);const story=read('07_STORY_INTEGRATION.json');
  for(const t of rows){const source=early.items.find(x=>x.id===t.id);assert(source&&source.targetId===t.target.id&&source.channel===t.target.modality,t.id);assert(story.chapters[t.chapter].episodes.find(e=>e.id===t.checkpoint)?.steps.some(s=>s.id===t.storyStep),t.id);assert(t.evaluator.wrong.every(w=>!t.evaluator.accepted.some(a=>norm(w)===norm(a))),t.id);}
 });
-check('all 123 obligations replay independent and delayed retained on 06',()=>{
+check('original fixed short answers: source policy, new actual question and true/false fact instead of answer repetition',()=>{
+ const ids=['G11.yes','G12.noam','G11.yesis','G12.nois','G12.noare','G11.yesare','G12.nothey'],rows=bank.tasks.filter(t=>t.evaluator.fixedShortAnswer);assert.equal(rows.length,42);
+ for(const t of rows){const o=standard.get(t.target.id),s=t.evaluator.stimulusFact;
+  assert(ids.includes(t.target.id)&&o.assessmentPolicy==='independent_target_form_and_separate_meaning_on_new_facts');assert(o.transferPolicy.startsWith('same_surface_allowed')||t.target.id==='G11.yesis'&&o.goal==='Положительный краткий ответ is');
+  assert(early.items.some(x=>x.id===t.id&&x.targetId===t.target.id&&x.channel===t.target.modality));
+  assert.equal(t.visible.stimulus,s.question);assert(t.visible.role.includes(s.card));assert(s.question.endsWith('?'));assert.equal(t.evaluator.exactForm.startsWith('Yes,'),s.truth);
+  assert(t.dependencies.some(d=>d.modality==='R'&&d.id==='L-A01-007'));assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm));
+  const p=seed(t,model.profileAt([],now),now);if(t.phase==='independent'){for(const patch of [{stimulusDisplayed:false},{stimulusId:'wrong'}])assert.equal(model.classify(grade(t,p,now,{...fixture(t),...patch})),'technical');}
+ }
+});
+check('all 137 obligations replay independent and delayed retained on 06',()=>{
  for(const a of groups.values()){const [x,y,z]=a;
  const p0=seed(x,model.profileAt([],now),now),e1=grade(x,p0,now);assert(e1&&model.classify(e1)==='correct',x.id);
  const p1=seed(y,model.profileAt([e1],now+1),now+1),e2=grade(y,p1,now+1);assert(e2&&model.classify(e2)==='correct',y.id);
