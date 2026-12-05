@@ -4,9 +4,9 @@ import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const reviewed={
  'L-T01-001':{scenes:['стоянка: машина, выделенная водителю','гараж: машина собеседника','прокат: автомобиль знакомого'],item:'легковой автомобиль',other:'велосипед',wrong:'bicycle',alternatives:['automobile']},
- 'L-T01-004':{scenes:['туристический центр: выданная бумажная схема улиц','машина: бумажная схема для навигации','музей: схема окружающих улиц'],item:'схема улиц',other:'буклет с расписанием',wrong:'ticket',alternatives:['street map']},
- 'L-H01-006':{scenes:['стойка гостиницы: выданная карточка от двери','карман: пластиковый пропуск в номер','дверь гостиницы: электронная карточка для замка'],item:'электронная ключ-карта от номера',other:'банковская карта',wrong:'bank card',alternatives:['room key card','keycard']},
- 'L-H01-009':{scenes:['раковина: средство для мытья рук','дорожный набор: брусок для намыливания','ванная: запас средства для мытья рук'],item:'мыло для рук',other:'шампунь',wrong:'shampoo',alternatives:['hand soap']},
+ 'L-T01-004':{scenes:['туристический центр: выданная бумажная схема улиц','машина: бумажная схема для навигации','музей: схема окружающих улиц'],item:'схема улиц',other:'расписание движения',wrong:'timetable',expanded:['street map'],alternatives:[]},
+ 'L-H01-006':{scenes:['стойка гостиницы: выданная карточка от двери','карман: пластиковый пропуск в номер','дверь гостиницы: электронная карточка для замка'],item:'электронная ключ-карта от номера',other:'банковская карта',wrong:'bank card',expanded:['room key card','keycard'],alternatives:[]},
+ 'L-H01-009':{scenes:['раковина: средство для мытья рук','дорожный набор: брусок для намыливания','ванная: запас средства для мытья рук'],item:'мыло для рук',other:'шампунь',wrong:'shampoo',expanded:['hand soap'],alternatives:[]},
  'L-R01-008':{scenes:['прилавок: покупка фрукта','перекус: фрукт из личной сумки','корзина: распределение фруктов'],item:'один банан',other:'яблоко',wrong:'apple',alternatives:[]},
  'L-R01-009':{scenes:['корзина: выбранный фрукт','кухня: фрукт для сока','завтрак: фрукт к тарелке'],item:'один апельсин',other:'лимон',wrong:'lemon',alternatives:[]},
  'L-R01-010':{scenes:['кухня: клубень для пюре','магазин: покупка клубня для запекания','суп: отдельный клубень для приготовления'],item:'одна картофелина',other:'морковь',wrong:'carrot',alternatives:[]},
@@ -16,7 +16,7 @@ const reviewed={
  'L-M01-009':{scenes:['учебная аптека: карточка твёрдой формы','вымышленная упаковка: изображение спрессованного диска','учебная витрина: форма выпуска на рисунке'],item:'одна таблетка, изображение учебной формы',other:'учебная карточка сиропа',wrong:'syrup',alternatives:['pill']},
  'L-E03-003':{scenes:['учебный рецепт: отдельный орех','карточка блюда: орех в скорлупе','состав: один орех среди ингредиентов'],item:'один орех как продукт',other:'семечко',wrong:'seed',alternatives:[]},
  'L-E03-005':{scenes:['обед: сладкое завершение','меню ужина: выбранное заключительное блюдо','после еды: сладкое блюдо на отдельной тарелке'],item:'десерт после основного блюда',other:'основное блюдо',wrong:'main course',alternatives:['sweet course']},
- 'L-E06-008':{scenes:['упаковка: информационная наклейка','бутылка: прикреплённый ярлычок','коробка: наклейка с печатным текстом'],item:'этикетка упаковки',other:'чек',wrong:'receipt',alternatives:['sticker label']}
+ 'L-E06-008':{scenes:['упаковка: информационная наклейка','бутылка: прикреплённый ярлычок','коробка: наклейка с печатным текстом'],item:'этикетка упаковки',other:'чек',wrong:'receipt',expanded:['sticker label'],alternatives:[]}
 };
 const modifiers=[
  {word:'my',key:'L-P06-003',grammar:'G02.my',owner:'Алиса',ownerInstruction:'Алиса говорит о выделенном ей предмете.'},
@@ -43,11 +43,12 @@ export function makePriorityLexicalReference(source,map,route,model){
     {id:'item-c',owner:mod.owner,item:r.other}
    ];
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%3;
-   const choices=[...choiceRows.slice(shift),...choiceRows.slice(0,shift)];
-   const visible={scene:r.scenes[i],role:'Алиса разговаривает с собеседником; третье лицо — Макс.',prompt:productive?'Ответь от лица Алисы: назови выделенный предмет вместе с принадлежностью одним коротким английским словосочетанием.':'Определи указанный предмет и кому он выделен. Выбери одну карточку.',
+   const choices=[...choiceRows.slice(shift),...choiceRows.slice(0,shift)].map((c,j)=>({...c,id:'option-'+(j+1)}));
+   const choiceId=choices.find(c=>c.owner===mod.owner&&c.item===r.item).id;
+   const visible={scene:productive?r.scenes[i]:r.scenes[i].split(':')[0]+' — распределение трёх карточек',role:'Алиса разговаривает с собеседником; третье лицо — Макс.',prompt:productive?'Ответь от лица Алисы: назови выделенный предмет вместе с принадлежностью одним коротким английским словосочетанием.':'Определи указанный предмет и кому он выделен. Выбери одну карточку.',
     ...(productive?{card:{owner:mod.owner,item:r.item},situation:mod.ownerInstruction}:{choices,...(ch==='R'?{reading:expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1),factKey=c.factGroup;
-   tasks.push({id,target:{id:key,modality:ch,form:s.headword},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected],meaningAlternatives:r.alternatives.map(x=>mod.word+' '+x),wrong:[otherMod.word+' '+s.headword,mod.word+' '+r.wrong],choiceId:'item-a',form:s.headword,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
+   tasks.push({id,target:{id:key,modality:ch,form:s.headword},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected,...(r.expanded??[]).map(x=>mod.word+' '+x)],meaningAlternatives:r.alternatives.map(x=>mod.word+' '+x),wrong:[otherMod.word+' '+s.headword,mod.word+' '+r.wrong],choiceId,form:s.headword,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
