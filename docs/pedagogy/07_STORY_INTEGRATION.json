@@ -1,0 +1,5019 @@
+{
+  "version": "0.43",
+  "status": "author_story_map_not_final_stage_acceptance",
+  "source": "07_EDUCATIONAL_ROUTE.json + 07_LEARNING_PLACEMENT.json",
+  "policy": {
+    "scope": "Existing 18 chapters, 45 episodes and 128 situations only. Map-level story decisions, not detailed dialogue, UI implementation or new tasks.",
+    "world": "All objects, transactions, documents and addresses are fictional. Persistent story results carry across chapters; never infer learner mastery from their presence.",
+    "actors": "Recurring functional roles, not final named characters or dialogue. Different service staff may occupy the same role.",
+    "learning": "At each existing step use exact 01–06/A09 dependencies, placement episode and source contract. Teach needed sense/form/channel before independent use; previously mastered targets skip preparation; unlinked preparation remains adaptive, not mandatory screens. New facts for independent and delayed review; no forced extra scenes.",
+    "branches": "Correct action changes world; wrong action retains previous state, correction with support can complete the story result; unavailable channel gets text/visual/support fallback without independent evidence. Retry independently only on a fresh fact after readiness. No audio or microphone is not a language failure.",
+    "assessment": "Story and educational evidence separate; gates and five EXIT retain 06/A09 requirements. Supported story completion is possible without mastery; B1 is optional. No criteria deleted."
+  },
+  "roles": [
+    "transport_service",
+    "home_contact",
+    "digital_service",
+    "transport_staff",
+    "driver",
+    "receptionist",
+    "server",
+    "local_resident",
+    "shop_assistant",
+    "pharmacist",
+    "neighbor",
+    "housing_manager",
+    "colleague",
+    "player",
+    "service_staff"
+  ],
+  "initialState": {
+    "decision": "Герой решил переехать в вымышленный англоязычный город."
+  },
+  "chapters": [
+    {
+      "id": "CH00",
+      "title": "Билет в новую жизнь",
+      "band": "R",
+      "optional": false,
+      "arc": "Герой решил переехать; до вылета нужно оформить билет и начать собирать вещи.",
+      "entryState": "decision",
+      "exitState": "bagOwners",
+      "transition": "Подтверждение поездки и найденные личные вещи дают основание для последних приготовлений.",
+      "next": "CH01",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH00-E1",
+          "location": "вымышленный авиасайт",
+          "actorRole": "transport_service",
+          "actor": "авиасервис",
+          "obstacle": "Выбрать билет в один конец, не угадывая непонятные поля.",
+          "entryState": "decision",
+          "carry": [
+            "decision"
+          ],
+          "exitState": "ticket",
+          "mechanic": "сайт",
+          "goal": "Найти поля и оформить билет",
+          "steps": [
+            {
+              "id": "S-TKT-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Анкета с полями и вымышленными реквизитами",
+              "action": "Найти поля имени, города и даты, заполнить разрешённые поля",
+              "requires": [
+                "decision"
+              ],
+              "result": {
+                "key": "ticketFields",
+                "value": "Анкета заполнена"
+              },
+              "repair": "Подсветить нужное поле, дать перевод незнакомых реквизитов",
+              "referencePath": "S-TKT-01",
+              "learningSource": {
+                "routeSituation": "S-TKT-01",
+                "placementEpisode": "CH00-E1",
+                "skillIds": [
+                  "C003"
+                ],
+                "criticalSlots": [
+                  "name",
+                  "city",
+                  "date"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TKT-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Два типа билетов в интерфейсе",
+              "action": "Выбрать билет в один конец",
+              "requires": [
+                "ticketFields"
+              ],
+              "result": {
+                "key": "tripType",
+                "value": "Выбран билет в один конец"
+              },
+              "repair": "Показать различие one way / round trip и вернуть выбор",
+              "referencePath": "S-TKT-02",
+              "learningSource": {
+                "routeSituation": "S-TKT-02",
+                "placementEpisode": "CH00-E1",
+                "skillIds": [
+                  "C003",
+                  "C004"
+                ],
+                "criticalSlots": [
+                  "trip_type"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TKT-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Экран подтверждения",
+              "action": "Сверить тип билета и статус, сохранить подтверждение",
+              "requires": [
+                "tripType"
+              ],
+              "result": {
+                "key": "ticket",
+                "value": "Подтверждение сохранено"
+              },
+              "repair": "Пояснить статус и показать корректное подтверждение",
+              "referencePath": "S-TKT-03",
+              "learningSource": {
+                "routeSituation": "S-TKT-03",
+                "placementEpisode": "CH00-E1",
+                "skillIds": [
+                  "C003",
+                  "C004"
+                ],
+                "criticalSlots": [
+                  "booking_status",
+                  "trip_type"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH00-E2",
+          "location": "дом до переезда",
+          "actorRole": "home_contact",
+          "actor": "близкий человек",
+          "obstacle": "Собрать только свои вещи, не перепутать их с чужими.",
+          "entryState": "ticket",
+          "carry": [
+            "ticket"
+          ],
+          "exitState": "bagOwners",
+          "mechanic": "инвентарь",
+          "goal": "Отобрать личные вещи",
+          "steps": [
+            {
+              "id": "S-PKG-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Предметы и их названия",
+              "action": "Найти телефон и паспорт, переложить их в чемодан",
+              "requires": [
+                "ticket"
+              ],
+              "result": {
+                "key": "bagStart",
+                "value": "Телефон и паспорт найдены"
+              },
+              "repair": "Показать предмет и озвучить знакомое название",
+              "referencePath": "S-PKG-01",
+              "learningSource": {
+                "routeSituation": "S-PKG-01",
+                "placementEpisode": "CH00-E2",
+                "skillIds": [
+                  "C005"
+                ],
+                "criticalSlots": [
+                  "object"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-PKG-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Свои и чужие вещи",
+              "action": "Распределить вещи по принадлежности",
+              "requires": [
+                "bagStart"
+              ],
+              "result": {
+                "key": "bagOwners",
+                "value": "Принадлежность проверена, чужие вещи оставлены"
+              },
+              "repair": "Показать владельца и объяснить my / your",
+              "referencePath": "S-PKG-02",
+              "learningSource": {
+                "routeSituation": "S-PKG-02",
+                "placementEpisode": "CH00-E2",
+                "skillIds": [
+                  "C005"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "owner"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "R01",
+          "R04"
+        ],
+        "outcomes": [
+          "R01",
+          "R04"
+        ],
+        "gates": [
+          "M0-TICKET"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH01",
+      "title": "Последние приготовления",
+      "band": "R",
+      "optional": false,
+      "arc": "Билет есть; перед вылетом нужно, чтобы контакты и числа поездки были понятны.",
+      "entryState": "bagOwners",
+      "exitState": "numbersChecked",
+      "transition": "Сохранённые контакты и проверенные числовые данные используются в день вылета.",
+      "next": "CH02",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH01-E1",
+          "location": "телефон героя",
+          "actorRole": "digital_service",
+          "actor": "цифровой сервис",
+          "obstacle": "Регистрация должна содержать доступный контакт.",
+          "entryState": "bagOwners",
+          "carry": [
+            "ticket",
+            "bagStart"
+          ],
+          "exitState": "contact",
+          "mechanic": "телефон",
+          "goal": "Заполнить профиль и сверить контакт",
+          "steps": [
+            {
+              "id": "S-DIG-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Форма вымышленного сервиса",
+              "action": "Заполнить профиль по карточке героя",
+              "requires": [
+                "bagOwners",
+                "ticket",
+                "bagStart"
+              ],
+              "result": {
+                "key": "profile",
+                "value": "Профиль сохранён"
+              },
+              "repair": "Перевести незнакомое поле, дать копирование только с опорой",
+              "referencePath": "S-DIG-01",
+              "learningSource": {
+                "routeSituation": "S-DIG-01",
+                "placementEpisode": "CH01-E1",
+                "skillIds": [
+                  "C003",
+                  "C008"
+                ],
+                "criticalSlots": [
+                  "name",
+                  "phone",
+                  "field"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-DIG-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Контакт на карточке и услышанный номер",
+              "action": "Сверить и передать номер",
+              "requires": [
+                "profile"
+              ],
+              "result": {
+                "key": "contact",
+                "value": "Контакт проверен"
+              },
+              "repair": "Разбить номер на части, включить повтор или текстовый обход",
+              "referencePath": "S-DIG-02",
+              "learningSource": {
+                "routeSituation": "S-DIG-02",
+                "placementEpisode": "CH01-E1",
+                "skillIds": [
+                  "C008"
+                ],
+                "criticalSlots": [
+                  "phone_digits"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH01-E2",
+          "location": "дом, экран подготовки",
+          "actorRole": "home_contact",
+          "actor": "близкий человек",
+          "obstacle": "Ошибка в числе может изменить время или количество.",
+          "entryState": "contact",
+          "carry": [
+            "profile",
+            "ticket"
+          ],
+          "exitState": "numbersChecked",
+          "mechanic": "аудио и числа",
+          "goal": "Сверить числовые данные поездки",
+          "steps": [
+            {
+              "id": "S-TIM-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточки чисел и вещей",
+              "action": "Назвать или сопоставить номер и количество",
+              "requires": [
+                "contact",
+                "profile",
+                "ticket"
+              ],
+              "result": {
+                "key": "travelNumbers",
+                "value": "Числовые данные внесены в план"
+              },
+              "repair": "Показать числовую опору и повторить действие",
+              "referencePath": "S-TIM-01",
+              "learningSource": {
+                "routeSituation": "S-TIM-01",
+                "placementEpisode": "CH01-E2",
+                "skillIds": [
+                  "C007"
+                ],
+                "criticalSlots": [
+                  "number"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TIM-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Аудио с похожими числами",
+              "action": "Выбрать число, которое действительно услышано",
+              "requires": [
+                "travelNumbers"
+              ],
+              "result": {
+                "key": "numbersChecked",
+                "value": "Числа поездки сверены"
+              },
+              "repair": "Повторить запись; при недоступном звуке дать текст без L-зачёта",
+              "referencePath": "S-TIM-02",
+              "learningSource": {
+                "routeSituation": "S-TIM-02",
+                "placementEpisode": "CH01-E2",
+                "skillIds": [
+                  "C008"
+                ],
+                "criticalSlots": [
+                  "number"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "R02",
+          "R03",
+          "C002",
+          "C008",
+          "C001"
+        ],
+        "outcomes": [
+          "R02",
+          "R03"
+        ],
+        "gates": [],
+        "phonology": [
+          "P-TEEN-TENS"
+        ],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH02",
+      "title": "День вылета",
+      "band": "A1",
+      "optional": false,
+      "arc": "Наступил день вылета. Нужно закончить сборы, пройти аэропорт и добраться до нового города.",
+      "entryState": "numbersChecked",
+      "exitState": "arrivalBag",
+      "transition": "Прибытие и багаж позволяют вызвать такси до гостиницы.",
+      "next": "CH03",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH02-E1",
+          "location": "дом",
+          "actorRole": "home_contact",
+          "actor": "близкий человек",
+          "obstacle": "Не все необходимые вещи на месте.",
+          "entryState": "numbersChecked",
+          "carry": [
+            "bagStart",
+            "bagOwners",
+            "numbersChecked"
+          ],
+          "exitState": "bagPacked",
+          "mechanic": "инвентарь",
+          "goal": "Завершить сборы и найти недостающие вещи",
+          "steps": [
+            {
+              "id": "S-PKG-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Список недостающих вещей",
+              "action": "Сообщить, что ещё нужно взять",
+              "requires": [
+                "numbersChecked",
+                "bagStart",
+                "bagOwners"
+              ],
+              "result": {
+                "key": "packingNeeds",
+                "value": "Недостающие вещи определены"
+              },
+              "repair": "Показать образец просьбы с нужным предметом",
+              "referencePath": "S-PKG-03",
+              "learningSource": {
+                "routeSituation": "S-PKG-03",
+                "placementEpisode": "CH02-E1",
+                "skillIds": [
+                  "C006"
+                ],
+                "criticalSlots": [
+                  "need",
+                  "object"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-PKG-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Содержимое чемодана",
+              "action": "Сообщить, что уже есть",
+              "requires": [
+                "packingNeeds"
+              ],
+              "result": {
+                "key": "packingHave",
+                "value": "Наличие вещей сверено"
+              },
+              "repair": "Подсветить предмет и дать поддержанную реплику",
+              "referencePath": "S-PKG-04",
+              "learningSource": {
+                "routeSituation": "S-PKG-04",
+                "placementEpisode": "CH02-E1",
+                "skillIds": [
+                  "C006"
+                ],
+                "criticalSlots": [
+                  "possession",
+                  "object"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-PKG-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Несколько предметов",
+              "action": "Выбрать нужное количество",
+              "requires": [
+                "packingHave"
+              ],
+              "result": {
+                "key": "packingCount",
+                "value": "Количество вещей проверено"
+              },
+              "repair": "Показать группы и объяснить форму числа",
+              "referencePath": "S-PKG-05",
+              "learningSource": {
+                "routeSituation": "S-PKG-05",
+                "placementEpisode": "CH02-E1",
+                "skillIds": [
+                  "C012"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "number"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-PKG-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Предмет исчез с привычного места",
+              "action": "Найти вещь по подсказке о местоположении",
+              "requires": [
+                "packingCount"
+              ],
+              "result": {
+                "key": "packingFound",
+                "value": "Вещь возвращена в чемодан"
+              },
+              "repair": "Показать ориентир, позволить повторить поиск",
+              "referencePath": "S-PKG-06",
+              "learningSource": {
+                "routeSituation": "S-PKG-06",
+                "placementEpisode": "CH02-E1",
+                "skillIds": [
+                  "C015"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "location"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-PKG-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Устная инструкция помощника",
+              "action": "Выполнить действия с вещами",
+              "requires": [
+                "packingFound"
+              ],
+              "result": {
+                "key": "bagPacked",
+                "value": "Чемодан собран"
+              },
+              "repair": "Дать повтор инструкции или пошаговую визуальную помощь",
+              "referencePath": "S-PKG-07",
+              "learningSource": {
+                "routeSituation": "S-PKG-07",
+                "placementEpisode": "CH02-E1",
+                "skillIds": [
+                  "C040"
+                ],
+                "criticalSlots": [
+                  "action",
+                  "object"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH02-E2",
+          "location": "аэропорт вылета",
+          "actorRole": "transport_staff",
+          "actor": "сотрудник регистрации",
+          "obstacle": "Нужно получить посадочный талон и выбрать место.",
+          "entryState": "bagPacked",
+          "carry": [
+            "ticket",
+            "bagPacked",
+            "profile"
+          ],
+          "exitState": "seat",
+          "mechanic": "аэропорт",
+          "goal": "Найти стойку, зарегистрироваться и выбрать место",
+          "steps": [
+            {
+              "id": "S-AIR-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Указатели аэропорта",
+              "action": "Пройти к стойке регистрации",
+              "requires": [
+                "bagPacked",
+                "ticket",
+                "profile"
+              ],
+              "result": {
+                "key": "checkInDesk",
+                "value": "Стойка найдена"
+              },
+              "repair": "Подсветить верную вывеску и вернуть к развилке",
+              "referencePath": "S-AIR-01",
+              "learningSource": {
+                "routeSituation": "S-AIR-01",
+                "placementEpisode": "CH02-E2",
+                "skillIds": [
+                  "C014"
+                ],
+                "criticalSlots": [
+                  "sign",
+                  "zone"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-AIR-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Запрос сотрудника и документы",
+              "action": "Предъявить нужные вымышленные данные",
+              "requires": [
+                "checkInDesk"
+              ],
+              "result": {
+                "key": "boardingPass",
+                "value": "Посадочный талон получен"
+              },
+              "repair": "Дать перевод запроса и помощь с документом",
+              "referencePath": "S-AIR-02",
+              "learningSource": {
+                "routeSituation": "S-AIR-02",
+                "placementEpisode": "CH02-E2",
+                "skillIds": [
+                  "C010",
+                  "C018"
+                ],
+                "criticalSlots": [
+                  "identity",
+                  "document"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-AIR-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Схема мест и вопрос сотрудника",
+              "action": "Выразить предпочтение окна или прохода",
+              "requires": [
+                "boardingPass"
+              ],
+              "result": {
+                "key": "seat",
+                "value": "Место подтверждено"
+              },
+              "repair": "Показать два понятных варианта и дать повтор",
+              "referencePath": "S-AIR-03",
+              "learningSource": {
+                "routeSituation": "S-AIR-03",
+                "placementEpisode": "CH02-E2",
+                "skillIds": [
+                  "C018"
+                ],
+                "criticalSlots": [
+                  "seat_type"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH02-E3",
+          "location": "зал вылета",
+          "actorRole": "transport_service",
+          "actor": "аэропортовое объявление",
+          "obstacle": "Выход может измениться после регистрации.",
+          "entryState": "seat",
+          "carry": [
+            "boardingPass",
+            "numbersChecked"
+          ],
+          "exitState": "gateFinal",
+          "mechanic": "табло и аудио",
+          "goal": "Найти выход и учесть изменение",
+          "steps": [
+            {
+              "id": "S-AIR-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Табло и посадочный талон",
+              "action": "Сверить рейс и найти выход",
+              "requires": [
+                "seat",
+                "boardingPass",
+                "numbersChecked"
+              ],
+              "result": {
+                "key": "gateOriginal",
+                "value": "Первоначальный выход найден"
+              },
+              "repair": "Показать связь кода рейса и строки табло",
+              "referencePath": "S-AIR-04",
+              "learningSource": {
+                "routeSituation": "S-AIR-04",
+                "placementEpisode": "CH02-E3",
+                "skillIds": [
+                  "C019"
+                ],
+                "criticalSlots": [
+                  "gate",
+                  "flight"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-AIR-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Объявление об изменении",
+              "action": "Уточнить новый выход и направиться туда",
+              "requires": [
+                "gateOriginal"
+              ],
+              "result": {
+                "key": "gateFinal",
+                "value": "Актуальный выход подтверждён"
+              },
+              "repair": "Дать естественный переспрос, при сбое — текстовый обход",
+              "referencePath": "S-AIR-05",
+              "learningSource": {
+                "routeSituation": "S-AIR-05",
+                "placementEpisode": "CH02-E3",
+                "skillIds": [
+                  "C017",
+                  "C019"
+                ],
+                "criticalSlots": [
+                  "old_gate",
+                  "new_gate",
+                  "repair"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH02-E4",
+          "location": "самолёт и зал багажа",
+          "actorRole": "transport_staff",
+          "actor": "экипаж и сотрудник аэропорта",
+          "obstacle": "Нужно получить нужную вещь и найти свою сумку.",
+          "entryState": "gateFinal",
+          "carry": [
+            "gateFinal",
+            "bagPacked"
+          ],
+          "exitState": "arrivalBag",
+          "mechanic": "диалог и багаж",
+          "goal": "Попросить предмет в полёте и получить багаж",
+          "steps": [
+            {
+              "id": "S-AIR-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Предметы у экипажа и ответ на просьбу",
+              "action": "Попросить предмет и выполнить понятное указание",
+              "requires": [
+                "gateFinal",
+                "bagPacked"
+              ],
+              "result": {
+                "key": "flightRequest",
+                "value": "Просьба обработана"
+              },
+              "repair": "Дать опору для просьбы, повторить указание",
+              "referencePath": "S-AIR-06",
+              "learningSource": {
+                "routeSituation": "S-AIR-06",
+                "placementEpisode": "CH02-E4",
+                "skillIds": [
+                  "C016",
+                  "C040"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "instruction"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-AIR-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Бирки и багаж на ленте",
+              "action": "Опознать и забрать свою сумку",
+              "requires": [
+                "flightRequest"
+              ],
+              "result": {
+                "key": "arrivalBag",
+                "value": "Герой прибыл с багажом"
+              },
+              "repair": "Сверить бирку, показать подходящую сумку",
+              "referencePath": "S-AIR-07",
+              "learningSource": {
+                "routeSituation": "S-AIR-07",
+                "placementEpisode": "CH02-E4",
+                "skillIds": [
+                  "C014",
+                  "C012"
+                ],
+                "criticalSlots": [
+                  "zone",
+                  "baggage"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "C020",
+          "C040"
+        ],
+        "outcomes": [],
+        "gates": [
+          "M0-PACK",
+          "M1-AIRPORT"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH03",
+      "title": "Первые улицы",
+      "band": "A1",
+      "optional": false,
+      "arc": "Герой впервые в новом городе и должен добраться до гостиницы.",
+      "entryState": "arrivalBag",
+      "exitState": "hotelArrival",
+      "transition": "Сохранённый адрес и завершённая поездка приводят героя к ресепшену.",
+      "next": "CH04",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH03-E1",
+          "location": "стоянка аэропорта",
+          "actorRole": "driver",
+          "actor": "водитель",
+          "obstacle": "Водитель должен понять, куда ехать.",
+          "entryState": "arrivalBag",
+          "carry": [
+            "arrivalBag"
+          ],
+          "exitState": "taxiAddress",
+          "mechanic": "диалог",
+          "goal": "Заказать поездку и сообщить адрес",
+          "steps": [
+            {
+              "id": "S-TAX-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Список мест и водитель",
+              "action": "Заказать поездку к гостинице",
+              "requires": [
+                "arrivalBag"
+              ],
+              "result": {
+                "key": "taxiRequest",
+                "value": "Поездка запрошена"
+              },
+              "repair": "Дать поддержанную просьбу с местом",
+              "referencePath": "S-TAX-01",
+              "learningSource": {
+                "routeSituation": "S-TAX-01",
+                "placementEpisode": "CH03-E1",
+                "skillIds": [
+                  "C021"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "destination"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TAX-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка адреса гостиницы",
+              "action": "Передать точный адрес водителю",
+              "requires": [
+                "taxiRequest"
+              ],
+              "result": {
+                "key": "taxiAddress",
+                "value": "Адрес передан"
+              },
+              "repair": "Разбить адрес на смысловые части и дать повтор",
+              "referencePath": "S-TAX-02",
+              "learningSource": {
+                "routeSituation": "S-TAX-02",
+                "placementEpisode": "CH03-E1",
+                "skillIds": [
+                  "C022"
+                ],
+                "criticalSlots": [
+                  "street",
+                  "number"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH03-E2",
+          "location": "такси",
+          "actorRole": "driver",
+          "actor": "водитель",
+          "obstacle": "Неверно услышанный адрес или цена требуют уточнения.",
+          "entryState": "taxiAddress",
+          "carry": [
+            "taxiAddress"
+          ],
+          "exitState": "hotelArrival",
+          "mechanic": "уточнение и оплата",
+          "goal": "Сверить адрес, цену и завершить поездку",
+          "steps": [
+            {
+              "id": "S-TAX-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ответ водителя с неверным адресом",
+              "action": "Исправить адрес до движения по неверному маршруту",
+              "requires": [
+                "taxiAddress"
+              ],
+              "result": {
+                "key": "taxiConfirmed",
+                "value": "Адрес подтверждён"
+              },
+              "repair": "Сверить карточку и ответ, дать поддержанный переспрос",
+              "referencePath": "S-TAX-03",
+              "learningSource": {
+                "routeSituation": "S-TAX-03",
+                "placementEpisode": "CH03-E2",
+                "skillIds": [
+                  "C022",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "incorrect_address",
+                  "corrected_address",
+                  "repair"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TAX-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ответ о стоимости",
+              "action": "Уточнить сумму поездки",
+              "requires": [
+                "taxiConfirmed"
+              ],
+              "result": {
+                "key": "taxiFare",
+                "value": "Стоимость известна"
+              },
+              "repair": "Повторить сумму и показать её в поддержанном режиме",
+              "referencePath": "S-TAX-04",
+              "learningSource": {
+                "routeSituation": "S-TAX-04",
+                "placementEpisode": "CH03-E2",
+                "skillIds": [
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "price",
+                  "currency"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TAX-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Место остановки и счёт",
+              "action": "Попросить остановиться и завершить оплату",
+              "requires": [
+                "taxiFare"
+              ],
+              "result": {
+                "key": "hotelArrival",
+                "value": "Герой у гостиницы, виртуальная поездка оплачена"
+              },
+              "repair": "Показать место, исправить сумму или способ оплаты",
+              "referencePath": "S-TAX-05",
+              "learningSource": {
+                "routeSituation": "S-TAX-05",
+                "placementEpisode": "CH03-E2",
+                "skillIds": [
+                  "C024"
+                ],
+                "criticalSlots": [
+                  "stop",
+                  "payment"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [],
+        "outcomes": [],
+        "gates": [
+          "M2-TAXI-BASIC"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH04",
+      "title": "Первая ночь",
+      "band": "A1",
+      "optional": false,
+      "arc": "После дороги необходимо получить номер и понять условия проживания.",
+      "entryState": "hotelArrival",
+      "exitState": "checkoutTime",
+      "transition": "У героя есть место ночлега; следующий день начинается с завтрака.",
+      "next": "CH05",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH04-E1",
+          "location": "вестибюль гостиницы",
+          "actorRole": "receptionist",
+          "actor": "администратор",
+          "obstacle": "Нужно связать бронь с номером.",
+          "entryState": "hotelArrival",
+          "carry": [
+            "hotelArrival"
+          ],
+          "exitState": "roomLocated",
+          "mechanic": "ресепшен и карта",
+          "goal": "Заселиться и найти номер",
+          "steps": [
+            {
+              "id": "S-HOT-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка брони и запрос администратора",
+              "action": "Предъявить бронь и ответить на запрос",
+              "requires": [
+                "hotelArrival"
+              ],
+              "result": {
+                "key": "roomAccess",
+                "value": "Доступ в номер получен"
+              },
+              "repair": "Дать перевод и помощь со сверкой брони",
+              "referencePath": "S-HOT-01",
+              "learningSource": {
+                "routeSituation": "S-HOT-01",
+                "placementEpisode": "CH04-E1",
+                "skillIds": [
+                  "C025"
+                ],
+                "criticalSlots": [
+                  "reservation",
+                  "identity",
+                  "room"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOT-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Номер комнаты и схема этажа",
+              "action": "Найти комнату по обозначению",
+              "requires": [
+                "roomAccess"
+              ],
+              "result": {
+                "key": "roomLocated",
+                "value": "Герой нашёл номер"
+              },
+              "repair": "Вернуть к указателю и подсветить верный путь",
+              "referencePath": "S-HOT-02",
+              "learningSource": {
+                "routeSituation": "S-HOT-02",
+                "placementEpisode": "CH04-E1",
+                "skillIds": [
+                  "C025",
+                  "C015"
+                ],
+                "criticalSlots": [
+                  "room",
+                  "location"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH04-E2",
+          "location": "номер и ресепшен",
+          "actorRole": "receptionist",
+          "actor": "администратор",
+          "obstacle": "Не все удобства понятны после заселения.",
+          "entryState": "roomLocated",
+          "carry": [
+            "roomAccess",
+            "roomLocated"
+          ],
+          "exitState": "checkoutTime",
+          "mechanic": "диалог",
+          "goal": "Уточнить удобства, попросить вещь, узнать время выезда",
+          "steps": [
+            {
+              "id": "S-HOT-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Список удобств и ответы сотрудника",
+              "action": "Узнать, есть ли нужное удобство",
+              "requires": [
+                "roomLocated",
+                "roomAccess"
+              ],
+              "result": {
+                "key": "roomAmenities",
+                "value": "Удобство подтверждено или отмечено как отсутствующее"
+              },
+              "repair": "Дать опору вопроса и повторить ответ",
+              "referencePath": "S-HOT-03",
+              "learningSource": {
+                "routeSituation": "S-HOT-03",
+                "placementEpisode": "CH04-E2",
+                "skillIds": [
+                  "C026"
+                ],
+                "criticalSlots": [
+                  "facility",
+                  "availability"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOT-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Недостающий предмет",
+              "action": "Попросить полотенце или другую вещь",
+              "requires": [
+                "roomAmenities"
+              ],
+              "result": {
+                "key": "roomSupplies",
+                "value": "Просьба о предмете обработана"
+              },
+              "repair": "Показать предмет и модель просьбы",
+              "referencePath": "S-HOT-04",
+              "learningSource": {
+                "routeSituation": "S-HOT-04",
+                "placementEpisode": "CH04-E2",
+                "skillIds": [
+                  "C027"
+                ],
+                "criticalSlots": [
+                  "item"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOT-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Условия брони и ответ о времени",
+              "action": "Уточнить время выезда",
+              "requires": [
+                "roomSupplies"
+              ],
+              "result": {
+                "key": "checkoutTime",
+                "value": "Время выезда сохранено"
+              },
+              "repair": "Сверить время и дать повтор или визуальную опору",
+              "referencePath": "S-HOT-05",
+              "learningSource": {
+                "routeSituation": "S-HOT-05",
+                "placementEpisode": "CH04-E2",
+                "skillIds": [
+                  "C028"
+                ],
+                "criticalSlots": [
+                  "checkout",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [],
+        "outcomes": [],
+        "gates": [
+          "M3-HOTEL-BASIC"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH05",
+      "title": "Первый завтрак",
+      "band": "A1",
+      "optional": false,
+      "arc": "Первое утро: герою нужно заказать еду, понять варианты и оплатить.",
+      "entryState": "checkoutTime",
+      "exitState": "breakfastPaid",
+      "transition": "Завтрак завершён, герой готов исследовать город.",
+      "next": "CH06",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH05-E1",
+          "location": "кафе",
+          "actorRole": "server",
+          "actor": "официант",
+          "obstacle": "Меню незнакомо, нужно сформировать заказ.",
+          "entryState": "checkoutTime",
+          "carry": [
+            "roomLocated"
+          ],
+          "exitState": "foodOrder",
+          "mechanic": "меню и диалог",
+          "goal": "Выбрать напиток и блюдо",
+          "steps": [
+            {
+              "id": "S-CAF-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Меню напитков",
+              "action": "Выбрать и заказать напиток",
+              "requires": [
+                "checkoutTime",
+                "roomLocated"
+              ],
+              "result": {
+                "key": "drinkOrder",
+                "value": "Напиток добавлен к заказу"
+              },
+              "repair": "Показать названия напитков и дать поддержанную просьбу",
+              "referencePath": "S-CAF-01",
+              "learningSource": {
+                "routeSituation": "S-CAF-01",
+                "placementEpisode": "CH05-E1",
+                "skillIds": [
+                  "C029"
+                ],
+                "criticalSlots": [
+                  "drink"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CAF-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Меню блюд и порций",
+              "action": "Заказать блюдо с нужным количеством",
+              "requires": [
+                "drinkOrder"
+              ],
+              "result": {
+                "key": "foodOrder",
+                "value": "Блюдо и количество добавлены"
+              },
+              "repair": "Уточнить порцию, объяснить число",
+              "referencePath": "S-CAF-02",
+              "learningSource": {
+                "routeSituation": "S-CAF-02",
+                "placementEpisode": "CH05-E1",
+                "skillIds": [
+                  "C029",
+                  "C030"
+                ],
+                "criticalSlots": [
+                  "dish",
+                  "quantity"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH05-E2",
+          "location": "кафе",
+          "actorRole": "server",
+          "actor": "официант",
+          "obstacle": "Доступность, формат и итоговая цена влияют на заказ.",
+          "entryState": "foodOrder",
+          "carry": [
+            "drinkOrder",
+            "foodOrder"
+          ],
+          "exitState": "breakfastPaid",
+          "mechanic": "диалог и счёт",
+          "goal": "Уточнить наличие, формат и оплатить",
+          "steps": [
+            {
+              "id": "S-CAF-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ответ о наличии",
+              "action": "Согласовать доступный вариант",
+              "requires": [
+                "foodOrder",
+                "drinkOrder"
+              ],
+              "result": {
+                "key": "foodAvailable",
+                "value": "Наличие проверено"
+              },
+              "repair": "Дать повтор и предложить понятную замену",
+              "referencePath": "S-CAF-03",
+              "learningSource": {
+                "routeSituation": "S-CAF-03",
+                "placementEpisode": "CH05-E2",
+                "skillIds": [
+                  "C030"
+                ],
+                "criticalSlots": [
+                  "product",
+                  "availability"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CAF-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Вопрос о формате",
+              "action": "Выбрать здесь или с собой",
+              "requires": [
+                "foodAvailable"
+              ],
+              "result": {
+                "key": "foodFormat",
+                "value": "Формат заказа сохранён"
+              },
+              "repair": "Показать два варианта и дать опору",
+              "referencePath": "S-CAF-04",
+              "learningSource": {
+                "routeSituation": "S-CAF-04",
+                "placementEpisode": "CH05-E2",
+                "skillIds": [
+                  "C031"
+                ],
+                "criticalSlots": [
+                  "format"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CAF-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Счёт и услышанная сумма",
+              "action": "Попросить счёт и сверить итог",
+              "requires": [
+                "foodFormat"
+              ],
+              "result": {
+                "key": "breakfastPaid",
+                "value": "Заказ получен и виртуально оплачен"
+              },
+              "repair": "Сопоставить строки счёта и повторить итог",
+              "referencePath": "S-CAF-05",
+              "learningSource": {
+                "routeSituation": "S-CAF-05",
+                "placementEpisode": "CH05-E2",
+                "skillIds": [
+                  "C031",
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "bill",
+                  "price",
+                  "currency"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A105"
+        ],
+        "outcomes": [
+          "A105"
+        ],
+        "gates": [
+          "M4-FOOD-BASIC"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH06",
+      "title": "Карта города",
+      "band": "A1",
+      "optional": false,
+      "arc": "Герой выходит из гостиницы и учится не теряться на незнакомых улицах.",
+      "entryState": "breakfastPaid",
+      "exitState": "cityRoute",
+      "transition": "Карта и сведения о транспорте позволяют самостоятельно отправиться за покупками.",
+      "next": "CH07",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH06-E1",
+          "location": "улица и карта",
+          "actorRole": "local_resident",
+          "actor": "прохожий",
+          "obstacle": "До нужной точки необходимо понять маршрут.",
+          "entryState": "breakfastPaid",
+          "carry": [
+            "breakfastPaid",
+            "roomLocated"
+          ],
+          "exitState": "landmarkArrival",
+          "mechanic": "карта и аудио",
+          "goal": "Узнать путь и найти ориентир",
+          "steps": [
+            {
+              "id": "S-CTY-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Цель на карте и прохожий",
+              "action": "Спросить, где нужное место",
+              "requires": [
+                "breakfastPaid",
+                "roomLocated"
+              ],
+              "result": {
+                "key": "directionRequest",
+                "value": "Запрос маршрута передан"
+              },
+              "repair": "Показать цель и модель вопроса",
+              "referencePath": "S-CTY-01",
+              "learningSource": {
+                "routeSituation": "S-CTY-01",
+                "placementEpisode": "CH06-E1",
+                "skillIds": [
+                  "C032"
+                ],
+                "criticalSlots": [
+                  "destination"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CTY-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Устное указание поворота",
+              "action": "Сделать соответствующий поворот на карте",
+              "requires": [
+                "directionRequest"
+              ],
+              "result": {
+                "key": "turnDone",
+                "value": "Поворот выполнен"
+              },
+              "repair": "Повторить указание; текстовый обход не засчитывает L",
+              "referencePath": "S-CTY-02",
+              "learningSource": {
+                "routeSituation": "S-CTY-02",
+                "placementEpisode": "CH06-E1",
+                "skillIds": [
+                  "C033"
+                ],
+                "criticalSlots": [
+                  "direction"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CTY-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Указанный ориентир",
+              "action": "Найти место на карте и добраться до него",
+              "requires": [
+                "turnDone"
+              ],
+              "result": {
+                "key": "landmarkArrival",
+                "value": "Место найдено"
+              },
+              "repair": "Вернуть к последней развилке и показать ориентир",
+              "referencePath": "S-CTY-03",
+              "learningSource": {
+                "routeSituation": "S-CTY-03",
+                "placementEpisode": "CH06-E1",
+                "skillIds": [
+                  "C033",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "landmark",
+                  "location",
+                  "repair"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH06-E2",
+          "location": "улица, остановка",
+          "actorRole": "local_resident",
+          "actor": "прохожий и транспортный сервис",
+          "obstacle": "Теперь герой помогает другому и планирует поездку.",
+          "entryState": "landmarkArrival",
+          "carry": [
+            "landmarkArrival"
+          ],
+          "exitState": "cityRoute",
+          "mechanic": "карта и расписание",
+          "goal": "Объяснить дорогу, выбрать транспорт и время",
+          "steps": [
+            {
+              "id": "S-CTY-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Запрос пути от прохожего",
+              "action": "Объяснить путь к выбранной точке",
+              "requires": [
+                "landmarkArrival"
+              ],
+              "result": {
+                "key": "directionGiven",
+                "value": "Прохожему дан маршрут"
+              },
+              "repair": "Показать опорную схему, не засчитывать подсказанную речь",
+              "referencePath": "S-CTY-04",
+              "learningSource": {
+                "routeSituation": "S-CTY-04",
+                "placementEpisode": "CH06-E2",
+                "skillIds": [
+                  "C033"
+                ],
+                "criticalSlots": [
+                  "direction",
+                  "landmark"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CTY-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Варианты транспорта и цель",
+              "action": "Выбрать подходящий транспорт",
+              "requires": [
+                "directionGiven"
+              ],
+              "result": {
+                "key": "transportChoice",
+                "value": "Транспорт выбран"
+              },
+              "repair": "Сравнить направления и показать подходящий вариант",
+              "referencePath": "S-CTY-05",
+              "learningSource": {
+                "routeSituation": "S-CTY-05",
+                "placementEpisode": "CH06-E2",
+                "skillIds": [
+                  "C034"
+                ],
+                "criticalSlots": [
+                  "transport",
+                  "stop"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CTY-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Расписание",
+              "action": "Выбрать подходящее время",
+              "requires": [
+                "transportChoice"
+              ],
+              "result": {
+                "key": "cityRoute",
+                "value": "Маршрут и время сохранены"
+              },
+              "repair": "Показать нужную строку расписания",
+              "referencePath": "S-CTY-06",
+              "learningSource": {
+                "routeSituation": "S-CTY-06",
+                "placementEpisode": "CH06-E2",
+                "skillIds": [
+                  "C034",
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "departure_time",
+                  "service"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [],
+        "outcomes": [],
+        "gates": [
+          "M5-DIRECTIONS"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH07",
+      "title": "Необходимые покупки",
+      "band": "A1",
+      "optional": false,
+      "arc": "Теперь можно добраться до магазина и купить нужное без случайного выбора.",
+      "entryState": "cityRoute",
+      "exitState": "purchases",
+      "transition": "Покупки выполнены; карта остаётся доступной для следующего бытового дела.",
+      "next": "CH08",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH07-E1",
+          "location": "магазин",
+          "actorRole": "shop_assistant",
+          "actor": "продавец",
+          "obstacle": "Размер, цвет и цена должны соответствовать потребности.",
+          "entryState": "cityRoute",
+          "carry": [
+            "cityRoute"
+          ],
+          "exitState": "shopVariant",
+          "mechanic": "витрина",
+          "goal": "Выбрать размер, цвет и цену",
+          "steps": [
+            {
+              "id": "S-SHP-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка размера и витрина",
+              "action": "Выбрать подходящий размер",
+              "requires": [
+                "cityRoute"
+              ],
+              "result": {
+                "key": "shopSize",
+                "value": "Размер выбран"
+              },
+              "repair": "Показать соответствие маркировки и размера",
+              "referencePath": "S-SHP-01",
+              "learningSource": {
+                "routeSituation": "S-SHP-01",
+                "placementEpisode": "CH07-E1",
+                "skillIds": [
+                  "C035"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "size"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SHP-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Цвета и ценники",
+              "action": "Выбрать нужный цвет в пределах условия",
+              "requires": [
+                "shopSize"
+              ],
+              "result": {
+                "key": "shopVariant",
+                "value": "Вариант товара выбран"
+              },
+              "repair": "Сопоставить цвет, цену и условие",
+              "referencePath": "S-SHP-02",
+              "learningSource": {
+                "routeSituation": "S-SHP-02",
+                "placementEpisode": "CH07-E1",
+                "skillIds": [
+                  "C035"
+                ],
+                "criticalSlots": [
+                  "colour",
+                  "price"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH07-E2",
+          "location": "примерочная и касса",
+          "actorRole": "shop_assistant",
+          "actor": "продавец",
+          "obstacle": "Перед оплатой нужно убедиться, что вещь подходит.",
+          "entryState": "shopVariant",
+          "carry": [
+            "shopVariant",
+            "shopSize"
+          ],
+          "exitState": "purchases",
+          "mechanic": "диалог и оплата",
+          "goal": "Попросить примерить и оплатить",
+          "steps": [
+            {
+              "id": "S-SHP-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Товар и ответ продавца",
+              "action": "Попросить примерить вещь",
+              "requires": [
+                "shopVariant",
+                "shopSize"
+              ],
+              "result": {
+                "key": "shopFit",
+                "value": "Примерка состоялась"
+              },
+              "repair": "Дать модель просьбы и повторить ответ",
+              "referencePath": "S-SHP-03",
+              "learningSource": {
+                "routeSituation": "S-SHP-03",
+                "placementEpisode": "CH07-E2",
+                "skillIds": [
+                  "C036"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "fitting"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SHP-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Цена и способы оплаты",
+              "action": "Завершить виртуальную покупку",
+              "requires": [
+                "shopFit"
+              ],
+              "result": {
+                "key": "purchases",
+                "value": "Нужная вещь получена"
+              },
+              "repair": "Сверить сумму, дать повтор выбора",
+              "referencePath": "S-SHP-04",
+              "learningSource": {
+                "routeSituation": "S-SHP-04",
+                "placementEpisode": "CH07-E2",
+                "skillIds": [
+                  "C036",
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "price",
+                  "payment"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "C035"
+        ],
+        "outcomes": [],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH08",
+      "title": "Аптека рядом",
+      "band": "A1",
+      "optional": false,
+      "arc": "В учебной ситуации герой обращается в аптеку; задача — понять друг друга, не назначать лечение.",
+      "entryState": "purchases",
+      "exitState": "pharmacySafe",
+      "transition": "Безопасное уточнение завершает обращение; герой продолжает знакомство с городом.",
+      "next": "CH09",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH08-E1",
+          "location": "учебная аптека",
+          "actorRole": "pharmacist",
+          "actor": "фармацевт",
+          "obstacle": "Нужно понятно передать вымышленный симптом.",
+          "entryState": "purchases",
+          "carry": [
+            "cityRoute",
+            "purchases"
+          ],
+          "exitState": "pharmacyRequest",
+          "mechanic": "диалог",
+          "goal": "Сообщить вымышленный симптом и попросить помощи",
+          "steps": [
+            {
+              "id": "S-MED-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка вымышленного симптома",
+              "action": "Сообщить симптом специалисту",
+              "requires": [
+                "purchases",
+                "cityRoute"
+              ],
+              "result": {
+                "key": "symptomReport",
+                "value": "Симптом передан"
+              },
+              "repair": "Дать языковую опору без медицинских рекомендаций",
+              "referencePath": "S-MED-01",
+              "learningSource": {
+                "routeSituation": "S-MED-01",
+                "placementEpisode": "CH08-E1",
+                "skillIds": [
+                  "C037"
+                ],
+                "criticalSlots": [
+                  "symptom"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-MED-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Уточняющий вопрос фармацевта",
+              "action": "Попросить помощи и понять уточнение",
+              "requires": [
+                "symptomReport"
+              ],
+              "result": {
+                "key": "pharmacyRequest",
+                "value": "Запрос понят"
+              },
+              "repair": "Повторить или перевести вопрос, не выдавать медицинское решение",
+              "referencePath": "S-MED-02",
+              "learningSource": {
+                "routeSituation": "S-MED-02",
+                "placementEpisode": "CH08-E1",
+                "skillIds": [
+                  "C037",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH08-E2",
+          "location": "учебная аптека",
+          "actorRole": "pharmacist",
+          "actor": "фармацевт",
+          "obstacle": "Надпись и непонятное указание нельзя угадывать.",
+          "entryState": "pharmacyRequest",
+          "carry": [
+            "pharmacyRequest"
+          ],
+          "exitState": "pharmacySafe",
+          "mechanic": "этикетка и диалог",
+          "goal": "Прочитать учебную надпись, спросить цену и уточнить",
+          "steps": [
+            {
+              "id": "S-MED-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Вымышленная учебная маркировка",
+              "action": "Определить смысл надписи",
+              "requires": [
+                "pharmacyRequest"
+              ],
+              "result": {
+                "key": "labelRead",
+                "value": "Смысл учебной надписи распознан"
+              },
+              "repair": "Показать перевод без назначения или дозировки",
+              "referencePath": "S-MED-03",
+              "learningSource": {
+                "routeSituation": "S-MED-03",
+                "placementEpisode": "CH08-E2",
+                "skillIds": [
+                  "C038"
+                ],
+                "criticalSlots": [
+                  "instruction"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-MED-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Цена учебной упаковки",
+              "action": "Спросить и сверить цену",
+              "requires": [
+                "labelRead"
+              ],
+              "result": {
+                "key": "pharmacyPrice",
+                "value": "Цена известна"
+              },
+              "repair": "Дать повтор суммы и визуальную помощь",
+              "referencePath": "S-MED-04",
+              "learningSource": {
+                "routeSituation": "S-MED-04",
+                "placementEpisode": "CH08-E2",
+                "skillIds": [
+                  "C038",
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "price",
+                  "currency"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-MED-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неясное учебное указание",
+              "action": "Попросить разъяснить; при неопределённости отказаться от действия",
+              "requires": [
+                "pharmacyPrice"
+              ],
+              "result": {
+                "key": "pharmacySafe",
+                "value": "Обращение завершено безопасным уточнением"
+              },
+              "repair": "Обеспечить нейтральный безопасный выход без медицинского совета",
+              "referencePath": "S-MED-05",
+              "learningSource": {
+                "routeSituation": "S-MED-05",
+                "placementEpisode": "CH08-E2",
+                "skillIds": [
+                  "C038",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "instruction",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [],
+        "outcomes": [],
+        "gates": [
+          "M6-PHARMACY-BASIC"
+        ],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH09",
+      "title": "Новые знакомые и жильё",
+      "band": "A1",
+      "optional": false,
+      "arc": "После первых бытовых дел герой знакомится с людьми и ищет более постоянное жильё.",
+      "entryState": "pharmacySafe",
+      "exitState": "housingNotes",
+      "transition": "Знакомства и сведения о жилье создают основу повседневной жизни и работы.",
+      "next": "CH10",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH09-E1",
+          "location": "жилой квартал",
+          "actorRole": "neighbor",
+          "actor": "сосед",
+          "obstacle": "Нужно установить контакт и рассказать о себе.",
+          "entryState": "pharmacySafe",
+          "carry": [
+            "pharmacySafe",
+            "cityRoute"
+          ],
+          "exitState": "sharedRoutine",
+          "mechanic": "диалог",
+          "goal": "Познакомиться, представить человека и обсудить распорядок",
+          "steps": [
+            {
+              "id": "S-SOC-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Встреча с соседом",
+              "action": "Познакомиться и ответить на приветствие",
+              "requires": [
+                "pharmacySafe",
+                "cityRoute"
+              ],
+              "result": {
+                "key": "neighborContact",
+                "value": "Контакт с соседом установлен"
+              },
+              "repair": "Дать формулу приветствия и поддержанную реплику",
+              "referencePath": "S-SOC-01",
+              "learningSource": {
+                "routeSituation": "S-SOC-01",
+                "placementEpisode": "CH09-E1",
+                "skillIds": [
+                  "C001",
+                  "C010"
+                ],
+                "criticalSlots": [
+                  "greeting",
+                  "name",
+                  "farewell"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка знакомого",
+              "action": "Представить его собеседнику",
+              "requires": [
+                "neighborContact"
+              ],
+              "result": {
+                "key": "introducedFriend",
+                "value": "Знакомый представлен"
+              },
+              "repair": "Показать лицо и модель представления",
+              "referencePath": "S-SOC-02",
+              "learningSource": {
+                "routeSituation": "S-SOC-02",
+                "placementEpisode": "CH09-E1",
+                "skillIds": [
+                  "C011"
+                ],
+                "criticalSlots": [
+                  "identity",
+                  "ownership"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ответ собеседника",
+              "action": "Уточнить готовность к совместному делу",
+              "requires": [
+                "introducedFriend"
+              ],
+              "result": {
+                "key": "neighborReady",
+                "value": "Готовность уточнена"
+              },
+              "repair": "Дать повтор вопроса и ответа",
+              "referencePath": "S-SOC-03",
+              "learningSource": {
+                "routeSituation": "S-SOC-03",
+                "placementEpisode": "CH09-E1",
+                "skillIds": [
+                  "C013"
+                ],
+                "criticalSlots": [
+                  "state",
+                  "polarity"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Вымышленные данные героя",
+              "action": "Рассказать о проживании и работе",
+              "requires": [
+                "neighborReady"
+              ],
+              "result": {
+                "key": "lifeDetails",
+                "value": "Собеседник получил сведения"
+              },
+              "repair": "Подготовить нужную лексику и дать опору",
+              "referencePath": "S-SOC-04",
+              "learningSource": {
+                "routeSituation": "S-SOC-04",
+                "placementEpisode": "CH09-E1",
+                "skillIds": [
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "residence",
+                  "work"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточки распорядка",
+              "action": "Обменяться сведениями о привычках",
+              "requires": [
+                "lifeDetails"
+              ],
+              "result": {
+                "key": "sharedRoutine",
+                "value": "Распорядок обсуждён"
+              },
+              "repair": "Показать время и модель регулярного действия",
+              "referencePath": "S-SOC-05",
+              "learningSource": {
+                "routeSituation": "S-SOC-05",
+                "placementEpisode": "CH09-E1",
+                "skillIds": [
+                  "C039"
+                ],
+                "criticalSlots": [
+                  "habit",
+                  "current_action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH09-E2",
+          "location": "квартира",
+          "actorRole": "housing_manager",
+          "actor": "управляющий жильём",
+          "obstacle": "Перед решением о жилье надо осмотреть условия.",
+          "entryState": "sharedRoutine",
+          "carry": [
+            "neighborContact"
+          ],
+          "exitState": "housingNotes",
+          "mechanic": "осмотр и диалог",
+          "goal": "Осмотреть жильё и уточнить удобства",
+          "steps": [
+            {
+              "id": "S-HOM-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Интерактивная квартира",
+              "action": "Назвать и найти предметы",
+              "requires": [
+                "sharedRoutine",
+                "neighborContact"
+              ],
+              "result": {
+                "key": "flatInventory",
+                "value": "Предметы квартиры осмотрены"
+              },
+              "repair": "Подсветить предмет и его название",
+              "referencePath": "S-HOM-01",
+              "learningSource": {
+                "routeSituation": "S-HOM-01",
+                "placementEpisode": "CH09-E2",
+                "skillIds": [
+                  "C015",
+                  "C012"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "location"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Оборудование и ответы управляющего",
+              "action": "Уточнить наличие оборудования",
+              "requires": [
+                "flatInventory"
+              ],
+              "result": {
+                "key": "flatAmenities",
+                "value": "Наличие оборудования отмечено"
+              },
+              "repair": "Дать опору для вопроса и повтор ответа",
+              "referencePath": "S-HOM-02",
+              "learningSource": {
+                "routeSituation": "S-HOM-02",
+                "placementEpisode": "CH09-E2",
+                "skillIds": [
+                  "C026"
+                ],
+                "criticalSlots": [
+                  "equipment",
+                  "availability"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Простое неудобство в квартире",
+              "action": "Сообщить о нём управляющему",
+              "requires": [
+                "flatAmenities"
+              ],
+              "result": {
+                "key": "housingNotes",
+                "value": "Сведения о жилье и неудобстве сохранены"
+              },
+              "repair": "Показать предмет проблемы и поддержанную реплику",
+              "referencePath": "S-HOM-03",
+              "learningSource": {
+                "routeSituation": "S-HOM-03",
+                "placementEpisode": "CH09-E2",
+                "skillIds": [
+                  "C027"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "request"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A102"
+        ],
+        "outcomes": [
+          "A102"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH10",
+      "title": "Первый рабочий день",
+      "band": "A1",
+      "optional": false,
+      "arc": "Герой начинает первый рабочий день; язык нужен для реальных действий в команде.",
+      "entryState": "housingNotes",
+      "exitState": "firstWorkDay",
+      "transition": "Сохранённый распорядок и контакт коллеги помогают провести следующий день самостоятельно.",
+      "next": "CH11",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH10-E1",
+          "location": "рабочее место",
+          "actorRole": "colleague",
+          "actor": "коллега",
+          "obstacle": "Нужно познакомиться и не ошибиться во времени.",
+          "entryState": "housingNotes",
+          "carry": [
+            "housingNotes",
+            "sharedRoutine"
+          ],
+          "exitState": "workSchedule",
+          "mechanic": "диалог и расписание",
+          "goal": "Представиться и понять расписание",
+          "steps": [
+            {
+              "id": "S-WRK-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Встреча с коллегой",
+              "action": "Представиться",
+              "requires": [
+                "housingNotes",
+                "sharedRoutine"
+              ],
+              "result": {
+                "key": "colleagueContact",
+                "value": "Контакт коллеги установлен"
+              },
+              "repair": "Дать модель представления",
+              "referencePath": "S-WRK-01",
+              "learningSource": {
+                "routeSituation": "S-WRK-01",
+                "placementEpisode": "CH10-E1",
+                "skillIds": [
+                  "C010",
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "identity",
+                  "work"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-WRK-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Рабочее расписание",
+              "action": "Определить время и задачу",
+              "requires": [
+                "colleagueContact"
+              ],
+              "result": {
+                "key": "workSchedule",
+                "value": "Расписание сохранено"
+              },
+              "repair": "Показать нужную строку и объяснить время",
+              "referencePath": "S-WRK-02",
+              "learningSource": {
+                "routeSituation": "S-WRK-02",
+                "placementEpisode": "CH10-E1",
+                "skillIds": [
+                  "C009",
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "work_time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH10-E2",
+          "location": "рабочее место",
+          "actorRole": "colleague",
+          "actor": "коллега",
+          "obstacle": "Указание нужно выполнить, а затруднение — объяснить.",
+          "entryState": "workSchedule",
+          "carry": [
+            "workSchedule"
+          ],
+          "exitState": "firstWorkDay",
+          "mechanic": "действие и диалог",
+          "goal": "Выполнить просьбу, попросить помощи и сообщить текущее действие",
+          "steps": [
+            {
+              "id": "S-WRK-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Рабочая просьба",
+              "action": "Выполнить наблюдаемое действие",
+              "requires": [
+                "workSchedule"
+              ],
+              "result": {
+                "key": "workAction",
+                "value": "Просьба выполнена"
+              },
+              "repair": "Повторить инструкцию, показать действие с опорой",
+              "referencePath": "S-WRK-03",
+              "learningSource": {
+                "routeSituation": "S-WRK-03",
+                "placementEpisode": "CH10-E2",
+                "skillIds": [
+                  "C040"
+                ],
+                "criticalSlots": [
+                  "action",
+                  "object"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-WRK-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Затруднение на рабочем месте",
+              "action": "Попросить коллегу помочь",
+              "requires": [
+                "workAction"
+              ],
+              "result": {
+                "key": "workHelp",
+                "value": "Помощь запрошена"
+              },
+              "repair": "Предложить поддержанную просьбу",
+              "referencePath": "S-WRK-04",
+              "learningSource": {
+                "routeSituation": "S-WRK-04",
+                "placementEpisode": "CH10-E2",
+                "skillIds": [
+                  "C016",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-WRK-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Текущая рабочая задача",
+              "action": "Сообщить, чем занят сейчас",
+              "requires": [
+                "workHelp"
+              ],
+              "result": {
+                "key": "firstWorkDay",
+                "value": "Рабочая задача завершена"
+              },
+              "repair": "Объяснить форму текущего действия и дать повтор",
+              "referencePath": "S-WRK-05",
+              "learningSource": {
+                "routeSituation": "S-WRK-05",
+                "placementEpisode": "CH10-E2",
+                "skillIds": [
+                  "C039"
+                ],
+                "criticalSlots": [
+                  "current_action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A106"
+        ],
+        "outcomes": [
+          "A106"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH11",
+      "title": "Самостоятельный день",
+      "band": "A1",
+      "optional": false,
+      "arc": "Герой планирует самостоятельный день с поездкой, сообщениями и бытовыми делами.",
+      "entryState": "firstWorkDay",
+      "exitState": "independentDay",
+      "transition": "Самостоятельный день завершён в сюжете; степень владения языком определяется отдельно, а планы поездки становятся причиной следующего изменения.",
+      "next": "CH12",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH11-E1",
+          "location": "телефон и транспортный сервис",
+          "actorRole": "transport_staff",
+          "actor": "сотрудник транспортного сервиса",
+          "obstacle": "Новая поездка требует переноса знакомых навыков на другие данные.",
+          "entryState": "firstWorkDay",
+          "carry": [
+            "ticket",
+            "firstWorkDay",
+            "cityRoute"
+          ],
+          "exitState": "newTripGate",
+          "mechanic": "документ и диалог",
+          "goal": "Разобраться с новой поездкой",
+          "steps": [
+            {
+              "id": "S-TKT-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Новый электронный билет",
+              "action": "Прочитать реквизиты",
+              "requires": [
+                "firstWorkDay",
+                "ticket",
+                "cityRoute"
+              ],
+              "result": {
+                "key": "newTripDetails",
+                "value": "Новые данные поездки прочитаны"
+              },
+              "repair": "Показать связь полей без зачёта подсказки",
+              "referencePath": "S-TKT-04",
+              "learningSource": {
+                "routeSituation": "S-TKT-04",
+                "placementEpisode": "CH11-E1",
+                "skillIds": [
+                  "C008",
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "flight",
+                  "date",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TKT-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Варианты билетов по времени и цене",
+              "action": "Выбрать подходящий вариант",
+              "requires": [
+                "newTripDetails"
+              ],
+              "result": {
+                "key": "newTripBooking",
+                "value": "Новая поездка выбрана"
+              },
+              "repair": "Сравнить параметры в поддержанном режиме",
+              "referencePath": "S-TKT-05",
+              "learningSource": {
+                "routeSituation": "S-TKT-05",
+                "placementEpisode": "CH11-E1",
+                "skillIds": [
+                  "C009",
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "time",
+                  "price",
+                  "currency"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TKT-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Информация о выходе",
+              "action": "Уточнить выход рейса",
+              "requires": [
+                "newTripBooking"
+              ],
+              "result": {
+                "key": "newTripGate",
+                "value": "Выход новой поездки уточнён"
+              },
+              "repair": "Повторить запрос и ответ",
+              "referencePath": "S-TKT-06",
+              "learningSource": {
+                "routeSituation": "S-TKT-06",
+                "placementEpisode": "CH11-E1",
+                "skillIds": [
+                  "C016",
+                  "C019"
+                ],
+                "criticalSlots": [
+                  "gate",
+                  "flight"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E2",
+          "location": "телефон",
+          "actorRole": "digital_service",
+          "actor": "цифровой сервис",
+          "obstacle": "Уведомление может потребовать дополнительной помощи.",
+          "entryState": "newTripGate",
+          "carry": [
+            "contact",
+            "newTripBooking"
+          ],
+          "exitState": "dayHelp",
+          "mechanic": "телефон",
+          "goal": "Понять уведомление и запросить помощь",
+          "steps": [
+            {
+              "id": "S-DIG-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Уведомление о событии",
+              "action": "Определить смысл и сохранить нужное действие",
+              "requires": [
+                "newTripGate",
+                "contact",
+                "newTripBooking"
+              ],
+              "result": {
+                "key": "dayNotice",
+                "value": "Уведомление обработано"
+              },
+              "repair": "Объяснить непонятную часть после попытки",
+              "referencePath": "S-DIG-03",
+              "learningSource": {
+                "routeSituation": "S-DIG-03",
+                "placementEpisode": "CH11-E2",
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "date",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-DIG-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Телефонный запрос помощи",
+              "action": "Запросить помощь и понять ответ",
+              "requires": [
+                "dayNotice"
+              ],
+              "result": {
+                "key": "dayHelp",
+                "value": "Канал помощи доступен"
+              },
+              "repair": "При недоступной речи использовать текст без устного зачёта",
+              "referencePath": "S-DIG-04",
+              "learningSource": {
+                "routeSituation": "S-DIG-04",
+                "placementEpisode": "CH11-E2",
+                "skillIds": [
+                  "C016",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E3",
+          "location": "телефон и ежедневник",
+          "actorRole": "player",
+          "actor": "герой",
+          "obstacle": "Дела должны укладываться во время и виртуальный бюджет.",
+          "entryState": "dayHelp",
+          "carry": [
+            "dayNotice",
+            "workSchedule"
+          ],
+          "exitState": "dayPlan",
+          "mechanic": "планирование",
+          "goal": "Настроить время, дату, бюджет и распорядок",
+          "steps": [
+            {
+              "id": "S-TIM-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка времени",
+              "action": "Установить будильник",
+              "requires": [
+                "dayHelp",
+                "dayNotice",
+                "workSchedule"
+              ],
+              "result": {
+                "key": "alarm",
+                "value": "Будильник настроен"
+              },
+              "repair": "Сопоставить время с интерфейсом",
+              "referencePath": "S-TIM-03",
+              "learningSource": {
+                "routeSituation": "S-TIM-03",
+                "placementEpisode": "CH11-E3",
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TIM-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка события",
+              "action": "Уточнить дату и внести в план",
+              "requires": [
+                "alarm"
+              ],
+              "result": {
+                "key": "eventDate",
+                "value": "Дата сохранена"
+              },
+              "repair": "Дать опору для даты",
+              "referencePath": "S-TIM-04",
+              "learningSource": {
+                "routeSituation": "S-TIM-04",
+                "placementEpisode": "CH11-E3",
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "date"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TIM-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Цены и условный бюджет",
+              "action": "Выбрать подходящую покупку",
+              "requires": [
+                "eventDate"
+              ],
+              "result": {
+                "key": "dayBudget",
+                "value": "Выбор в бюджете подтверждён"
+              },
+              "repair": "Сравнить цены, разрешить безопасный повтор",
+              "referencePath": "S-TIM-05",
+              "learningSource": {
+                "routeSituation": "S-TIM-05",
+                "placementEpisode": "CH11-E3",
+                "skillIds": [
+                  "C023",
+                  "C035"
+                ],
+                "criticalSlots": [
+                  "budget",
+                  "price",
+                  "item"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TIM-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточки привычного дня",
+              "action": "Описать обычный распорядок",
+              "requires": [
+                "dayBudget"
+              ],
+              "result": {
+                "key": "dayPlan",
+                "value": "План дня сформирован"
+              },
+              "repair": "Дать опору для регулярных действий",
+              "referencePath": "S-TIM-06",
+              "learningSource": {
+                "routeSituation": "S-TIM-06",
+                "placementEpisode": "CH11-E3",
+                "skillIds": [
+                  "C039",
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "habit",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E4",
+          "location": "городские сервисы",
+          "actorRole": "service_staff",
+          "actor": "сотрудник сервиса",
+          "obstacle": "Не всё сразу понятно: нужно переспросить и исправить ошибку.",
+          "entryState": "dayPlan",
+          "carry": [
+            "dayPlan",
+            "dayHelp"
+          ],
+          "exitState": "independentDay",
+          "mechanic": "диалог",
+          "goal": "Переспросить, запросить помощь, исправить предположение",
+          "steps": [
+            {
+              "id": "S-IND-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Понятный и непонятный запрос",
+              "action": "Ответить или естественно переспросить",
+              "requires": [
+                "dayPlan",
+                "dayHelp"
+              ],
+              "result": {
+                "key": "dayRepair",
+                "value": "Вопрос уточнён"
+              },
+              "repair": "Дать H2–H4 помощь отдельно от самостоятельного ответа",
+              "referencePath": "S-IND-01",
+              "learningSource": {
+                "routeSituation": "S-IND-01",
+                "placementEpisode": "CH11-E4",
+                "skillIds": [
+                  "C002",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "polarity",
+                  "repair"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Бытовое затруднение",
+              "action": "Попросить помощи",
+              "requires": [
+                "dayRepair"
+              ],
+              "result": {
+                "key": "dayAssistance",
+                "value": "Помощь получена"
+              },
+              "repair": "Показать модель просьбы",
+              "referencePath": "S-IND-02",
+              "learningSource": {
+                "routeSituation": "S-IND-02",
+                "placementEpisode": "CH11-E4",
+                "skillIds": [
+                  "C016",
+                  "C027"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "reason"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неверное предположение собеседника",
+              "action": "Исправить факт",
+              "requires": [
+                "dayAssistance"
+              ],
+              "result": {
+                "key": "independentDay",
+                "value": "Самостоятельный день сюжетно завершён"
+              },
+              "repair": "Сверить факты и подтвердить исправление с опорой",
+              "referencePath": "S-IND-03",
+              "learningSource": {
+                "routeSituation": "S-IND-03",
+                "placementEpisode": "CH11-E4",
+                "skillIds": [
+                  "C020",
+                  "C013"
+                ],
+                "criticalSlots": [
+                  "wrong_fact",
+                  "corrected_fact"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A101",
+          "A103",
+          "A104",
+          "A107",
+          "A108",
+          "A109",
+          "A110"
+        ],
+        "outcomes": [
+          "A101",
+          "A103",
+          "A104",
+          "A107",
+          "A108",
+          "A109",
+          "A110"
+        ],
+        "gates": [
+          "M0-TIME"
+        ],
+        "phonology": [
+          "P-W-V",
+          "P-TH-UNVOICED",
+          "P-TH-VOICED",
+          "P-I-VOWELS",
+          "P-AE-E",
+          "P-FINAL-VOICING",
+          "P-CLUSTERS",
+          "P-PLURAL",
+          "P-WORD-STRESS",
+          "P-WEAK-FORMS",
+          "P-FACT-PROMINENCE",
+          "P-NEGATION",
+          "P-PHRASING"
+        ],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH12",
+      "title": "Планы меняются",
+      "band": "A2",
+      "optional": false,
+      "arc": "В новой поездке планы меняются: бронь, багаж, адрес и номер требуют уточнений.",
+      "entryState": "independentDay",
+      "exitState": "travelChanged",
+      "transition": "Герой научился исправлять бытовые проблемы; согласованные условия позволяют продолжить городской день.",
+      "next": "CH13",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH12-E1",
+          "location": "транспортный сервис",
+          "actorRole": "transport_staff",
+          "actor": "сотрудник бронирования",
+          "obstacle": "Выбранный билет больше не подходит.",
+          "entryState": "independentDay",
+          "carry": [
+            "newTripBooking",
+            "independentDay"
+          ],
+          "exitState": "correctedBooking",
+          "mechanic": "бронирование",
+          "goal": "Изменить билет и исправить данные",
+          "steps": [
+            {
+              "id": "S-TKT-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Новые условия поездки",
+              "action": "Запросить другой билет",
+              "requires": [
+                "independentDay",
+                "newTripBooking"
+              ],
+              "result": {
+                "key": "changedTicket",
+                "value": "Другой билет согласован"
+              },
+              "repair": "Сопоставить исходное и новое условие",
+              "referencePath": "S-TKT-07",
+              "learningSource": {
+                "routeSituation": "S-TKT-07",
+                "placementEpisode": "CH12-E1",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TKT-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ошибочные данные брони",
+              "action": "Указать и исправить ошибку",
+              "requires": [
+                "changedTicket"
+              ],
+              "result": {
+                "key": "correctedBooking",
+                "value": "Бронь исправлена"
+              },
+              "repair": "Показать расхождение реквизитов",
+              "referencePath": "S-TKT-08",
+              "learningSource": {
+                "routeSituation": "S-TKT-08",
+                "placementEpisode": "CH12-E1",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "original_fact",
+                  "corrected_fact"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E2",
+          "location": "транспортный узел",
+          "actorRole": "transport_staff",
+          "actor": "сотрудник багажа",
+          "obstacle": "Возникла путаница с сумками; нужен запрос о потерянной вещи.",
+          "entryState": "correctedBooking",
+          "carry": [
+            "correctedBooking",
+            "arrivalBag"
+          ],
+          "exitState": "lostBagReport",
+          "mechanic": "инвентарь и диалог",
+          "goal": "Разобраться с сумками и багажом",
+          "steps": [
+            {
+              "id": "S-PKG-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Похожие сумки и бирки",
+              "action": "Различить владельцев и вернуть правильную сумку",
+              "requires": [
+                "correctedBooking",
+                "arrivalBag"
+              ],
+              "result": {
+                "key": "bagMixResolved",
+                "value": "Путаница сумок разрешена"
+              },
+              "repair": "Сверить владельца и бирку",
+              "referencePath": "S-PKG-08",
+              "learningSource": {
+                "routeSituation": "S-PKG-08",
+                "placementEpisode": "CH12-E2",
+                "skillIds": [
+                  "C047"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "owner"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-AIR-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка потерянного багажа",
+              "action": "Передать сведения о пропаже",
+              "requires": [
+                "bagMixResolved"
+              ],
+              "result": {
+                "key": "lostBagReport",
+                "value": "Запрос о багаже зарегистрирован"
+              },
+              "repair": "Дать опору описания, не обещать фактическое нахождение",
+              "referencePath": "S-AIR-08",
+              "learningSource": {
+                "routeSituation": "S-AIR-08",
+                "placementEpisode": "CH12-E2",
+                "skillIds": [
+                  "C042",
+                  "C044",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "baggage",
+                  "event",
+                  "request"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E3",
+          "location": "такси",
+          "actorRole": "driver",
+          "actor": "водитель",
+          "obstacle": "Предложение не подходит, пункт назначения меняется.",
+          "entryState": "lostBagReport",
+          "carry": [
+            "correctedBooking",
+            "lostBagReport"
+          ],
+          "exitState": "lostItemReport",
+          "mechanic": "диалог",
+          "goal": "Отказаться от предложения, изменить адрес, сообщить о вещи",
+          "steps": [
+            {
+              "id": "S-TAX-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неподходящее предложение",
+              "action": "Вежливо отказаться",
+              "requires": [
+                "lostBagReport",
+                "correctedBooking"
+              ],
+              "result": {
+                "key": "taxiRefusal",
+                "value": "Неподходящий вариант отклонён"
+              },
+              "repair": "Показать безопасный вариант отказа",
+              "referencePath": "S-TAX-06",
+              "learningSource": {
+                "routeSituation": "S-TAX-06",
+                "placementEpisode": "CH12-E3",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TAX-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Новый адрес",
+              "action": "Согласовать изменение пункта назначения",
+              "requires": [
+                "taxiRefusal"
+              ],
+              "result": {
+                "key": "changedAddress",
+                "value": "Новый адрес подтверждён"
+              },
+              "repair": "Сверить адрес и ответ водителя",
+              "referencePath": "S-TAX-07",
+              "learningSource": {
+                "routeSituation": "S-TAX-07",
+                "placementEpisode": "CH12-E3",
+                "skillIds": [
+                  "C043",
+                  "C050"
+                ],
+                "criticalSlots": [
+                  "new_destination",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TAX-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка забытого предмета",
+              "action": "Сообщить о вещи, оставленной в машине",
+              "requires": [
+                "changedAddress"
+              ],
+              "result": {
+                "key": "lostItemReport",
+                "value": "Запрос о вещи передан"
+              },
+              "repair": "Дать опору описания предмета",
+              "referencePath": "S-TAX-08",
+              "learningSource": {
+                "routeSituation": "S-TAX-08",
+                "placementEpisode": "CH12-E3",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "trip",
+                  "action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E4",
+          "location": "гостиница новой поездки",
+          "actorRole": "receptionist",
+          "actor": "администратор",
+          "obstacle": "Условия номера оказались неподходящими.",
+          "entryState": "lostItemReport",
+          "carry": [
+            "changedAddress",
+            "roomAccess"
+          ],
+          "exitState": "travelChanged",
+          "mechanic": "ресепшен",
+          "goal": "Объяснить проблемы с номером и изменить условия",
+          "steps": [
+            {
+              "id": "S-HOT-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка проблемы номера",
+              "action": "Запросить смену комнаты",
+              "requires": [
+                "lostItemReport",
+                "changedAddress",
+                "roomAccess"
+              ],
+              "result": {
+                "key": "roomChange",
+                "value": "Запрос смены комнаты согласован"
+              },
+              "repair": "Дать опору причины и альтернативы",
+              "referencePath": "S-HOT-06",
+              "learningSource": {
+                "routeSituation": "S-HOT-06",
+                "placementEpisode": "CH12-E4",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOT-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неисправная ключ-карта",
+              "action": "Объяснить проблему доступа",
+              "requires": [
+                "roomChange"
+              ],
+              "result": {
+                "key": "keyProblem",
+                "value": "Проблема ключа передана"
+              },
+              "repair": "Показать предмет и модель объяснения",
+              "referencePath": "S-HOT-07",
+              "learningSource": {
+                "routeSituation": "S-HOT-07",
+                "placementEpisode": "CH12-E4",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOT-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Исходные и новые условия",
+              "action": "Согласовать изменённые условия проживания",
+              "requires": [
+                "keyProblem"
+              ],
+              "result": {
+                "key": "travelChanged",
+                "value": "Изменённые условия поездки сохранены"
+              },
+              "repair": "Сверить условия с администратором",
+              "referencePath": "S-HOT-08",
+              "learningSource": {
+                "routeSituation": "S-HOT-08",
+                "placementEpisode": "CH12-E4",
+                "skillIds": [
+                  "C041",
+                  "C043",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "new_terms",
+                  "time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A206",
+          "C042",
+          "C049",
+          "C047"
+        ],
+        "outcomes": [
+          "A206"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH13",
+      "title": "Город без подсказок",
+      "band": "A2",
+      "optional": false,
+      "arc": "В городе знакомые действия усложняются: ограничения в меню, закрытый путь и ошибки покупки.",
+      "entryState": "travelChanged",
+      "exitState": "cityErrands",
+      "transition": "Согласованные заказ, маршрут и покупки освобождают время для встречи и заботы о себе.",
+      "next": "CH14",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH13-E1",
+          "location": "кафе",
+          "actorRole": "server",
+          "actor": "официант",
+          "obstacle": "При вымышленном пищевом ограничении нельзя угадывать состав.",
+          "entryState": "travelChanged",
+          "carry": [
+            "travelChanged",
+            "breakfastPaid"
+          ],
+          "exitState": "foodResolution",
+          "mechanic": "меню и диалог",
+          "goal": "Уточнить ограничение, замену блюда и счёт",
+          "steps": [
+            {
+              "id": "S-CAF-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Меню и вымышленное ограничение",
+              "action": "Уточнить состав блюда",
+              "requires": [
+                "travelChanged",
+                "breakfastPaid"
+              ],
+              "result": {
+                "key": "foodRestriction",
+                "value": "Состав уточнён или отмечен как неизвестный"
+              },
+              "repair": "Дать переспрос; при неизвестности не заказывать",
+              "referencePath": "S-CAF-06",
+              "learningSource": {
+                "routeSituation": "S-CAF-06",
+                "placementEpisode": "CH13-E1",
+                "skillIds": [
+                  "C048"
+                ],
+                "criticalSlots": [
+                  "restriction",
+                  "confirmation"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CAF-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ответ о составе и варианты",
+              "action": "Запросить безопасную замену либо отменить заказ",
+              "requires": [
+                "foodRestriction"
+              ],
+              "result": {
+                "key": "foodReplacement",
+                "value": "Замена согласована либо заказ отменён"
+              },
+              "repair": "Разъяснить варианты, оставить отказ доступным",
+              "referencePath": "S-CAF-07",
+              "learningSource": {
+                "routeSituation": "S-CAF-07",
+                "placementEpisode": "CH13-E1",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "replacement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CAF-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Счёт за фактически состоявшийся заказ",
+              "action": "Указать ошибку суммы; при отмене не имитировать счёт",
+              "requires": [
+                "foodReplacement"
+              ],
+              "result": {
+                "key": "foodResolution",
+                "value": "Счёт исправлен либо отмена сохранена без зачёта счёта"
+              },
+              "repair": "Сверить строки; при отмене перенести проверку на другой факт",
+              "referencePath": "S-CAF-08",
+              "learningSource": {
+                "routeSituation": "S-CAF-08",
+                "placementEpisode": "CH13-E1",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "incorrect_item",
+                  "correction"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH13-E2",
+          "location": "городская карта",
+          "actorRole": "neighbor",
+          "actor": "знакомый",
+          "obstacle": "Закрытый маршрут мешает встрече.",
+          "entryState": "foodResolution",
+          "carry": [
+            "cityRoute",
+            "foodResolution"
+          ],
+          "exitState": "meetingPlace",
+          "mechanic": "карта и диалог",
+          "goal": "Обойти препятствие и согласовать встречу",
+          "steps": [
+            {
+              "id": "S-CTY-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карта с закрытым участком",
+              "action": "Выбрать обход и пройти по нему",
+              "requires": [
+                "foodResolution",
+                "cityRoute"
+              ],
+              "result": {
+                "key": "detour",
+                "value": "Обход найден"
+              },
+              "repair": "Показать доступный маршрут с опорой",
+              "referencePath": "S-CTY-07",
+              "learningSource": {
+                "routeSituation": "S-CTY-07",
+                "placementEpisode": "CH13-E2",
+                "skillIds": [
+                  "C050"
+                ],
+                "criticalSlots": [
+                  "blocked_route",
+                  "alternate_route"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-CTY-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Варианты места встречи",
+              "action": "Согласовать новое место",
+              "requires": [
+                "detour"
+              ],
+              "result": {
+                "key": "meetingPlace",
+                "value": "Место встречи сохранено"
+              },
+              "repair": "Повторить варианты и подтверждение",
+              "referencePath": "S-CTY-08",
+              "learningSource": {
+                "routeSituation": "S-CTY-08",
+                "placementEpisode": "CH13-E2",
+                "skillIds": [
+                  "C050",
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "place",
+                  "time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH13-E3",
+          "location": "магазин",
+          "actorRole": "shop_assistant",
+          "actor": "продавец",
+          "obstacle": "Нужно купить нужное, исправив неподходящие варианты.",
+          "entryState": "meetingPlace",
+          "carry": [
+            "purchases",
+            "detour"
+          ],
+          "exitState": "cityErrands",
+          "mechanic": "покупки",
+          "goal": "Подобрать другой товар, купить по списку и исправить ошибку",
+          "steps": [
+            {
+              "id": "S-SHP-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неподходящий товар и варианты",
+              "action": "Попросить другой вариант",
+              "requires": [
+                "meetingPlace",
+                "purchases",
+                "detour"
+              ],
+              "result": {
+                "key": "shopAlternative",
+                "value": "Другой вариант предложен"
+              },
+              "repair": "Дать опору просьбы",
+              "referencePath": "S-SHP-05",
+              "learningSource": {
+                "routeSituation": "S-SHP-05",
+                "placementEpisode": "CH13-E3",
+                "skillIds": [
+                  "C047"
+                ],
+                "criticalSlots": [
+                  "replacement",
+                  "attribute"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SHP-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Список и полки",
+              "action": "Выбрать продукты по списку",
+              "requires": [
+                "shopAlternative"
+              ],
+              "result": {
+                "key": "groceryList",
+                "value": "Список покупок собран"
+              },
+              "repair": "Подсветить недостающие позиции",
+              "referencePath": "S-SHP-06",
+              "learningSource": {
+                "routeSituation": "S-SHP-06",
+                "placementEpisode": "CH13-E3",
+                "skillIds": [
+                  "C047",
+                  "C030"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "quantity"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SHP-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Условие и неподходящий товар",
+              "action": "Объяснить причину отказа",
+              "requires": [
+                "groceryList"
+              ],
+              "result": {
+                "key": "shopReason",
+                "value": "Причина отказа понятна"
+              },
+              "repair": "Сопоставить условие и характеристику",
+              "referencePath": "S-SHP-07",
+              "learningSource": {
+                "routeSituation": "S-SHP-07",
+                "placementEpisode": "CH13-E3",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SHP-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Ошибка покупки",
+              "action": "Объяснить ошибку и согласовать исправление",
+              "requires": [
+                "shopReason"
+              ],
+              "result": {
+                "key": "cityErrands",
+                "value": "Покупки проверены и исправлены"
+              },
+              "repair": "Сверить чек и предмет с опорой",
+              "referencePath": "S-SHP-08",
+              "learningSource": {
+                "routeSituation": "S-SHP-08",
+                "placementEpisode": "CH13-E3",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "problem"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A207"
+        ],
+        "outcomes": [
+          "A207"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH14",
+      "title": "Люди и забота о себе",
+      "band": "A2",
+      "optional": false,
+      "arc": "У героя появляются социальные планы; прежде нужно безопасно разобраться с учебным обращением за помощью.",
+      "entryState": "cityErrands",
+      "exitState": "meetingConfirmed",
+      "transition": "Уточнённая помощь и согласованная встреча связывают героя с привычным окружением.",
+      "next": "CH15",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH14-E1",
+          "location": "учебная аптека",
+          "actorRole": "pharmacist",
+          "actor": "фармацевт",
+          "obstacle": "Сложные надписи требуют различения запрета и совета без медицинских назначений.",
+          "entryState": "cityErrands",
+          "carry": [
+            "pharmacySafe",
+            "cityErrands"
+          ],
+          "exitState": "careClarified",
+          "mechanic": "учебная маркировка и диалог",
+          "goal": "Различить указания, уточнить маркировку, обратиться за помощью",
+          "steps": [
+            {
+              "id": "S-MED-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Учебные фразы с запретом и советом",
+              "action": "Различить их смысл",
+              "requires": [
+                "cityErrands",
+                "pharmacySafe"
+              ],
+              "result": {
+                "key": "labelDistinction",
+                "value": "Запрет и совет различены"
+              },
+              "repair": "Показать языковое различие; не назначать действие",
+              "referencePath": "S-MED-06",
+              "learningSource": {
+                "routeSituation": "S-MED-06",
+                "placementEpisode": "CH14-E1",
+                "skillIds": [
+                  "C045"
+                ],
+                "criticalSlots": [
+                  "obligation",
+                  "prohibition",
+                  "advice"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-MED-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Непонятная вымышленная маркировка",
+              "action": "Запросить объяснение",
+              "requires": [
+                "labelDistinction"
+              ],
+              "result": {
+                "key": "labelClarified",
+                "value": "Маркировка уточнена"
+              },
+              "repair": "Обеспечить безопасный отказ от действия",
+              "referencePath": "S-MED-07",
+              "learningSource": {
+                "routeSituation": "S-MED-07",
+                "placementEpisode": "CH14-E1",
+                "skillIds": [
+                  "C044",
+                  "C045"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "instruction",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-MED-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Новая карточка вымышленного состояния",
+              "action": "Описать изменение и обратиться за помощью",
+              "requires": [
+                "labelClarified"
+              ],
+              "result": {
+                "key": "careClarified",
+                "value": "Учебное обращение безопасно завершено"
+              },
+              "repair": "Предложить языковую поддержку и нейтральное обращение к специалисту",
+              "referencePath": "S-MED-08",
+              "learningSource": {
+                "routeSituation": "S-MED-08",
+                "placementEpisode": "CH14-E1",
+                "skillIds": [
+                  "C037",
+                  "C042",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "symptom",
+                  "change",
+                  "request"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH14-E2",
+          "location": "жилой квартал и телефон",
+          "actorRole": "neighbor",
+          "actor": "сосед",
+          "obstacle": "Встречу необходимо согласовать с изменившимися планами.",
+          "entryState": "careClarified",
+          "carry": [
+            "neighborContact",
+            "meetingPlace",
+            "careClarified"
+          ],
+          "exitState": "meetingConfirmed",
+          "mechanic": "диалог",
+          "goal": "Обсудить интересы, пригласить и перенести встречу",
+          "steps": [
+            {
+              "id": "S-SOC-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточки интересов",
+              "action": "Обменяться сведениями об увлечениях",
+              "requires": [
+                "careClarified",
+                "neighborContact",
+                "meetingPlace"
+              ],
+              "result": {
+                "key": "interestsShared",
+                "value": "Интересы обсуждены"
+              },
+              "repair": "Дать опору слов и вопроса",
+              "referencePath": "S-SOC-06",
+              "learningSource": {
+                "routeSituation": "S-SOC-06",
+                "placementEpisode": "CH14-E2",
+                "skillIds": [
+                  "C046"
+                ],
+                "criticalSlots": [
+                  "own_interest",
+                  "other_interest"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Предложение встречи",
+              "action": "Пригласить знакомого",
+              "requires": [
+                "interestsShared"
+              ],
+              "result": {
+                "key": "invitation",
+                "value": "Приглашение передано"
+              },
+              "repair": "Дать модель приглашения",
+              "referencePath": "S-SOC-07",
+              "learningSource": {
+                "routeSituation": "S-SOC-07",
+                "placementEpisode": "CH14-E2",
+                "skillIds": [
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "activity",
+                  "place",
+                  "time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-SOC-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Изменение обстоятельств",
+              "action": "Перенести встречу и подтвердить время",
+              "requires": [
+                "invitation"
+              ],
+              "result": {
+                "key": "meetingConfirmed",
+                "value": "Встреча согласована"
+              },
+              "repair": "Сравнить старое и новое время",
+              "referencePath": "S-SOC-08",
+              "learningSource": {
+                "routeSituation": "S-SOC-08",
+                "placementEpisode": "CH14-E2",
+                "skillIds": [
+                  "C043",
+                  "C044",
+                  "C046"
+                ],
+                "criticalSlots": [
+                  "old_time",
+                  "new_time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A208"
+        ],
+        "outcomes": [
+          "A208"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH15",
+      "title": "Свой дом и работа",
+      "band": "A2",
+      "optional": false,
+      "arc": "Герой переходит к долгосрочным договорённостям о жилье и работе.",
+      "entryState": "meetingConfirmed",
+      "exitState": "workAgreement",
+      "transition": "Понятные условия жилья и рабочие договорённости позволяют спланировать собственную жизнь.",
+      "next": "CH16",
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH15-E1",
+          "location": "жильё",
+          "actorRole": "housing_manager",
+          "actor": "управляющий жильём",
+          "obstacle": "Нужно выбрать подходящие условия и решить проблему дома.",
+          "entryState": "meetingConfirmed",
+          "carry": [
+            "housingNotes",
+            "meetingConfirmed"
+          ],
+          "exitState": "homeAgreement",
+          "mechanic": "жильё и диалог",
+          "goal": "Выбрать предмет, сравнить жильё, уточнить условия и ремонт",
+          "steps": [
+            {
+              "id": "S-HOM-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Предметы для дома",
+              "action": "Выбрать нужный предмет",
+              "requires": [
+                "meetingConfirmed",
+                "housingNotes"
+              ],
+              "result": {
+                "key": "homeItem",
+                "value": "Предмет выбран"
+              },
+              "repair": "Сопоставить потребность и характеристики",
+              "referencePath": "S-HOM-04",
+              "learningSource": {
+                "routeSituation": "S-HOM-04",
+                "placementEpisode": "CH15-E1",
+                "skillIds": [
+                  "C035",
+                  "C047"
+                ],
+                "criticalSlots": [
+                  "item",
+                  "comparison"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Варианты жилья",
+              "action": "Сравнить варианты по заданным условиям",
+              "requires": [
+                "homeItem"
+              ],
+              "result": {
+                "key": "homeComparison",
+                "value": "Вариант жилья выбран"
+              },
+              "repair": "Дать опору сравнения",
+              "referencePath": "S-HOM-05",
+              "learningSource": {
+                "routeSituation": "S-HOM-05",
+                "placementEpisode": "CH15-E1",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Вымышленные условия аренды",
+              "action": "Уточнить обязательное и необязательное действие",
+              "requires": [
+                "homeComparison"
+              ],
+              "result": {
+                "key": "rentalTerms",
+                "value": "Условия аренды уточнены"
+              },
+              "repair": "Показать различие обязанности и возможности по A09",
+              "referencePath": "S-HOM-06",
+              "learningSource": {
+                "routeSituation": "S-HOM-06",
+                "placementEpisode": "CH15-E1",
+                "skillIds": [
+                  "C051"
+                ],
+                "criticalSlots": [
+                  "rental_term",
+                  "obligation"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Проблема дома и варианты времени",
+              "action": "Согласовать ремонт",
+              "requires": [
+                "rentalTerms"
+              ],
+              "result": {
+                "key": "repairAgreement",
+                "value": "Ремонт согласован"
+              },
+              "repair": "Дать опору описания и выбора времени",
+              "referencePath": "S-HOM-07",
+              "learningSource": {
+                "routeSituation": "S-HOM-07",
+                "placementEpisode": "CH15-E1",
+                "skillIds": [
+                  "C051",
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "appointment_time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-HOM-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка проблемы",
+              "action": "Передать сведения управляющему",
+              "requires": [
+                "repairAgreement"
+              ],
+              "result": {
+                "key": "homeAgreement",
+                "value": "Бытовая договорённость сохранена"
+              },
+              "repair": "Уточнить факт и адресата",
+              "referencePath": "S-HOM-08",
+              "learningSource": {
+                "routeSituation": "S-HOM-08",
+                "placementEpisode": "CH15-E1",
+                "skillIds": [
+                  "C049",
+                  "C051"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "requested_action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH15-E2",
+          "location": "рабочее место",
+          "actorRole": "colleague",
+          "actor": "коллега",
+          "obstacle": "Рабочие договорённости требуют подтверждения и объяснения задержки.",
+          "entryState": "homeAgreement",
+          "carry": [
+            "workSchedule",
+            "homeAgreement"
+          ],
+          "exitState": "workAgreement",
+          "mechanic": "рабочее расписание и диалог",
+          "goal": "Согласовать смену, правило и задержку",
+          "steps": [
+            {
+              "id": "S-WRK-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Варианты смен",
+              "action": "Согласовать смену",
+              "requires": [
+                "homeAgreement",
+                "workSchedule"
+              ],
+              "result": {
+                "key": "shiftAgreement",
+                "value": "Смена согласована"
+              },
+              "repair": "Сверить время и подтверждение",
+              "referencePath": "S-WRK-06",
+              "learningSource": {
+                "routeSituation": "S-WRK-06",
+                "placementEpisode": "CH15-E2",
+                "skillIds": [
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "shift_time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-WRK-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Условие рабочего правила",
+              "action": "Уточнить обязанность или допустимую возможность",
+              "requires": [
+                "shiftAgreement"
+              ],
+              "result": {
+                "key": "workRule",
+                "value": "Правило уточнено"
+              },
+              "repair": "Показать различие по A09",
+              "referencePath": "S-WRK-07",
+              "learningSource": {
+                "routeSituation": "S-WRK-07",
+                "placementEpisode": "CH15-E2",
+                "skillIds": [
+                  "C044",
+                  "C045"
+                ],
+                "criticalSlots": [
+                  "rule",
+                  "obligation",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-WRK-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка причины задержки",
+              "action": "Объяснить задержку и согласовать действие",
+              "requires": [
+                "workRule"
+              ],
+              "result": {
+                "key": "workAgreement",
+                "value": "Рабочая договорённость сохранена"
+              },
+              "repair": "Дать опору причинно-следственного объяснения",
+              "referencePath": "S-WRK-08",
+              "learningSource": {
+                "routeSituation": "S-WRK-08",
+                "placementEpisode": "CH15-E2",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "event",
+                  "cause",
+                  "result"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A209",
+          "A210"
+        ],
+        "outcomes": [
+          "A209",
+          "A210"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH16",
+      "title": "Моя новая жизнь",
+      "band": "A2",
+      "optional": false,
+      "arc": "Герой уже живёт в городе: теперь сам организует дела, меняет планы и обращается в сервисы.",
+      "entryState": "workAgreement",
+      "exitState": "mainStoryComplete",
+      "transition": "Основная история завершается, когда дела решены с доступной помощью или самостоятельно; пять EXIT оцениваются отдельно и могут оставаться незачтёнными.",
+      "next": null,
+      "optionalNext": "CH17",
+      "episodes": [
+        {
+          "id": "CH16-E1",
+          "location": "телефон и городские сервисы",
+          "actorRole": "digital_service",
+          "actor": "цифровой сервис",
+          "obstacle": "Несколько записей и заказ требуют ясных сообщений.",
+          "entryState": "workAgreement",
+          "carry": [
+            "homeAgreement",
+            "workAgreement"
+          ],
+          "exitState": "serviceChanged",
+          "mechanic": "телефон и сообщения",
+          "goal": "Согласовать сервис, запись и проблему заказа",
+          "steps": [
+            {
+              "id": "S-DIG-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка плана",
+              "action": "Написать короткое сообщение о плане",
+              "requires": [
+                "workAgreement",
+                "homeAgreement"
+              ],
+              "result": {
+                "key": "planMessage",
+                "value": "Сообщение отправлено в симуляторе"
+              },
+              "repair": "Дать опору сообщения и возможность исправить",
+              "referencePath": "S-DIG-05",
+              "learningSource": {
+                "routeSituation": "S-DIG-05",
+                "placementEpisode": "CH16-E1",
+                "skillIds": [
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "activity",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-DIG-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Запись на услугу",
+              "action": "Уточнить параметры записи",
+              "requires": [
+                "planMessage"
+              ],
+              "result": {
+                "key": "serviceBooking",
+                "value": "Запись уточнена"
+              },
+              "repair": "Сверить время и услугу",
+              "referencePath": "S-DIG-06",
+              "learningSource": {
+                "routeSituation": "S-DIG-06",
+                "placementEpisode": "CH16-E1",
+                "skillIds": [
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "service",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-DIG-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка проблемы с заказом",
+              "action": "Написать о проблеме",
+              "requires": [
+                "serviceBooking"
+              ],
+              "result": {
+                "key": "orderIssue",
+                "value": "Сообщение о проблеме передано"
+              },
+              "repair": "Показать факты заказа, дать поддержанный вариант",
+              "referencePath": "S-DIG-07",
+              "learningSource": {
+                "routeSituation": "S-DIG-07",
+                "placementEpisode": "CH16-E1",
+                "skillIds": [
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "event",
+                  "request"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-DIG-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Изменившиеся условия записи",
+              "action": "Согласовать новую запись",
+              "requires": [
+                "orderIssue"
+              ],
+              "result": {
+                "key": "serviceChanged",
+                "value": "Запись обновлена"
+              },
+              "repair": "Сверить прежнее и новое время",
+              "referencePath": "S-DIG-08",
+              "learningSource": {
+                "routeSituation": "S-DIG-08",
+                "placementEpisode": "CH16-E1",
+                "skillIds": [
+                  "C050",
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "old_time",
+                  "new_time",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH16-E2",
+          "location": "ежедневник и карта",
+          "actorRole": "player",
+          "actor": "герой",
+          "obstacle": "Препятствие требует перестроить день.",
+          "entryState": "serviceChanged",
+          "carry": [
+            "serviceChanged",
+            "shiftAgreement"
+          ],
+          "exitState": "finalPlanChanged",
+          "mechanic": "планирование",
+          "goal": "Сообщить план и перестроить его",
+          "steps": [
+            {
+              "id": "S-TIM-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Список дел и времени",
+              "action": "Сообщить план на день",
+              "requires": [
+                "serviceChanged",
+                "shiftAgreement"
+              ],
+              "result": {
+                "key": "finalPlan",
+                "value": "План сформирован"
+              },
+              "repair": "Дать опору последовательности и будущего времени",
+              "referencePath": "S-TIM-07",
+              "learningSource": {
+                "routeSituation": "S-TIM-07",
+                "placementEpisode": "CH16-E2",
+                "skillIds": [
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "activity",
+                  "time"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-TIM-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Новое препятствие",
+              "action": "Перестроить план",
+              "requires": [
+                "finalPlan"
+              ],
+              "result": {
+                "key": "finalPlanChanged",
+                "value": "План обновлён"
+              },
+              "repair": "Показать доступную альтернативу и дать повтор",
+              "referencePath": "S-TIM-08",
+              "learningSource": {
+                "routeSituation": "S-TIM-08",
+                "placementEpisode": "CH16-E2",
+                "skillIds": [
+                  "C050",
+                  "C043"
+                ],
+                "criticalSlots": [
+                  "obstacle",
+                  "new_plan"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH16-E3",
+          "location": "городские сервисы",
+          "actorRole": "service_staff",
+          "actor": "сотрудник сервиса",
+          "obstacle": "Финальный день объединяет выбор, объяснение и исправление.",
+          "entryState": "finalPlanChanged",
+          "carry": [
+            "finalPlanChanged",
+            "cityErrands",
+            "careClarified"
+          ],
+          "exitState": "mainStoryComplete",
+          "mechanic": "диалог",
+          "goal": "Выбрать альтернативу, рассказать о событии, уточнить правило, маршрут и ограничение",
+          "steps": [
+            {
+              "id": "S-IND-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неподходящий вариант и альтернативы",
+              "action": "Отказаться и выбрать другой",
+              "requires": [
+                "finalPlanChanged",
+                "cityErrands",
+                "careClarified"
+              ],
+              "result": {
+                "key": "finalAlternative",
+                "value": "Альтернатива выбрана"
+              },
+              "repair": "Дать безопасный отказ с опорой",
+              "referencePath": "S-IND-04",
+              "learningSource": {
+                "routeSituation": "S-IND-04",
+                "placementEpisode": "CH16-E3",
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка уже произошедшего события",
+              "action": "Рассказать, что произошло",
+              "requires": [
+                "finalAlternative"
+              ],
+              "result": {
+                "key": "finalAccount",
+                "value": "Событие объяснено"
+              },
+              "repair": "Дать опору последовательности и прошедшего времени",
+              "referencePath": "S-IND-05",
+              "learningSource": {
+                "routeSituation": "S-IND-05",
+                "placementEpisode": "CH16-E3",
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "sequence",
+                  "result"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Неясное бытовое правило",
+              "action": "Уточнить обязательность действия",
+              "requires": [
+                "finalAccount"
+              ],
+              "result": {
+                "key": "finalRule",
+                "value": "Правило уточнено"
+              },
+              "repair": "Разъяснить смысл по A09",
+              "referencePath": "S-IND-06",
+              "learningSource": {
+                "routeSituation": "S-IND-06",
+                "placementEpisode": "CH16-E3",
+                "skillIds": [
+                  "C045",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "rule",
+                  "force",
+                  "clarification"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Препятствие на маршруте",
+              "action": "Согласовать альтернативный маршрут",
+              "requires": [
+                "finalRule"
+              ],
+              "result": {
+                "key": "finalRoute",
+                "value": "Маршрут согласован"
+              },
+              "repair": "Показать доступный обход и поддержанное подтверждение",
+              "referencePath": "S-IND-07",
+              "learningSource": {
+                "routeSituation": "S-IND-07",
+                "placementEpisode": "CH16-E3",
+                "skillIds": [
+                  "C043",
+                  "C050"
+                ],
+                "criticalSlots": [
+                  "route",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-IND-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка важного бытового ограничения",
+              "action": "Объяснить ограничение и безопасно завершить дело",
+              "requires": [
+                "finalRoute"
+              ],
+              "result": {
+                "key": "mainStoryComplete",
+                "value": "Основная история завершена"
+              },
+              "repair": "Дать опору или безопасный обход; не присваивать независимый зачёт",
+              "referencePath": "S-IND-08",
+              "learningSource": {
+                "routeSituation": "S-IND-08",
+                "placementEpisode": "CH16-E3",
+                "skillIds": [
+                  "C048",
+                  "C049",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "restriction",
+                  "confirmation"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "A201",
+          "A202",
+          "A203",
+          "A204",
+          "A205",
+          "A211",
+          "A212",
+          "A213",
+          "A214",
+          "A215",
+          "A216",
+          "A217"
+        ],
+        "outcomes": [
+          "A201",
+          "A202",
+          "A203",
+          "A204",
+          "A205",
+          "A211",
+          "A212",
+          "A213",
+          "A214",
+          "A215",
+          "A216",
+          "A217"
+        ],
+        "gates": [
+          "M-A2-SERVICE"
+        ],
+        "phonology": [
+          "P-PAST-ED"
+        ],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    },
+    {
+      "id": "CH17",
+      "title": "Следующая глава жизни",
+      "band": "B1",
+      "optional": true,
+      "arc": "После основной истории герой по желанию продолжает общаться в менее предсказуемых ситуациях.",
+      "entryState": "mainStoryComplete",
+      "exitState": "extensionComplete",
+      "transition": "Дополнительная глава завершает расширение B1, не меняя результат основной кампании.",
+      "next": null,
+      "optionalNext": null,
+      "episodes": [
+        {
+          "id": "CH17-E1",
+          "location": "жилой квартал",
+          "actorRole": "neighbor",
+          "actor": "сосед",
+          "obstacle": "Герой обсуждает накопленный опыт и меняющиеся обстоятельства.",
+          "entryState": "mainStoryComplete",
+          "carry": [
+            "mainStoryComplete"
+          ],
+          "exitState": "habitsCompared",
+          "mechanic": "диалог",
+          "goal": "Рассказать об опыте, договориться и сравнить привычки",
+          "steps": [
+            {
+              "id": "S-EXT-01",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка длительности проживания",
+              "action": "Рассказать, сколько живёшь в городе",
+              "requires": [
+                "mainStoryComplete"
+              ],
+              "result": {
+                "key": "durationDiscussed",
+                "value": "Опыт проживания обсуждён"
+              },
+              "repair": "Дать опору для периода и начальной точки",
+              "referencePath": "S-EXT-01",
+              "learningSource": {
+                "routeSituation": "S-EXT-01",
+                "placementEpisode": "CH17-E1",
+                "skillIds": [
+                  "C052"
+                ],
+                "criticalSlots": [
+                  "duration",
+                  "residence"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-EXT-02",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Изменение обстоятельств",
+              "action": "Согласовать новую договорённость",
+              "requires": [
+                "durationDiscussed"
+              ],
+              "result": {
+                "key": "extendedAgreement",
+                "value": "Новая договорённость подтверждена"
+              },
+              "repair": "Дать поддержку альтернативы и подтверждения",
+              "referencePath": "S-EXT-02",
+              "learningSource": {
+                "routeSituation": "S-EXT-02",
+                "placementEpisode": "CH17-E1",
+                "skillIds": [
+                  "C052"
+                ],
+                "criticalSlots": [
+                  "old_plan",
+                  "new_plan",
+                  "agreement"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-EXT-03",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Прежний и нынешний распорядок",
+              "action": "Сравнить привычки",
+              "requires": [
+                "extendedAgreement"
+              ],
+              "result": {
+                "key": "habitsCompared",
+                "value": "Привычки сопоставлены"
+              },
+              "repair": "Показать временной контраст",
+              "referencePath": "S-EXT-03",
+              "learningSource": {
+                "routeSituation": "S-EXT-03",
+                "placementEpisode": "CH17-E1",
+                "skillIds": [
+                  "C052"
+                ],
+                "criticalSlots": [
+                  "past_habit",
+                  "current_habit"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH17-E2",
+          "location": "городской сервис и телефон",
+          "actorRole": "service_staff",
+          "actor": "сотрудник сервиса",
+          "obstacle": "Нужно обсуждать гипотезу, передавать сведения и понимать статус.",
+          "entryState": "habitsCompared",
+          "carry": [
+            "extendedAgreement"
+          ],
+          "exitState": "serviceStatus",
+          "mechanic": "диалог и сообщения",
+          "goal": "Обсудить вариант, передать сообщение, уточнить статус",
+          "steps": [
+            {
+              "id": "S-EXT-04",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка гипотетического варианта",
+              "action": "Обсудить условную альтернативу",
+              "requires": [
+                "habitsCompared",
+                "extendedAgreement"
+              ],
+              "result": {
+                "key": "hypothesisDiscussed",
+                "value": "Вариант обсуждён"
+              },
+              "repair": "Дать опору условной конструкции",
+              "referencePath": "S-EXT-04",
+              "learningSource": {
+                "routeSituation": "S-EXT-04",
+                "placementEpisode": "CH17-E2",
+                "skillIds": [
+                  "C053"
+                ],
+                "criticalSlots": [
+                  "condition",
+                  "alternative"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-EXT-05",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Сообщение другого персонажа",
+              "action": "Передать его содержание",
+              "requires": [
+                "hypothesisDiscussed"
+              ],
+              "result": {
+                "key": "messageRelayed",
+                "value": "Сообщение передано"
+              },
+              "repair": "Разделить исходную и переданную реплику",
+              "referencePath": "S-EXT-05",
+              "learningSource": {
+                "routeSituation": "S-EXT-05",
+                "placementEpisode": "CH17-E2",
+                "skillIds": [
+                  "C053"
+                ],
+                "criticalSlots": [
+                  "speaker",
+                  "reported_fact"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-EXT-06",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Статус вымышленной услуги",
+              "action": "Объяснить статус",
+              "requires": [
+                "messageRelayed"
+              ],
+              "result": {
+                "key": "serviceStatus",
+                "value": "Статус уточнён"
+              },
+              "repair": "Показать факт состояния без готового ответа",
+              "referencePath": "S-EXT-06",
+              "learningSource": {
+                "routeSituation": "S-EXT-06",
+                "placementEpisode": "CH17-E2",
+                "skillIds": [
+                  "C053"
+                ],
+                "criticalSlots": [
+                  "service",
+                  "status"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        },
+        {
+          "id": "CH17-E3",
+          "location": "город и привычное окружение",
+          "actorRole": "neighbor",
+          "actor": "знакомый",
+          "obstacle": "Остаётся обсудить изменение и объяснить принятое решение.",
+          "entryState": "serviceStatus",
+          "carry": [
+            "serviceStatus",
+            "habitsCompared"
+          ],
+          "exitState": "extensionComplete",
+          "mechanic": "диалог",
+          "goal": "Обсудить изменения и объяснить решение",
+          "steps": [
+            {
+              "id": "S-EXT-07",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Возможное изменение",
+              "action": "Обсудить его последствия",
+              "requires": [
+                "serviceStatus",
+                "habitsCompared"
+              ],
+              "result": {
+                "key": "futureChange",
+                "value": "Изменение обсуждено"
+              },
+              "repair": "Дать опору выражения возможности",
+              "referencePath": "S-EXT-07",
+              "learningSource": {
+                "routeSituation": "S-EXT-07",
+                "placementEpisode": "CH17-E3",
+                "skillIds": [
+                  "C053"
+                ],
+                "criticalSlots": [
+                  "possibility",
+                  "uncertainty"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            },
+            {
+              "id": "S-EXT-08",
+              "kind": "step_of_existing_episode",
+              "stimulus": "Карточка решения и выполненного действия",
+              "action": "Объяснить решение и действие",
+              "requires": [
+                "futureChange"
+              ],
+              "result": {
+                "key": "extensionComplete",
+                "value": "Дополнительная история завершена"
+              },
+              "repair": "Дать опору связного объяснения",
+              "referencePath": "S-EXT-08",
+              "learningSource": {
+                "routeSituation": "S-EXT-08",
+                "placementEpisode": "CH17-E3",
+                "skillIds": [
+                  "C053"
+                ],
+                "criticalSlots": [
+                  "decision",
+                  "completed_action"
+                ],
+                "readiness": "06_exact_form_meaning_channel_before_independent"
+              },
+              "completionPolicy": "story_result_separate_from_independent_credit"
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "paths": [
+          "B101",
+          "B102",
+          "B103"
+        ],
+        "outcomes": [
+          "B101",
+          "B102",
+          "B103"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers"
+      }
+    }
+  ]
+}
