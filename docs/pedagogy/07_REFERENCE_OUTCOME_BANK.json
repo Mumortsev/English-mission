@@ -1,7 +1,7 @@
 {
-  "version": "0.18-reference",
-  "status": "six_author_reviewed_reference_contracts_not_production",
-  "policy": "Реестр авторской проектной приёмки конкретных шести контрактов R03/R04. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
+  "version": "0.22-reference",
+  "status": "nine_author_reviewed_reference_contracts_not_production",
+  "policy": "Реестр авторской проектной приёмки конкретных девяти контрактов R03/R04/A104. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
   "contracts": [
     {
       "id": "R03-07-REF-01",
@@ -710,6 +710,609 @@
         "allowSharedFunctionalLabels": true
       },
       "notes": "Совпадение имени проверяет ввод реквизита, а не самостоятельное построение текста. Не выдавать за устное бронирование."
+    },
+    {
+      "id": "A104-07-REF-01",
+      "outcomeId": "A104",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A104-07-table-24",
+      "factKey": "A104-07-airport-14:20-one_way",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P03-003",
+          "modality": "R",
+          "form": "destination"
+        },
+        {
+          "id": "L-K06-017",
+          "modality": "R",
+          "form": "time"
+        },
+        {
+          "id": "L-P01-003",
+          "modality": "R",
+          "form": "ticket"
+        },
+        {
+          "id": "L-K07-001",
+          "modality": "R",
+          "form": "station"
+        },
+        {
+          "id": "L-A04-001",
+          "modality": "R",
+          "form": "airport"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "return ticket"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one way"
+        }
+      ],
+      "visible": {
+        "setting": "Экран автобусного терминала: два предложения для поездки.",
+        "format": "table",
+        "role": {
+          "number": "24"
+        },
+        "instruction": "Найди запись с номером на карточке. Выбери место назначения, время и вид билета. Ответы выбираются по смыслу, не нужно писать или произносить по-английски.",
+        "document": {
+          "headers": [
+            "№",
+            "Destination",
+            "Time",
+            "Ticket"
+          ],
+          "rows": [
+            [
+              "18",
+              "Station",
+              "09:40",
+              "Return ticket"
+            ],
+            [
+              "24",
+              "Airport",
+              "14:20",
+              "One way"
+            ]
+          ]
+        },
+        "controls": {
+          "options": {
+            "place": [
+              {
+                "id": "place-1",
+                "label": "музей"
+              },
+              {
+                "id": "place-2",
+                "label": "аэропорт"
+              },
+              {
+                "id": "place-3",
+                "label": "вокзал"
+              }
+            ],
+            "time": [
+              {
+                "id": "time-1",
+                "label": "9 ч 40 мин"
+              },
+              {
+                "id": "time-2",
+                "label": "14 ч 2 мин"
+              },
+              {
+                "id": "time-3",
+                "label": "14 ч 20 мин"
+              }
+            ],
+            "item": [
+              {
+                "id": "item-1",
+                "label": "в один конец"
+              },
+              {
+                "id": "item-2",
+                "label": "туда и обратно"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "place": "place-2",
+          "time": "time-3",
+          "item": "item-1"
+        },
+        "sourceRow": [
+          "24",
+          "airport",
+          "14:20",
+          "one way"
+        ],
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "place"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "R",
+            "slot": "item"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "requiresActualReadingSelection": true,
+        "requiresAllThreeSlots": true,
+        "noAnswerHighlight": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noWritingOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A104",
+        "baselineCandidateFacts": [
+          "York / 11:15 / One way",
+          "Park Café / 8:30 / Tea",
+          "City Museum / 6:45 / Ticket"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Проверяется понимание конкретной записи и цифрового времени в 24-часовом формате. F05/F06 — чтение цифр; G42.digital относится к S/W и не становится обязательным устным или письменным барьером для этого R-задания. Не выдавать за чтение времени словами, письмо или речь."
+    },
+    {
+      "id": "A104-07-REF-02",
+      "outcomeId": "A104",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A104-07-cards-51",
+      "factKey": "A104-07-museum-10:35-return_ticket",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P03-003",
+          "modality": "R",
+          "form": "destination"
+        },
+        {
+          "id": "L-K06-017",
+          "modality": "R",
+          "form": "time"
+        },
+        {
+          "id": "L-P01-003",
+          "modality": "R",
+          "form": "ticket"
+        },
+        {
+          "id": "L-K07-017",
+          "modality": "R",
+          "form": "museum"
+        },
+        {
+          "id": "L-K07-018",
+          "modality": "R",
+          "form": "park"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "return ticket"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one way"
+        }
+      ],
+      "visible": {
+        "setting": "Две бумажные карточки городского экскурсионного транспорта.",
+        "format": "cards",
+        "role": {
+          "number": "51"
+        },
+        "instruction": "Найди запись с номером на карточке. Выбери место назначения, время и вид билета. Ответы выбираются по смыслу, не нужно писать или произносить по-английски.",
+        "document": {
+          "headers": [
+            "№",
+            "Destination",
+            "Time",
+            "Ticket"
+          ],
+          "rows": [
+            [
+              "51",
+              "Museum",
+              "10:35",
+              "Return ticket"
+            ],
+            [
+              "63",
+              "Park",
+              "15:50",
+              "One way"
+            ]
+          ]
+        },
+        "controls": {
+          "options": {
+            "place": [
+              {
+                "id": "place-1",
+                "label": "музей"
+              },
+              {
+                "id": "place-2",
+                "label": "парк"
+              },
+              {
+                "id": "place-3",
+                "label": "гостиница"
+              }
+            ],
+            "time": [
+              {
+                "id": "time-1",
+                "label": "15 ч 50 мин"
+              },
+              {
+                "id": "time-2",
+                "label": "10 ч 35 мин"
+              },
+              {
+                "id": "time-3",
+                "label": "10 ч 53 мин"
+              }
+            ],
+            "item": [
+              {
+                "id": "item-1",
+                "label": "в один конец"
+              },
+              {
+                "id": "item-2",
+                "label": "туда и обратно"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "place": "place-1",
+          "time": "time-2",
+          "item": "item-2"
+        },
+        "sourceRow": [
+          "51",
+          "museum",
+          "10:35",
+          "return ticket"
+        ],
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "place"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "R",
+            "slot": "item"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "requiresActualReadingSelection": true,
+        "requiresAllThreeSlots": true,
+        "noAnswerHighlight": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noWritingOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A104",
+        "baselineCandidateFacts": [
+          "York / 11:15 / One way",
+          "Park Café / 8:30 / Tea",
+          "City Museum / 6:45 / Ticket"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Проверяется понимание конкретной записи и цифрового времени в 24-часовом формате. F05/F06 — чтение цифр; G42.digital относится к S/W и не становится обязательным устным или письменным барьером для этого R-задания. Не выдавать за чтение времени словами, письмо или речь."
+    },
+    {
+      "id": "A104-07-REF-03",
+      "outcomeId": "A104",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A104-07-board-82",
+      "factKey": "A104-07-hotel-17:45-one_way",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F05.digits",
+          "modality": "R"
+        },
+        {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "L-P03-003",
+          "modality": "R",
+          "form": "destination"
+        },
+        {
+          "id": "L-K06-017",
+          "modality": "R",
+          "form": "time"
+        },
+        {
+          "id": "L-P01-003",
+          "modality": "R",
+          "form": "ticket"
+        },
+        {
+          "id": "L-A04-001",
+          "modality": "R",
+          "form": "airport"
+        },
+        {
+          "id": "L-K07-014",
+          "modality": "R",
+          "form": "hotel"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "return ticket"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one way"
+        }
+      ],
+      "visible": {
+        "setting": "Табло маршрутного транспорта от гостиницы; сверка нужного рейса.",
+        "format": "board",
+        "role": {
+          "number": "82"
+        },
+        "instruction": "Найди запись с номером на карточке. Выбери место назначения, время и вид билета. Ответы выбираются по смыслу, не нужно писать или произносить по-английски.",
+        "document": {
+          "headers": [
+            "№",
+            "Destination",
+            "Time",
+            "Ticket"
+          ],
+          "rows": [
+            [
+              "76",
+              "Airport",
+              "12:05",
+              "Return ticket"
+            ],
+            [
+              "82",
+              "Hotel",
+              "17:45",
+              "One way"
+            ]
+          ]
+        },
+        "controls": {
+          "options": {
+            "place": [
+              {
+                "id": "place-1",
+                "label": "аэропорт"
+              },
+              {
+                "id": "place-2",
+                "label": "вокзал"
+              },
+              {
+                "id": "place-3",
+                "label": "гостиница"
+              }
+            ],
+            "time": [
+              {
+                "id": "time-1",
+                "label": "17 ч 45 мин"
+              },
+              {
+                "id": "time-2",
+                "label": "12 ч 5 мин"
+              },
+              {
+                "id": "time-3",
+                "label": "17 ч 54 мин"
+              }
+            ],
+            "item": [
+              {
+                "id": "item-1",
+                "label": "туда и обратно"
+              },
+              {
+                "id": "item-2",
+                "label": "в один конец"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "place": "place-3",
+          "time": "time-1",
+          "item": "item-2"
+        },
+        "sourceRow": [
+          "82",
+          "hotel",
+          "17:45",
+          "one way"
+        ],
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "place"
+          },
+          {
+            "modality": "R",
+            "slot": "time"
+          },
+          {
+            "modality": "R",
+            "slot": "item"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "requiresActualReadingSelection": true,
+        "requiresAllThreeSlots": true,
+        "noAnswerHighlight": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noWritingOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A104",
+        "baselineCandidateFacts": [
+          "York / 11:15 / One way",
+          "Park Café / 8:30 / Tea",
+          "City Museum / 6:45 / Ticket"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Проверяется понимание конкретной записи и цифрового времени в 24-часовом формате. F05/F06 — чтение цифр; G42.digital относится к S/W и не становится обязательным устным или письменным барьером для этого R-задания. Не выдавать за чтение времени словами, письмо или речь."
     }
   ]
 }

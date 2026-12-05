@@ -12,6 +12,10 @@ export function makeReferenceBank(data,model){
   if(t.outcomeId==="R04"){
    if(input.readingDisplayed===true&&t.visible.controls.choices.some(c=>c.id===input.selected))observations.push(ev("R","trip_type",input.selected===e.choice?"correct":"incorrect",{actualMode:"reading_observation"}));
    if(input.actualTyping===true&&input.paste!==true&&input.autofilled!==true&&typeof input.name==="string"&&input.name.trim())observations.push(ev("W","name",input.name.trim().toLowerCase()===e.name.toLowerCase()?"correct":"incorrect",{actualMode:"constrained_form_fill"}));
+  }else if(t.outcomeId==="A104"){
+   if(input.readingDisplayed===true&&input.documentMatchesTask===true&&input.actualSelection===true){
+    for(const slot of ["place","time","item"]){const selected=input.selections?.[slot];if(t.visible.controls.options[slot].some(c=>c.id===selected))observations.push(ev("R",slot,selected===e.answers[slot]?"correct":"incorrect",{actualMode:"reading_observation"}));}
+   }
   }else if(t.outcomeId==="R03"){
    const verified=input.calibratedVerifier===true&&input.introRecorded===true&&input.introImitated!==true;
    for(const [key,slot] of [["name","name"],["greeting","greeting"]])if(verified&&["correct","incorrect"].includes(input.intro?.[key]))observations.push(ev("S",slot,input.intro[key],{actualMode:"recorded_speech",calibratedVerifier:true}));
