@@ -2,6 +2,1854 @@
 // Facts are shared between channels; these do not add story missions or count as learner evidence.
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
+const verbReviews={
+ "L-R01-005": {
+  "word": "order",
+  "wrong": "cook",
+  "action": "оформляет заказ",
+  "contrast": "готовит самостоятельно",
+  "cases": [
+   {
+    "id": "L-R01-006",
+    "form": "dish",
+    "ru": "блюдо из меню",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-016",
+    "form": "soup",
+    "ru": "суп в кафе",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-018",
+    "form": "sandwich",
+    "ru": "сэндвич на вынос",
+    "article": "the"
+   }
+  ]
+ },
+ "L-R01-016": {
+  "word": "eat",
+  "wrong": "buy",
+  "action": "употребляет в пищу",
+  "contrast": "покупает",
+  "cases": [
+   {
+    "id": "L-K05-006",
+    "form": "bread",
+    "ru": "хлеб",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-020",
+    "form": "lunch",
+    "ru": "обед",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-018",
+    "form": "sandwich",
+    "ru": "сэндвич",
+    "article": "the"
+   }
+  ]
+ },
+ "L-R01-017": {
+  "word": "drink",
+  "wrong": "buy",
+  "action": "пьёт",
+  "contrast": "покупает",
+  "cases": [
+   {
+    "id": "L-K05-005",
+    "form": "juice",
+    "ru": "сок",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-001",
+    "form": "water",
+    "ru": "воду после прогулки",
+    "article": "the"
+   },
+   {
+    "id": "L-R01-014",
+    "form": "tea",
+    "ru": "чай за завтраком",
+    "article": "the"
+   }
+  ]
+ },
+ "L-R01-018": {
+  "word": "choose",
+  "wrong": "bring",
+  "action": "выбирает из нескольких вариантов",
+  "contrast": "приносит уже выбранное",
+  "cases": [
+   {
+    "id": "L-R01-006",
+    "form": "dish",
+    "ru": "блюдо из меню",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-013",
+    "form": "fruit",
+    "ru": "фрукт на прилавке",
+    "article": "the"
+   },
+   {
+    "id": "L-E03-005",
+    "form": "dessert",
+    "ru": "десерт из меню",
+    "article": "the"
+   }
+  ]
+ },
+ "L-R01-019": {
+  "word": "bring",
+  "wrong": "order",
+  "action": "приносит к получателю",
+  "contrast": "заказывает, не доставляет",
+  "cases": [
+   {
+    "id": "L-R01-006",
+    "form": "dish",
+    "ru": "блюдо к столу",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-001",
+    "form": "water",
+    "ru": "воду к собеседнику",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-013",
+    "form": "towel",
+    "ru": "полотенце гостю",
+    "article": "the"
+   }
+  ]
+ },
+ "L-D01-006": {
+  "word": "cross",
+  "wrong": "walk along",
+  "action": "переходит с одной стороны на другую",
+  "contrast": "идёт вдоль",
+  "cases": [
+   {
+    "id": "L-K07-007",
+    "form": "street",
+    "ru": "улицу",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-009",
+    "form": "bridge",
+    "ru": "мост",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-008",
+    "form": "road",
+    "ru": "дорогу",
+    "article": "the"
+   }
+  ]
+ },
+ "L-D01-007": {
+  "word": "follow",
+  "wrong": "choose",
+  "action": "следует уже указанному пути",
+  "contrast": "выбирает путь",
+  "cases": [
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут на карте",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут экскурсии",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут по указателям",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-001": {
+  "word": "book",
+  "wrong": "cancel",
+  "action": "заранее бронирует",
+  "contrast": "отменяет бронирование",
+  "cases": [
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "номер в гостинице",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет на поезд",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-008",
+    "form": "table",
+    "ru": "столик в ресторане",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-002": {
+  "word": "change",
+  "wrong": "confirm",
+  "action": "заменяет прежние данные новыми",
+  "contrast": "подтверждает прежние данные",
+  "cases": [
+   {
+    "id": "L-P01-004",
+    "form": "date",
+    "ru": "дату брони",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес доставки",
+    "article": "the"
+   },
+   {
+    "id": "L-K06-017",
+    "form": "time",
+    "ru": "время встречи",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-003": {
+  "word": "clean",
+  "wrong": "damage",
+  "action": "удаляет грязь",
+  "contrast": "повреждает поверхность",
+  "cases": [
+   {
+    "id": "L-K04-008",
+    "form": "table",
+    "ru": "стол",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "гостиничный номер",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-007",
+    "form": "window",
+    "ru": "окно",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-004": {
+  "word": "fix",
+  "wrong": "replace",
+  "action": "устраняет поломку без замены",
+  "contrast": "заменяет целиком",
+  "cases": [
+   {
+    "id": "L-K04-006",
+    "form": "door",
+    "ru": "сломавшуюся дверь",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-016",
+    "form": "lift",
+    "ru": "неисправный лифт",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-007",
+    "form": "window",
+    "ru": "сломавшееся окно",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-005": {
+  "word": "check",
+  "wrong": "change",
+  "action": "сверяет данные, не меняет",
+  "contrast": "заменяет данные",
+  "cases": [
+   {
+    "id": "L-A03-009",
+    "form": "name",
+    "ru": "имя на билете",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес на экране",
+    "article": "the"
+   },
+   {
+    "id": "L-K06-017",
+    "form": "time",
+    "ru": "время бронирования",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-006": {
+  "word": "confirm",
+  "wrong": "change",
+  "action": "подтверждает уже согласованное",
+  "contrast": "изменяет",
+  "cases": [
+   {
+    "id": "L-K06-017",
+    "form": "time",
+    "ru": "время для отеля",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "выбранный адрес",
+    "article": "the"
+   },
+   {
+    "id": "L-E01-016",
+    "form": "booking",
+    "ru": "оформленную бронь",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E01-007": {
+  "word": "cancel",
+  "wrong": "confirm",
+  "action": "аннулирует ранее оформленное",
+  "contrast": "подтверждает",
+  "cases": [
+   {
+    "id": "L-E01-016",
+    "form": "booking",
+    "ru": "бронь",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-025",
+    "form": "meeting",
+    "ru": "запланированную встречу",
+    "article": "the"
+   },
+   {
+    "id": "L-R01-004",
+    "form": "order",
+    "ru": "оформленный заказ",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E06-002": {
+  "word": "feel",
+  "wrong": "look",
+  "action": "ощущает собственное состояние",
+  "contrast": "выглядит так со стороны",
+  "cases": [
+   {
+    "id": "L-M01-013",
+    "form": "well",
+    "ru": "хорошее самочувствие",
+    "article": "bare"
+   },
+   {
+    "id": "L-K08-021",
+    "form": "tired",
+    "ru": "усталость после прогулки",
+    "article": "bare"
+   },
+   {
+    "id": "L-M01-015",
+    "form": "dizzy",
+    "ru": "головокружение",
+    "article": "bare"
+   }
+  ]
+ },
+ "L-P07-001": {
+  "word": "need",
+  "wrong": "have",
+  "action": "нуждается: предмет необходим",
+  "contrast": "уже имеет, необходимость не утверждает",
+  "cases": [
+   {
+    "id": "L-P04-001",
+    "form": "phone",
+    "ru": "телефон для регистрации",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ для открытия двери",
+    "article": "the"
+   },
+   {
+    "id": "L-K08-008",
+    "form": "card",
+    "ru": "карту для оплаты",
+    "article": "the"
+   }
+  ]
+ },
+ "L-P07-002": {
+  "word": "have",
+  "wrong": "need",
+  "action": "уже владеет предметом",
+  "contrast": "нуждается в предмете, наличие не подтверждает",
+  "cases": [
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ в кармане",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-003",
+    "form": "passport",
+    "ru": "паспорт в распоряжении",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "собственную сумку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-P07-003": {
+  "word": "want",
+  "wrong": "need",
+  "action": "желает предмет, не потому что необходим",
+  "contrast": "нуждается в предмете",
+  "cases": [
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "сумку, не кошелёк",
+    "article": "the"
+   },
+   {
+    "id": "L-R01-014",
+    "form": "tea",
+    "ru": "чай по желанию",
+    "article": "the"
+   },
+   {
+    "id": "L-A04-006",
+    "form": "window seat",
+    "ru": "место у окна по желанию",
+    "article": "the"
+   }
+  ]
+ },
+ "L-S01-018": {
+  "word": "sell",
+  "wrong": "buy",
+  "action": "продаёт товар за деньги",
+  "contrast": "покупает",
+  "cases": [
+   {
+    "id": "L-K08-001",
+    "form": "coat",
+    "ru": "пальто",
+    "article": "the"
+   },
+   {
+    "id": "L-K08-002",
+    "form": "jacket",
+    "ru": "куртку",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "сумку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E07-002": {
+  "word": "rent",
+  "wrong": "buy",
+  "action": "арендует за периодическую плату",
+  "contrast": "покупает в собственность",
+  "cases": [
+   {
+    "id": "L-K12-037",
+    "form": "flat",
+    "ru": "квартиру",
+    "article": "the"
+   },
+   {
+    "id": "L-T01-001",
+    "form": "car",
+    "ru": "машину",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "комнату на месяц",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E07-008": {
+  "word": "repair",
+  "wrong": "replace",
+  "action": "ремонтирует сломанное",
+  "contrast": "заменяет целиком",
+  "cases": [
+   {
+    "id": "L-K04-006",
+    "form": "door",
+    "ru": "дверь",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-016",
+    "form": "lift",
+    "ru": "лифт",
+    "article": "the"
+   },
+   {
+    "id": "L-K13-011",
+    "form": "washing machine",
+    "ru": "стиральную машину",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E07-010": {
+  "word": "pack",
+  "wrong": "unpack",
+  "action": "укладывает вещи для перевозки",
+  "contrast": "распаковывает",
+  "cases": [
+   {
+    "id": "L-P05-001",
+    "form": "suitcase",
+    "ru": "чемодан перед поездкой",
+    "article": "the"
+   },
+   {
+    "id": "L-Z02-001",
+    "form": "box",
+    "ru": "коробку при переезде",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "сумку с вещами",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E08-001": {
+  "word": "love",
+  "wrong": "hate",
+  "action": "испытывает сильную любовь",
+  "contrast": "ненавидит",
+  "cases": [
+   {
+    "id": "L-U03-001",
+    "form": "music",
+    "ru": "музыку",
+    "article": "bare"
+   },
+   {
+    "id": "L-K03-011",
+    "form": "family",
+    "ru": "свою семью",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-002",
+    "form": "city",
+    "ru": "город",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E08-002": {
+  "word": "enjoy",
+  "wrong": "dislike",
+  "action": "получает удовольствие",
+  "contrast": "испытывает неприязнь",
+  "cases": [
+   {
+    "id": "L-K05-020",
+    "form": "lunch",
+    "ru": "обед",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-015",
+    "form": "film",
+    "ru": "фильм",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-013",
+    "form": "football",
+    "ru": "футбол",
+    "article": "bare"
+   }
+  ]
+ },
+ "L-E08-003": {
+  "word": "invite",
+  "wrong": "meet",
+  "action": "приглашает прийти",
+  "contrast": "встречает без приглашения",
+  "cases": [
+   {
+    "id": "L-K01-004",
+    "form": "friend",
+    "ru": "друга на ужин",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-005",
+    "form": "neighbour",
+    "ru": "соседа в гости",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-007",
+    "form": "teacher",
+    "ru": "преподавателя на праздник",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E08-005": {
+  "word": "explain",
+  "wrong": "read",
+  "action": "разъясняет смысл",
+  "contrast": "читает, не объясняя",
+  "cases": [
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-040",
+    "form": "plan",
+    "ru": "план",
+    "article": "the"
+   },
+   {
+    "id": "L-E07-005",
+    "form": "contract",
+    "ru": "договор",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E08-006": {
+  "word": "remember",
+  "wrong": "forget",
+  "action": "помнит",
+  "contrast": "забывает",
+  "cases": [
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-004",
+    "form": "date",
+    "ru": "дату встречи",
+    "article": "the"
+   },
+   {
+    "id": "L-H01-005",
+    "form": "room number",
+    "ru": "номер комнаты",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E08-007": {
+  "word": "forget",
+  "wrong": "remember",
+  "action": "забывает",
+  "contrast": "помнит",
+  "cases": [
+   {
+    "id": "L-K06-017",
+    "form": "time",
+    "ru": "время",
+    "article": "the"
+   },
+   {
+    "id": "L-A03-009",
+    "form": "name",
+    "ru": "имя",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E09-019": {
+  "word": "send",
+  "wrong": "receive",
+  "action": "отправляет",
+  "contrast": "получает",
+  "cases": [
+   {
+    "id": "L-U03-006",
+    "form": "message",
+    "ru": "сообщение другу",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес получателю",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-023",
+    "form": "form",
+    "ru": "заполненный бланк",
+    "article": "the"
+   }
+  ]
+ },
+ "L-E09-020": {
+  "word": "receive",
+  "wrong": "send",
+  "action": "получает",
+  "contrast": "отправляет",
+  "cases": [
+   {
+    "id": "L-U03-006",
+    "form": "message",
+    "ru": "сообщение от друга",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-023",
+    "form": "form",
+    "ru": "заполненный бланк",
+    "article": "the"
+   },
+   {
+    "id": "L-K13-002",
+    "form": "invitation",
+    "ru": "приглашение",
+    "article": "the"
+   }
+  ]
+ },
+ "L-B01-013": {
+  "word": "solve",
+  "wrong": "describe",
+  "action": "находит решение проблемы",
+  "contrast": "только описывает проблему",
+  "cases": [
+   {
+    "id": "L-E01-009",
+    "form": "problem",
+    "ru": "проблему бронирования",
+    "article": "the"
+   },
+   {
+    "id": "L-E01-009",
+    "form": "problem",
+    "ru": "проблему маршрута",
+    "article": "the"
+   },
+   {
+    "id": "L-E01-009",
+    "form": "problem",
+    "ru": "проблему оплаты",
+    "article": "the"
+   }
+  ]
+ },
+ "L-B01-014": {
+  "word": "suggest",
+  "wrong": "reject",
+  "action": "предлагает вариант",
+  "contrast": "отклоняет вариант",
+  "cases": [
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "альтернативный маршрут",
+    "article": "the"
+   },
+   {
+    "id": "L-K06-017",
+    "form": "time",
+    "ru": "другое время",
+    "article": "the"
+   },
+   {
+    "id": "L-E03-007",
+    "form": "option",
+    "ru": "иной вариант",
+    "article": "the"
+   }
+  ]
+ },
+ "L-B01-016": {
+  "word": "consider",
+  "wrong": "reject",
+  "action": "рассматривает возможность, не отвергая",
+  "contrast": "отклоняет",
+  "cases": [
+   {
+    "id": "L-K12-037",
+    "form": "flat",
+    "ru": "вариант квартиры",
+    "article": "the"
+   },
+   {
+    "id": "L-K09-002",
+    "form": "job",
+    "ru": "предложение о работе",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-040",
+    "form": "plan",
+    "ru": "иной план",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K01-008": {
+  "word": "meet",
+  "wrong": "call",
+  "action": "встречается лично",
+  "contrast": "звонит по телефону",
+  "cases": [
+   {
+    "id": "L-K01-004",
+    "form": "friend",
+    "ru": "друга у вокзала",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-007",
+    "form": "teacher",
+    "ru": "преподавателя",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-005",
+    "form": "neighbour",
+    "ru": "нового соседа",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K01-009": {
+  "word": "spell",
+  "wrong": "say",
+  "action": "произносит по отдельным буквам",
+  "contrast": "произносит целиком",
+  "cases": [
+   {
+    "id": "L-A03-009",
+    "form": "name",
+    "ru": "имя по буквам",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес по буквам",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "слово по буквам",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-007": {
+  "word": "make",
+  "wrong": "buy",
+  "action": "изготавливает сам",
+  "contrast": "покупает готовое",
+  "cases": [
+   {
+    "id": "L-K05-018",
+    "form": "sandwich",
+    "ru": "сэндвич",
+    "article": "the"
+   },
+   {
+    "id": "L-Z02-001",
+    "form": "box",
+    "ru": "коробку",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-008",
+    "form": "table",
+    "ru": "стол",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-008": {
+  "word": "know",
+  "wrong": "check",
+  "action": "знает сведения",
+  "contrast": "только проверяет сведения",
+  "cases": [
+   {
+    "id": "L-K01-003",
+    "form": "phone number",
+    "ru": "номер телефона",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-002",
+    "form": "address",
+    "ru": "адрес гостиницы",
+    "article": "the"
+   },
+   {
+    "id": "L-A03-009",
+    "form": "name",
+    "ru": "имя друга",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-010": {
+  "word": "like",
+  "wrong": "dislike",
+  "action": "испытывает симпатию",
+  "contrast": "не любит",
+  "cases": [
+   {
+    "id": "L-R01-014",
+    "form": "tea",
+    "ru": "чай",
+    "article": "bare"
+   },
+   {
+    "id": "L-U03-001",
+    "form": "music",
+    "ru": "музыку",
+    "article": "bare"
+   },
+   {
+    "id": "L-P01-002",
+    "form": "city",
+    "ru": "город",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-011": {
+  "word": "see",
+  "wrong": "hear",
+  "action": "видит глазами",
+  "contrast": "слышит",
+  "cases": [
+   {
+    "id": "L-T01-001",
+    "form": "car",
+    "ru": "машину за окном",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-004",
+    "form": "friend",
+    "ru": "друга вдали",
+    "article": "the"
+   },
+   {
+    "id": "L-K09-004",
+    "form": "driver",
+    "ru": "водителя",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-017": {
+  "word": "ask",
+  "wrong": "answer",
+  "action": "задаёт вопрос",
+  "contrast": "отвечает",
+  "cases": [
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос продавцу",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос о направлении",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос об имени",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-018": {
+  "word": "answer",
+  "wrong": "ask",
+  "action": "отвечает на вопрос",
+  "contrast": "задаёт вопрос",
+  "cases": [
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос продавца",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос друга",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос преподавателя",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-019": {
+  "word": "understand",
+  "wrong": "repeat",
+  "action": "понимает смысл",
+  "contrast": "повторяет, не обязательно понимая",
+  "cases": [
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "слово",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-022": {
+  "word": "start",
+  "wrong": "finish",
+  "action": "начинает",
+  "contrast": "завершает",
+  "cases": [
+   {
+    "id": "L-U03-024",
+    "form": "class",
+    "ru": "занятие",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-016",
+    "form": "homework",
+    "ru": "домашнее задание",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-020",
+    "form": "lunch",
+    "ru": "обед",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-023": {
+  "word": "finish",
+  "wrong": "start",
+  "action": "завершает",
+  "contrast": "начинает",
+  "cases": [
+   {
+    "id": "L-U03-024",
+    "form": "class",
+    "ru": "занятие",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-016",
+    "form": "homework",
+    "ru": "домашнее задание",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-020",
+    "form": "lunch",
+    "ru": "обед",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-024": {
+  "word": "open",
+  "wrong": "close",
+  "action": "открывает",
+  "contrast": "закрывает",
+  "cases": [
+   {
+    "id": "L-K04-006",
+    "form": "door",
+    "ru": "дверь",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-007",
+    "form": "window",
+    "ru": "окно",
+    "article": "the"
+   },
+   {
+    "id": "L-Z02-001",
+    "form": "box",
+    "ru": "коробку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-025": {
+  "word": "close",
+  "wrong": "open",
+  "action": "закрывает",
+  "contrast": "открывает",
+  "cases": [
+   {
+    "id": "L-K04-006",
+    "form": "door",
+    "ru": "дверь",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-007",
+    "form": "window",
+    "ru": "окно",
+    "article": "the"
+   },
+   {
+    "id": "L-P05-001",
+    "form": "suitcase",
+    "ru": "чемодан",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-027": {
+  "word": "lose",
+  "wrong": "find",
+  "action": "теряет",
+  "contrast": "находит",
+  "cases": [
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет",
+    "article": "the"
+   },
+   {
+    "id": "L-P05-002",
+    "form": "wallet",
+    "ru": "кошелёк",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-028": {
+  "word": "buy",
+  "wrong": "sell",
+  "action": "покупает",
+  "contrast": "продаёт",
+  "cases": [
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-006",
+    "form": "bread",
+    "ru": "хлеб",
+    "article": "the"
+   },
+   {
+    "id": "L-K08-001",
+    "form": "coat",
+    "ru": "пальто",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K02-030": {
+  "word": "use",
+  "wrong": "buy",
+  "action": "использует по назначению",
+  "contrast": "покупает",
+  "cases": [
+   {
+    "id": "L-P04-001",
+    "form": "phone",
+    "ru": "телефон",
+    "article": "the"
+   },
+   {
+    "id": "L-T01-004",
+    "form": "map",
+    "ru": "карту города",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-007": {
+  "word": "learn",
+  "wrong": "teach",
+  "action": "осваивает как учащийся",
+  "contrast": "преподаёт",
+  "cases": [
+   {
+    "id": "L-U03-002",
+    "form": "English",
+    "ru": "английский язык",
+    "article": "bare"
+   },
+   {
+    "id": "L-U03-003",
+    "form": "Russian",
+    "ru": "русский язык",
+    "article": "bare"
+   },
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "новое слово",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-008": {
+  "word": "read",
+  "wrong": "write",
+  "action": "читает",
+  "contrast": "пишет",
+  "cases": [
+   {
+    "id": "L-P04-005",
+    "form": "book",
+    "ru": "книгу",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-006",
+    "form": "message",
+    "ru": "сообщение",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "слово",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-009": {
+  "word": "write",
+  "wrong": "read",
+  "action": "пишет",
+  "contrast": "читает",
+  "cases": [
+   {
+    "id": "L-U03-006",
+    "form": "message",
+    "ru": "сообщение",
+    "article": "the"
+   },
+   {
+    "id": "L-A03-009",
+    "form": "name",
+    "ru": "имя",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "слово",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-014": {
+  "word": "cook",
+  "wrong": "buy",
+  "action": "готовит еду",
+  "contrast": "покупает готовую еду",
+  "cases": [
+   {
+    "id": "L-K05-019",
+    "form": "breakfast",
+    "ru": "завтрак",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-020",
+    "form": "lunch",
+    "ru": "обед",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-021",
+    "form": "dinner",
+    "ru": "ужин",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-017": {
+  "word": "visit",
+  "wrong": "avoid",
+  "action": "посещает",
+  "contrast": "избегает посещения",
+  "cases": [
+   {
+    "id": "L-K07-017",
+    "form": "museum",
+    "ru": "музей",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-004",
+    "form": "friend",
+    "ru": "друга",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-002",
+    "form": "city",
+    "ru": "город",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K09-021": {
+  "word": "leave",
+  "wrong": "enter",
+  "action": "покидает",
+  "contrast": "входит в",
+  "cases": [
+   {
+    "id": "L-K09-003",
+    "form": "office",
+    "ru": "офис",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-002",
+    "form": "city",
+    "ru": "город",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-014",
+    "form": "hotel",
+    "ru": "гостиницу",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K12-018": {
+  "word": "wear",
+  "wrong": "buy",
+  "action": "носит на себе",
+  "contrast": "покупает",
+  "cases": [
+   {
+    "id": "L-K08-002",
+    "form": "jacket",
+    "ru": "куртку",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-004",
+    "form": "glasses",
+    "ru": "очки",
+    "article": "bare"
+   },
+   {
+    "id": "L-P05-004",
+    "form": "shirt",
+    "ru": "рубашку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K13-008": {
+  "word": "wrap",
+  "wrong": "open",
+  "action": "заворачивает для подарка",
+  "contrast": "открывает упаковку",
+  "cases": [
+   {
+    "id": "L-K13-007",
+    "form": "present",
+    "ru": "подарок",
+    "article": "the"
+   },
+   {
+    "id": "L-Z02-001",
+    "form": "box",
+    "ru": "коробку",
+    "article": "the"
+   },
+   {
+    "id": "L-K13-007",
+    "form": "present",
+    "ru": "подарок к празднику",
+    "article": "the"
+   }
+  ]
+ },
+ "L-K13-009": {
+  "word": "tidy",
+  "wrong": "dirty",
+  "action": "приводит в порядок",
+  "contrast": "пачкает",
+  "cases": [
+   {
+    "id": "L-K04-008",
+    "form": "table",
+    "ru": "стол",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "комнату",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-008",
+    "form": "desk",
+    "ru": "рабочий стол",
+    "article": "the"
+   }
+  ]
+ },
+ "L-Z01-006": {
+  "word": "get",
+  "wrong": "lose",
+  "action": "получает",
+  "contrast": "теряет",
+  "cases": [
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-006",
+    "form": "message",
+    "ru": "сообщение",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "новый ключ",
+    "article": "the"
+   }
+  ]
+ },
+ "L-Z01-007": {
+  "word": "take",
+  "wrong": "miss",
+  "action": "выбирает этот транспорт и едет на нём",
+  "contrast": "опаздывает и пропускает транспорт",
+  "cases": [
+   {
+    "id": "L-K07-002",
+    "form": "bus",
+    "ru": "автобус",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-004",
+    "form": "taxi",
+    "ru": "такси",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-003",
+    "form": "train",
+    "ru": "поезд",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-004": {
+  "word": "show",
+  "wrong": "hide",
+  "action": "показывает",
+  "contrast": "прячет",
+  "cases": [
+   {
+    "id": "L-T01-004",
+    "form": "map",
+    "ru": "карту города",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет",
+    "article": "the"
+   },
+   {
+    "id": "L-K12-040",
+    "form": "picture",
+    "ru": "фотографию",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-006": {
+  "word": "plan",
+  "wrong": "cancel",
+  "action": "планирует",
+  "contrast": "отменяет",
+  "cases": [
+   {
+    "id": "L-T01-002",
+    "form": "ride",
+    "ru": "поездку",
+    "article": "the"
+   },
+   {
+    "id": "L-C03-027",
+    "form": "day",
+    "ru": "день",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-025",
+    "form": "meeting",
+    "ru": "встречу",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-007": {
+  "word": "enter",
+  "wrong": "leave",
+  "action": "входит",
+  "contrast": "выходит",
+  "cases": [
+   {
+    "id": "L-K07-014",
+    "form": "hotel",
+    "ru": "гостиницу",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "комнату",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-017",
+    "form": "museum",
+    "ru": "музей",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-008": {
+  "word": "repeat",
+  "wrong": "change",
+  "action": "повторяет без изменения",
+  "contrast": "изменяет",
+  "cases": [
+   {
+    "id": "L-U03-020",
+    "form": "word",
+    "ru": "слово",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-005",
+    "form": "question",
+    "ru": "вопрос",
+    "article": "the"
+   },
+   {
+    "id": "L-K01-003",
+    "form": "phone number",
+    "ru": "номер телефона",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-014": {
+  "word": "keep",
+  "wrong": "return",
+  "action": "сохраняет у себя",
+  "contrast": "возвращает",
+  "cases": [
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ",
+    "article": "the"
+   },
+   {
+    "id": "L-P01-003",
+    "form": "ticket",
+    "ru": "билет",
+    "article": "the"
+   },
+   {
+    "id": "L-K08-009",
+    "form": "receipt",
+    "ru": "чек",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-017": {
+  "word": "describe",
+  "wrong": "choose",
+  "action": "описывает",
+  "contrast": "выбирает",
+  "cases": [
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "комнату",
+    "article": "the"
+   },
+   {
+    "id": "L-K03-012",
+    "form": "person",
+    "ru": "человека",
+    "article": "the"
+   },
+   {
+    "id": "L-U03-041",
+    "form": "route",
+    "ru": "маршрут",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-018": {
+  "word": "raise",
+  "wrong": "lower",
+  "action": "поднимает",
+  "contrast": "опускает",
+  "cases": [
+   {
+    "id": "L-K12-007",
+    "form": "hand",
+    "ru": "руку",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "сумку",
+    "article": "the"
+   },
+   {
+    "id": "L-Z02-001",
+    "form": "box",
+    "ru": "коробку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-019": {
+  "word": "offer",
+  "wrong": "take",
+  "action": "предлагает",
+  "contrast": "берёт себе, не предлагает",
+  "cases": [
+   {
+    "id": "L-R01-014",
+    "form": "tea",
+    "ru": "чай гостю",
+    "article": "the"
+   },
+   {
+    "id": "L-K04-005",
+    "form": "room",
+    "ru": "другую комнату",
+    "article": "the"
+   },
+   {
+    "id": "L-E03-005",
+    "form": "dessert",
+    "ru": "десерт",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-025": {
+  "word": "hold",
+  "wrong": "drop",
+  "action": "держит в руке",
+  "contrast": "роняет",
+  "cases": [
+   {
+    "id": "L-P04-004",
+    "form": "key",
+    "ru": "ключ",
+    "article": "the"
+   },
+   {
+    "id": "L-K05-024",
+    "form": "cup",
+    "ru": "чашку",
+    "article": "the"
+   },
+   {
+    "id": "L-P04-002",
+    "form": "bag",
+    "ru": "сумку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-026": {
+  "word": "build",
+  "wrong": "destroy",
+  "action": "строит",
+  "contrast": "разрушает",
+  "cases": [
+   {
+    "id": "L-K12-038",
+    "form": "house",
+    "ru": "дом",
+    "article": "the"
+   },
+   {
+    "id": "L-K07-009",
+    "form": "bridge",
+    "ru": "мост",
+    "article": "the"
+   },
+   {
+    "id": "L-K13-014",
+    "form": "shelf",
+    "ru": "полку",
+    "article": "the"
+   }
+  ]
+ },
+ "L-U01-027": {
+  "word": "provide",
+  "wrong": "withhold",
+  "action": "предоставляет",
+  "contrast": "не предоставляет",
+  "cases": [
+   {
+    "id": "L-K04-013",
+    "form": "towel",
+    "ru": "полотенце гостю",
+    "article": "the"
+   },
+   {
+    "id": "L-E01-013",
+    "form": "service",
+    "ru": "услугу",
+    "article": "the"
+   },
+   {
+    "id": "L-H01-007",
+    "form": "Wi-Fi",
+    "ru": "доступ к беспроводной сети",
+    "article": "bare"
+   }
+  ]
+ }
+};
 const adjectiveContrasts={"dirty":"есть грязь","clean":"нет грязи","quiet":"почти нет шума","occupied":"место занято","expensive":"цена высокая","empty":"ничего внутри нет","full":"заполнено до предела","tasteless":"вкус отсутствует","salty":"солёный вкус","stale":"продукт залежался","well":"чувствует себя хорошо","ill":"нездоров","steady":"головокружения нет","working":"исправно работает","unavailable":"нельзя получить или заказать","meaty":"содержит мясо","mild":"вкус не острый","non-allergic":"аллергии нет","not allergic":"аллергии нет","right":"правильно","wrong":"неправильно","blue":"синий цвет","red":"красный цвет","black":"чёрный цвет","white":"белый цвет","brown":"коричневый цвет","grey":"серый цвет","short":"малая длина","long":"большая длина","cheap":"цена низкая","big":"большой размер","small":"малый размер","noisy":"много шума","free":"нет дел, есть время","old":"давно используется","new":"недавно приобретено","bad":"отрицательное качество","good":"положительное качество","unprepared":"не подготовился","rested":"отдохнул","satisfied":"жажды нет","uncomfortable":"неудобно","comfortable":"удобно","dangerous":"есть опасность","safe":"нет угрозы","usual":"обычное","unusual":"необычное","impossible":"невыполнимо","possible":"осуществимо","unimportant":"не имеет важности","optional":"не обязательно","useless":"не приносит пользы","careless":"невнимателен","calm":"не тревожится","bored":"испытывает скуку","interested":"проявляет интерес","interesting":"вызывает интерес","hot":"высокая температура","cold":"низкая температура","difficult":"требует усилий","light":"малый вес","low":"низкий уровень","high":"высокий уровень","dry":"не намокло","ugly":"некрасивый вид","unfriendly":"недружелюбен","unkind":"недобр","boring":"вызывает скуку","ordinary":"обычное","invalid":"не действует","foreign":"из другого места","private":"не для общего доступа","unsure":"не уверен","closed":"закрыто","open":"открыто","busy":"занят делами","late":"поздно","early":"рано"};
 const adjectiveReviews={
  "L-H01-010": {
@@ -1437,6 +3285,32 @@ export function makePriorityLexicalReference(source,map,route,model){
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
    const contracted=mod.prefix==='I am'?"I'm":mod.prefix==='you are'?"you're":mod.prefix==='he is'?"he's":mod.prefix==='it is'?"it's":mod.prefix==='that is'?"that's":null;
    tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected,...(contracted?[contracted+' '+r.word]:[])],meaningAlternatives:r.alternatives.map(x=>mod.prefix+' '+x),wrong:[other.prefix+' '+r.word,mod.prefix+' '+r.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
+  }
+ }
+ // Contextual base-form verbs with explicit argument identity, subject and meaning contrasts.
+ const verbSubjects=[
+  {word:'I',key:'L-P06-001',owner:'говорящий',grammar:'G22.base'},
+  {word:'you',key:'L-P06-002',owner:'собеседник',grammar:'G22.base'},
+  {word:'we',key:'L-A01-005',owner:'говорящий и его спутник',grammar:'G22.plural'}
+ ];
+ for(const [key,r] of Object.entries(verbReviews)){
+  const s=source.entries.find(x=>x.key===key),l=L.get(key);
+  if(!s||!l||s.kind!=='verb'||s.headword!==r.word||l.forms[0]!==r.word||s.contexts.length!==3)throw Error('verb source '+key);
+  for(const ch of s.channels)for(let i=0;i<3;i++){
+   const mod=verbSubjects[i],other=verbSubjects[(i+1)%3],c=s.contexts[i],arg=r.cases[i],productive=['S','W'].includes(ch);
+   const argument=(arg.article==='bare'?'':arg.article+' ')+arg.form;
+   const expected=mod.word+' '+r.word+' '+argument;
+   const dependencies=[{id:mod.key,modality:ch,form:mod.word},{id:arg.id,modality:ch,form:arg.form},...(arg.article==='the'?[{id:'L-A02-007',modality:ch,form:'the'}]:[]),...(productive?[grammarDep(mod.grammar,ch),...(arg.article==='the'?[grammarDep('G18.the',ch)]:[])]:[])];
+   const chapter=Math.max(l.chapter,s.chapter,...dependencies.map(d=>(L.get(d.id)??M.get(d.id)).chapter));
+   const fact='Действие: '+r.action+'. Объект: '+arg.ru+'.';
+   const contrast='Действие: '+r.contrast+'. Объект: '+arg.ru+'.';
+   const raw=[{owner:mod.owner,item:fact},{owner:other.owner,item:fact},{owner:mod.owner,item:contrast},{owner:other.owner,item:contrast}];
+   const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
+   const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((v,j)=>({...v,id:'option-'+(j+1)}));
+   const choiceId=choices.find(v=>v.owner===mod.owner&&v.item===fact).id;
+   const visible={scene:'Карточка существующей ситуации: '+arg.ru,role:'Алиса сообщает о действии от своего лица, о собеседнике или о себе и спутнике.',prompt:productive?'Передай факт о действии указанного человека или группы простым английским предложением.':'Выбери карточку, соответствующую исполнителю и смыслу действия.',...(productive?{card:{owner:mod.owner,item:fact}}:{choices,...(ch==='R'?{reading:expected}:{})})};
+   const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
+   tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected],meaningAlternatives:[],wrong:[other.word+' '+r.word+' '+argument,mod.word+' '+r.wrong+' '+argument],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
