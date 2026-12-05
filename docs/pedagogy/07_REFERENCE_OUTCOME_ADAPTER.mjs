@@ -16,6 +16,12 @@ export function makeReferenceBank(data,model){
    if(input.readingDisplayed===true&&input.documentMatchesTask===true&&input.actualSelection===true){
     for(const slot of ["place","time","item"]){const selected=input.selections?.[slot];if(t.visible.controls.options[slot].some(c=>c.id===selected))observations.push(ev("R",slot,selected===e.answers[slot]?"correct":"incorrect",{actualMode:"reading_observation"}));}
    }
+  }else if(t.outcomeId==="A212"||t.outcomeId==="A213"){
+   const ch=t.outcomeId==="A212"?"L":"R",keys=t.outcomeId==="A212"?["gist","detail"]:["purpose","detail"];
+   const displayed=ch==="L"?input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true:input.readingDisplayed===true&&input.documentMatchesTask===true;
+   if(displayed&&input.actualSelection===true&&input.firstCommittedSelection===true){
+    for(const slot of keys){const selected=input.selections?.[slot];if(t.visible.controls.options[slot].some(c=>c.id===selected))observations.push(ev(ch,slot,selected===e.answers[slot]?"correct":"incorrect",ch==="L"?{actualMode:"audio_observation",audioPlayed:true}:{actualMode:"reading_observation"}));}
+   }
   }else if(t.outcomeId==="A106"){
    const a=input.action,allowed=t.visible.controls.actions;
    if(input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true&&input.firstCommittedAction===true&&input.stateTransition===true&&a&&allowed.some(x=>x.verb===a.verb&&x.object===a.object&&x.destination===a.destination)){

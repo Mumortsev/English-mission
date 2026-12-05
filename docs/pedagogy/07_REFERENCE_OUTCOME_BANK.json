@@ -1,5 +1,5 @@
 {
-  "version": "0.25",
+  "version": "0.26",
   "status": "nine_author_reviewed_reference_contracts_not_production",
   "policy": "Реестр авторской проектной приёмки конкретных девяти контрактов R03/R04/A104. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
   "contracts": [
@@ -2350,6 +2350,911 @@
         "allowSharedFunctionalLabels": true
       },
       "notes": "Переработан существующий кандидат: цифровая запись времени вместо обязательного AM/PM, которое в 06 имеет только R/L. В записке допустима краткая форма с двумя фактами; неизвестная формулировка не автоматически ошибка, проверяется отдельно. Не засчитывать выбор готовой фразы."
+    },
+    {
+      "id": "A212-07-REF-01",
+      "outcomeId": "A212",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A212-07-voice-shop",
+      "factKey": "A212-07-shop-tomorrow-09",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "L"
+        },
+        {
+          "id": "L-K07-015",
+          "form": "shop",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-008",
+          "form": "closed",
+          "modality": "L"
+        },
+        {
+          "id": "L-K06-001",
+          "form": "today",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-003",
+          "form": "it",
+          "modality": "L"
+        },
+        {
+          "id": "L-K02-024",
+          "form": "opens",
+          "modality": "L"
+        },
+        {
+          "id": "L-K06-002",
+          "form": "tomorrow",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-010",
+          "form": "nine",
+          "modality": "L"
+        },
+        {
+          "id": "L-P14-004",
+          "form": "AM",
+          "modality": "L"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "L",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visible": {
+        "setting": "Голосовое сообщение",
+        "instruction": "Прослушай сообщение без текста и выбери тему и нужную деталь.",
+        "controls": {
+          "options": {
+            "gist": [
+              {
+                "id": "gist-0",
+                "label": "Временное закрытие магазина"
+              },
+              {
+                "id": "gist-1",
+                "label": "Изменение цены"
+              },
+              {
+                "id": "gist-2",
+                "label": "Новый адрес"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "Сегодня в 09:00"
+              },
+              {
+                "id": "detail-1",
+                "label": "Завтра в 09:00"
+              },
+              {
+                "id": "detail-2",
+                "label": "Завтра в 21:00"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "The shop is closed today. It opens tomorrow at nine AM.",
+        "answers": {
+          "gist": "gist-0",
+          "detail": "detail-1"
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "gist"
+          },
+          {
+            "modality": "L",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": true
+      },
+      "freshness": {
+        "sourcePath": "A212",
+        "sourceCandidate": "O07-A212-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G18.the, G21.pred, G04.itref, G23.s, G42.at, G42.ampm; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
+    },
+    {
+      "id": "A212-07-REF-02",
+      "outcomeId": "A212",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A212-07-bus-message",
+      "factKey": "A212-07-bus-1430",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "L"
+        },
+        {
+          "id": "L-K07-002",
+          "form": "bus",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "L"
+        },
+        {
+          "id": "L-U06-020",
+          "form": "late",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-003",
+          "form": "it",
+          "modality": "L"
+        },
+        {
+          "id": "L-K09-021",
+          "form": "leaves",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-001",
+          "form": "half past",
+          "modality": "L"
+        },
+        {
+          "id": "L-P10-003",
+          "form": "two",
+          "modality": "L"
+        },
+        {
+          "id": "L-P14-005",
+          "form": "PM",
+          "modality": "L"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "L",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visible": {
+        "setting": "Объявление",
+        "instruction": "Прослушай сообщение без текста и выбери тему и нужную деталь.",
+        "controls": {
+          "options": {
+            "gist": [
+              {
+                "id": "gist-0",
+                "label": "Стоимость проезда"
+              },
+              {
+                "id": "gist-1",
+                "label": "Задержка автобуса"
+              },
+              {
+                "id": "gist-2",
+                "label": "Изменение пункта назначения"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "14:30"
+              },
+              {
+                "id": "detail-1",
+                "label": "02:30"
+              },
+              {
+                "id": "detail-2",
+                "label": "14:00"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "The bus is late. It leaves at half past two PM.",
+        "answers": {
+          "gist": "gist-1",
+          "detail": "detail-0"
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "gist"
+          },
+          {
+            "modality": "L",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": true
+      },
+      "freshness": {
+        "sourcePath": "A212",
+        "sourceCandidate": "O07-A212-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G18.the, G21.pred, G04.itref, G23.s, G42.at, G42.past, G42.ampm; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
+    },
+    {
+      "id": "A212-07-REF-03",
+      "outcomeId": "A212",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A212-07-phone-meeting",
+      "factKey": "A212-07-meeting-thu",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "form": "I",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-002",
+          "form": "can't",
+          "modality": "L"
+        },
+        {
+          "id": "L-K01-008",
+          "form": "meet",
+          "modality": "L"
+        },
+        {
+          "id": "L-K06-001",
+          "form": "today",
+          "modality": "L"
+        },
+        {
+          "id": "L-A08-003",
+          "form": "can",
+          "modality": "L"
+        },
+        {
+          "id": "L-A01-005",
+          "form": "we",
+          "modality": "L"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "L"
+        },
+        {
+          "id": "L-C01-004",
+          "form": "Thursday",
+          "modality": "L"
+        },
+        {
+          "id": "G01.subject",
+          "modality": "L"
+        }
+      ],
+      "visible": {
+        "setting": "Звонок",
+        "instruction": "Прослушай сообщение без текста и выбери тему и нужную деталь.",
+        "controls": {
+          "options": {
+            "gist": [
+              {
+                "id": "gist-0",
+                "label": "Новая цена"
+              },
+              {
+                "id": "gist-1",
+                "label": "Новый адрес"
+              },
+              {
+                "id": "gist-2",
+                "label": "Предложение перенести встречу"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "Вторник"
+              },
+              {
+                "id": "detail-1",
+                "label": "Сегодня"
+              },
+              {
+                "id": "detail-2",
+                "label": "Четверг"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "I can't meet today. Can we meet on Thursday?",
+        "answers": {
+          "gist": "gist-2",
+          "detail": "detail-2"
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "gist"
+          },
+          {
+            "modality": "L",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": true
+      },
+      "freshness": {
+        "sourcePath": "A212",
+        "sourceCandidate": "O07-A212-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G30.cant, G31.request, G43.on, G01.subject; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
+    },
+    {
+      "id": "A213-07-REF-01",
+      "outcomeId": "A213",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A213-07-door-note",
+      "factKey": "A213-07-library-tomorrow-noon",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "R"
+        },
+        {
+          "id": "L-K07-016",
+          "form": "library",
+          "modality": "R"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "R"
+        },
+        {
+          "id": "L-U06-008",
+          "form": "closed",
+          "modality": "R"
+        },
+        {
+          "id": "L-K06-001",
+          "form": "today",
+          "modality": "R"
+        },
+        {
+          "id": "L-A01-003",
+          "form": "it",
+          "modality": "R"
+        },
+        {
+          "id": "L-K02-024",
+          "form": "opens",
+          "modality": "R"
+        },
+        {
+          "id": "L-K06-002",
+          "form": "tomorrow",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "R"
+        },
+        {
+          "id": "L-U03-028",
+          "form": "noon",
+          "modality": "R"
+        },
+        {
+          "id": "G42.noon",
+          "modality": "R",
+          "prerequisites": {
+            "G42.ampm": {
+              "id": "G42.ampm",
+              "modality": "R",
+              "prerequisites": {
+                "F05.say": {
+                  "id": "F05.say",
+                  "modality": "S",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    },
+                    "F05.teens": {
+                      "id": "F05.teens",
+                      "modality": "R",
+                      "prerequisites": {
+                        "F05.digits": {
+                          "id": "F05.digits",
+                          "modality": "R"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visible": {
+        "setting": "Записка на двери",
+        "instruction": "Прочитай сообщение и выбери его назначение и нужную деталь.",
+        "document": "The library is closed today. It opens tomorrow at noon.",
+        "controls": {
+          "options": {
+            "purpose": [
+              {
+                "id": "purpose-0",
+                "label": "Информация о временном закрытии"
+              },
+              {
+                "id": "purpose-1",
+                "label": "Объявление о цене"
+              },
+              {
+                "id": "purpose-2",
+                "label": "Приглашение на занятие"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "Сегодня в полдень"
+              },
+              {
+                "id": "detail-1",
+                "label": "Завтра в полночь"
+              },
+              {
+                "id": "detail-2",
+                "label": "Завтра в полдень"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "purpose": "purpose-0",
+          "detail": "detail-2"
+        },
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "purpose"
+          },
+          {
+            "modality": "R",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": false
+      },
+      "freshness": {
+        "sourcePath": "A213",
+        "sourceCandidate": "O07-A213-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G18.the, G21.pred, G04.itref, G23.s, G42.at, G42.noon; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
+    },
+    {
+      "id": "A213-07-REF-02",
+      "outcomeId": "A213",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A213-07-host-message",
+      "factKey": "A213-07-key-before-10",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-P09-001",
+          "form": "please",
+          "modality": "R"
+        },
+        {
+          "id": "L-R01-019",
+          "form": "bring",
+          "modality": "R"
+        },
+        {
+          "id": "L-P06-004",
+          "form": "your",
+          "modality": "R"
+        },
+        {
+          "id": "L-P04-004",
+          "form": "key",
+          "modality": "R"
+        },
+        {
+          "id": "L-U06-001",
+          "form": "to",
+          "modality": "R"
+        },
+        {
+          "id": "L-H01-002",
+          "form": "reception",
+          "modality": "R"
+        },
+        {
+          "id": "L-E09-010",
+          "form": "before",
+          "modality": "R"
+        },
+        {
+          "id": "L-P10-011",
+          "form": "ten",
+          "modality": "R"
+        },
+        {
+          "id": "L-P14-004",
+          "form": "AM",
+          "modality": "R"
+        },
+        {
+          "id": "G42.ampm",
+          "modality": "R",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "S",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visible": {
+        "setting": "Сообщение от хозяина",
+        "instruction": "Прочитай сообщение и выбери его назначение и нужную деталь.",
+        "document": "Please bring your key to reception before ten AM.",
+        "controls": {
+          "options": {
+            "purpose": [
+              {
+                "id": "purpose-0",
+                "label": "Сообщить номер комнаты"
+              },
+              {
+                "id": "purpose-1",
+                "label": "Просьба принести ключ"
+              },
+              {
+                "id": "purpose-2",
+                "label": "Объявление о новом адресе"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "До 10:00"
+              },
+              {
+                "id": "detail-1",
+                "label": "После 10:00"
+              },
+              {
+                "id": "detail-2",
+                "label": "До 22:00"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "purpose": "purpose-1",
+          "detail": "detail-0"
+        },
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "purpose"
+          },
+          {
+            "modality": "R",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": false
+      },
+      "freshness": {
+        "sourcePath": "A213",
+        "sourceCandidate": "O07-A213-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G34.positive, G02.your, G45.tofrom, G80.before, G42.ampm; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
+    },
+    {
+      "id": "A213-07-REF-03",
+      "outcomeId": "A213",
+      "band": "A2",
+      "chapter": 16,
+      "contextKey": "A213-07-club-board",
+      "factKey": "A213-07-class-wed",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "R"
+        },
+        {
+          "id": "L-U03-024",
+          "form": "class",
+          "modality": "R"
+        },
+        {
+          "id": "L-A01-007",
+          "form": "is",
+          "modality": "R"
+        },
+        {
+          "id": "L-C03-004",
+          "form": "on",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-003",
+          "form": "Wednesday",
+          "modality": "R"
+        },
+        {
+          "id": "L-A02-008",
+          "form": "not",
+          "modality": "R"
+        },
+        {
+          "id": "L-C01-001",
+          "form": "Monday",
+          "modality": "R"
+        }
+      ],
+      "visible": {
+        "setting": "Объявление в клубе",
+        "instruction": "Прочитай сообщение и выбери его назначение и нужную деталь.",
+        "document": "The class is on Wednesday, not Monday.",
+        "controls": {
+          "options": {
+            "purpose": [
+              {
+                "id": "purpose-0",
+                "label": "Изменение цены занятия"
+              },
+              {
+                "id": "purpose-1",
+                "label": "Место занятия"
+              },
+              {
+                "id": "purpose-2",
+                "label": "Уточнение дня занятия"
+              }
+            ],
+            "detail": [
+              {
+                "id": "detail-0",
+                "label": "Понедельник"
+              },
+              {
+                "id": "detail-1",
+                "label": "Среда"
+              },
+              {
+                "id": "detail-2",
+                "label": "Вторник"
+              }
+            ]
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "answers": {
+          "purpose": "purpose-2",
+          "detail": "detail-1"
+        },
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "purpose"
+          },
+          {
+            "modality": "R",
+            "slot": "detail"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualPresentation": true,
+        "firstCommittedSelection": true,
+        "noOtherChannelCredit": true,
+        "transcriptForbidden": false
+      },
+      "freshness": {
+        "sourcePath": "A213",
+        "sourceCandidate": "O07-A213-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Ревизия существующего кандидата. Смысл и деталь проверяются отдельно; время однозначно задано AM/PM или noon, исправлены неоднозначности. Рецептивные поверхностные конструкции G18.the, G43.on, G10.is; продуктивные S/W микроцели не превращаются в барьер R/L, не засчитываются. Словоформы указаны явно."
     }
   ]
 }
