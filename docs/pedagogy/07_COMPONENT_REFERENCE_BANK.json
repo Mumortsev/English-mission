@@ -1,6 +1,6 @@
 {
-  "version": "0.36",
-  "policy": "Existing component cases only. Semantic keys explicitly authored; no generic exact-English-match test. Separate source modality, real observations, delayed transfer and no O or lexical/grammar credit. Does not approve the rest of the 113 components.",
+  "version": "0.37",
+  "policy": "Existing component cases only. Semantic keys explicitly authored; no generic exact-English-match test. Separate source modality, real observations, delayed transfer and no O or lexical/grammar credit. All 113 existing component reference groups are authored; final review and CI are required before acceptance.",
   "sourceBlob": "14abc354385e7a7bbc441f82ca77f8a8207c1a92",
   "groups": [
     {
@@ -5777,7 +5777,7 @@
         },
         {
           "id": "C07-C042-detail-V2-3",
-          "role": "Вчерашний утренний звонок: установи время.",
+          "role": "Ты уточняешь вчерашнее расписание телефонных переговоров. Определи время звонка собеседника.",
           "expected": {
             "fact": "11:00"
           },
