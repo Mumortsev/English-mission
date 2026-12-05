@@ -89,6 +89,56 @@ function visitScc(k){indices.set(k,serial);low.set(k,serial++);stack.push(k);onS
 for(const k of graph.keys())if(!indices.has(k))visitScc(k);
 const terminalClusters=scc.filter(a=>{const set=new Set(a);return a.every(k=>[...graph.get(k)].every(d=>set.has(d)));});
 const rootDiagnostics={unresolvedTargets:unresolvedKeys.size,terminalClusters:terminalClusters.map(a=>({size:a.length,keys:a.slice(0,40),groups:missingGroups.filter(g=>a.includes(g.key)).slice(0,8).map(g=>({key:g.key,catalog:g.catalog,missing:g.missing.slice(0,16)}))})).sort((a,b)=>b.size-a.size).slice(0,45),allTerminalKeys:terminalClusters.map(a=>a),missingExactReferences:missing.filter(x=>!x.hasDirectReference).map(x=>x.key),coreLate:coreLate.slice(0,30),readyButRejected:missingGroups.filter(g=>!g.missing.length).slice(0,15)};
-const report={version:'0.84',scope:'all_catalog_author_design_audit_not_final_semantic_acceptance',sourcePositions:allPositions.size,sourceDispositions:dispositions,canonicalSenseObligations:canonical.size,grammarObligations:grammarTargets.size,exactIndependentReferenceTargets:directKeys.size,executableReferenceCases:ids.size,catalogCounts,contextualRolePositions:contextRoles.length,reviewedContextualRolePositions:contextRoles.length-pending.length,remainingContextualRolePositions:pending.length,remainingUsedContextualRolePositions:pending.filter(x=>x.usedAsPrerequisite).length,excludedRolePositions:excluded.length,roleSummary,coreReachableTargets:core.known.size,allReachableTargets:full.known.size,unreachableReferenceGroups:missingGroups.length,missingDependencyIdentities:missing.length,missingDependencyIdentitiesWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).length,operational,dependencyErrors:depErrors.length,coreLate:coreLate.length,semanticFindings:semanticFindings.length,lexicalDependencyReferences:lexicalReferences,roleEvidenceIsNotAdditionalLearnerCredit:true,independentSemanticAcceptance:false,stageAccepted:false};
+
+/* Replay an entire synthetic curriculum from an empty 06 profile. Unlike reach(),
+   this path never sets skills or seeds prerequisites. Each fact must be graded by its
+   own reference adapter, then the original 06 event reducer derives the status. */
+function inputFor(t,catalog){
+ const k=t.evaluator,d=t.delivery??{},answer=k.expected??k.exactForm,rec=t.id+':recording';
+ return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',stimulusDisplayed:true,readingDisplayed:true,stimulusId:d.stimulusId,firstCommitted:true,actualAction:true,audioPlayed:true,responseAfterAudio:true,actualTyping:true,text:answer,selected:catalog==='grammar'?answer:k.choiceId,matches:k.orderedMatch,recordedSpeech:true,calibratedVerifier:true,verified:true,semantic:'correct',targetForm:'correct',recordingId:rec,verifierRecordingId:rec,verifierTaskId:t.id,transcript:answer,deliveredProsody:k.prosody,verifiedSpeechAct:k.speechAct,verifiedProsody:k.prosody,repairIntentVerified:true,maskedInput:true,repairInitiated:true,followupAfterRepair:true,followupStimulusId:t.id+':followup',fragmentIds:d.fragmentIds,fragmentsObserved:true,actualExchange:true,responseTo:d.responseTo,consequenceId:d.consequenceId,...(k.pronunciation?{pronunciationVerified:true,targetPronunciation:k.pronunciation.ipa,audioPronunciation:k.pronunciation.ipa}:{})};
+}
+function actualReplay(optionalB1){
+ const banks=new Map(bankList),events=[],selected=new Map(),failures=[],initial=now,capacity={...cap,optionalB1};
+ let p=model.profileAt([],initial),at=initial,waves=0;
+ const permitted=groups.filter(g=>optionalB1||g.scope!=='optional');
+ const targetKeys=new Set(permitted.map(g=>g.key));
+ function grade(t,catalog,when){
+  const event=banks.get(catalog).grade(t.id,inputFor(t,catalog),{id:'cross:'+t.id+':'+when,attemptId:'cross:'+t.id+':'+when,at:when},p,capacity,t.chapter);
+  if(!event||model.classify(event)!=='correct'){failures.push({catalog,id:t.id,phase:t.phase,classification:event?model.classify(event):'rejected'});return null;}return event;
+ }
+ for(let chapter=0;chapter<=(optionalB1?17:16);chapter++){
+  while(true){
+   const ready=new Map();
+   for(const g of permitted){if(selected.has(g.key)||ready.has(g.key))continue;const a=g.a.filter(x=>x.t.phase==='independent');
+    if(a.length===2&&a.every(x=>x.t.chapter<=chapter&&model.taskReady(x.t,p,at,capacity)))ready.set(g.key,g);
+   }
+   if(!ready.size)break;waves++;
+   const before=events.length;
+   for(const [key,g] of ready){at++;const a=g.a.filter(x=>x.t.phase==='independent'),es=a.map(x=>grade(x.t,g.catalog,at));if(es.every(Boolean)){events.push(...es);selected.set(key,{g,at});}}
+   if(events.length===before)break;
+   p=model.profileAt(events,at);
+   for(const key of ready.keys())if(selected.has(key)&&p.skills[key]?.status!=='independent')failures.push({key,phase:'initial',status:p.skills[key]?.status??'absent'});
+   if(failures.length)break;
+  }
+  if(failures.length)break;
+ }
+ const independent=[...targetKeys].filter(k=>p.skills[k]?.status==='independent').length;
+ const reviewQueue=[...selected.values()].sort((a,b)=>a.at-b.at);let reviewed=0,pendingEvents=0;
+ if(independent===targetKeys.size&&!failures.length){
+  for(const entry of reviewQueue){
+   const {g}=entry,t=g.a.find(x=>x.t.phase==='review').t,when=p.skills[g.key]?.dueAt;
+   if(!Number.isFinite(when)||when-entry.at<DAY){failures.push({key:g.key,phase:'review',reason:'invalid due time'});break;}
+   if(pendingEvents&&(pendingEvents>=128||!model.taskReady(t,p,when,capacity))){p=model.profileAt(events,when);pendingEvents=0;}
+   // Refresh if any previously due prerequisites were reviewed in this batch.
+   const event=grade(t,g.catalog,when);if(!event)break;
+   events.push(event);pendingEvents++;reviewed++;
+  }
+  if(events.length)p=model.profileAt(events,events.at(-1).at);
+ }
+ const retained=[...targetKeys].filter(k=>p.skills[k]?.status==='retained').length;
+ return {optionalB1,targets:targetKeys.size,independent,reviewed,retained,waves,events:events.length,failures:failures.slice(0,20),remaining:[...targetKeys].filter(k=>!selected.has(k)).slice(0,20),noSeededPrerequisites:true};
+}
+const replay=missingGroups.length===0&&operational.every(x=>x.inaccessible===0)?[actualReplay(false),actualReplay(true)]:[];
+const report={version:'0.85',scope:'all_catalog_author_design_audit_not_final_semantic_acceptance',sourcePositions:allPositions.size,sourceDispositions:dispositions,canonicalSenseObligations:canonical.size,grammarObligations:grammarTargets.size,exactIndependentReferenceTargets:directKeys.size,executableReferenceCases:ids.size,catalogCounts,contextualRolePositions:contextRoles.length,reviewedContextualRolePositions:contextRoles.length-pending.length,remainingContextualRolePositions:pending.length,remainingUsedContextualRolePositions:pending.filter(x=>x.usedAsPrerequisite).length,excludedRolePositions:excluded.length,roleSummary,actualEmptyProfileReplay:replay,coreReachableTargets:core.known.size,allReachableTargets:full.known.size,unreachableReferenceGroups:missingGroups.length,missingDependencyIdentities:missing.length,missingDependencyIdentitiesWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).length,operational,dependencyErrors:depErrors.length,coreLate:coreLate.length,semanticFindings:semanticFindings.length,lexicalDependencyReferences:lexicalReferences,roleEvidenceIsNotAdditionalLearnerCredit:true,independentSemanticAcceptance:false,stageAccepted:false};
 const details={report,coreByChapter:core.byChapter,fullByChapter:full.byChapter,missingDependencies:missing,unreachableGroups:missingGroups,remainingContextualRoles:pending,excludedContextualRoles:excluded,dependencyErrors:depErrors,coreLate,semanticFindings};
 console.log(JSON.stringify(process.argv.includes('--details')?details:{...report,topMissingDependencies:missing.slice(0,20),topMissingWithoutDirectReference:missing.filter(x=>!x.hasDirectReference).slice(0,25),rootDiagnostics},null,2));
