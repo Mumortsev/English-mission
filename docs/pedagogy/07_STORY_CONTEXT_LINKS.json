@@ -1,0 +1,2611 @@
+{
+  "version": "0.44",
+  "scope": "Supported contextual application in existing story only, no new mandatory action, no independent credit; introduction position and original channel/form requirements unchanged.",
+  "source": "07_STORY_INTEGRATION.json + 07_CAMPAIGN_MAP.json",
+  "policy": "Use the indicated existing step as a context for supported preparation or review when needed. Never require every listed word in one scene, never infer evidence, never teach a later form early. A09 and 06 remain authoritative; unlinked targets retain original source context pending individual review.",
+  "counts": {
+    "sourceContextOnlyLexical": 664,
+    "linked": 389,
+    "pending": 275,
+    "groups": 72
+  },
+  "groups": [
+    {
+      "sourceContext": "0-ticket",
+      "sourceGroup": "P02",
+      "episode": "CH00-E1",
+      "step": "S-TKT-02",
+      "cue": "Кнопки выбора и время отправления на вымышленном авиасайте.",
+      "targets": [
+        {
+          "key": "L-P02-003",
+          "headword": "book now",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P02-004",
+          "headword": "departure",
+          "introductionEpisode": "CH00-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-ticket",
+      "sourceGroup": "P03",
+      "episode": "CH00-E1",
+      "step": "S-TKT-01",
+      "cue": "Поля маршрута, имени и контакта, навигация и подтверждение в той же анкете.",
+      "targets": [
+        {
+          "key": "L-P03-001",
+          "headword": "from",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-002",
+          "headword": "to",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-003",
+          "headword": "destination",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-004",
+          "headword": "first name",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-005",
+          "headword": "surname",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-006",
+          "headword": "email",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-007",
+          "headword": "continue",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-008",
+          "headword": "back",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-009",
+          "headword": "confirm",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-010",
+          "headword": "cancel",
+          "introductionEpisode": "CH00-E1"
+        },
+        {
+          "key": "L-P03-012",
+          "headword": "total",
+          "introductionEpisode": "CH00-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-pack",
+      "sourceGroup": "P04",
+      "episode": "CH00-E2",
+      "step": "S-PKG-01",
+      "cue": "Книга среди вещей героя.",
+      "targets": [
+        {
+          "key": "L-P04-005",
+          "headword": "book",
+          "introductionEpisode": "CH00-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-pack",
+      "sourceGroup": "P05",
+      "episode": "CH00-E2",
+      "step": "S-PKG-01",
+      "cue": "Предметы на экране чемодана, без требования выбрать каждый.",
+      "targets": [
+        {
+          "key": "L-P05-002",
+          "headword": "wallet",
+          "introductionEpisode": "CH00-E2"
+        },
+        {
+          "key": "L-P05-003",
+          "headword": "charger",
+          "introductionEpisode": "CH00-E2"
+        },
+        {
+          "key": "L-P05-004",
+          "headword": "shirt",
+          "introductionEpisode": "CH00-E2"
+        },
+        {
+          "key": "L-P05-005",
+          "headword": "T-shirt",
+          "introductionEpisode": "CH00-E2"
+        },
+        {
+          "key": "L-P05-006",
+          "headword": "toothbrush",
+          "introductionEpisode": "CH00-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-intro",
+      "sourceGroup": "P09",
+      "episode": "CH01-E1",
+      "step": "S-DIG-02",
+      "cue": "Формулы вежливости при сверке контакта.",
+      "targets": [
+        {
+          "key": "L-P09-003",
+          "headword": "sorry",
+          "introductionEpisode": "CH01-E1"
+        },
+        {
+          "key": "L-P09-004",
+          "headword": "goodbye",
+          "introductionEpisode": "CH01-E1"
+        },
+        {
+          "key": "L-P09-006",
+          "headword": "thanks",
+          "introductionEpisode": "CH01-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-time",
+      "sourceGroup": "P11",
+      "episode": "CH01-E2",
+      "step": "S-TIM-01",
+      "cue": "Цифры и обозначения времени на плане поездки; изученные значения с опорой.",
+      "targets": [
+        {
+          "key": "L-P11-001",
+          "headword": "eleven",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P11-006",
+          "headword": "sixteen",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P11-009",
+          "headword": "nineteen",
+          "introductionEpisode": "CH01-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-time",
+      "sourceGroup": "P12",
+      "episode": "CH01-E2",
+      "step": "S-TIM-01",
+      "cue": "Цифры и обозначения времени на плане поездки; изученные значения с опорой.",
+      "targets": [
+        {
+          "key": "L-P12-004",
+          "headword": "sixty",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P12-005",
+          "headword": "seventy",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P12-006",
+          "headword": "eighty",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P12-007",
+          "headword": "ninety",
+          "introductionEpisode": "CH01-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-time",
+      "sourceGroup": "P13",
+      "episode": "CH01-E2",
+      "step": "S-TIM-01",
+      "cue": "Цифры и обозначения времени на плане поездки; изученные значения с опорой.",
+      "targets": [
+        {
+          "key": "L-P13-002",
+          "headword": "thousand",
+          "introductionEpisode": "CH01-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "0-time",
+      "sourceGroup": "P14",
+      "episode": "CH01-E2",
+      "step": "S-TIM-01",
+      "cue": "Цифры и обозначения времени на плане поездки; изученные значения с опорой.",
+      "targets": [
+        {
+          "key": "L-P14-002",
+          "headword": "boarding time",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P14-004",
+          "headword": "AM",
+          "introductionEpisode": "CH01-E2"
+        },
+        {
+          "key": "L-P14-005",
+          "headword": "PM",
+          "introductionEpisode": "CH01-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A02",
+      "episode": "CH02-E1",
+      "step": "S-PKG-03",
+      "cue": "Указание на близкие и удалённые вещи при завершении сборов.",
+      "targets": [
+        {
+          "key": "L-A02-002",
+          "headword": "that",
+          "introductionEpisode": "CH02-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A02",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Указание на несколько документов на стойке.",
+      "targets": [
+        {
+          "key": "L-A02-004",
+          "headword": "those",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A01",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Общение у стойки: вымышленные пассажиры, документы, вещи, вопросы и местоположение.",
+      "targets": [
+        {
+          "key": "L-A01-006",
+          "headword": "they",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A03",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Общение у стойки: вымышленные пассажиры, документы, вещи, вопросы и местоположение.",
+      "targets": [
+        {
+          "key": "L-A03-003",
+          "headword": "who",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A03-005",
+          "headword": "why",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A03-006",
+          "headword": "how",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A03-007",
+          "headword": "which",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A03-008",
+          "headword": "from",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A04",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Общение у стойки: вымышленные пассажиры, документы, вещи, вопросы и местоположение.",
+      "targets": [
+        {
+          "key": "L-A04-005",
+          "headword": "seat",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A04-008",
+          "headword": "terminal",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A04-010",
+          "headword": "luggage",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A04-011",
+          "headword": "hour",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A06",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Общение у стойки: вымышленные пассажиры, документы, вещи, вопросы и местоположение.",
+      "targets": [
+        {
+          "key": "L-A06-004",
+          "headword": "under",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A06-005",
+          "headword": "there",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A06-008",
+          "headword": "its",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A06-009",
+          "headword": "our",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A06-010",
+          "headword": "their",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A07",
+      "episode": "CH02-E2",
+      "step": "S-AIR-02",
+      "cue": "Общение у стойки: вымышленные пассажиры, документы, вещи, вопросы и местоположение.",
+      "targets": [
+        {
+          "key": "L-A07-003",
+          "headword": "him",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A07-004",
+          "headword": "her",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A07-007",
+          "headword": "them",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A05",
+      "episode": "CH02-E3",
+      "step": "S-AIR-05",
+      "cue": "Табло рейсов и изменение выхода, значения статусов с опорой.",
+      "targets": [
+        {
+          "key": "L-A05-003",
+          "headword": "arrivals",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A05-004",
+          "headword": "departures",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A05-007",
+          "headword": "delayed",
+          "introductionEpisode": "CH02-E2"
+        },
+        {
+          "key": "L-A05-008",
+          "headword": "boarding",
+          "introductionEpisode": "CH02-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A08",
+      "episode": "CH03-E1",
+      "step": "S-TAX-02",
+      "cue": "Уточнение непонятной реплики и переспрос при сообщении адреса.",
+      "targets": [
+        {
+          "key": "L-A08-008",
+          "headword": "I don't understand",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-A08-009",
+          "headword": "Please repeat",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-A08-010",
+          "headword": "More slowly, please",
+          "introductionEpisode": "CH03-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A08",
+      "episode": "CH04-E2",
+      "step": "S-HOT-03",
+      "cue": "Обозначение наличия удобств в гостинице.",
+      "targets": [
+        {
+          "key": "L-A08-006",
+          "headword": "there are",
+          "introductionEpisode": "CH03-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "A08",
+      "episode": "CH09-E1",
+      "step": "S-SOC-01",
+      "cue": "Вежливая реакция при знакомстве.",
+      "targets": [
+        {
+          "key": "L-A08-011",
+          "headword": "Nice to meet you",
+          "introductionEpisode": "CH03-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "1-airport",
+      "sourceGroup": "K01",
+      "episode": "CH09-E1",
+      "step": "S-SOC-01",
+      "cue": "Знакомство и сведения о человеке, стране, занятии; уточнение имени.",
+      "targets": [
+        {
+          "key": "L-K01-001",
+          "headword": "country",
+          "introductionEpisode": "CH05-E1"
+        },
+        {
+          "key": "L-K01-004",
+          "headword": "friend",
+          "introductionEpisode": "CH05-E1"
+        },
+        {
+          "key": "L-K01-005",
+          "headword": "neighbour",
+          "introductionEpisode": "CH05-E1"
+        },
+        {
+          "key": "L-K01-006",
+          "headword": "student",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K01-007",
+          "headword": "teacher",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K01-009",
+          "headword": "spell",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K01-010",
+          "headword": "welcome",
+          "introductionEpisode": "CH06-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "2-taxi",
+      "sourceGroup": "T01",
+      "episode": "CH03-E2",
+      "step": "S-TAX-04",
+      "cue": "Вымышленная поездка, её стоимость, номер, карта и способ оплаты.",
+      "targets": [
+        {
+          "key": "L-T01-001",
+          "headword": "car",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-002",
+          "headword": "ride",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-003",
+          "headword": "fare",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-004",
+          "headword": "map",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-005",
+          "headword": "number",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-006",
+          "headword": "pound",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-008",
+          "headword": "euro",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-009",
+          "headword": "cent",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-010",
+          "headword": "penny",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-012",
+          "headword": "change",
+          "introductionEpisode": "CH03-E1"
+        },
+        {
+          "key": "L-T01-016",
+          "headword": "by card",
+          "introductionEpisode": "CH03-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "3-hotel",
+      "sourceGroup": "H01",
+      "episode": "CH04-E1",
+      "step": "S-HOT-01",
+      "cue": "Бронь, стойка, сотрудник, гость, номер и заселение.",
+      "targets": [
+        {
+          "key": "L-H01-001",
+          "headword": "reservation",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-002",
+          "headword": "reception",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-003",
+          "headword": "receptionist",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-004",
+          "headword": "guest",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-005",
+          "headword": "room number",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-018",
+          "headword": "check in",
+          "introductionEpisode": "CH03-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "3-hotel",
+      "sourceGroup": "H01",
+      "episode": "CH04-E2",
+      "step": "S-HOT-03",
+      "cue": "Наличие, состояние и стоимость удобств; различать два смысла free.",
+      "targets": [
+        {
+          "key": "L-H01-008",
+          "headword": "hot water",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-010",
+          "headword": "clean",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-013",
+          "headword": "free",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-014",
+          "headword": "free",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-015",
+          "headword": "full",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-H01-016",
+          "headword": "empty",
+          "introductionEpisode": "CH03-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "3-hotel",
+      "sourceGroup": "K04",
+      "episode": "CH12-E3",
+      "step": "S-TAX-08",
+      "cue": "Личные мелкие вещи при сообщении о потерянном предмете.",
+      "targets": [
+        {
+          "key": "L-K04-002",
+          "headword": "pen",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K04-003",
+          "headword": "notebook",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K04-004",
+          "headword": "glasses",
+          "introductionEpisode": "CH06-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "3-hotel",
+      "sourceGroup": "K04",
+      "episode": "CH09-E2",
+      "step": "S-HOM-01",
+      "cue": "Осмотр ванной, душа и кухни в жилье.",
+      "targets": [
+        {
+          "key": "L-K04-011",
+          "headword": "bathroom",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K04-012",
+          "headword": "shower",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K04-014",
+          "headword": "kitchen",
+          "introductionEpisode": "CH06-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "R01",
+      "episode": "CH05-E1",
+      "step": "S-CAF-02",
+      "cue": "Меню, выбор блюда, порция, продукты и описание еды.",
+      "targets": [
+        {
+          "key": "L-R01-001",
+          "headword": "restaurant",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-002",
+          "headword": "café",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-003",
+          "headword": "waiter",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-004",
+          "headword": "order",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-006",
+          "headword": "dish",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-007",
+          "headword": "portion",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-009",
+          "headword": "orange",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-010",
+          "headword": "potato",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-011",
+          "headword": "tomato",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-012",
+          "headword": "salt",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-013",
+          "headword": "sugar",
+          "introductionEpisode": "CH03-E2"
+        },
+        {
+          "key": "L-R01-018",
+          "headword": "choose",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R01-019",
+          "headword": "bring",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R01-020",
+          "headword": "delicious",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R01-022",
+          "headword": "fresh",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "R02",
+      "episode": "CH05-E2",
+      "step": "S-CAF-05",
+      "cue": "Запрос счёта и количества/стоимости с различением счётных и несчётных объектов.",
+      "targets": [
+        {
+          "key": "L-R02-004",
+          "headword": "any",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R02-006",
+          "headword": "how many",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R02-007",
+          "headword": "how much",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-R02-009",
+          "headword": "The bill, please",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "K05",
+      "episode": "CH13-E3",
+      "step": "S-SHP-06",
+      "cue": "Список покупок с едой и напитками.",
+      "targets": [
+        {
+          "key": "L-K05-005",
+          "headword": "juice",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-006",
+          "headword": "bread",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-008",
+          "headword": "egg",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-009",
+          "headword": "cheese",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-010",
+          "headword": "meat",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-011",
+          "headword": "fish",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-012",
+          "headword": "chicken",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-013",
+          "headword": "fruit",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-014",
+          "headword": "vegetables",
+          "introductionEpisode": "CH07-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "K05",
+      "episode": "CH13-E1",
+      "step": "S-CAF-07",
+      "cue": "Меню, время приёма пищи и обсуждение замены.",
+      "targets": [
+        {
+          "key": "L-K05-019",
+          "headword": "breakfast",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-020",
+          "headword": "lunch",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-021",
+          "headword": "dinner",
+          "introductionEpisode": "CH07-E1"
+        },
+        {
+          "key": "L-K05-022",
+          "headword": "menu",
+          "introductionEpisode": "CH07-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "K05",
+      "episode": "CH13-E1",
+      "step": "S-CAF-08",
+      "cue": "Счёт только за состоявшийся заказ.",
+      "targets": [
+        {
+          "key": "L-K05-023",
+          "headword": "bill",
+          "introductionEpisode": "CH07-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food",
+      "sourceGroup": "Z02",
+      "episode": "CH13-E3",
+      "step": "S-SHP-06",
+      "cue": "Еда в списке покупок.",
+      "targets": [
+        {
+          "key": "L-Z02-007",
+          "headword": "food",
+          "introductionEpisode": "CH09-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "5-directions",
+      "sourceGroup": "D01",
+      "episode": "CH06-E1",
+      "step": "S-CTY-02",
+      "cue": "Перекрёсток, светофор, положение и следование маршруту.",
+      "targets": [
+        {
+          "key": "L-D01-001",
+          "headword": "crossing",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D01-002",
+          "headword": "traffic light",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D01-003",
+          "headword": "behind",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D01-004",
+          "headword": "across from",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D01-006",
+          "headword": "cross",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D01-007",
+          "headword": "follow",
+          "introductionEpisode": "CH04-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "5-directions",
+      "sourceGroup": "D01",
+      "episode": "CH06-E2",
+      "step": "S-CTY-05",
+      "cue": "Посадка в транспорт.",
+      "targets": [
+        {
+          "key": "L-D01-009",
+          "headword": "get on",
+          "introductionEpisode": "CH04-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "5-directions",
+      "sourceGroup": "D02",
+      "episode": "CH06-E1",
+      "step": "S-CTY-03",
+      "cue": "Городские указатели и знаки на существующей карте.",
+      "targets": [
+        {
+          "key": "L-D02-001",
+          "headword": "entrance",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D02-002",
+          "headword": "no entry",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D02-003",
+          "headword": "one way",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D02-004",
+          "headword": "out of service",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D02-005",
+          "headword": "information",
+          "introductionEpisode": "CH04-E1"
+        },
+        {
+          "key": "L-D02-006",
+          "headword": "toilets",
+          "introductionEpisode": "CH04-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "5-directions",
+      "sourceGroup": "K07",
+      "episode": "CH13-E2",
+      "step": "S-CTY-07",
+      "cue": "Ориентиры и пространственные отношения на карте обхода.",
+      "targets": [
+        {
+          "key": "L-K07-005",
+          "headword": "bus stop",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-006",
+          "headword": "platform",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-009",
+          "headword": "bridge",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-010",
+          "headword": "corner",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-013",
+          "headword": "hospital",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-016",
+          "headword": "library",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-017",
+          "headword": "museum",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-018",
+          "headword": "park",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-021",
+          "headword": "near",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-023",
+          "headword": "opposite",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-024",
+          "headword": "between",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K07-025",
+          "headword": "in front of",
+          "introductionEpisode": "CH07-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "S01",
+      "episode": "CH07-E1",
+      "step": "S-SHP-02",
+      "cue": "Цвета, длина, пары, одежда и варианты покупки.",
+      "targets": [
+        {
+          "key": "L-S01-003",
+          "headword": "green",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-004",
+          "headword": "white",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-005",
+          "headword": "black",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-006",
+          "headword": "grey",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-007",
+          "headword": "brown",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-008",
+          "headword": "yellow",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-009",
+          "headword": "long",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-010",
+          "headword": "short",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-011",
+          "headword": "pair",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-012",
+          "headword": "jeans",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "S01",
+      "episode": "CH07-E2",
+      "step": "S-SHP-03",
+      "cue": "Покупатель, примерочная, размер и посадка.",
+      "targets": [
+        {
+          "key": "L-S01-013",
+          "headword": "customer",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-014",
+          "headword": "changing room",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-017",
+          "headword": "fit",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "S01",
+      "episode": "CH07-E2",
+      "step": "S-SHP-04",
+      "cue": "Цена со скидкой и действие продавца.",
+      "targets": [
+        {
+          "key": "L-S01-015",
+          "headword": "discount",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-S01-018",
+          "headword": "sell",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "K08",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Альтернативный товар: одежда, размер, цвет и сравнительная оценка.",
+      "targets": [
+        {
+          "key": "L-K08-003",
+          "headword": "shoes",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-004",
+          "headword": "trousers",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-005",
+          "headword": "size",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-006",
+          "headword": "colour",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-017",
+          "headword": "old",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-018",
+          "headword": "good",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-019",
+          "headword": "bad",
+          "introductionEpisode": "CH08-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "K08",
+      "episode": "CH13-E3",
+      "step": "S-SHP-08",
+      "cue": "Наличные, карта, чек и состояние обслуживания при исправлении покупки.",
+      "targets": [
+        {
+          "key": "L-K08-007",
+          "headword": "cash",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-008",
+          "headword": "card",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-009",
+          "headword": "receipt",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-015",
+          "headword": "busy",
+          "introductionEpisode": "CH08-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "K08",
+      "episode": "CH13-E1",
+      "step": "S-CAF-07",
+      "cue": "Потребность в еде или питье при выборе замены.",
+      "targets": [
+        {
+          "key": "L-K08-022",
+          "headword": "hungry",
+          "introductionEpisode": "CH08-E2"
+        },
+        {
+          "key": "L-K08-023",
+          "headword": "thirsty",
+          "introductionEpisode": "CH08-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping",
+      "sourceGroup": "Z02",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Сравнение альтернатив.",
+      "targets": [
+        {
+          "key": "L-Z02-010",
+          "headword": "better",
+          "introductionEpisode": "CH09-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "7-pharmacy",
+      "sourceGroup": "M01",
+      "episode": "CH08-E1",
+      "step": "S-MED-01",
+      "cue": "Вымышленный симптом и самочувствие, без диагноза или рекомендации.",
+      "targets": [
+        {
+          "key": "L-M01-002",
+          "headword": "toothache",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-003",
+          "headword": "cough",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-004",
+          "headword": "cold",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-005",
+          "headword": "pain",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-007",
+          "headword": "back pain",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-011",
+          "headword": "temperature",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-014",
+          "headword": "sick",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-015",
+          "headword": "dizzy",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "7-pharmacy",
+      "sourceGroup": "M01",
+      "episode": "CH08-E1",
+      "step": "S-MED-02",
+      "cue": "Название учебного предмета и роль сотрудника, без назначения лечения.",
+      "targets": [
+        {
+          "key": "L-M01-006",
+          "headword": "medicine",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-009",
+          "headword": "tablet",
+          "introductionEpisode": "CH04-E2"
+        },
+        {
+          "key": "L-M01-010",
+          "headword": "pharmacist",
+          "introductionEpisode": "CH04-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "7-pharmacy",
+      "sourceGroup": "M02",
+      "episode": "CH08-E2",
+      "step": "S-MED-03",
+      "cue": "Учебная предупреждающая надпись на вымышленной упаковке.",
+      "targets": [
+        {
+          "key": "L-M02-003",
+          "headword": "Keep out of reach of children",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "8-social",
+      "sourceGroup": "K03",
+      "episode": "CH09-E1",
+      "step": "S-SOC-02",
+      "cue": "Семья и отношения в представлении вымышленных персонажей.",
+      "targets": [
+        {
+          "key": "L-K03-001",
+          "headword": "mother",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-002",
+          "headword": "father",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-003",
+          "headword": "parent",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-007",
+          "headword": "son",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-008",
+          "headword": "daughter",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-009",
+          "headword": "husband",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-010",
+          "headword": "wife",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-011",
+          "headword": "family",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-012",
+          "headword": "person",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-013",
+          "headword": "people",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-014",
+          "headword": "woman",
+          "introductionEpisode": "CH06-E1"
+        },
+        {
+          "key": "L-K03-015",
+          "headword": "man",
+          "introductionEpisode": "CH06-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "8-social",
+      "sourceGroup": "K09",
+      "episode": "CH09-E1",
+      "step": "S-SOC-05",
+      "cue": "Распорядок, интересы и повседневные занятия.",
+      "targets": [
+        {
+          "key": "L-K09-006",
+          "headword": "study",
+          "introductionEpisode": "CH05-E1"
+        },
+        {
+          "key": "L-K09-015",
+          "headword": "watch",
+          "introductionEpisode": "CH05-E1"
+        },
+        {
+          "key": "L-K09-007",
+          "headword": "learn",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-009",
+          "headword": "write",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-010",
+          "headword": "speak",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-013",
+          "headword": "swim",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-014",
+          "headword": "cook",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-016",
+          "headword": "play",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-017",
+          "headword": "visit",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-019",
+          "headword": "travel",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-020",
+          "headword": "arrive",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-022",
+          "headword": "sleep",
+          "introductionEpisode": "CH08-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "8-social",
+      "sourceGroup": "K09",
+      "episode": "CH10-E1",
+      "step": "S-WRK-01",
+      "cue": "Профессии и занятие при знакомстве с коллегой.",
+      "targets": [
+        {
+          "key": "L-K09-002",
+          "headword": "job",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-004",
+          "headword": "driver",
+          "introductionEpisode": "CH08-E1"
+        },
+        {
+          "key": "L-K09-005",
+          "headword": "nurse",
+          "introductionEpisode": "CH08-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "C01",
+      "episode": "CH11-E3",
+      "step": "S-TIM-04",
+      "cue": "Календарь существующего самостоятельного дня.",
+      "targets": [
+        {
+          "key": "L-C01-003",
+          "headword": "Wednesday",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C01-004",
+          "headword": "Thursday",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C01-006",
+          "headword": "Saturday",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "C02",
+      "episode": "CH11-E3",
+      "step": "S-TIM-04",
+      "cue": "Календарь существующего самостоятельного дня.",
+      "targets": [
+        {
+          "key": "L-C02-001",
+          "headword": "January",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-002",
+          "headword": "February",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-003",
+          "headword": "March",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-004",
+          "headword": "April",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-007",
+          "headword": "July",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-008",
+          "headword": "August",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-009",
+          "headword": "September",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-010",
+          "headword": "October",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-011",
+          "headword": "November",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C02-012",
+          "headword": "December",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "C03",
+      "episode": "CH11-E3",
+      "step": "S-TIM-03",
+      "cue": "Чтение часов и настройка будильника.",
+      "targets": [
+        {
+          "key": "L-C03-001",
+          "headword": "half past",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-002",
+          "headword": "quarter",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "C03",
+      "episode": "CH11-E3",
+      "step": "S-TIM-04",
+      "cue": "Предлог даты и порядковые числительные календаря.",
+      "targets": [
+        {
+          "key": "L-C03-005",
+          "headword": "in",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-009",
+          "headword": "fourth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-011",
+          "headword": "sixth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-012",
+          "headword": "seventh",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-013",
+          "headword": "eighth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-014",
+          "headword": "ninth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-015",
+          "headword": "tenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-016",
+          "headword": "eleventh",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-017",
+          "headword": "twelfth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-018",
+          "headword": "thirteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-019",
+          "headword": "fourteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-020",
+          "headword": "fifteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-021",
+          "headword": "sixteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-022",
+          "headword": "seventeenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-023",
+          "headword": "eighteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-024",
+          "headword": "nineteenth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-025",
+          "headword": "twentieth",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-C03-026",
+          "headword": "thirtieth",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "K06",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "Периоды времени и частота в плане дня.",
+      "targets": [
+        {
+          "key": "L-K06-005",
+          "headword": "afternoon",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-006",
+          "headword": "evening",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-008",
+          "headword": "week",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-010",
+          "headword": "year",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-011",
+          "headword": "minute",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-012",
+          "headword": "early",
+          "introductionEpisode": "CH07-E2"
+        },
+        {
+          "key": "L-K06-016",
+          "headword": "sometimes",
+          "introductionEpisode": "CH07-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "K06",
+      "episode": "CH11-E3",
+      "step": "S-TIM-05",
+      "cue": "Цена и бюджет.",
+      "targets": [
+        {
+          "key": "L-K06-018",
+          "headword": "price",
+          "introductionEpisode": "CH07-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "cross-time",
+      "sourceGroup": "Z02",
+      "episode": "CH11-E3",
+      "step": "S-TIM-06",
+      "cue": "Частота действий в распорядке.",
+      "targets": [
+        {
+          "key": "L-Z02-008",
+          "headword": "never",
+          "introductionEpisode": "CH09-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "3-hotel-return",
+      "sourceGroup": "E01",
+      "episode": "CH12-E4",
+      "step": "S-HOT-06",
+      "cue": "Проблема брони/номера и варианты исправления в повторном визите.",
+      "targets": [
+        {
+          "key": "L-E01-005",
+          "headword": "check",
+          "introductionEpisode": "CH05-E2"
+        },
+        {
+          "key": "L-E01-002",
+          "headword": "change",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-007",
+          "headword": "cancel",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-008",
+          "headword": "move",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-010",
+          "headword": "mistake",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-011",
+          "headword": "noise",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-012",
+          "headword": "request",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-013",
+          "headword": "service",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-014",
+          "headword": "refund",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-015",
+          "headword": "replacement",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-016",
+          "headword": "booking",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-017",
+          "headword": "air conditioning",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E01-019",
+          "headword": "available",
+          "introductionEpisode": "CH12-E4"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food-return",
+      "sourceGroup": "E03",
+      "episode": "CH13-E1",
+      "step": "S-CAF-08",
+      "cue": "Правильность счёта и исправление.",
+      "targets": [
+        {
+          "key": "L-E03-013",
+          "headword": "right",
+          "introductionEpisode": "CH05-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "4-food-return",
+      "sourceGroup": "E03",
+      "episode": "CH13-E1",
+      "step": "S-CAF-06",
+      "cue": "Состав, ограничение, меню и безопасный вариант; неизвестный состав не разрешает заказ.",
+      "targets": [
+        {
+          "key": "L-E03-001",
+          "headword": "ingredient",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-002",
+          "headword": "allergy",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-004",
+          "headword": "meal",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-005",
+          "headword": "dessert",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-006",
+          "headword": "drink",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-007",
+          "headword": "option",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-008",
+          "headword": "vegetarian",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-009",
+          "headword": "vegan",
+          "introductionEpisode": "CH12-E4"
+        },
+        {
+          "key": "L-E03-011",
+          "headword": "allergic",
+          "introductionEpisode": "CH12-E4"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping-return",
+      "sourceGroup": "E04",
+      "episode": "CH13-E3",
+      "step": "S-SHP-05",
+      "cue": "Количество, альтернативные предметы.",
+      "targets": [
+        {
+          "key": "L-E04-002",
+          "headword": "ones",
+          "introductionEpisode": "CH12-E2"
+        },
+        {
+          "key": "L-E04-005",
+          "headword": "a lot of",
+          "introductionEpisode": "CH12-E2"
+        },
+        {
+          "key": "L-E04-006",
+          "headword": "too much",
+          "introductionEpisode": "CH12-E2"
+        },
+        {
+          "key": "L-E04-007",
+          "headword": "too many",
+          "introductionEpisode": "CH12-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "6-shopping-return",
+      "sourceGroup": "E04",
+      "episode": "CH13-E3",
+      "step": "S-SHP-08",
+      "cue": "Принадлежность вещей при исправлении покупки.",
+      "targets": [
+        {
+          "key": "L-E04-010",
+          "headword": "his",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E04-011",
+          "headword": "hers",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E04-012",
+          "headword": "ours",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E04-013",
+          "headword": "theirs",
+          "introductionEpisode": "CH13-E3"
+        }
+      ]
+    },
+    {
+      "sourceContext": "8-social-return",
+      "sourceGroup": "E08",
+      "episode": "CH14-E2",
+      "step": "S-SOC-07",
+      "cue": "Приглашение, предпочтение, согласие и память о договорённости.",
+      "targets": [
+        {
+          "key": "L-E08-001",
+          "headword": "love",
+          "introductionEpisode": "CH13-E2"
+        },
+        {
+          "key": "L-E08-003",
+          "headword": "invite",
+          "introductionEpisode": "CH13-E2"
+        },
+        {
+          "key": "L-E08-004",
+          "headword": "agree",
+          "introductionEpisode": "CH13-E2"
+        },
+        {
+          "key": "L-E08-006",
+          "headword": "remember",
+          "introductionEpisode": "CH13-E2"
+        },
+        {
+          "key": "L-E08-007",
+          "headword": "forget",
+          "introductionEpisode": "CH13-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "7-pharmacy-return",
+      "sourceGroup": "E05",
+      "episode": "CH14-E1",
+      "step": "S-MED-07",
+      "cue": "Распознавание значений на фиктивных этикетках; не инструкция к применению.",
+      "targets": [
+        {
+          "key": "L-E05-001",
+          "headword": "dose",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-002",
+          "headword": "side effects",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-003",
+          "headword": "prescription",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-004",
+          "headword": "expiry date",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-005",
+          "headword": "before meals",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-006",
+          "headword": "after meals",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-007",
+          "headword": "once a day",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-008",
+          "headword": "twice a day",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E05-009",
+          "headword": "for external use only",
+          "introductionEpisode": "CH13-E3"
+        }
+      ]
+    },
+    {
+      "sourceContext": "7-pharmacy-return",
+      "sourceGroup": "E06",
+      "episode": "CH14-E1",
+      "step": "S-MED-08",
+      "cue": "Уточнение смысла симптома и обращения к специалисту, без медицинского действия.",
+      "targets": [
+        {
+          "key": "L-E06-001",
+          "headword": "hurt",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-002",
+          "headword": "feel",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-005",
+          "headword": "take",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-006",
+          "headword": "symptom",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-007",
+          "headword": "doctor",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-008",
+          "headword": "label",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E06-009",
+          "headword": "emergency",
+          "introductionEpisode": "CH13-E3"
+        }
+      ]
+    },
+    {
+      "sourceContext": "9-home-return",
+      "sourceGroup": "E07",
+      "episode": "CH15-E1",
+      "step": "S-HOM-06",
+      "cue": "Стороны договора, аренда и ремонт в вымышленном жилье.",
+      "targets": [
+        {
+          "key": "L-E07-002",
+          "headword": "rent",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E07-003",
+          "headword": "landlord",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E07-004",
+          "headword": "tenant",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E07-005",
+          "headword": "contract",
+          "introductionEpisode": "CH13-E3"
+        },
+        {
+          "key": "L-E07-008",
+          "headword": "repair",
+          "introductionEpisode": "CH13-E3"
+        }
+      ]
+    },
+    {
+      "sourceContext": "9-home-return",
+      "sourceGroup": "K13",
+      "episode": "CH14-E2",
+      "step": "S-SOC-07",
+      "cue": "Знакомство, приглашение и социальные поводы.",
+      "targets": [
+        {
+          "key": "L-K13-001",
+          "headword": "introduce",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-002",
+          "headword": "invitation",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-003",
+          "headword": "celebrate",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-004",
+          "headword": "host",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-005",
+          "headword": "occasion",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-006",
+          "headword": "surprise",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-007",
+          "headword": "present",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-008",
+          "headword": "wrap",
+          "introductionEpisode": "CH14-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "9-home-return",
+      "sourceGroup": "K13",
+      "episode": "CH15-E1",
+      "step": "S-HOM-04",
+      "cue": "Домашние предметы и бытовые дела.",
+      "targets": [
+        {
+          "key": "L-K13-009",
+          "headword": "tidy",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-010",
+          "headword": "laundry",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-011",
+          "headword": "washing machine",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-012",
+          "headword": "dishwasher",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-013",
+          "headword": "vacuum cleaner",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-014",
+          "headword": "shelf",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-015",
+          "headword": "drawer",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-016",
+          "headword": "curtain",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-017",
+          "headword": "blanket",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-018",
+          "headword": "pillow",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-019",
+          "headword": "mirror",
+          "introductionEpisode": "CH14-E2"
+        }
+      ]
+    },
+    {
+      "sourceContext": "9-home-return",
+      "sourceGroup": "K13",
+      "episode": "CH15-E1",
+      "step": "S-HOM-05",
+      "cue": "Сравнение условий жилья и оценка вариантов.",
+      "targets": [
+        {
+          "key": "L-K13-020",
+          "headword": "comfortable",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-021",
+          "headword": "uncomfortable",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-022",
+          "headword": "safe",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-023",
+          "headword": "dangerous",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-024",
+          "headword": "strange",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-025",
+          "headword": "usual",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-026",
+          "headword": "different",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-027",
+          "headword": "similar",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-028",
+          "headword": "possible",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-029",
+          "headword": "impossible",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-030",
+          "headword": "important",
+          "introductionEpisode": "CH14-E2"
+        },
+        {
+          "key": "L-K13-031",
+          "headword": "necessary",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-032",
+          "headword": "useful",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-033",
+          "headword": "careful",
+          "introductionEpisode": "CH15-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "9-home-return",
+      "sourceGroup": "K13",
+      "episode": "CH15-E1",
+      "step": "S-HOM-08",
+      "cue": "Реакция на бытовую договорённость и уточнение её условий.",
+      "targets": [
+        {
+          "key": "L-K13-034",
+          "headword": "worried",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-035",
+          "headword": "excited",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-036",
+          "headword": "bored",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-037",
+          "headword": "boring",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-038",
+          "headword": "interested in",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-039",
+          "headword": "nearly",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-040",
+          "headword": "still",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-041",
+          "headword": "recently",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-042",
+          "headword": "soon",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-043",
+          "headword": "especially",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-044",
+          "headword": "maybe",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-045",
+          "headword": "probably",
+          "introductionEpisode": "CH15-E1"
+        },
+        {
+          "key": "L-K13-046",
+          "headword": "instead of",
+          "introductionEpisode": "CH15-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "optional",
+      "sourceGroup": "B01",
+      "episode": "CH17-E1",
+      "step": "S-EXT-01",
+      "cue": "Опыт и сравнение привычек.",
+      "targets": [
+        {
+          "key": "L-B01-002",
+          "headword": "since",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-003",
+          "headword": "although",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-004",
+          "headword": "while",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-010",
+          "headword": "go out",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-021",
+          "headword": "experience",
+          "introductionEpisode": "CH17-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "optional",
+      "sourceGroup": "B01",
+      "episode": "CH17-E2",
+      "step": "S-EXT-04",
+      "cue": "Вариант и обстоятельства решения.",
+      "targets": [
+        {
+          "key": "L-B01-005",
+          "headword": "would",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-011",
+          "headword": "manage",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-012",
+          "headword": "deal with",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-013",
+          "headword": "solve",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-014",
+          "headword": "suggest",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-015",
+          "headword": "avoid",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-016",
+          "headword": "consider",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-018",
+          "headword": "reason",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-019",
+          "headword": "alternative",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-020",
+          "headword": "decision",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-022",
+          "headword": "circumstance",
+          "introductionEpisode": "CH17-E1"
+        }
+      ]
+    },
+    {
+      "sourceContext": "optional",
+      "sourceGroup": "B01",
+      "episode": "CH17-E3",
+      "step": "S-EXT-07",
+      "cue": "Возможность изменения и договорённость.",
+      "targets": [
+        {
+          "key": "L-B01-006",
+          "headword": "may",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-008",
+          "headword": "could",
+          "introductionEpisode": "CH17-E1"
+        },
+        {
+          "key": "L-B01-017",
+          "headword": "arrangement",
+          "introductionEpisode": "CH17-E1"
+        }
+      ]
+    }
+  ],
+  "pendingBySourceContext": {
+    "cross-core": 248,
+    "cross-discourse": 27
+  }
+}
