@@ -30,7 +30,7 @@ check('G06 existing source IDs, exact lexical surfaces, fresh facts and story st
  const story=read('07_STORY_INTEGRATION.json');for(const t of rows){
   const source=early.items.find(x=>x.id===t.id);assert(source&&source.targetId===t.target.id&&source.channel===t.target.modality);
   const episode=story.chapters[t.chapter].episodes.find(e=>e.id===t.checkpoint);assert(episode?.steps.some(s=>s.id===t.storyStep));
-  const parts=norm(t.evaluator.exactForm).split(' '),forms=t.dependencies.filter(d=>L.has(d.id)).map(d=>d.form.toLowerCase());
+  const parts=norm(t.evaluator.exactForm).split(' '),forms=[...t.dependencies.filter(d=>L.has(d.id)),...(t.evaluator.assessedLexicalMarkers??[])].map(d=>d.form.toLowerCase());
   assert.deepEqual(parts.sort(),forms.sort(),t.id);
   assert(t.evaluator.wrong.every(w=>norm(w)!==norm(t.evaluator.exactForm)));
  }
@@ -39,7 +39,7 @@ check('G07-G09 original 48 source IDs, actual scene anchors and exact lexical su
  const rows=bank.tasks.filter(t=>/^G0[789]\./.test(t.target.id)&&t.target.id!=='G08.havegot');assert.equal(rows.length,48);const story=read('07_STORY_INTEGRATION.json');
  for(const t of rows){const source=early.items.find(x=>x.id===t.id);assert(source&&source.targetId===t.target.id&&source.channel===t.target.modality);
   assert(story.chapters[t.chapter].episodes.find(e=>e.id===t.checkpoint)?.steps.some(s=>s.id===t.storyStep),t.id);
-  const parts=norm(t.evaluator.exactForm).split(' '),forms=t.dependencies.filter(d=>L.has(d.id)).map(d=>d.form.toLowerCase());assert.deepEqual(parts.sort(),forms.sort(),t.id);
+  const parts=norm(t.evaluator.exactForm).split(' '),forms=[...t.dependencies.filter(d=>L.has(d.id)),...(t.evaluator.assessedLexicalMarkers??[])].map(d=>d.form.toLowerCase());assert.deepEqual(parts.sort(),forms.sort(),t.id);
  }
 });
 check('new G13-G21 source IDs, actual story steps and number-form separation',()=>{
@@ -123,3 +123,5 @@ check('wrong fact, unknown alternatives, full/contraction distinction and exact 
  }
 });
 console.log(JSON.stringify({version:'0.50',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality]),stageAccepted:false},null,2));
+
+check('assessed markers are not circular prerequisites or extra lexical credit',()=>{let n=0;for(const t of bank.tasks){for(const m of t.evaluator.assessedLexicalMarkers??[]){n++;assert(L.get(m.id).forms.includes(m.form));assert(norm(t.evaluator.exactForm).split(/\s+/).includes(m.form));assert(!t.dependencies.some(d=>d.id===m.id&&d.form===m.sourceForm&&d.modality===m.modality));}}assert(n>70);});
