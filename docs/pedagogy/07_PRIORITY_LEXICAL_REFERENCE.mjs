@@ -18,6 +18,7 @@ const reviewed={
  'L-E03-005':{scenes:['обед: сладкое завершение','меню ужина: выбранное заключительное блюдо','после еды: сладкое блюдо на отдельной тарелке'],item:'десерт после основного блюда',other:'основное блюдо',wrong:'main course',alternatives:['sweet course']},
  'L-E06-008':{scenes:['упаковка: информационная наклейка','бутылка: прикреплённый ярлычок','коробка: наклейка с печатным текстом'],item:'этикетка упаковки',other:'чек',wrong:'receipt',expanded:['sticker label'],alternatives:[]}
 };
+const sceneFloor={'L-T01-001':3,'L-T01-004':6,'L-H01-006':4,'L-H01-009':4,'L-R01-008':5,'L-R01-009':5,'L-R01-010':5,'L-R01-011':5,'L-R01-012':5,'L-R01-013':5,'L-M01-009':8,'L-E03-003':13,'L-E03-005':13,'L-E06-008':14};
 const modifiers=[
  {word:'my',key:'L-P06-003',grammar:'G02.my',owner:'Алиса',ownerInstruction:'Алиса говорит о выделенном ей предмете.'},
  {word:'your',key:'L-P06-004',grammar:'G02.your',owner:'собеседник',ownerInstruction:'Алиса говорит с собеседником о предмете, выделенном ему.'},
@@ -36,7 +37,7 @@ export function makePriorityLexicalReference(source,map,route,model){
    const dependencies=[{id:mod.key,modality:ch,form:mod.word},...(productive?[grammarDep(mod.grammar,ch)]:[])];
    // The existing source context is retained as provenance. The authored fact card
    // disambiguates the headword by object/owner, rather than a repeated isolated word.
-   const chapter=Math.max(l.chapter,s.chapter,lexical.chapter,M.get(mod.grammar).chapter);
+   const chapter=Math.max(l.chapter,s.chapter,sceneFloor[key],lexical.chapter,M.get(mod.grammar).chapter);
    const choiceRows=[
     {id:'item-a',owner:mod.owner,item:r.item},
     {id:'item-b',owner:otherMod.owner,item:r.item},
