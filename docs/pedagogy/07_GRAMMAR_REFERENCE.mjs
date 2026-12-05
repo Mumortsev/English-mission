@@ -654,14 +654,15 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
     if(ch==='R')stimulus=input;else audio=input;
     lex=getLex(s.lexicalBindings,ch);generatedFact={source:s.stimulus,correct:s.hiddenAnswer};
    }else if(numberTargets.has(id)){
-    let value=s.stimulus;const words=s.hiddenAnswer.split(' / ');
+    let value=s.stimulus;let words=s.hiddenAnswer.split(' / ');
+    if(id==='F07.thousand'&&value==='3000'){value='7000';words=['seven thousand'];}
     if(id==='F06.hundred'){expected='one hundred';accepted=['one hundred','a hundred'];wrong=['two hundred','one thousand'];lex=[['L-P10-002','one'],['L-P13-001','hundred']];}
     else{
      // A compound's spelling is a written observation; standard hyphens are
      // required in writing, while spoken transcript segmentation is neutral.
      expected=words[0].replace(/(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety) (one|two|three|four|five|six|seven|eight|nine)\b/g,'$1-$2');
      accepted=[expected,...(out==='S'&&expected!==words[0]?[words[0]]:[])];
-     lex=getLex(s.lexicalBindings,out);
+     lex=id==='F07.thousand'&&s.stimulus==='3000'?[['L-P10-008','seven'],['L-P13-002','thousand']]:getLex(s.lexicalBindings,out);
      if(id==='F07.hundreds')accepted.push(...accepted.map(x=>x.replace(' hundred ',' hundred and ')));
      const n=Number(value);
      if(id==='F07.phone'){
