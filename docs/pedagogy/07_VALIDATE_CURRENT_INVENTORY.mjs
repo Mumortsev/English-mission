@@ -1,5 +1,6 @@
 // Stage 07 current inventory audit; does not replace strict acceptance gate.
 import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const dir=path.dirname(fileURLToPath(import.meta.url));
@@ -48,4 +49,32 @@ const output=JSON.stringify(report,null,2)+"\n";
 if(process.argv.includes("--write"))fs.writeFileSync(snapshot,output);
 else if(JSON.stringify(JSON.parse(fs.readFileSync(snapshot,"utf8")))!==JSON.stringify(report))throw Error("07 current inventory audit stale");
 console.log(output);
-if(process.argv.includes('--require-accepted')&&!report.stageAccepted)process.exitCode=1;
+// The immutable v0.15 inventory above is historical. Evaluate the current author-design
+// state against the original seven blockers, without mistaking synthetic tests for pilot evidence.
+const parse=n=>JSON.parse(fs.readFileSync(path.join(dir,n),'utf8'));
+const verify=n=>JSON.parse(execFileSync(process.execPath,[path.join(dir,n)],{encoding:'utf8'}));
+const bank=parse('07_REFERENCE_OUTCOME_BANK.json'),source=parse('07_OVERLAY_CANDIDATES.json');
+const outcomeTest=verify('07_VALIDATE_REFERENCE_OUTCOMES.mjs');
+const diagnosticTest=verify('07_VALIDATE_DIAGNOSTIC_CONTRACTS.mjs');
+const independent=d['06_ADAPTIVE_CONTRACT.json'].outcomes.filter(o=>o.credit==='independent');
+const approved=independent.filter(o=>{
+ const cases=bank.contracts.filter(t=>t.outcomeId===o.id);
+ const required=Object.entries(o.requirements).flatMap(([k,v])=>v.map(s=>k+':'+s)).sort().join('|');
+ return cases.length===3&&new Set(cases.map(t=>t.contextKey)).size===3&&new Set(cases.map(t=>t.factKey)).size===3&&cases.every(t=>
+  t.authorValidated===true&&t.fresh===true&&t.exactDependenciesComplete===true&&t.registryStatus==='reference_only'&&
+  t.evaluatorOnly.slots.map(x=>x.modality+':'+x.slot).sort().join('|')===required);
+});
+const referenceComplete=approved.length===independent.length&&independent.length===32&&bank.contracts.length===96&&
+ outcomeTest.referenceFamilies===approved.length&&outcomeTest.authorReviewedReferenceContracts===bank.contracts.length&&
+ outcomeTest.checks.includes('all 96 exact reference task routes and actual 06 complete grading')&&
+ outcomeTest.checks.includes('actual 06 retention uses distinct context and fact at least 24h apart');
+const reviewedOverlays=new Set([...bank.contracts,...bank.branchCases].filter(t=>t.overlayCaseId&&t.authorValidated).map(t=>t.overlayCaseId));
+const liveBlockers=report.blockers.map(b=>b.id==='B07-04'?{
+ ...b,status:referenceComplete?'closed_author_design':'open',
+ reason:referenceComplete?'All 32 independent outcomes have three author-reviewed reference contracts, exact modality/dependency checks, fresh facts and contexts, and positive/negative 06 replay. Historical candidates are not approved or used for credit. Final cross-catalog semantic acceptance stays B07-07.':'Reference outcome design remains incomplete.',
+ reviewedFamilies:approved.length,requiredFamilies:independent.length,reviewedContracts:bank.contracts.length
+}:b.id==='B07-05'?{...b,diagnosticAxes:8,diagnosticReferenceTasks:diagnosticTest.diagnostics,phonologyCandidates:diagnosticTest.phonologyCandidates,reason:'Diagnostic reference replay verified; author review and execution contracts for phonology and full route readiness remain.'}:b.id==='B07-06'?{...b,reviewedReferenceOverlayIds:reviewedOverlays.size,sourceCandidateIds:source.tasks.length,reason:'Exact source-linked reference registry checked. Remaining candidate dispositions and active registry acceptance are open.'}:b);
+const closed=liveBlockers.filter(b=>b.status==='closed_author_design').length;
+const live={version:'0.31-live',scope:'author_design_only',closedBlockers:closed,totalBlockers:liveBlockers.length,remainingBlockers:liveBlockers.length-closed,blockers:liveBlockers,stageAccepted:closed===liveBlockers.length,productionSpeechVerified:false};
+console.log(JSON.stringify(live,null,2));
+if(process.argv.includes('--require-accepted')&&!live.stageAccepted)process.exitCode=1;
