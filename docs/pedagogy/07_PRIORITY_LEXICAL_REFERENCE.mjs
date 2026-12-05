@@ -4,6 +4,11793 @@ import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
 
+ "L-K02-002": {
+  "word": "go",
+  "cases": [
+   {
+    "expected": "I go to the bank",
+    "meaning": "Я иду в банк",
+    "wrong": "I go to the park",
+    "wrongMeaning": "Я иду в парк",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поездка: передай факт карточки",
+    "recognitionScene": "Поездка",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы идёте в библиотеку",
+     "Мы идём в аптеку"
+    ]
+   },
+   {
+    "expected": "You go to the library",
+    "meaning": "Вы идёте в библиотеку",
+    "wrong": "You go to the museum",
+    "wrongMeaning": "Вы идёте в музей",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-016",
+      "form": "library"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поездка: передай факт карточки",
+    "recognitionScene": "Поездка",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я иду в банк",
+     "Мы идём в аптеку"
+    ]
+   },
+   {
+    "expected": "We go to the pharmacy",
+    "meaning": "Мы идём в аптеку",
+    "wrong": "We go to the hotel",
+    "wrongMeaning": "Мы идём в гостиницу",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-012",
+      "form": "pharmacy"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Поездка: передай факт карточки",
+    "recognitionScene": "Поездка",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я иду в банк",
+     "Вы идёте в библиотеку"
+    ]
+   }
+  ]
+ },
+ "L-K02-003": {
+  "word": "come",
+  "cases": [
+   {
+    "expected": "I come to the office",
+    "meaning": "Я прихожу в офис к собеседнику",
+    "wrong": "I leave the office",
+    "wrongMeaning": "Я ухожу из офиса",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-003",
+      "form": "office"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Встреча в городе: передай факт карточки",
+    "recognitionScene": "Встреча в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы приходите ко мне в квартиру",
+     "Мы приезжаем в гостиницу к собеседнику"
+    ]
+   },
+   {
+    "expected": "You come to my flat",
+    "meaning": "Вы приходите ко мне в квартиру",
+    "wrong": "You leave my flat",
+    "wrongMeaning": "Вы уходите из моей квартиры",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-P06-003",
+      "form": "my"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G02.my"
+    ],
+    "scene": "Встреча в городе: передай факт карточки",
+    "recognitionScene": "Встреча в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я прихожу в офис к собеседнику",
+     "Мы приезжаем в гостиницу к собеседнику"
+    ]
+   },
+   {
+    "expected": "We come to the hotel",
+    "meaning": "Мы приезжаем в гостиницу к собеседнику",
+    "wrong": "We leave the hotel",
+    "wrongMeaning": "Мы уезжаем из гостиницы",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Встреча в городе: передай факт карточки",
+    "recognitionScene": "Встреча в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я прихожу в офис к собеседнику",
+     "Вы приходите ко мне в квартиру"
+    ]
+   }
+  ]
+ },
+ "L-K02-006": {
+  "word": "give",
+  "cases": [
+   {
+    "expected": "I give him the map",
+    "meaning": "Я даю ему карту",
+    "wrong": "I show him the map",
+    "wrongMeaning": "Я показываю ему карту",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-T01-004",
+      "form": "map"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передача вещей: передай факт карточки",
+    "recognitionScene": "Передача вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы даёте мне ключ",
+     "Мы даём ей билет"
+    ]
+   },
+   {
+    "expected": "You give me the key",
+    "meaning": "Вы даёте мне ключ",
+    "wrong": "You show me the key",
+    "wrongMeaning": "Вы показываете мне ключ",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передача вещей: передай факт карточки",
+    "recognitionScene": "Передача вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я даю ему карту",
+     "Мы даём ей билет"
+    ]
+   },
+   {
+    "expected": "We give her the ticket",
+    "meaning": "Мы даём ей билет",
+    "wrong": "We show her the ticket",
+    "wrongMeaning": "Мы показываем ей билет",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Передача вещей: передай факт карточки",
+    "recognitionScene": "Передача вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я даю ему карту",
+     "Вы даёте мне ключ"
+    ]
+   }
+  ]
+ },
+ "L-K02-012": {
+  "word": "look",
+  "cases": [
+   {
+    "expected": "I look at the sign",
+    "meaning": "Я смотрю на указатель",
+    "wrong": "I read the sign",
+    "wrongMeaning": "Я читаю указатель",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-007",
+      "form": "sign"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Осмотр предметов: передай факт карточки",
+    "recognitionScene": "Осмотр предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы смотрите на картину",
+     "Мы смотрим на меню"
+    ]
+   },
+   {
+    "expected": "You look at the picture",
+    "meaning": "Вы смотрите на картину",
+    "wrong": "You buy the picture",
+    "wrongMeaning": "Вы покупаете картину",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-040",
+      "form": "picture"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Осмотр предметов: передай факт карточки",
+    "recognitionScene": "Осмотр предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я смотрю на указатель",
+     "Мы смотрим на меню"
+    ]
+   },
+   {
+    "expected": "We look at the menu",
+    "meaning": "Мы смотрим на меню",
+    "wrong": "We change the menu",
+    "wrongMeaning": "Мы меняем меню",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K05-022",
+      "form": "menu"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Осмотр предметов: передай факт карточки",
+    "recognitionScene": "Осмотр предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я смотрю на указатель",
+     "Вы смотрите на картину"
+    ]
+   }
+  ]
+ },
+ "L-K02-014": {
+  "word": "hear",
+  "cases": [
+   {
+    "expected": "I hear the train",
+    "meaning": "Я слышу поезд",
+    "wrong": "I see the train",
+    "wrongMeaning": "Я вижу поезд",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Звуки в городе: передай факт карточки",
+    "recognitionScene": "Звуки в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы слышите телефон",
+     "Мы слышим музыку"
+    ]
+   },
+   {
+    "expected": "You hear the phone",
+    "meaning": "Вы слышите телефон",
+    "wrong": "You see the phone",
+    "wrongMeaning": "Вы видите телефон",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-001",
+      "form": "phone"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Звуки в городе: передай факт карточки",
+    "recognitionScene": "Звуки в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я слышу поезд",
+     "Мы слышим музыку"
+    ]
+   },
+   {
+    "expected": "We hear the music",
+    "meaning": "Мы слышим музыку",
+    "wrong": "We hear the noise",
+    "wrongMeaning": "Мы слышим шум",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-001",
+      "form": "music"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Звуки в городе: передай факт карточки",
+    "recognitionScene": "Звуки в городе",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я слышу поезд",
+     "Вы слышите телефон"
+    ]
+   }
+  ]
+ },
+ "L-K02-015": {
+  "word": "say",
+  "cases": [
+   {
+    "expected": "I say hello",
+    "meaning": "Я произношу приветствие",
+    "wrong": "I say goodbye",
+    "wrongMeaning": "Я прощаюсь",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-P08-001",
+      "form": "hello"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Реплики собеседников: передай факт карточки",
+    "recognitionScene": "Реплики собеседников",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы говорите да",
+     "Мы говорим спасибо"
+    ]
+   },
+   {
+    "expected": "You say yes",
+    "meaning": "Вы говорите да",
+    "wrong": "You say no",
+    "wrongMeaning": "Вы говорите нет",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-P08-005",
+      "form": "yes"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Реплики собеседников: передай факт карточки",
+    "recognitionScene": "Реплики собеседников",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я произношу приветствие",
+     "Мы говорим спасибо"
+    ]
+   },
+   {
+    "expected": "We say thank you",
+    "meaning": "Мы говорим спасибо",
+    "wrong": "We say sorry",
+    "wrongMeaning": "Мы извиняемся",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-P08-004",
+      "form": "thank you"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Реплики собеседников: передай факт карточки",
+    "recognitionScene": "Реплики собеседников",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я произношу приветствие",
+     "Вы говорите да"
+    ]
+   }
+  ]
+ },
+ "L-K02-016": {
+  "word": "tell",
+  "cases": [
+   {
+    "expected": "I tell him the address",
+    "meaning": "Я сообщаю ему адрес",
+    "wrong": "I show him the address",
+    "wrongMeaning": "Я показываю ему адрес",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-002",
+      "form": "address"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передача информации: передай факт карточки",
+    "recognitionScene": "Передача информации",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы сообщаете мне цену",
+     "Мы сообщаем ей время"
+    ]
+   },
+   {
+    "expected": "You tell me the price",
+    "meaning": "Вы сообщаете мне цену",
+    "wrong": "You ask me the price",
+    "wrongMeaning": "Вы спрашиваете у меня цену",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-018",
+      "form": "price"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передача информации: передай факт карточки",
+    "recognitionScene": "Передача информации",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сообщаю ему адрес",
+     "Мы сообщаем ей время"
+    ]
+   },
+   {
+    "expected": "We tell her the time",
+    "meaning": "Мы сообщаем ей время",
+    "wrong": "We ask her the time",
+    "wrongMeaning": "Мы спрашиваем у неё время",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-017",
+      "form": "time"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Передача информации: передай факт карточки",
+    "recognitionScene": "Передача информации",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сообщаю ему адрес",
+     "Вы сообщаете мне цену"
+    ]
+   }
+  ]
+ },
+ "L-K02-020": {
+  "word": "help",
+  "cases": [
+   {
+    "expected": "I help him",
+    "meaning": "Я помогаю ему",
+    "wrong": "I call him",
+    "wrongMeaning": "Я звоню ему",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Помощь людям: передай факт карточки",
+    "recognitionScene": "Помощь людям",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы помогаете мне",
+     "Мы помогаем ей"
+    ]
+   },
+   {
+    "expected": "You help me",
+    "meaning": "Вы помогаете мне",
+    "wrong": "You call me",
+    "wrongMeaning": "Вы звоните мне",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Помощь людям: передай факт карточки",
+    "recognitionScene": "Помощь людям",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я помогаю ему",
+     "Мы помогаем ей"
+    ]
+   },
+   {
+    "expected": "We help her",
+    "meaning": "Мы помогаем ей",
+    "wrong": "We call her",
+    "wrongMeaning": "Мы звоним ей",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural"
+    ],
+    "scene": "Помощь людям: передай факт карточки",
+    "recognitionScene": "Помощь людям",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я помогаю ему",
+     "Вы помогаете мне"
+    ]
+   }
+  ]
+ },
+ "L-K02-026": {
+  "word": "find",
+  "cases": [
+   {
+    "expected": "I find the wallet",
+    "meaning": "Я нахожу кошелёк",
+    "wrong": "I lose the wallet",
+    "wrongMeaning": "Я теряю кошелёк",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P05-002",
+      "form": "wallet"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поиск вещей: передай факт карточки",
+    "recognitionScene": "Поиск вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы находите зарядное устройство",
+     "Мы находим чек"
+    ]
+   },
+   {
+    "expected": "You find the charger",
+    "meaning": "Вы находите зарядное устройство",
+    "wrong": "You lose the charger",
+    "wrongMeaning": "Вы теряете зарядное устройство",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P05-003",
+      "form": "charger"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поиск вещей: передай факт карточки",
+    "recognitionScene": "Поиск вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я нахожу кошелёк",
+     "Мы находим чек"
+    ]
+   },
+   {
+    "expected": "We find the receipt",
+    "meaning": "Мы находим чек",
+    "wrong": "We lose the receipt",
+    "wrongMeaning": "Мы теряем чек",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-009",
+      "form": "receipt"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Поиск вещей: передай факт карточки",
+    "recognitionScene": "Поиск вещей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я нахожу кошелёк",
+     "Вы находите зарядное устройство"
+    ]
+   }
+  ]
+ },
+ "L-K02-029": {
+  "word": "pay",
+  "cases": [
+   {
+    "expected": "I pay for the meal",
+    "meaning": "Я плачу за еду",
+    "wrong": "I order the meal",
+    "wrongMeaning": "Я заказываю еду",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-003",
+      "form": "for"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E03-004",
+      "form": "meal"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Оплата услуг: передай факт карточки",
+    "recognitionScene": "Оплата услуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы платите за поездку",
+     "Мы платим за номер"
+    ]
+   },
+   {
+    "expected": "You pay for the ride",
+    "meaning": "Вы платите за поездку",
+    "wrong": "You book the ride",
+    "wrongMeaning": "Вы бронируете поездку",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-003",
+      "form": "for"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-T01-002",
+      "form": "ride"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Оплата услуг: передай факт карточки",
+    "recognitionScene": "Оплата услуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я плачу за еду",
+     "Мы платим за номер"
+    ]
+   },
+   {
+    "expected": "We pay for the room",
+    "meaning": "Мы платим за номер",
+    "wrong": "We book the room",
+    "wrongMeaning": "Мы бронируем номер",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-003",
+      "form": "for"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Оплата услуг: передай факт карточки",
+    "recognitionScene": "Оплата услуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я плачу за еду",
+     "Вы платите за поездку"
+    ]
+   }
+  ]
+ },
+ "L-K02-031": {
+  "word": "call",
+  "cases": [
+   {
+    "expected": "I call the receptionist",
+    "meaning": "Я звоню администратору",
+    "wrong": "I help the receptionist",
+    "wrongMeaning": "Я помогаю администратору",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-H01-003",
+      "form": "receptionist"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Телефонная связь: передай факт карточки",
+    "recognitionScene": "Телефонная связь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы звоните учителю",
+     "Мы звоним водителю"
+    ]
+   },
+   {
+    "expected": "You call the teacher",
+    "meaning": "Вы звоните учителю",
+    "wrong": "You meet the teacher",
+    "wrongMeaning": "Вы встречаетесь с учителем",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-007",
+      "form": "teacher"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Телефонная связь: передай факт карточки",
+    "recognitionScene": "Телефонная связь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я звоню администратору",
+     "Мы звоним водителю"
+    ]
+   },
+   {
+    "expected": "We call the driver",
+    "meaning": "Мы звоним водителю",
+    "wrong": "We see the driver",
+    "wrongMeaning": "Мы видим водителя",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-004",
+      "form": "driver"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Телефонная связь: передай факт карточки",
+    "recognitionScene": "Телефонная связь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я звоню администратору",
+     "Вы звоните учителю"
+    ]
+   }
+  ]
+ },
+ "L-K09-001": {
+  "word": "work",
+  "cases": [
+   {
+    "expected": "I work in the office",
+    "meaning": "Я работаю в офисе",
+    "wrong": "I study in the office",
+    "wrongMeaning": "Я учусь в офисе",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-003",
+      "form": "office"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Рабочий график: передай факт карточки",
+    "recognitionScene": "Рабочий график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы работаете в магазине",
+     "Мы работаем в гостинице"
+    ]
+   },
+   {
+    "expected": "You work in the shop",
+    "meaning": "Вы работаете в магазине",
+    "wrong": "You shop in the shop",
+    "wrongMeaning": "Вы делаете покупки в магазине",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-015",
+      "form": "shop"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Рабочий график: передай факт карточки",
+    "recognitionScene": "Рабочий график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работаю в офисе",
+     "Мы работаем в гостинице"
+    ]
+   },
+   {
+    "expected": "We work in the hotel",
+    "meaning": "Мы работаем в гостинице",
+    "wrong": "We stay in the hotel",
+    "wrongMeaning": "Мы останавливаемся в гостинице",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Рабочий график: передай факт карточки",
+    "recognitionScene": "Рабочий график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работаю в офисе",
+     "Вы работаете в магазине"
+    ]
+   }
+  ]
+ },
+ "L-K09-006": {
+  "word": "study",
+  "cases": [
+   {
+    "expected": "I study English",
+    "meaning": "Я изучаю английский",
+    "wrong": "I speak English",
+    "wrongMeaning": "Я говорю по-английски",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U03-002",
+      "form": "English"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Учебный график: передай факт карточки",
+    "recognitionScene": "Учебный график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы изучаете русский",
+     "Мы учимся в школе"
+    ]
+   },
+   {
+    "expected": "You study Russian",
+    "meaning": "Вы изучаете русский",
+    "wrong": "You speak Russian",
+    "wrongMeaning": "Вы говорите по-русски",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U03-003",
+      "form": "Russian"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Учебный график: передай факт карточки",
+    "recognitionScene": "Учебный график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я изучаю английский",
+     "Мы учимся в школе"
+    ]
+   },
+   {
+    "expected": "We study at the school",
+    "meaning": "Мы учимся в школе",
+    "wrong": "We work at the school",
+    "wrongMeaning": "Мы работаем в школе",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-004",
+      "form": "school"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Учебный график: передай факт карточки",
+    "recognitionScene": "Учебный график",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я изучаю английский",
+     "Вы изучаете русский"
+    ]
+   }
+  ]
+ },
+ "L-K09-010": {
+  "word": "speak",
+  "cases": [
+   {
+    "expected": "I speak Russian",
+    "meaning": "Я говорю по-русски",
+    "wrong": "I study Russian",
+    "wrongMeaning": "Я изучаю русский",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U03-003",
+      "form": "Russian"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Языки и общение: передай факт карточки",
+    "recognitionScene": "Языки и общение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы говорите по-английски",
+     "Мы говорим с водителем"
+    ]
+   },
+   {
+    "expected": "You speak English",
+    "meaning": "Вы говорите по-английски",
+    "wrong": "You study English",
+    "wrongMeaning": "Вы изучаете английский",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U03-002",
+      "form": "English"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Языки и общение: передай факт карточки",
+    "recognitionScene": "Языки и общение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я говорю по-русски",
+     "Мы говорим с водителем"
+    ]
+   },
+   {
+    "expected": "We speak to the driver",
+    "meaning": "Мы говорим с водителем",
+    "wrong": "We listen to the driver",
+    "wrongMeaning": "Мы слушаем водителя",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-004",
+      "form": "driver"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Языки и общение: передай факт карточки",
+    "recognitionScene": "Языки и общение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я говорю по-русски",
+     "Вы говорите по-английски"
+    ]
+   }
+  ]
+ },
+ "L-K09-011": {
+  "word": "walk",
+  "cases": [
+   {
+    "expected": "I walk to the museum",
+    "meaning": "Я иду пешком в музей",
+    "wrong": "I drive to the museum",
+    "wrongMeaning": "Я еду на машине в музей",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-017",
+      "form": "museum"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Маршрут пешком: передай факт карточки",
+    "recognitionScene": "Маршрут пешком",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы идёте пешком в банк",
+     "Мы идём пешком в библиотеку"
+    ]
+   },
+   {
+    "expected": "You walk to the bank",
+    "meaning": "Вы идёте пешком в банк",
+    "wrong": "You drive to the bank",
+    "wrongMeaning": "Вы едете на машине в банк",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Маршрут пешком: передай факт карточки",
+    "recognitionScene": "Маршрут пешком",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я иду пешком в музей",
+     "Мы идём пешком в библиотеку"
+    ]
+   },
+   {
+    "expected": "We walk to the library",
+    "meaning": "Мы идём пешком в библиотеку",
+    "wrong": "We drive to the library",
+    "wrongMeaning": "Мы едем на машине в библиотеку",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-016",
+      "form": "library"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Маршрут пешком: передай факт карточки",
+    "recognitionScene": "Маршрут пешком",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я иду пешком в музей",
+     "Вы идёте пешком в банк"
+    ]
+   }
+  ]
+ },
+ "L-K09-012": {
+  "word": "drive",
+  "cases": [
+   {
+    "expected": "I drive to the airport",
+    "meaning": "Я еду за рулём в аэропорт",
+    "wrong": "I walk to the airport",
+    "wrongMeaning": "Я иду пешком в аэропорт",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-A04-001",
+      "form": "airport"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поездка за рулём: передай факт карточки",
+    "recognitionScene": "Поездка за рулём",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы едете за рулём в парк",
+     "Мы едем на машине в гостиницу"
+    ]
+   },
+   {
+    "expected": "You drive to the park",
+    "meaning": "Вы едете за рулём в парк",
+    "wrong": "You walk to the park",
+    "wrongMeaning": "Вы идёте пешком в парк",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Поездка за рулём: передай факт карточки",
+    "recognitionScene": "Поездка за рулём",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я еду за рулём в аэропорт",
+     "Мы едем на машине в гостиницу"
+    ]
+   },
+   {
+    "expected": "We drive to the hotel",
+    "meaning": "Мы едем на машине в гостиницу",
+    "wrong": "We walk to the hotel",
+    "wrongMeaning": "Мы идём пешком в гостиницу",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Поездка за рулём: передай факт карточки",
+    "recognitionScene": "Поездка за рулём",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я еду за рулём в аэропорт",
+     "Вы едете за рулём в парк"
+    ]
+   }
+  ]
+ },
+ "L-K09-013": {
+  "word": "swim",
+  "cases": [
+   {
+    "expected": "I swim in the sea",
+    "meaning": "Я плаваю в море",
+    "wrong": "I walk by the sea",
+    "wrongMeaning": "Я гуляю у моря",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-034",
+      "form": "sea"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Отдых у воды: передай факт карточки",
+    "recognitionScene": "Отдых у воды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы плаваете в реке",
+     "Мы плаваем утром"
+    ]
+   },
+   {
+    "expected": "You swim in the river",
+    "meaning": "Вы плаваете в реке",
+    "wrong": "You walk by the river",
+    "wrongMeaning": "Вы гуляете у реки",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-035",
+      "form": "river"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Отдых у воды: передай факт карточки",
+    "recognitionScene": "Отдых у воды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я плаваю в море",
+     "Мы плаваем утром"
+    ]
+   },
+   {
+    "expected": "We swim in the morning",
+    "meaning": "Мы плаваем утром",
+    "wrong": "We swim in the evening",
+    "wrongMeaning": "Мы плаваем вечером",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-004",
+      "form": "morning"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Отдых у воды: передай факт карточки",
+    "recognitionScene": "Отдых у воды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я плаваю в море",
+     "Вы плаваете в реке"
+    ]
+   }
+  ]
+ },
+ "L-K09-015": {
+  "word": "watch",
+  "cases": [
+   {
+    "expected": "I watch TV",
+    "meaning": "Я смотрю телевизор",
+    "wrong": "I listen to music",
+    "wrongMeaning": "Я слушаю музыку",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U03-014",
+      "form": "TV"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Досуг: передай факт карточки",
+    "recognitionScene": "Досуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы смотрите фильм",
+     "Мы смотрим футбол"
+    ]
+   },
+   {
+    "expected": "You watch the film",
+    "meaning": "Вы смотрите фильм",
+    "wrong": "You make the film",
+    "wrongMeaning": "Вы снимаете фильм",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-015",
+      "form": "film"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Досуг: передай факт карточки",
+    "recognitionScene": "Досуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я смотрю телевизор",
+     "Мы смотрим футбол"
+    ]
+   },
+   {
+    "expected": "We watch football",
+    "meaning": "Мы смотрим футбол",
+    "wrong": "We play football",
+    "wrongMeaning": "Мы играем в футбол",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U03-013",
+      "form": "football"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Досуг: передай факт карточки",
+    "recognitionScene": "Досуг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я смотрю телевизор",
+     "Вы смотрите фильм"
+    ]
+   }
+  ]
+ },
+ "L-K09-016": {
+  "word": "play",
+  "cases": [
+   {
+    "expected": "I play football",
+    "meaning": "Я играю в футбол",
+    "wrong": "I watch football",
+    "wrongMeaning": "Я смотрю футбол",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U03-013",
+      "form": "football"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Досуг и спорт: передай факт карточки",
+    "recognitionScene": "Досуг и спорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы исполняете музыку",
+     "Мы играем в парке"
+    ]
+   },
+   {
+    "expected": "You play music",
+    "meaning": "Вы исполняете музыку",
+    "wrong": "You listen to music",
+    "wrongMeaning": "Вы слушаете музыку",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U03-001",
+      "form": "music"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Досуг и спорт: передай факт карточки",
+    "recognitionScene": "Досуг и спорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я играю в футбол",
+     "Мы играем в парке"
+    ]
+   },
+   {
+    "expected": "We play in the park",
+    "meaning": "Мы играем в парке",
+    "wrong": "We work in the park",
+    "wrongMeaning": "Мы работаем в парке",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Досуг и спорт: передай факт карточки",
+    "recognitionScene": "Досуг и спорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я играю в футбол",
+     "Вы исполняете музыку"
+    ]
+   }
+  ]
+ },
+ "L-K09-018": {
+  "word": "stay",
+  "cases": [
+   {
+    "expected": "I stay in the flat",
+    "meaning": "Я останавливаюсь в квартире",
+    "wrong": "I leave the flat",
+    "wrongMeaning": "Я ухожу из квартиры",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Место проживания: передай факт карточки",
+    "recognitionScene": "Место проживания",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы останавливаетесь в гостинице",
+     "Мы остаёмся дома"
+    ]
+   },
+   {
+    "expected": "You stay at the hotel",
+    "meaning": "Вы останавливаетесь в гостинице",
+    "wrong": "You leave the hotel",
+    "wrongMeaning": "Вы покидаете гостиницу",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Место проживания: передай факт карточки",
+    "recognitionScene": "Место проживания",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я останавливаюсь в квартире",
+     "Мы остаёмся дома"
+    ]
+   },
+   {
+    "expected": "We stay at home",
+    "meaning": "Мы остаёмся дома",
+    "wrong": "We go home",
+    "wrongMeaning": "Мы идём домой",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-C04-004",
+      "form": "home"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G15.at"
+    ],
+    "scene": "Место проживания: передай факт карточки",
+    "recognitionScene": "Место проживания",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я останавливаюсь в квартире",
+     "Вы останавливаетесь в гостинице"
+    ]
+   }
+  ]
+ },
+ "L-K09-019": {
+  "word": "travel",
+  "cases": [
+   {
+    "expected": "I travel by train",
+    "meaning": "Я путешествую на поезде",
+    "wrong": "I travel by bus",
+    "wrongMeaning": "Я путешествую на автобусе",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U02-001",
+      "form": "by"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G45.by",
+     "G22.base"
+    ],
+    "scene": "Выбор транспорта: передай факт карточки",
+    "recognitionScene": "Выбор транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы путешествуете на машине",
+     "Мы путешествуем на такси"
+    ]
+   },
+   {
+    "expected": "You travel by car",
+    "meaning": "Вы путешествуете на машине",
+    "wrong": "You travel by train",
+    "wrongMeaning": "Вы путешествуете на поезде",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U02-001",
+      "form": "by"
+     },
+     {
+      "id": "L-T01-001",
+      "form": "car"
+     }
+    ],
+    "grammar": [
+     "G45.by",
+     "G22.base"
+    ],
+    "scene": "Выбор транспорта: передай факт карточки",
+    "recognitionScene": "Выбор транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я путешествую на поезде",
+     "Мы путешествуем на такси"
+    ]
+   },
+   {
+    "expected": "We travel by taxi",
+    "meaning": "Мы путешествуем на такси",
+    "wrong": "We travel by bus",
+    "wrongMeaning": "Мы путешествуем на автобусе",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U02-001",
+      "form": "by"
+     },
+     {
+      "id": "L-K07-004",
+      "form": "taxi"
+     }
+    ],
+    "grammar": [
+     "G45.by",
+     "G22.plural"
+    ],
+    "scene": "Выбор транспорта: передай факт карточки",
+    "recognitionScene": "Выбор транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я путешествую на поезде",
+     "Вы путешествуете на машине"
+    ]
+   }
+  ]
+ },
+ "L-K09-020": {
+  "word": "arrive",
+  "cases": [
+   {
+    "expected": "I arrive at the airport",
+    "meaning": "Я прибываю в аэропорт",
+    "wrong": "I leave the airport",
+    "wrongMeaning": "Я покидаю аэропорт",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-A04-001",
+      "form": "airport"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Время прибытия: передай факт карточки",
+    "recognitionScene": "Время прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы прибываете в офис",
+     "Мы прибываем в гостиницу"
+    ]
+   },
+   {
+    "expected": "You arrive at the office",
+    "meaning": "Вы прибываете в офис",
+    "wrong": "You leave the office",
+    "wrongMeaning": "Вы уходите из офиса",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-003",
+      "form": "office"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Время прибытия: передай факт карточки",
+    "recognitionScene": "Время прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я прибываю в аэропорт",
+     "Мы прибываем в гостиницу"
+    ]
+   },
+   {
+    "expected": "We arrive at the hotel",
+    "meaning": "Мы прибываем в гостиницу",
+    "wrong": "We leave the hotel",
+    "wrongMeaning": "Мы покидаем гостиницу",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Время прибытия: передай факт карточки",
+    "recognitionScene": "Время прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я прибываю в аэропорт",
+     "Вы прибываете в офис"
+    ]
+   }
+  ]
+ },
+ "L-K09-022": {
+  "word": "sleep",
+  "cases": [
+   {
+    "expected": "I sleep on the train",
+    "meaning": "Я сплю в поезде",
+    "wrong": "I read on the train",
+    "wrongMeaning": "Я читаю в поезде",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Режим сна: передай факт карточки",
+    "recognitionScene": "Режим сна",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы спите в комнате",
+     "Мы спим дома"
+    ]
+   },
+   {
+    "expected": "You sleep in the room",
+    "meaning": "Вы спите в комнате",
+    "wrong": "You work in the room",
+    "wrongMeaning": "Вы работаете в комнате",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Режим сна: передай факт карточки",
+    "recognitionScene": "Режим сна",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сплю в поезде",
+     "Мы спим дома"
+    ]
+   },
+   {
+    "expected": "We sleep at home",
+    "meaning": "Мы спим дома",
+    "wrong": "We work at home",
+    "wrongMeaning": "Мы работаем дома",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-C04-004",
+      "form": "home"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G15.at"
+    ],
+    "scene": "Режим сна: передай факт карточки",
+    "recognitionScene": "Режим сна",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сплю в поезде",
+     "Вы спите в комнате"
+    ]
+   }
+  ]
+ },
+ "L-K09-023": {
+  "word": "get up",
+  "cases": [
+   {
+    "expected": "I get up at five",
+    "meaning": "Я встаю в пять часов",
+    "wrong": "I get up at six",
+    "wrongMeaning": "Я встаю в шесть часов",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-006",
+      "form": "five"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Утренний распорядок: передай факт карточки",
+    "recognitionScene": "Утренний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы встаёте в восемь часов",
+     "Мы встаём в десять часов"
+    ]
+   },
+   {
+    "expected": "You get up at eight",
+    "meaning": "Вы встаёте в восемь часов",
+    "wrong": "You get up at nine",
+    "wrongMeaning": "Вы встаёте в девять часов",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-009",
+      "form": "eight"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Утренний распорядок: передай факт карточки",
+    "recognitionScene": "Утренний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я встаю в пять часов",
+     "Мы встаём в десять часов"
+    ]
+   },
+   {
+    "expected": "We get up at ten",
+    "meaning": "Мы встаём в десять часов",
+    "wrong": "We get up at seven",
+    "wrongMeaning": "Мы встаём в семь часов",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-011",
+      "form": "ten"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.plural"
+    ],
+    "scene": "Утренний распорядок: передай факт карточки",
+    "recognitionScene": "Утренний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я встаю в пять часов",
+     "Вы встаёте в восемь часов"
+    ]
+   }
+  ]
+ },
+ "L-K09-024": {
+  "word": "go to bed",
+  "cases": [
+   {
+    "expected": "I go to bed at ten",
+    "meaning": "Я ложусь спать в десять часов",
+    "wrong": "I get up at ten",
+    "wrongMeaning": "Я встаю в десять часов",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-011",
+      "form": "ten"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Вечерний распорядок: передай факт карточки",
+    "recognitionScene": "Вечерний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы ложитесь спать в одиннадцать часов",
+     "Мы ложимся спать в девять часов"
+    ]
+   },
+   {
+    "expected": "You go to bed at eleven",
+    "meaning": "Вы ложитесь спать в одиннадцать часов",
+    "wrong": "You get up at eleven",
+    "wrongMeaning": "Вы встаёте в одиннадцать часов",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P11-001",
+      "form": "eleven"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Вечерний распорядок: передай факт карточки",
+    "recognitionScene": "Вечерний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я ложусь спать в десять часов",
+     "Мы ложимся спать в девять часов"
+    ]
+   },
+   {
+    "expected": "We go to bed at nine",
+    "meaning": "Мы ложимся спать в девять часов",
+    "wrong": "We get up at nine",
+    "wrongMeaning": "Мы встаём в девять часов",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-010",
+      "form": "nine"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.plural"
+    ],
+    "scene": "Вечерний распорядок: передай факт карточки",
+    "recognitionScene": "Вечерний распорядок",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я ложусь спать в десять часов",
+     "Вы ложитесь спать в одиннадцать часов"
+    ]
+   }
+  ]
+ },
+ "L-K13-001": {
+  "word": "introduce",
+  "cases": [
+   {
+    "expected": "I introduce him",
+    "meaning": "Я представляю его",
+    "wrong": "I help him",
+    "wrongMeaning": "Я помогаю ему",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Знакомство людей: передай факт карточки",
+    "recognitionScene": "Знакомство людей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы представляете меня",
+     "Мы представляем её"
+    ]
+   },
+   {
+    "expected": "You introduce me",
+    "meaning": "Вы представляете меня",
+    "wrong": "You call me",
+    "wrongMeaning": "Вы звоните мне",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Знакомство людей: передай факт карточки",
+    "recognitionScene": "Знакомство людей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я представляю его",
+     "Мы представляем её"
+    ]
+   },
+   {
+    "expected": "We introduce her",
+    "meaning": "Мы представляем её",
+    "wrong": "We help her",
+    "wrongMeaning": "Мы помогаем ей",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural"
+    ],
+    "scene": "Знакомство людей: передай факт карточки",
+    "recognitionScene": "Знакомство людей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я представляю его",
+     "Вы представляете меня"
+    ]
+   }
+  ]
+ },
+ "L-Z01-008": {
+  "word": "do",
+  "cases": [
+   {
+    "expected": "I do my homework",
+    "meaning": "Я выполняю домашнее задание",
+    "wrong": "I forget my homework",
+    "wrongMeaning": "Я забываю домашнее задание",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-P06-003",
+      "form": "my"
+     },
+     {
+      "id": "L-U03-016",
+      "form": "homework"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G02.my"
+    ],
+    "scene": "Выполнение дел: передай факт карточки",
+    "recognitionScene": "Выполнение дел",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы выполняете домашнее задание",
+     "Мы выполняем работу"
+    ]
+   },
+   {
+    "expected": "You do your homework",
+    "meaning": "Вы выполняете домашнее задание",
+    "wrong": "You check your homework",
+    "wrongMeaning": "Вы проверяете домашнее задание",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-P06-004",
+      "form": "your"
+     },
+     {
+      "id": "L-U03-016",
+      "form": "homework"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G02.your"
+    ],
+    "scene": "Выполнение дел: передай факт карточки",
+    "recognitionScene": "Выполнение дел",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выполняю домашнее задание",
+     "Мы выполняем работу"
+    ]
+   },
+   {
+    "expected": "We do the work",
+    "meaning": "Мы выполняем работу",
+    "wrong": "We finish the work",
+    "wrongMeaning": "Мы заканчиваем работу",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-006",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Выполнение дел: передай факт карточки",
+    "recognitionScene": "Выполнение дел",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выполняю домашнее задание",
+     "Вы выполняете домашнее задание"
+    ]
+   }
+  ]
+ },
+ "L-Z02-006": {
+  "word": "live",
+  "cases": [
+   {
+    "expected": "I live in the city",
+    "meaning": "Я живу в городе",
+    "wrong": "I work in the city",
+    "wrongMeaning": "Я работаю в городе",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-002",
+      "form": "city"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Место жительства: передай факт карточки",
+    "recognitionScene": "Место жительства",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы живёте в квартире",
+     "Мы живём рядом с парком"
+    ]
+   },
+   {
+    "expected": "You live in the flat",
+    "meaning": "Вы живёте в квартире",
+    "wrong": "You work in the flat",
+    "wrongMeaning": "Вы работаете в квартире",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Место жительства: передай факт карточки",
+    "recognitionScene": "Место жительства",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я живу в городе",
+     "Мы живём рядом с парком"
+    ]
+   },
+   {
+    "expected": "We live near the park",
+    "meaning": "Мы живём рядом с парком",
+    "wrong": "We work near the park",
+    "wrongMeaning": "Мы работаем рядом с парком",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K07-021",
+      "form": "near"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Место жительства: передай факт карточки",
+    "recognitionScene": "Место жительства",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я живу в городе",
+     "Вы живёте в квартире"
+    ]
+   }
+  ]
+ },
+ "L-U01-001": {
+  "word": "sit",
+  "cases": [
+   {
+    "expected": "I sit on the chair",
+    "meaning": "Я сижу на стуле",
+    "wrong": "I stand by the chair",
+    "wrongMeaning": "Я стою у стула",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-009",
+      "form": "chair"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Положение человека: передай факт карточки",
+    "recognitionScene": "Положение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы сидите на кровати",
+     "Мы сидим на диване"
+    ]
+   },
+   {
+    "expected": "You sit on the bed",
+    "meaning": "Вы сидите на кровати",
+    "wrong": "You sleep on the bed",
+    "wrongMeaning": "Вы спите на кровати",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-010",
+      "form": "bed"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Положение человека: передай факт карточки",
+    "recognitionScene": "Положение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сижу на стуле",
+     "Мы сидим на диване"
+    ]
+   },
+   {
+    "expected": "We sit on the sofa",
+    "meaning": "Мы сидим на диване",
+    "wrong": "We sleep on the sofa",
+    "wrongMeaning": "Мы спим на диване",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-042",
+      "form": "sofa"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Положение человека: передай факт карточки",
+    "recognitionScene": "Положение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сижу на стуле",
+     "Вы сидите на кровати"
+    ]
+   }
+  ]
+ },
+ "L-U01-002": {
+  "word": "run",
+  "cases": [
+   {
+    "expected": "I run to the bus stop",
+    "meaning": "Я бегу к автобусной остановке",
+    "wrong": "I walk to the bus stop",
+    "wrongMeaning": "Я иду пешком к автобусной остановке",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-005",
+      "form": "bus stop"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передвижение: передай факт карточки",
+    "recognitionScene": "Передвижение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы бежите в парк",
+     "Мы бежим на вокзал"
+    ]
+   },
+   {
+    "expected": "You run to the park",
+    "meaning": "Вы бежите в парк",
+    "wrong": "You walk to the park",
+    "wrongMeaning": "Вы идёте пешком в парк",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Передвижение: передай факт карточки",
+    "recognitionScene": "Передвижение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я бегу к автобусной остановке",
+     "Мы бежим на вокзал"
+    ]
+   },
+   {
+    "expected": "We run to the station",
+    "meaning": "Мы бежим на вокзал",
+    "wrong": "We walk to the station",
+    "wrongMeaning": "Мы идём пешком на вокзал",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Передвижение: передай факт карточки",
+    "recognitionScene": "Передвижение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я бегу к автобусной остановке",
+     "Вы бежите в парк"
+    ]
+   }
+  ]
+ },
+ "L-U01-003": {
+  "word": "try",
+  "cases": [
+   {
+    "expected": "I try to open the door",
+    "meaning": "Я пытаюсь открыть дверь",
+    "wrong": "I want to open the door",
+    "wrongMeaning": "Я хочу открыть дверь",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K02-024",
+      "form": "open"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-006",
+      "form": "door"
+     }
+    ],
+    "grammar": [
+     "G65.want",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Попытка выполнить действие: передай факт карточки",
+    "recognitionScene": "Попытка выполнить действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы пытаетесь найти ключ",
+     "Мы пытаемся прочитать указатель"
+    ]
+   },
+   {
+    "expected": "You try to find the key",
+    "meaning": "Вы пытаетесь найти ключ",
+    "wrong": "You want to find the key",
+    "wrongMeaning": "Вы хотите найти ключ",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K02-026",
+      "form": "find"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G65.want",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Попытка выполнить действие: передай факт карточки",
+    "recognitionScene": "Попытка выполнить действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я пытаюсь открыть дверь",
+     "Мы пытаемся прочитать указатель"
+    ]
+   },
+   {
+    "expected": "We try to read the sign",
+    "meaning": "Мы пытаемся прочитать указатель",
+    "wrong": "We want to read the sign",
+    "wrongMeaning": "Мы хотим прочитать указатель",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-008",
+      "form": "read"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-007",
+      "form": "sign"
+     }
+    ],
+    "grammar": [
+     "G65.want",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Попытка выполнить действие: передай факт карточки",
+    "recognitionScene": "Попытка выполнить действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я пытаюсь открыть дверь",
+     "Вы пытаетесь найти ключ"
+    ]
+   }
+  ]
+ },
+ "L-U01-005": {
+  "word": "wash",
+  "cases": [
+   {
+    "expected": "I wash the cup",
+    "meaning": "Я мою чашку",
+    "wrong": "I break the cup",
+    "wrongMeaning": "Я разбиваю чашку",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K05-024",
+      "form": "cup"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Гигиена и быт: передай факт карточки",
+    "recognitionScene": "Гигиена и быт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы моете тарелку",
+     "Мы моем овощи"
+    ]
+   },
+   {
+    "expected": "You wash the plate",
+    "meaning": "Вы моете тарелку",
+    "wrong": "You break the plate",
+    "wrongMeaning": "Вы разбиваете тарелку",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-045",
+      "form": "plate"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Гигиена и быт: передай факт карточки",
+    "recognitionScene": "Гигиена и быт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я мою чашку",
+     "Мы моем овощи"
+    ]
+   },
+   {
+    "expected": "We wash the vegetables",
+    "meaning": "Мы моем овощи",
+    "wrong": "We cook the vegetables",
+    "wrongMeaning": "Мы готовим овощи",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K05-014",
+      "form": "vegetables"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Гигиена и быт: передай факт карточки",
+    "recognitionScene": "Гигиена и быт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я мою чашку",
+     "Вы моете тарелку"
+    ]
+   }
+  ]
+ },
+ "L-U01-010": {
+  "word": "put",
+  "cases": [
+   {
+    "expected": "I put the key on the table",
+    "meaning": "Я кладу ключ на стол",
+    "wrong": "I find the key on the table",
+    "wrongMeaning": "Я нахожу ключ на столе",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-K04-008",
+      "form": "table"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Размещение предметов: передай факт карточки",
+    "recognitionScene": "Размещение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы кладёте книгу в сумку",
+     "Мы кладём телефон на полку"
+    ]
+   },
+   {
+    "expected": "You put the book in the bag",
+    "meaning": "Вы кладёте книгу в сумку",
+    "wrong": "You find the book in the bag",
+    "wrongMeaning": "Вы находите книгу в сумке",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-005",
+      "form": "book"
+     },
+     {
+      "id": "L-A06-001",
+      "form": "in"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.in"
+    ],
+    "scene": "Размещение предметов: передай факт карточки",
+    "recognitionScene": "Размещение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я кладу ключ на стол",
+     "Мы кладём телефон на полку"
+    ]
+   },
+   {
+    "expected": "We put the phone on the shelf",
+    "meaning": "Мы кладём телефон на полку",
+    "wrong": "We find the phone on the shelf",
+    "wrongMeaning": "Мы находим телефон на полке",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-001",
+      "form": "phone"
+     },
+     {
+      "id": "L-A06-002",
+      "form": "on"
+     },
+     {
+      "id": "L-K13-014",
+      "form": "shelf"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.on"
+    ],
+    "scene": "Размещение предметов: передай факт карточки",
+    "recognitionScene": "Размещение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я кладу ключ на стол",
+     "Вы кладёте книгу в сумку"
+    ]
+   }
+  ]
+ },
+ "L-U01-011": {
+  "word": "talk",
+  "cases": [
+   {
+    "expected": "I talk to the neighbour",
+    "meaning": "Я разговариваю с соседом",
+    "wrong": "I listen to the neighbour",
+    "wrongMeaning": "Я слушаю соседа",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-005",
+      "form": "neighbour"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Разговоры: передай факт карточки",
+    "recognitionScene": "Разговоры",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы разговариваете с врачом",
+     "Мы разговариваем с учителем"
+    ]
+   },
+   {
+    "expected": "You talk to the doctor",
+    "meaning": "Вы разговариваете с врачом",
+    "wrong": "You listen to the doctor",
+    "wrongMeaning": "Вы слушаете врача",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E06-007",
+      "form": "doctor"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Разговоры: передай факт карточки",
+    "recognitionScene": "Разговоры",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я разговариваю с соседом",
+     "Мы разговариваем с учителем"
+    ]
+   },
+   {
+    "expected": "We talk to the teacher",
+    "meaning": "Мы разговариваем с учителем",
+    "wrong": "We listen to the teacher",
+    "wrongMeaning": "Мы слушаем учителя",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-007",
+      "form": "teacher"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Разговоры: передай факт карточки",
+    "recognitionScene": "Разговоры",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я разговариваю с соседом",
+     "Вы разговариваете с врачом"
+    ]
+   }
+  ]
+ },
+ "L-U01-024": {
+  "word": "believe",
+  "cases": [
+   {
+    "expected": "I believe him",
+    "meaning": "Я верю ему",
+    "wrong": "I call him",
+    "wrongMeaning": "Я звоню ему",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Доверие к собеседникам: передай факт карточки",
+    "recognitionScene": "Доверие к собеседникам",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы верите мне",
+     "Мы верим ей"
+    ]
+   },
+   {
+    "expected": "You believe me",
+    "meaning": "Вы верите мне",
+    "wrong": "You call me",
+    "wrongMeaning": "Вы звоните мне",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Доверие к собеседникам: передай факт карточки",
+    "recognitionScene": "Доверие к собеседникам",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я верю ему",
+     "Мы верим ей"
+    ]
+   },
+   {
+    "expected": "We believe her",
+    "meaning": "Мы верим ей",
+    "wrong": "We call her",
+    "wrongMeaning": "Мы звоним ей",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural"
+    ],
+    "scene": "Доверие к собеседникам: передай факт карточки",
+    "recognitionScene": "Доверие к собеседникам",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я верю ему",
+     "Вы верите мне"
+    ]
+   }
+  ]
+ },
+ "L-U01-028": {
+  "word": "thank",
+  "cases": [
+   {
+    "expected": "I thank him",
+    "meaning": "Я благодарю его",
+    "wrong": "I call him",
+    "wrongMeaning": "Я звоню ему",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Благодарность: передай факт карточки",
+    "recognitionScene": "Благодарность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы благодарите меня",
+     "Мы благодарим её"
+    ]
+   },
+   {
+    "expected": "You thank me",
+    "meaning": "Вы благодарите меня",
+    "wrong": "You call me",
+    "wrongMeaning": "Вы звоните мне",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.base"
+    ],
+    "scene": "Благодарность: передай факт карточки",
+    "recognitionScene": "Благодарность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я благодарю его",
+     "Мы благодарим её"
+    ]
+   },
+   {
+    "expected": "We thank her",
+    "meaning": "Мы благодарим её",
+    "wrong": "We call her",
+    "wrongMeaning": "Мы звоним ей",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     }
+    ],
+    "grammar": [
+     "G33.me",
+     "G33.him",
+     "G33.her",
+     "G22.plural"
+    ],
+    "scene": "Благодарность: передай факт карточки",
+    "recognitionScene": "Благодарность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я благодарю его",
+     "Вы благодарите меня"
+    ]
+   }
+  ]
+ },
+ "L-E09-021": {
+  "word": "return",
+  "cases": [
+   {
+    "expected": "I return to the flat",
+    "meaning": "Я возвращаюсь в квартиру",
+    "wrong": "I leave the flat",
+    "wrongMeaning": "Я ухожу из квартиры",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы возвращаетесь в офис",
+     "Мы возвращаемся на вокзал"
+    ]
+   },
+   {
+    "expected": "You return to the office",
+    "meaning": "Вы возвращаетесь в офис",
+    "wrong": "You leave the office",
+    "wrongMeaning": "Вы уходите из офиса",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-003",
+      "form": "office"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я возвращаюсь в квартиру",
+     "Мы возвращаемся на вокзал"
+    ]
+   },
+   {
+    "expected": "We return to the station",
+    "meaning": "Мы возвращаемся на вокзал",
+    "wrong": "We leave the station",
+    "wrongMeaning": "Мы покидаем вокзал",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я возвращаюсь в квартиру",
+     "Вы возвращаетесь в офис"
+    ]
+   }
+  ]
+ },
+ "L-E07-009": {
+  "word": "decide",
+  "cases": [
+   {
+    "expected": "I decide to wait",
+    "meaning": "Я решаю подождать",
+    "wrong": "I want to wait",
+    "wrongMeaning": "Я хочу подождать",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K02-021",
+      "form": "wait"
+     }
+    ],
+    "grammar": [
+     "G90.decide",
+     "G22.base"
+    ],
+    "scene": "Решение: передай факт карточки",
+    "recognitionScene": "Решение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы решаете уйти",
+     "Мы решаем остаться"
+    ]
+   },
+   {
+    "expected": "You decide to leave",
+    "meaning": "Вы решаете уйти",
+    "wrong": "You want to leave",
+    "wrongMeaning": "Вы хотите уйти",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G90.decide",
+     "G22.base"
+    ],
+    "scene": "Решение: передай факт карточки",
+    "recognitionScene": "Решение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я решаю подождать",
+     "Мы решаем остаться"
+    ]
+   },
+   {
+    "expected": "We decide to stay",
+    "meaning": "Мы решаем остаться",
+    "wrong": "We want to stay",
+    "wrongMeaning": "Мы хотим остаться",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-018",
+      "form": "stay"
+     }
+    ],
+    "grammar": [
+     "G90.decide",
+     "G22.plural"
+    ],
+    "scene": "Решение: передай факт карточки",
+    "recognitionScene": "Решение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я решаю подождать",
+     "Вы решаете уйти"
+    ]
+   }
+  ]
+ },
+ "L-E08-004": {
+  "word": "agree",
+  "cases": [
+   {
+    "expected": "I agree with him",
+    "meaning": "Я согласен с ним",
+    "wrong": "I talk to him",
+    "wrongMeaning": "Я разговариваю с ним",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K11-009",
+      "form": "with"
+     },
+     {
+      "id": "L-A07-003",
+      "form": "him"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G33.him"
+    ],
+    "scene": "Согласие: передай факт карточки",
+    "recognitionScene": "Согласие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы согласны со мной",
+     "Мы согласны с ней"
+    ]
+   },
+   {
+    "expected": "You agree with me",
+    "meaning": "Вы согласны со мной",
+    "wrong": "You talk to me",
+    "wrongMeaning": "Вы разговариваете со мной",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K11-009",
+      "form": "with"
+     },
+     {
+      "id": "L-A07-001",
+      "form": "me"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G33.me"
+    ],
+    "scene": "Согласие: передай факт карточки",
+    "recognitionScene": "Согласие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я согласен с ним",
+     "Мы согласны с ней"
+    ]
+   },
+   {
+    "expected": "We agree with her",
+    "meaning": "Мы согласны с ней",
+    "wrong": "We talk to her",
+    "wrongMeaning": "Мы разговариваем с ней",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K11-009",
+      "form": "with"
+     },
+     {
+      "id": "L-A07-004",
+      "form": "her"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G33.her"
+    ],
+    "scene": "Согласие: передай факт карточки",
+    "recognitionScene": "Согласие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я согласен с ним",
+     "Вы согласны со мной"
+    ]
+   }
+  ]
+ },
+ "L-B01-010": {
+  "word": "go out",
+  "cases": [
+   {
+    "expected": "I go out in the morning",
+    "meaning": "Я выхожу из дома утром",
+    "wrong": "I stay at home in the morning",
+    "wrongMeaning": "Я остаюсь дома утром",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-004",
+      "form": "morning"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Выход из дома: передай факт карточки",
+    "recognitionScene": "Выход из дома",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы выходите из дома днём",
+     "Мы выходим из дома вечером"
+    ]
+   },
+   {
+    "expected": "You go out in the afternoon",
+    "meaning": "Вы выходите из дома днём",
+    "wrong": "You stay at home in the afternoon",
+    "wrongMeaning": "Вы остаётесь дома днём",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-005",
+      "form": "afternoon"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Выход из дома: передай факт карточки",
+    "recognitionScene": "Выход из дома",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выхожу из дома утром",
+     "Мы выходим из дома вечером"
+    ]
+   },
+   {
+    "expected": "We go out in the evening",
+    "meaning": "Мы выходим из дома вечером",
+    "wrong": "We stay at home in the evening",
+    "wrongMeaning": "Мы остаёмся дома вечером",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-006",
+      "form": "evening"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Выход из дома: передай факт карточки",
+    "recognitionScene": "Выход из дома",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выхожу из дома утром",
+     "Вы выходите из дома днём"
+    ]
+   }
+  ]
+ },
+ "L-B01-012": {
+  "word": "deal with",
+  "cases": [
+   {
+    "expected": "I deal with the problem",
+    "meaning": "Я справляюсь с проблемой",
+    "wrong": "I describe the problem",
+    "wrongMeaning": "Я описываю проблему",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E01-009",
+      "form": "problem"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Решение сложностей: передай факт карточки",
+    "recognitionScene": "Решение сложностей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы занимаетесь решением запроса",
+     "Мы справляемся с ошибкой"
+    ]
+   },
+   {
+    "expected": "You deal with the request",
+    "meaning": "Вы занимаетесь решением запроса",
+    "wrong": "You describe the request",
+    "wrongMeaning": "Вы описываете запрос",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E01-012",
+      "form": "request"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Решение сложностей: передай факт карточки",
+    "recognitionScene": "Решение сложностей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я справляюсь с проблемой",
+     "Мы справляемся с ошибкой"
+    ]
+   },
+   {
+    "expected": "We deal with the mistake",
+    "meaning": "Мы справляемся с ошибкой",
+    "wrong": "We describe the mistake",
+    "wrongMeaning": "Мы описываем ошибку",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E01-010",
+      "form": "mistake"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Решение сложностей: передай факт карточки",
+    "recognitionScene": "Решение сложностей",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я справляюсь с проблемой",
+     "Вы занимаетесь решением запроса"
+    ]
+   }
+  ]
+ },
+ "L-H01-018": {
+  "word": "check in",
+  "cases": [
+   {
+    "expected": "I check in at two",
+    "meaning": "Я оформляю заселение в два часа",
+    "wrong": "I check out at two",
+    "wrongMeaning": "Я оформляю выезд в два часа",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-003",
+      "form": "two"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Оформление прибытия: передай факт карточки",
+    "recognitionScene": "Оформление прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы оформляете заселение в пять часов",
+     "Мы оформляем заселение в семь часов"
+    ]
+   },
+   {
+    "expected": "You check in at five",
+    "meaning": "Вы оформляете заселение в пять часов",
+    "wrong": "You check out at five",
+    "wrongMeaning": "Вы оформляете выезд в пять часов",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-006",
+      "form": "five"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Оформление прибытия: передай факт карточки",
+    "recognitionScene": "Оформление прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я оформляю заселение в два часа",
+     "Мы оформляем заселение в семь часов"
+    ]
+   },
+   {
+    "expected": "We check in at seven",
+    "meaning": "Мы оформляем заселение в семь часов",
+    "wrong": "We check out at seven",
+    "wrongMeaning": "Мы оформляем выезд в семь часов",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-008",
+      "form": "seven"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.plural"
+    ],
+    "scene": "Оформление прибытия: передай факт карточки",
+    "recognitionScene": "Оформление прибытия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я оформляю заселение в два часа",
+     "Вы оформляете заселение в пять часов"
+    ]
+   }
+  ]
+ },
+ "L-H01-019": {
+  "word": "check out",
+  "cases": [
+   {
+    "expected": "I check out at eight",
+    "meaning": "Я оформляю выезд в восемь часов",
+    "wrong": "I check in at eight",
+    "wrongMeaning": "Я оформляю заселение в восемь часов",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-009",
+      "form": "eight"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Оформление выезда: передай факт карточки",
+    "recognitionScene": "Оформление выезда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы оформляете выезд в десять часов",
+     "Мы оформляем выезд в одиннадцать часов"
+    ]
+   },
+   {
+    "expected": "You check out at ten",
+    "meaning": "Вы оформляете выезд в десять часов",
+    "wrong": "You check in at ten",
+    "wrongMeaning": "Вы оформляете заселение в десять часов",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P10-011",
+      "form": "ten"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.base"
+    ],
+    "scene": "Оформление выезда: передай факт карточки",
+    "recognitionScene": "Оформление выезда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я оформляю выезд в восемь часов",
+     "Мы оформляем выезд в одиннадцать часов"
+    ]
+   },
+   {
+    "expected": "We check out at eleven",
+    "meaning": "Мы оформляем выезд в одиннадцать часов",
+    "wrong": "We check in at eleven",
+    "wrongMeaning": "Мы оформляем заселение в одиннадцать часов",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-003",
+      "form": "at"
+     },
+     {
+      "id": "L-P11-001",
+      "form": "eleven"
+     }
+    ],
+    "grammar": [
+     "G42.at",
+     "G22.plural"
+    ],
+    "scene": "Оформление выезда: передай факт карточки",
+    "recognitionScene": "Оформление выезда",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я оформляю выезд в восемь часов",
+     "Вы оформляете выезд в десять часов"
+    ]
+   }
+  ]
+ },
+ "L-D01-005": {
+  "word": "turn",
+  "cases": [
+   {
+    "expected": "I turn left at the bank",
+    "meaning": "Я поворачиваю налево у банка",
+    "wrong": "I turn right at the bank",
+    "wrongMeaning": "Я поворачиваю направо у банка",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K07-019",
+      "form": "left"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Повороты на маршруте: передай факт карточки",
+    "recognitionScene": "Повороты на маршруте",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы поворачиваете направо у парка",
+     "Мы поворачиваем налево у гостиницы"
+    ]
+   },
+   {
+    "expected": "You turn right at the park",
+    "meaning": "Вы поворачиваете направо у парка",
+    "wrong": "You turn left at the park",
+    "wrongMeaning": "Вы поворачиваете налево у парка",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-Z02-009",
+      "form": "right"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Повороты на маршруте: передай факт карточки",
+    "recognitionScene": "Повороты на маршруте",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я поворачиваю налево у банка",
+     "Мы поворачиваем налево у гостиницы"
+    ]
+   },
+   {
+    "expected": "We turn left at the hotel",
+    "meaning": "Мы поворачиваем налево у гостиницы",
+    "wrong": "We turn right at the hotel",
+    "wrongMeaning": "Мы поворачиваем направо у гостиницы",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K07-019",
+      "form": "left"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Повороты на маршруте: передай факт карточки",
+    "recognitionScene": "Повороты на маршруте",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я поворачиваю налево у банка",
+     "Вы поворачиваете направо у парка"
+    ]
+   }
+  ]
+ },
+ "L-D01-008": {
+  "word": "get off",
+  "cases": [
+   {
+    "expected": "I get off the bus",
+    "meaning": "Я выхожу из автобуса",
+    "wrong": "I get on the bus",
+    "wrongMeaning": "Я сажусь в автобус",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Выход из транспорта: передай факт карточки",
+    "recognitionScene": "Выход из транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы выходите из поезда",
+     "Мы выходим на вокзале"
+    ]
+   },
+   {
+    "expected": "You get off the train",
+    "meaning": "Вы выходите из поезда",
+    "wrong": "You get on the train",
+    "wrongMeaning": "Вы садитесь в поезд",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Выход из транспорта: передай факт карточки",
+    "recognitionScene": "Выход из транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выхожу из автобуса",
+     "Мы выходим на вокзале"
+    ]
+   },
+   {
+    "expected": "We get off at the station",
+    "meaning": "Мы выходим на вокзале",
+    "wrong": "We get on at the station",
+    "wrongMeaning": "Мы садимся на вокзале",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Выход из транспорта: передай факт карточки",
+    "recognitionScene": "Выход из транспорта",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выхожу из автобуса",
+     "Вы выходите из поезда"
+    ]
+   }
+  ]
+ },
+ "L-D01-009": {
+  "word": "get on",
+  "cases": [
+   {
+    "expected": "I get on the bus",
+    "meaning": "Я сажусь в автобус",
+    "wrong": "I get off the bus",
+    "wrongMeaning": "Я выхожу из автобуса",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Посадка в транспорт: передай факт карточки",
+    "recognitionScene": "Посадка в транспорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы садитесь в поезд",
+     "Мы садимся на вокзале"
+    ]
+   },
+   {
+    "expected": "You get on the train",
+    "meaning": "Вы садитесь в поезд",
+    "wrong": "You get off the train",
+    "wrongMeaning": "Вы выходите из поезда",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Посадка в транспорт: передай факт карточки",
+    "recognitionScene": "Посадка в транспорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сажусь в автобус",
+     "Мы садимся на вокзале"
+    ]
+   },
+   {
+    "expected": "We get on at the station",
+    "meaning": "Мы садимся на вокзале",
+    "wrong": "We get off at the station",
+    "wrongMeaning": "Мы выходим на вокзале",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G15.at"
+    ],
+    "scene": "Посадка в транспорт: передай факт карточки",
+    "recognitionScene": "Посадка в транспорт",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сажусь в автобус",
+     "Вы садитесь в поезд"
+    ]
+   }
+  ]
+ },
+ "L-E01-008": {
+  "word": "move",
+  "cases": [
+   {
+    "expected": "I move to the city",
+    "meaning": "Я переезжаю в город",
+    "wrong": "I travel to the city",
+    "wrongMeaning": "Я путешествую в город",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-002",
+      "form": "city"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Переезд: передай факт карточки",
+    "recognitionScene": "Переезд",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы переезжаете в квартиру",
+     "Мы переезжаем в небольшой город"
+    ]
+   },
+   {
+    "expected": "You move to the flat",
+    "meaning": "Вы переезжаете в квартиру",
+    "wrong": "You return to the flat",
+    "wrongMeaning": "Вы возвращаетесь в квартиру",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Переезд: передай факт карточки",
+    "recognitionScene": "Переезд",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я переезжаю в город",
+     "Мы переезжаем в небольшой город"
+    ]
+   },
+   {
+    "expected": "We move to the town",
+    "meaning": "Мы переезжаем в небольшой город",
+    "wrong": "We travel to the town",
+    "wrongMeaning": "Мы путешествуем в небольшой город",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-017",
+      "form": "town"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Переезд: передай факт карточки",
+    "recognitionScene": "Переезд",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я переезжаю в город",
+     "Вы переезжаете в квартиру"
+    ]
+   }
+  ]
+ },
+ "L-E06-003": {
+  "word": "rest",
+  "cases": [
+   {
+    "expected": "I rest in the afternoon",
+    "meaning": "Я отдыхаю днём",
+    "wrong": "I work in the afternoon",
+    "wrongMeaning": "Я работаю днём",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-005",
+      "form": "afternoon"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Отдых персонажа: передай факт карточки",
+    "recognitionScene": "Отдых персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы отдыхаете дома",
+     "Мы отдыхаем вечером"
+    ]
+   },
+   {
+    "expected": "You rest at home",
+    "meaning": "Вы отдыхаете дома",
+    "wrong": "You work at home",
+    "wrongMeaning": "Вы работаете дома",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-C04-004",
+      "form": "home"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G15.at"
+    ],
+    "scene": "Отдых персонажа: передай факт карточки",
+    "recognitionScene": "Отдых персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я отдыхаю днём",
+     "Мы отдыхаем вечером"
+    ]
+   },
+   {
+    "expected": "We rest in the evening",
+    "meaning": "Мы отдыхаем вечером",
+    "wrong": "We work in the evening",
+    "wrongMeaning": "Мы работаем вечером",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-006",
+      "form": "evening"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Отдых персонажа: передай факт карточки",
+    "recognitionScene": "Отдых персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я отдыхаю днём",
+     "Вы отдыхаете дома"
+    ]
+   }
+  ]
+ },
+ "L-E06-004": {
+  "word": "smoke",
+  "cases": [
+   {
+    "expected": "I smoke at home",
+    "meaning": "Я курю дома",
+    "wrong": "I work at home",
+    "wrongMeaning": "Я работаю дома",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A06-003",
+      "form": "at"
+     },
+     {
+      "id": "L-C04-004",
+      "form": "home"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G15.at"
+    ],
+    "scene": "Анкета вымышленного персонажа: передай факт карточки",
+    "recognitionScene": "Анкета вымышленного персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы курите вечером",
+     "Мы курим снаружи"
+    ]
+   },
+   {
+    "expected": "You smoke in the evening",
+    "meaning": "Вы курите вечером",
+    "wrong": "You work in the evening",
+    "wrongMeaning": "Вы работаете вечером",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-C03-005",
+      "form": "in"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-006",
+      "form": "evening"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the",
+     "G43.in"
+    ],
+    "scene": "Анкета вымышленного персонажа: передай факт карточки",
+    "recognitionScene": "Анкета вымышленного персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я курю дома",
+     "Мы курим снаружи"
+    ]
+   },
+   {
+    "expected": "We smoke outside",
+    "meaning": "Мы курим снаружи",
+    "wrong": "We wait outside",
+    "wrongMeaning": "Мы ждём снаружи",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U02-016",
+      "form": "outside"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Анкета вымышленного персонажа: передай факт карточки",
+    "recognitionScene": "Анкета вымышленного персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я курю дома",
+     "Вы курите вечером"
+    ]
+   }
+  ]
+ },
+ "L-E06-005": {
+  "word": "take",
+  "cases": [
+   {
+    "expected": "I take the medicine",
+    "meaning": "Я принимаю лекарство",
+    "wrong": "I buy the medicine",
+    "wrongMeaning": "Я покупаю лекарство",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-M01-006",
+      "form": "medicine"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Вымышленная анкета о лекарствах: передай факт карточки",
+    "recognitionScene": "Вымышленная анкета о лекарствах",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы принимаете таблетку",
+     "Мы принимаем таблетки"
+    ]
+   },
+   {
+    "expected": "You take the tablet",
+    "meaning": "Вы принимаете таблетку",
+    "wrong": "You buy the tablet",
+    "wrongMeaning": "Вы покупаете таблетку",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-M01-009",
+      "form": "tablet"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Вымышленная анкета о лекарствах: передай факт карточки",
+    "recognitionScene": "Вымышленная анкета о лекарствах",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я принимаю лекарство",
+     "Мы принимаем таблетки"
+    ]
+   },
+   {
+    "expected": "We take the tablets",
+    "meaning": "Мы принимаем таблетки",
+    "wrong": "We buy the tablets",
+    "wrongMeaning": "Мы покупаем таблетки",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-M01-009",
+      "form": "tablets"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Вымышленная анкета о лекарствах: передай факт карточки",
+    "recognitionScene": "Вымышленная анкета о лекарствах",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я принимаю лекарство",
+     "Вы принимаете таблетку"
+    ]
+   }
+  ]
+ },
+ "L-S01-016": {
+  "word": "try on",
+  "cases": [
+   {
+    "expected": "I try on the coat",
+    "meaning": "Я примеряю пальто",
+    "wrong": "I buy the coat",
+    "wrongMeaning": "Я покупаю пальто",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-001",
+      "form": "coat"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Примерка одежды: передай факт карточки",
+    "recognitionScene": "Примерка одежды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы примеряете куртку",
+     "Мы примеряем обувь"
+    ]
+   },
+   {
+    "expected": "You try on the jacket",
+    "meaning": "Вы примеряете куртку",
+    "wrong": "You buy the jacket",
+    "wrongMeaning": "Вы покупаете куртку",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-002",
+      "form": "jacket"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Примерка одежды: передай факт карточки",
+    "recognitionScene": "Примерка одежды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я примеряю пальто",
+     "Мы примеряем обувь"
+    ]
+   },
+   {
+    "expected": "We try on the shoes",
+    "meaning": "Мы примеряем обувь",
+    "wrong": "We buy the shoes",
+    "wrongMeaning": "Мы покупаем обувь",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-003",
+      "form": "shoes"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Примерка одежды: передай факт карточки",
+    "recognitionScene": "Примерка одежды",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я примеряю пальто",
+     "Вы примеряете куртку"
+    ]
+   }
+  ]
+ },
+ "L-U05-031": {
+  "word": "fill in",
+  "cases": [
+   {
+    "expected": "I fill in the form",
+    "meaning": "Я заполняю бланк",
+    "wrong": "I read the form",
+    "wrongMeaning": "Я читаю бланк",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-023",
+      "form": "form"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Заполнение документов: передай факт карточки",
+    "recognitionScene": "Заполнение документов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы заполняете бланк",
+     "Мы заполняем бланк"
+    ]
+   },
+   {
+    "expected": "You fill in the form",
+    "meaning": "Вы заполняете бланк",
+    "wrong": "You read the form",
+    "wrongMeaning": "Вы читаете бланк",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-023",
+      "form": "form"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Заполнение документов: передай факт карточки",
+    "recognitionScene": "Заполнение документов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я заполняю бланк",
+     "Мы заполняем бланк"
+    ]
+   },
+   {
+    "expected": "We fill in the form",
+    "meaning": "Мы заполняем бланк",
+    "wrong": "We read the form",
+    "wrongMeaning": "Мы читаем бланк",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-023",
+      "form": "form"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Заполнение документов: передай факт карточки",
+    "recognitionScene": "Заполнение документов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я заполняю бланк",
+     "Вы заполняете бланк"
+    ]
+   }
+  ]
+ },
+ "L-U05-032": {
+  "word": "turn on",
+  "cases": [
+   {
+    "expected": "I turn on the TV",
+    "meaning": "Я включаю телевизор",
+    "wrong": "I turn off the TV",
+    "wrongMeaning": "Я выключаю телевизор",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-014",
+      "form": "TV"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы включаете свет",
+     "Мы включаем кондиционер"
+    ]
+   },
+   {
+    "expected": "You turn on the light",
+    "meaning": "Вы включаете свет",
+    "wrong": "You turn off the light",
+    "wrongMeaning": "Вы выключаете свет",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-009",
+      "form": "light"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я включаю телевизор",
+     "Мы включаем кондиционер"
+    ]
+   },
+   {
+    "expected": "We turn on the air conditioning",
+    "meaning": "Мы включаем кондиционер",
+    "wrong": "We turn off the air conditioning",
+    "wrongMeaning": "Мы выключаем кондиционер",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E01-017",
+      "form": "air conditioning"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я включаю телевизор",
+     "Вы включаете свет"
+    ]
+   }
+  ]
+ },
+ "L-U05-033": {
+  "word": "turn off",
+  "cases": [
+   {
+    "expected": "I turn off the TV",
+    "meaning": "Я выключаю телевизор",
+    "wrong": "I turn on the TV",
+    "wrongMeaning": "Я включаю телевизор",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-014",
+      "form": "TV"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы выключаете свет",
+     "Мы выключаем кондиционер"
+    ]
+   },
+   {
+    "expected": "You turn off the light",
+    "meaning": "Вы выключаете свет",
+    "wrong": "You turn on the light",
+    "wrongMeaning": "Вы включаете свет",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-009",
+      "form": "light"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выключаю телевизор",
+     "Мы выключаем кондиционер"
+    ]
+   },
+   {
+    "expected": "We turn off the air conditioning",
+    "meaning": "Мы выключаем кондиционер",
+    "wrong": "We turn on the air conditioning",
+    "wrongMeaning": "Мы включаем кондиционер",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-E01-017",
+      "form": "air conditioning"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Управление приборами: передай факт карточки",
+    "recognitionScene": "Управление приборами",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я выключаю телевизор",
+     "Вы выключаете свет"
+    ]
+   }
+  ]
+ },
+ "L-U06-029": {
+  "word": "come back",
+  "cases": [
+   {
+    "expected": "I come back to the office",
+    "meaning": "Я возвращаюсь в офис",
+    "wrong": "I leave the office",
+    "wrongMeaning": "Я покидаю офис",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-003",
+      "form": "office"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы возвращаетесь в гостиницу",
+     "Мы возвращаемся в магазин"
+    ]
+   },
+   {
+    "expected": "You come back to the hotel",
+    "meaning": "Вы возвращаетесь в гостиницу",
+    "wrong": "You leave the hotel",
+    "wrongMeaning": "Вы покидаете гостиницу",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я возвращаюсь в офис",
+     "Мы возвращаемся в магазин"
+    ]
+   },
+   {
+    "expected": "We come back to the shop",
+    "meaning": "Мы возвращаемся в магазин",
+    "wrong": "We leave the shop",
+    "wrongMeaning": "Мы покидаем магазин",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-001",
+      "form": "to"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-015",
+      "form": "shop"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Возвращение: передай факт карточки",
+    "recognitionScene": "Возвращение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я возвращаюсь в офис",
+     "Вы возвращаетесь в гостиницу"
+    ]
+   }
+  ]
+ },
+ "L-U06-023": {
+  "word": "get to",
+  "cases": [
+   {
+    "expected": "I get to the airport",
+    "meaning": "Я добираюсь до аэропорта",
+    "wrong": "I leave the airport",
+    "wrongMeaning": "Я уезжаю из аэропорта",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-A04-001",
+      "form": "airport"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Достижение места: передай факт карточки",
+    "recognitionScene": "Достижение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы добираетесь до банка",
+     "Мы добираемся до парка"
+    ]
+   },
+   {
+    "expected": "You get to the bank",
+    "meaning": "Вы добираетесь до банка",
+    "wrong": "You leave the bank",
+    "wrongMeaning": "Вы уходите из банка",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Достижение места: передай факт карточки",
+    "recognitionScene": "Достижение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я добираюсь до аэропорта",
+     "Мы добираемся до парка"
+    ]
+   },
+   {
+    "expected": "We get to the park",
+    "meaning": "Мы добираемся до парка",
+    "wrong": "We leave the park",
+    "wrongMeaning": "Мы уходим из парка",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Достижение места: передай факт карточки",
+    "recognitionScene": "Достижение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я добираюсь до аэропорта",
+     "Вы добираетесь до банка"
+    ]
+   }
+  ]
+ },
+ "L-U06-026": {
+  "word": "take a message",
+  "cases": [
+   {
+    "expected": "I take a message",
+    "meaning": "Я принимаю сообщение",
+    "wrong": "I write a message",
+    "wrongMeaning": "Я пишу сообщение",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G07.a"
+    ],
+    "scene": "Телефонные сообщения: передай факт карточки",
+    "recognitionScene": "Телефонные сообщения",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы принимаете сообщение",
+     "Мы принимаем сообщение"
+    ]
+   },
+   {
+    "expected": "You take a message",
+    "meaning": "Вы принимаете сообщение",
+    "wrong": "You write a message",
+    "wrongMeaning": "Вы пишете сообщение",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G07.a"
+    ],
+    "scene": "Телефонные сообщения: передай факт карточки",
+    "recognitionScene": "Телефонные сообщения",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я принимаю сообщение",
+     "Мы принимаем сообщение"
+    ]
+   },
+   {
+    "expected": "We take a message",
+    "meaning": "Мы принимаем сообщение",
+    "wrong": "We write a message",
+    "wrongMeaning": "Мы пишем сообщение",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G07.a"
+    ],
+    "scene": "Телефонные сообщения: передай факт карточки",
+    "recognitionScene": "Телефонные сообщения",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я принимаю сообщение",
+     "Вы принимаете сообщение"
+    ]
+   }
+  ]
+ },
+ "L-U05-034": {
+  "word": "on my own",
+  "cases": [
+   {
+    "expected": "I travel on my own",
+    "meaning": "Я путешествую самостоятельно",
+    "wrong": "I travel with my friend",
+    "wrongMeaning": "Я путешествую с другом",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-019",
+      "form": "travel"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G02.my"
+    ],
+    "scene": "Самостоятельность: передай факт карточки",
+    "recognitionScene": "Самостоятельность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я учусь самостоятельно",
+     "Я работаю самостоятельно"
+    ]
+   },
+   {
+    "expected": "I study on my own",
+    "meaning": "Я учусь самостоятельно",
+    "wrong": "I study with my friend",
+    "wrongMeaning": "Я учусь с другом",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-006",
+      "form": "study"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G02.my"
+    ],
+    "scene": "Самостоятельность: передай факт карточки",
+    "recognitionScene": "Самостоятельность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я путешествую самостоятельно",
+     "Я работаю самостоятельно"
+    ]
+   },
+   {
+    "expected": "I work on my own",
+    "meaning": "Я работаю самостоятельно",
+    "wrong": "I work with my friend",
+    "wrongMeaning": "Я работаю с другом",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-001",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G02.my"
+    ],
+    "scene": "Самостоятельность: передай факт карточки",
+    "recognitionScene": "Самостоятельность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я путешествую самостоятельно",
+     "Я учусь самостоятельно"
+    ]
+   }
+  ]
+ },
+ "L-K06-001": {
+  "word": "today",
+  "cases": [
+   {
+    "expected": "I work today",
+    "meaning": "Я работаю сегодня",
+    "wrong": "I work tomorrow",
+    "wrongMeaning": "Я работаю завтра",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-001",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Планы на день: передай факт карточки",
+    "recognitionScene": "Планы на день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы учитесь сегодня",
+     "Мы путешествуем сегодня"
+    ]
+   },
+   {
+    "expected": "You study today",
+    "meaning": "Вы учитесь сегодня",
+    "wrong": "You study tomorrow",
+    "wrongMeaning": "Вы учитесь завтра",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-006",
+      "form": "study"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Планы на день: передай факт карточки",
+    "recognitionScene": "Планы на день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работаю сегодня",
+     "Мы путешествуем сегодня"
+    ]
+   },
+   {
+    "expected": "We travel today",
+    "meaning": "Мы путешествуем сегодня",
+    "wrong": "We travel tomorrow",
+    "wrongMeaning": "Мы путешествуем завтра",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K09-019",
+      "form": "travel"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Планы на день: передай факт карточки",
+    "recognitionScene": "Планы на день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работаю сегодня",
+     "Вы учитесь сегодня"
+    ]
+   }
+  ]
+ },
+ "L-K06-002": {
+  "word": "tomorrow",
+  "cases": [
+   {
+    "expected": "I will call tomorrow",
+    "meaning": "Я позвоню завтра",
+    "wrong": "I will call today",
+    "wrongMeaning": "Я позвоню сегодня",
+    "lexical": [
+     {
+      "id": "L-U05-019",
+      "form": "I will"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Планы на следующий день: передай факт карточки",
+    "recognitionScene": "Планы на следующий день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы приедете завтра",
+     "Мы уедем завтра"
+    ]
+   },
+   {
+    "expected": "You will arrive tomorrow",
+    "meaning": "Вы приедете завтра",
+    "wrong": "You will arrive today",
+    "wrongMeaning": "Вы приедете сегодня",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrive"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Планы на следующий день: передай факт карточки",
+    "recognitionScene": "Планы на следующий день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я позвоню завтра",
+     "Мы уедем завтра"
+    ]
+   },
+   {
+    "expected": "We will leave tomorrow",
+    "meaning": "Мы уедем завтра",
+    "wrong": "We will leave today",
+    "wrongMeaning": "Мы уедем сегодня",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Планы на следующий день: передай факт карточки",
+    "recognitionScene": "Планы на следующий день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я позвоню завтра",
+     "Вы приедете завтра"
+    ]
+   }
+  ]
+ },
+ "L-K06-003": {
+  "word": "yesterday",
+  "cases": [
+   {
+    "expected": "I worked yesterday",
+    "meaning": "Я работал вчера",
+    "wrong": "I worked today",
+    "wrongMeaning": "Я работал сегодня",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-001",
+      "form": "worked"
+     }
+    ],
+    "grammar": [
+     "G54.ed",
+     "G22.base"
+    ],
+    "scene": "Прошедший день: передай факт карточки",
+    "recognitionScene": "Прошедший день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы гуляли вчера",
+     "Мы ждали вчера"
+    ]
+   },
+   {
+    "expected": "You walked yesterday",
+    "meaning": "Вы гуляли вчера",
+    "wrong": "You walked today",
+    "wrongMeaning": "Вы гуляли сегодня",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-011",
+      "form": "walked"
+     }
+    ],
+    "grammar": [
+     "G54.ed",
+     "G22.base"
+    ],
+    "scene": "Прошедший день: передай факт карточки",
+    "recognitionScene": "Прошедший день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работал вчера",
+     "Мы ждали вчера"
+    ]
+   },
+   {
+    "expected": "We waited yesterday",
+    "meaning": "Мы ждали вчера",
+    "wrong": "We waited today",
+    "wrongMeaning": "Мы ждали сегодня",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K02-021",
+      "form": "waited"
+     }
+    ],
+    "grammar": [
+     "G54.ed",
+     "G22.plural"
+    ],
+    "scene": "Прошедший день: передай факт карточки",
+    "recognitionScene": "Прошедший день",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я работал вчера",
+     "Вы гуляли вчера"
+    ]
+   }
+  ]
+ },
+ "L-U02-019": {
+  "word": "tonight",
+  "cases": [
+   {
+    "expected": "I will call tonight",
+    "meaning": "Я позвоню сегодня вечером",
+    "wrong": "I will call tomorrow",
+    "wrongMeaning": "Я позвоню завтра",
+    "lexical": [
+     {
+      "id": "L-U05-019",
+      "form": "I will"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вечерние планы: передай факт карточки",
+    "recognitionScene": "Вечерние планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы приедете сегодня вечером",
+     "Мы уедем сегодня вечером"
+    ]
+   },
+   {
+    "expected": "You will arrive tonight",
+    "meaning": "Вы приедете сегодня вечером",
+    "wrong": "You will arrive tomorrow",
+    "wrongMeaning": "Вы приедете завтра",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrive"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вечерние планы: передай факт карточки",
+    "recognitionScene": "Вечерние планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я позвоню сегодня вечером",
+     "Мы уедем сегодня вечером"
+    ]
+   },
+   {
+    "expected": "We will leave tonight",
+    "meaning": "Мы уедем сегодня вечером",
+    "wrong": "We will leave tomorrow",
+    "wrongMeaning": "Мы уедем завтра",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вечерние планы: передай факт карточки",
+    "recognitionScene": "Вечерние планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я позвоню сегодня вечером",
+     "Вы приедете сегодня вечером"
+    ]
+   }
+  ]
+ },
+ "L-K13-042": {
+  "word": "soon",
+  "cases": [
+   {
+    "expected": "I will call soon",
+    "meaning": "Я скоро позвоню",
+    "wrong": "I will call tomorrow",
+    "wrongMeaning": "Я позвоню завтра",
+    "lexical": [
+     {
+      "id": "L-U05-019",
+      "form": "I will"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Скорое действие: передай факт карточки",
+    "recognitionScene": "Скорое действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы скоро приедете",
+     "Мы скоро уйдём"
+    ]
+   },
+   {
+    "expected": "You will arrive soon",
+    "meaning": "Вы скоро приедете",
+    "wrong": "You will arrive later",
+    "wrongMeaning": "Вы приедете позже",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrive"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Скорое действие: передай факт карточки",
+    "recognitionScene": "Скорое действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я скоро позвоню",
+     "Мы скоро уйдём"
+    ]
+   },
+   {
+    "expected": "We will leave soon",
+    "meaning": "Мы скоро уйдём",
+    "wrong": "We will leave later",
+    "wrongMeaning": "Мы уйдём позже",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Скорое действие: передай факт карточки",
+    "recognitionScene": "Скорое действие",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я скоро позвоню",
+     "Вы скоро приедете"
+    ]
+   }
+  ]
+ },
+ "L-K13-044": {
+  "word": "maybe",
+  "cases": [
+   {
+    "expected": "Maybe I will call",
+    "meaning": "Может быть, я позвоню",
+    "wrong": "I will call",
+    "wrongMeaning": "Я позвоню",
+    "lexical": [
+     {
+      "id": "L-U05-019",
+      "form": "I will"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Неопределённые планы: передай факт карточки",
+    "recognitionScene": "Неопределённые планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Может быть, вы приедете",
+     "Может быть, мы уйдём"
+    ]
+   },
+   {
+    "expected": "Maybe you will arrive",
+    "meaning": "Может быть, вы приедете",
+    "wrong": "You will arrive",
+    "wrongMeaning": "Вы приедете",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrive"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Неопределённые планы: передай факт карточки",
+    "recognitionScene": "Неопределённые планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Может быть, я позвоню",
+     "Может быть, мы уйдём"
+    ]
+   },
+   {
+    "expected": "Maybe we will leave",
+    "meaning": "Может быть, мы уйдём",
+    "wrong": "We will leave",
+    "wrongMeaning": "Мы уйдём",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Неопределённые планы: передай факт карточки",
+    "recognitionScene": "Неопределённые планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Может быть, я позвоню",
+     "Может быть, вы приедете"
+    ]
+   }
+  ]
+ },
+ "L-K13-045": {
+  "word": "probably",
+  "cases": [
+   {
+    "expected": "I will probably call",
+    "meaning": "Я, вероятно, позвоню",
+    "wrong": "I will call",
+    "wrongMeaning": "Я позвоню",
+    "lexical": [
+     {
+      "id": "L-U05-019",
+      "form": "I will"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вероятные планы: передай факт карточки",
+    "recognitionScene": "Вероятные планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы, вероятно, приедете",
+     "Мы, вероятно, уйдём"
+    ]
+   },
+   {
+    "expected": "You will probably arrive",
+    "meaning": "Вы, вероятно, приедете",
+    "wrong": "You will arrive",
+    "wrongMeaning": "Вы приедете",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-020",
+      "form": "arrive"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вероятные планы: передай факт карточки",
+    "recognitionScene": "Вероятные планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я, вероятно, позвоню",
+     "Мы, вероятно, уйдём"
+    ]
+   },
+   {
+    "expected": "We will probably leave",
+    "meaning": "Мы, вероятно, уйдём",
+    "wrong": "We will leave",
+    "wrongMeaning": "Мы уйдём",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-001",
+      "form": "will"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G60.will"
+    ],
+    "scene": "Вероятные планы: передай факт карточки",
+    "recognitionScene": "Вероятные планы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я, вероятно, позвоню",
+     "Вы, вероятно, приедете"
+    ]
+   }
+  ]
+ },
+ "L-U06-025": {
+  "word": "right now",
+  "cases": [
+   {
+    "expected": "I need the key right now",
+    "meaning": "Мне нужен ключ прямо сейчас",
+    "wrong": "I need the key tomorrow",
+    "wrongMeaning": "Мне нужен ключ завтра",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-P07-001",
+      "form": "need"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Текущий момент: передай факт карточки",
+    "recognitionScene": "Текущий момент",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вам нужен билет прямо сейчас",
+     "Нам нужна карта прямо сейчас"
+    ]
+   },
+   {
+    "expected": "You need the ticket right now",
+    "meaning": "Вам нужен билет прямо сейчас",
+    "wrong": "You need the ticket tomorrow",
+    "wrongMeaning": "Вам нужен билет завтра",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-P07-001",
+      "form": "need"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [
+     "G22.base",
+     "G18.the"
+    ],
+    "scene": "Текущий момент: передай факт карточки",
+    "recognitionScene": "Текущий момент",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мне нужен ключ прямо сейчас",
+     "Нам нужна карта прямо сейчас"
+    ]
+   },
+   {
+    "expected": "We need the map right now",
+    "meaning": "Нам нужна карта прямо сейчас",
+    "wrong": "We need the map tomorrow",
+    "wrongMeaning": "Нам нужна карта завтра",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-P07-001",
+      "form": "need"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-T01-004",
+      "form": "map"
+     }
+    ],
+    "grammar": [
+     "G22.plural",
+     "G18.the"
+    ],
+    "scene": "Текущий момент: передай факт карточки",
+    "recognitionScene": "Текущий момент",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мне нужен ключ прямо сейчас",
+     "Вам нужен билет прямо сейчас"
+    ]
+   }
+  ]
+ },
+ "L-U06-005": {
+  "word": "well",
+  "cases": [
+   {
+    "expected": "I speak English well",
+    "meaning": "Я хорошо говорю по-английски",
+    "wrong": "I speak English slowly",
+    "wrongMeaning": "Я медленно говорю по-английски",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-010",
+      "form": "speak"
+     },
+     {
+      "id": "L-U03-002",
+      "form": "English"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Качество действия: передай факт карточки",
+    "recognitionScene": "Качество действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы хорошо водите машину",
+     "Мы хорошо работаем"
+    ]
+   },
+   {
+    "expected": "You drive well",
+    "meaning": "Вы хорошо водите машину",
+    "wrong": "You drive slowly",
+    "wrongMeaning": "Вы медленно водите машину",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-012",
+      "form": "drive"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Качество действия: передай факт карточки",
+    "recognitionScene": "Качество действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я хорошо говорю по-английски",
+     "Мы хорошо работаем"
+    ]
+   },
+   {
+    "expected": "We work well",
+    "meaning": "Мы хорошо работаем",
+    "wrong": "We work slowly",
+    "wrongMeaning": "Мы медленно работаем",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K09-001",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Качество действия: передай факт карточки",
+    "recognitionScene": "Качество действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я хорошо говорю по-английски",
+     "Вы хорошо водите машину"
+    ]
+   }
+  ]
+ },
+ "L-U02-039": {
+  "word": "once",
+  "cases": [
+   {
+    "expected": "I call once",
+    "meaning": "Я звоню один раз",
+    "wrong": "I call twice",
+    "wrongMeaning": "Я звоню дважды",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Частота действия: передай факт карточки",
+    "recognitionScene": "Частота действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы платите один раз",
+     "Мы встречаемся один раз"
+    ]
+   },
+   {
+    "expected": "You pay once",
+    "meaning": "Вы платите один раз",
+    "wrong": "You pay twice",
+    "wrongMeaning": "Вы платите дважды",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K02-029",
+      "form": "pay"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Частота действия: передай факт карточки",
+    "recognitionScene": "Частота действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я звоню один раз",
+     "Мы встречаемся один раз"
+    ]
+   },
+   {
+    "expected": "We meet once",
+    "meaning": "Мы встречаемся один раз",
+    "wrong": "We meet twice",
+    "wrongMeaning": "Мы встречаемся дважды",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-K01-008",
+      "form": "meet"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Частота действия: передай факт карточки",
+    "recognitionScene": "Частота действия",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я звоню один раз",
+     "Вы платите один раз"
+    ]
+   }
+  ]
+ },
+ "L-U02-006": {
+  "word": "also",
+  "cases": [
+   {
+    "expected": "I also speak English",
+    "meaning": "Я также говорю по-английски",
+    "wrong": "I only speak English",
+    "wrongMeaning": "Я говорю только по-английски",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-K09-010",
+      "form": "speak"
+     },
+     {
+      "id": "L-U03-002",
+      "form": "English"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Дополнение сведений: передай факт карточки",
+    "recognitionScene": "Дополнение сведений",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы также изучаете русский",
+     "Мы также работаем здесь"
+    ]
+   },
+   {
+    "expected": "You also study Russian",
+    "meaning": "Вы также изучаете русский",
+    "wrong": "You only study Russian",
+    "wrongMeaning": "Вы изучаете только русский",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-006",
+      "form": "study"
+     },
+     {
+      "id": "L-U03-003",
+      "form": "Russian"
+     }
+    ],
+    "grammar": [
+     "G22.base"
+    ],
+    "scene": "Дополнение сведений: передай факт карточки",
+    "recognitionScene": "Дополнение сведений",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я также говорю по-английски",
+     "Мы также работаем здесь"
+    ]
+   },
+   {
+    "expected": "We also work here",
+    "meaning": "Мы также работаем здесь",
+    "wrong": "We only work here",
+    "wrongMeaning": "Мы работаем только здесь",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-U06-006",
+      "form": "work"
+     },
+     {
+      "id": "L-A01-008",
+      "form": "here"
+     }
+    ],
+    "grammar": [
+     "G22.plural"
+    ],
+    "scene": "Дополнение сведений: передай факт карточки",
+    "recognitionScene": "Дополнение сведений",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я также говорю по-английски",
+     "Вы также изучаете русский"
+    ]
+   }
+  ]
+ },
+ "L-U02-034": {
+  "word": "quite",
+  "cases": [
+   {
+    "expected": "It is quite cheap",
+    "meaning": "Это довольно дёшево",
+    "wrong": "It is very cheap",
+    "wrongMeaning": "Это очень дёшево",
+    "lexical": [
+     {
+      "id": "L-U05-005",
+      "form": "it is"
+     },
+     {
+      "id": "L-K08-010",
+      "form": "cheap"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred",
+     "G16.s"
+    ],
+    "scene": "Степень качества: передай факт карточки",
+    "recognitionScene": "Степень качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это довольно маленькое",
+     "Это довольно тяжёлое"
+    ]
+   },
+   {
+    "expected": "It is quite small",
+    "meaning": "Это довольно маленькое",
+    "wrong": "It is very small",
+    "wrongMeaning": "Это очень маленькое",
+    "lexical": [
+     {
+      "id": "L-U05-005",
+      "form": "it is"
+     },
+     {
+      "id": "L-K08-012",
+      "form": "small"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred",
+     "G16.s"
+    ],
+    "scene": "Степень качества: передай факт карточки",
+    "recognitionScene": "Степень качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это довольно дёшево",
+     "Это довольно тяжёлое"
+    ]
+   },
+   {
+    "expected": "It is quite heavy",
+    "meaning": "Это довольно тяжёлое",
+    "wrong": "It is very heavy",
+    "wrongMeaning": "Это очень тяжёлое",
+    "lexical": [
+     {
+      "id": "L-U05-005",
+      "form": "it is"
+     },
+     {
+      "id": "L-U04-002",
+      "form": "heavy"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred",
+     "G16.s"
+    ],
+    "scene": "Степень качества: передай факт карточки",
+    "recognitionScene": "Степень качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Это довольно дёшево",
+     "Это довольно маленькое"
+    ]
+   }
+  ]
+ },
+ "L-K13-039": {
+  "word": "nearly",
+  "cases": [
+   {
+    "expected": "I am nearly ready",
+    "meaning": "Я почти готов",
+    "wrong": "I am ready",
+    "wrongMeaning": "Я готов",
+    "lexical": [
+     {
+      "id": "L-U05-001",
+      "form": "I am"
+     },
+     {
+      "id": "L-K08-020",
+      "form": "ready"
+     }
+    ],
+    "grammar": [
+     "G03.am",
+     "G21.pred"
+    ],
+    "scene": "Приближение к состоянию: передай факт карточки",
+    "recognitionScene": "Приближение к состоянию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Комната почти пустая",
+     "Автобус почти полный"
+    ]
+   },
+   {
+    "expected": "The room is nearly empty",
+    "meaning": "Комната почти пустая",
+    "wrong": "The room is empty",
+    "wrongMeaning": "Комната пустая",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-H01-016",
+      "form": "empty"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the"
+    ],
+    "scene": "Приближение к состоянию: передай факт карточки",
+    "recognitionScene": "Приближение к состоянию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я почти готов",
+     "Автобус почти полный"
+    ]
+   },
+   {
+    "expected": "The bus is nearly full",
+    "meaning": "Автобус почти полный",
+    "wrong": "The bus is full",
+    "wrongMeaning": "Автобус полный",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-H01-015",
+      "form": "full"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the"
+    ],
+    "scene": "Приближение к состоянию: передай факт карточки",
+    "recognitionScene": "Приближение к состоянию",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я почти готов",
+     "Комната почти пустая"
+    ]
+   }
+  ]
+ },
+ "L-K13-026": {
+  "word": "different",
+  "cases": [
+   {
+    "expected": "The bags are different",
+    "meaning": "Сумки разные",
+    "wrong": "The bags are similar",
+    "wrongMeaning": "Сумки похожи",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bags"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сравнение предметов: передай факт карточки",
+    "recognitionScene": "Сравнение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Номера разные",
+     "Билеты разные"
+    ]
+   },
+   {
+    "expected": "The rooms are different",
+    "meaning": "Номера разные",
+    "wrong": "The rooms are similar",
+    "wrongMeaning": "Номера похожи",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-017",
+      "form": "rooms"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сравнение предметов: передай факт карточки",
+    "recognitionScene": "Сравнение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Сумки разные",
+     "Билеты разные"
+    ]
+   },
+   {
+    "expected": "The tickets are different",
+    "meaning": "Билеты разные",
+    "wrong": "The tickets are similar",
+    "wrongMeaning": "Билеты похожи",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сравнение предметов: передай факт карточки",
+    "recognitionScene": "Сравнение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Сумки разные",
+     "Номера разные"
+    ]
+   }
+  ]
+ },
+ "L-K13-027": {
+  "word": "similar",
+  "cases": [
+   {
+    "expected": "The keys are similar",
+    "meaning": "Ключи похожи",
+    "wrong": "The keys are different",
+    "wrongMeaning": "Ключи разные",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сходство предметов: передай факт карточки",
+    "recognitionScene": "Сходство предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Пальто похожи",
+     "Стулья похожи"
+    ]
+   },
+   {
+    "expected": "The coats are similar",
+    "meaning": "Пальто похожи",
+    "wrong": "The coats are different",
+    "wrongMeaning": "Пальто разные",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K08-001",
+      "form": "coats"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сходство предметов: передай факт карточки",
+    "recognitionScene": "Сходство предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ключи похожи",
+     "Стулья похожи"
+    ]
+   },
+   {
+    "expected": "The chairs are similar",
+    "meaning": "Стулья похожи",
+    "wrong": "The chairs are different",
+    "wrongMeaning": "Стулья разные",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-009",
+      "form": "chairs"
+     },
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     }
+    ],
+    "grammar": [
+     "G21.pred",
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Сходство предметов: передай факт карточки",
+    "recognitionScene": "Сходство предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ключи похожи",
+     "Пальто похожи"
+    ]
+   }
+  ]
+ },
+ "L-U04-006": {
+  "word": "strong",
+  "cases": [
+   {
+    "expected": "I am strong",
+    "meaning": "Я сильный",
+    "wrong": "I am weak",
+    "wrongMeaning": "Я слабый",
+    "lexical": [
+     {
+      "id": "L-U05-001",
+      "form": "I am"
+     }
+    ],
+    "grammar": [
+     "G03.am",
+     "G21.pred"
+    ],
+    "scene": "Физические качества: передай факт карточки",
+    "recognitionScene": "Физические качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы сильный",
+     "Мы сильные"
+    ]
+   },
+   {
+    "expected": "You are strong",
+    "meaning": "Вы сильный",
+    "wrong": "You are weak",
+    "wrongMeaning": "Вы слабый",
+    "lexical": [
+     {
+      "id": "L-U05-002",
+      "form": "you are"
+     }
+    ],
+    "grammar": [
+     "G03.are",
+     "G21.pred"
+    ],
+    "scene": "Физические качества: передай факт карточки",
+    "recognitionScene": "Физические качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сильный",
+     "Мы сильные"
+    ]
+   },
+   {
+    "expected": "We are strong",
+    "meaning": "Мы сильные",
+    "wrong": "We are weak",
+    "wrongMeaning": "Мы слабые",
+    "lexical": [
+     {
+      "id": "L-U05-006",
+      "form": "we are"
+     }
+    ],
+    "grammar": [
+     "G05.we",
+     "G21.pred"
+    ],
+    "scene": "Физические качества: передай факт карточки",
+    "recognitionScene": "Физические качества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я сильный",
+     "Вы сильный"
+    ]
+   }
+  ]
+ },
+ "L-U04-021": {
+  "word": "able",
+  "cases": [
+   {
+    "expected": "I am able to swim",
+    "meaning": "Я способен плавать",
+    "wrong": "I am not able to swim",
+    "wrongMeaning": "Я не способен плавать",
+    "lexical": [
+     {
+      "id": "L-U05-001",
+      "form": "I am"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-013",
+      "form": "swim"
+     }
+    ],
+    "grammar": [
+     "G30.can",
+     "G03.am",
+     "G21.pred"
+    ],
+    "scene": "Способность персонажа: передай факт карточки",
+    "recognitionScene": "Способность персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы способны водить машину",
+     "Мы способны ходить"
+    ]
+   },
+   {
+    "expected": "You are able to drive",
+    "meaning": "Вы способны водить машину",
+    "wrong": "You are not able to drive",
+    "wrongMeaning": "Вы не способны водить машину",
+    "lexical": [
+     {
+      "id": "L-U05-002",
+      "form": "you are"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-012",
+      "form": "drive"
+     }
+    ],
+    "grammar": [
+     "G30.can",
+     "G03.are",
+     "G21.pred"
+    ],
+    "scene": "Способность персонажа: передай факт карточки",
+    "recognitionScene": "Способность персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я способен плавать",
+     "Мы способны ходить"
+    ]
+   },
+   {
+    "expected": "We are able to walk",
+    "meaning": "Мы способны ходить",
+    "wrong": "We are not able to walk",
+    "wrongMeaning": "Мы не способны ходить",
+    "lexical": [
+     {
+      "id": "L-U05-006",
+      "form": "we are"
+     },
+     {
+      "id": "L-U06-004",
+      "form": "to"
+     },
+     {
+      "id": "L-K09-011",
+      "form": "walk"
+     }
+    ],
+    "grammar": [
+     "G30.can",
+     "G05.we",
+     "G21.pred"
+    ],
+    "scene": "Способность персонажа: передай факт карточки",
+    "recognitionScene": "Способность персонажа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я способен плавать",
+     "Вы способны водить машину"
+    ]
+   }
+  ]
+ },
+ "L-K11-003": {
+  "word": "many",
+  "cases": [
+   {
+    "expected": "Many tickets",
+    "meaning": "Много билетов",
+    "wrong": "Many keys",
+    "wrongMeaning": "Много ключей",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Количество предметов: передай факт карточки",
+    "recognitionScene": "Количество предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много яблок",
+     "Много книг"
+    ]
+   },
+   {
+    "expected": "Many apples",
+    "meaning": "Много яблок",
+    "wrong": "Many bananas",
+    "wrongMeaning": "Много бананов",
+    "lexical": [
+     {
+      "id": "L-K05-015",
+      "form": "apples"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Количество предметов: передай факт карточки",
+    "recognitionScene": "Количество предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много билетов",
+     "Много книг"
+    ]
+   },
+   {
+    "expected": "Many books",
+    "meaning": "Много книг",
+    "wrong": "Many bags",
+    "wrongMeaning": "Много сумок",
+    "lexical": [
+     {
+      "id": "L-P04-005",
+      "form": "books"
+     }
+    ],
+    "grammar": [
+     "G40.many",
+     "G16.s"
+    ],
+    "scene": "Количество предметов: передай факт карточки",
+    "recognitionScene": "Количество предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много билетов",
+     "Много яблок"
+    ]
+   }
+  ]
+ },
+ "L-K11-004": {
+  "word": "much",
+  "cases": [
+   {
+    "expected": "Much water",
+    "meaning": "Много воды",
+    "wrong": "Much milk",
+    "wrongMeaning": "Много молока",
+    "lexical": [
+     {
+      "id": "L-K05-001",
+      "form": "water"
+     }
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Количество вещества: передай факт карточки",
+    "recognitionScene": "Количество вещества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много риса",
+     "Много сахара"
+    ]
+   },
+   {
+    "expected": "Much rice",
+    "meaning": "Много риса",
+    "wrong": "Much bread",
+    "wrongMeaning": "Много хлеба",
+    "lexical": [
+     {
+      "id": "L-K05-007",
+      "form": "rice"
+     }
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Количество вещества: передай факт карточки",
+    "recognitionScene": "Количество вещества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много воды",
+     "Много сахара"
+    ]
+   },
+   {
+    "expected": "Much sugar",
+    "meaning": "Много сахара",
+    "wrong": "Much salt",
+    "wrongMeaning": "Много соли",
+    "lexical": [
+     {
+      "id": "L-R01-013",
+      "form": "sugar"
+     }
+    ],
+    "grammar": [
+     "G40.much"
+    ],
+    "scene": "Количество вещества: передай факт карточки",
+    "recognitionScene": "Количество вещества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Много воды",
+     "Много риса"
+    ]
+   }
+  ]
+ },
+ "L-K11-001": {
+  "word": "all",
+  "cases": [
+   {
+    "expected": "All the keys",
+    "meaning": "Все ключи",
+    "wrong": "Some of the keys",
+    "wrongMeaning": "Некоторые ключи",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     }
+    ],
+    "grammar": [
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Полный набор: передай факт карточки",
+    "recognitionScene": "Полный набор",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Все билеты",
+     "Все сумки"
+    ]
+   },
+   {
+    "expected": "All the tickets",
+    "meaning": "Все билеты",
+    "wrong": "Some of the tickets",
+    "wrongMeaning": "Некоторые билеты",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Полный набор: передай факт карточки",
+    "recognitionScene": "Полный набор",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Все ключи",
+     "Все сумки"
+    ]
+   },
+   {
+    "expected": "All the bags",
+    "meaning": "Все сумки",
+    "wrong": "Some of the bags",
+    "wrongMeaning": "Некоторые сумки",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bags"
+     }
+    ],
+    "grammar": [
+     "G18.the",
+     "G16.s"
+    ],
+    "scene": "Полный набор: передай факт карточки",
+    "recognitionScene": "Полный набор",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Все ключи",
+     "Все билеты"
+    ]
+   }
+  ]
+ },
+ "L-K11-002": {
+  "word": "every",
+  "cases": [
+   {
+    "expected": "Every guest",
+    "meaning": "Каждый гость",
+    "wrong": "One guest",
+    "wrongMeaning": "Один гость",
+    "lexical": [
+     {
+      "id": "L-H01-004",
+      "form": "guest"
+     }
+    ],
+    "grammar": [],
+    "scene": "Каждый предмет: передай факт карточки",
+    "recognitionScene": "Каждый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждый билет",
+     "Каждый номер"
+    ]
+   },
+   {
+    "expected": "Every ticket",
+    "meaning": "Каждый билет",
+    "wrong": "One ticket",
+    "wrongMeaning": "Один билет",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [],
+    "scene": "Каждый предмет: передай факт карточки",
+    "recognitionScene": "Каждый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждый гость",
+     "Каждый номер"
+    ]
+   },
+   {
+    "expected": "Every room",
+    "meaning": "Каждый номер",
+    "wrong": "One room",
+    "wrongMeaning": "Один номер",
+    "lexical": [
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [],
+    "scene": "Каждый предмет: передай факт карточки",
+    "recognitionScene": "Каждый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждый гость",
+     "Каждый билет"
+    ]
+   }
+  ]
+ },
+ "L-U02-025": {
+  "word": "both",
+  "cases": [
+   {
+    "expected": "Both keys",
+    "meaning": "Оба ключа",
+    "wrong": "One key",
+    "wrongMeaning": "Один ключ",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     }
+    ],
+    "grammar": [
+     "G16.s"
+    ],
+    "scene": "Пара предметов: передай факт карточки",
+    "recognitionScene": "Пара предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Оба билета",
+     "Обе руки"
+    ]
+   },
+   {
+    "expected": "Both tickets",
+    "meaning": "Оба билета",
+    "wrong": "One ticket",
+    "wrongMeaning": "Один билет",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G16.s"
+    ],
+    "scene": "Пара предметов: передай факт карточки",
+    "recognitionScene": "Пара предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Оба ключа",
+     "Обе руки"
+    ]
+   },
+   {
+    "expected": "Both hands",
+    "meaning": "Обе руки",
+    "wrong": "One hand",
+    "wrongMeaning": "Одна рука",
+    "lexical": [
+     {
+      "id": "L-K12-007",
+      "form": "hands"
+     }
+    ],
+    "grammar": [
+     "G16.s"
+    ],
+    "scene": "Пара предметов: передай факт карточки",
+    "recognitionScene": "Пара предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Оба ключа",
+     "Оба билета"
+    ]
+   }
+  ]
+ },
+ "L-U02-026": {
+  "word": "each",
+  "cases": [
+   {
+    "expected": "Each guest",
+    "meaning": "Каждый гость по отдельности",
+    "wrong": "All the guests",
+    "wrongMeaning": "Все гости вместе",
+    "lexical": [
+     {
+      "id": "L-H01-004",
+      "form": "guest"
+     }
+    ],
+    "grammar": [],
+    "scene": "Отдельный предмет из группы: передай факт карточки",
+    "recognitionScene": "Отдельный предмет из группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждая сумка по отдельности",
+     "Каждый номер по отдельности"
+    ]
+   },
+   {
+    "expected": "Each bag",
+    "meaning": "Каждая сумка по отдельности",
+    "wrong": "All the bags",
+    "wrongMeaning": "Все сумки вместе",
+    "lexical": [
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [],
+    "scene": "Отдельный предмет из группы: передай факт карточки",
+    "recognitionScene": "Отдельный предмет из группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждый гость по отдельности",
+     "Каждый номер по отдельности"
+    ]
+   },
+   {
+    "expected": "Each room",
+    "meaning": "Каждый номер по отдельности",
+    "wrong": "All the rooms",
+    "wrongMeaning": "Все номера вместе",
+    "lexical": [
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [],
+    "scene": "Отдельный предмет из группы: передай факт карточки",
+    "recognitionScene": "Отдельный предмет из группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Каждый гость по отдельности",
+     "Каждая сумка по отдельности"
+    ]
+   }
+  ]
+ },
+ "L-K11-006": {
+  "word": "more",
+  "cases": [
+   {
+    "expected": "More water",
+    "meaning": "Больше воды",
+    "wrong": "Less water",
+    "wrongMeaning": "Меньше воды",
+    "lexical": [
+     {
+      "id": "L-K05-001",
+      "form": "water"
+     }
+    ],
+    "grammar": [],
+    "scene": "Запрос дополнительного количества: передай факт карточки",
+    "recognitionScene": "Запрос дополнительного количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Больше времени",
+     "Больше билетов"
+    ]
+   },
+   {
+    "expected": "More time",
+    "meaning": "Больше времени",
+    "wrong": "Less time",
+    "wrongMeaning": "Меньше времени",
+    "lexical": [
+     {
+      "id": "L-K06-017",
+      "form": "time"
+     }
+    ],
+    "grammar": [],
+    "scene": "Запрос дополнительного количества: передай факт карточки",
+    "recognitionScene": "Запрос дополнительного количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Больше воды",
+     "Больше билетов"
+    ]
+   },
+   {
+    "expected": "More tickets",
+    "meaning": "Больше билетов",
+    "wrong": "Fewer tickets",
+    "wrongMeaning": "Меньше билетов",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G16.s"
+    ],
+    "scene": "Запрос дополнительного количества: передай факт карточки",
+    "recognitionScene": "Запрос дополнительного количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Больше воды",
+     "Больше времени"
+    ]
+   }
+  ]
+ },
+ "L-U02-038": {
+  "word": "less",
+  "cases": [
+   {
+    "expected": "Less milk",
+    "meaning": "Меньше молока",
+    "wrong": "More milk",
+    "wrongMeaning": "Больше молока",
+    "lexical": [
+     {
+      "id": "L-K05-004",
+      "form": "milk"
+     }
+    ],
+    "grammar": [],
+    "scene": "Уменьшение количества: передай факт карточки",
+    "recognitionScene": "Уменьшение количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Меньше сахара",
+     "Меньше денег"
+    ]
+   },
+   {
+    "expected": "Less sugar",
+    "meaning": "Меньше сахара",
+    "wrong": "More sugar",
+    "wrongMeaning": "Больше сахара",
+    "lexical": [
+     {
+      "id": "L-R01-013",
+      "form": "sugar"
+     }
+    ],
+    "grammar": [],
+    "scene": "Уменьшение количества: передай факт карточки",
+    "recognitionScene": "Уменьшение количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Меньше молока",
+     "Меньше денег"
+    ]
+   },
+   {
+    "expected": "Less money",
+    "meaning": "Меньше денег",
+    "wrong": "More money",
+    "wrongMeaning": "Больше денег",
+    "lexical": [
+     {
+      "id": "L-T01-011",
+      "form": "money"
+     }
+    ],
+    "grammar": [],
+    "scene": "Уменьшение количества: передай факт карточки",
+    "recognitionScene": "Уменьшение количества",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Меньше молока",
+     "Меньше сахара"
+    ]
+   }
+  ]
+ },
+ "L-R02-001": {
+  "word": "some",
+  "cases": [
+   {
+    "expected": "Some water",
+    "meaning": "Немного воды",
+    "wrong": "Some milk",
+    "wrongMeaning": "Немного молока",
+    "lexical": [
+     {
+      "id": "L-K05-001",
+      "form": "water"
+     }
+    ],
+    "grammar": [
+     "G38.some"
+    ],
+    "scene": "Неопределённое количество: передай факт карточки",
+    "recognitionScene": "Неопределённое количество",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Немного риса",
+     "Немного сахара"
+    ]
+   },
+   {
+    "expected": "Some rice",
+    "meaning": "Немного риса",
+    "wrong": "Some bread",
+    "wrongMeaning": "Немного хлеба",
+    "lexical": [
+     {
+      "id": "L-K05-007",
+      "form": "rice"
+     }
+    ],
+    "grammar": [
+     "G38.some"
+    ],
+    "scene": "Неопределённое количество: передай факт карточки",
+    "recognitionScene": "Неопределённое количество",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Немного воды",
+     "Немного сахара"
+    ]
+   },
+   {
+    "expected": "Some sugar",
+    "meaning": "Немного сахара",
+    "wrong": "Some salt",
+    "wrongMeaning": "Немного соли",
+    "lexical": [
+     {
+      "id": "L-R01-013",
+      "form": "sugar"
+     }
+    ],
+    "grammar": [
+     "G38.some"
+    ],
+    "scene": "Неопределённое количество: передай факт карточки",
+    "recognitionScene": "Неопределённое количество",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Немного воды",
+     "Немного риса"
+    ]
+   }
+  ]
+ },
+ "L-K11-009": {
+  "word": "with",
+  "cases": [
+   {
+    "expected": "With my friend",
+    "meaning": "С моим другом",
+    "wrong": "Without my friend",
+    "wrongMeaning": "Без моего друга",
+    "lexical": [
+     {
+      "id": "L-P06-003",
+      "form": "my"
+     },
+     {
+      "id": "L-K01-004",
+      "form": "friend"
+     }
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Совместность и состав: передай факт карточки",
+    "recognitionScene": "Совместность и состав",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "С молоком",
+     "С сахаром"
+    ]
+   },
+   {
+    "expected": "With milk",
+    "meaning": "С молоком",
+    "wrong": "Without milk",
+    "wrongMeaning": "Без молока",
+    "lexical": [
+     {
+      "id": "L-K05-004",
+      "form": "milk"
+     }
+    ],
+    "grammar": [],
+    "scene": "Совместность и состав: передай факт карточки",
+    "recognitionScene": "Совместность и состав",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "С моим другом",
+     "С сахаром"
+    ]
+   },
+   {
+    "expected": "With sugar",
+    "meaning": "С сахаром",
+    "wrong": "Without sugar",
+    "wrongMeaning": "Без сахара",
+    "lexical": [
+     {
+      "id": "L-R01-013",
+      "form": "sugar"
+     }
+    ],
+    "grammar": [],
+    "scene": "Совместность и состав: передай факт карточки",
+    "recognitionScene": "Совместность и состав",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "С моим другом",
+     "С молоком"
+    ]
+   }
+  ]
+ },
+ "L-U02-010": {
+  "word": "other",
+  "cases": [
+   {
+    "expected": "The other key",
+    "meaning": "Другой из двух ключей",
+    "wrong": "The same key",
+    "wrongMeaning": "Тот же ключ",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Выбор второго из пары: передай факт карточки",
+    "recognitionScene": "Выбор второго из пары",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Другой из двух номеров",
+     "Другая из двух сумок"
+    ]
+   },
+   {
+    "expected": "The other room",
+    "meaning": "Другой из двух номеров",
+    "wrong": "The same room",
+    "wrongMeaning": "Тот же номер",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Выбор второго из пары: передай факт карточки",
+    "recognitionScene": "Выбор второго из пары",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Другой из двух ключей",
+     "Другая из двух сумок"
+    ]
+   },
+   {
+    "expected": "The other bag",
+    "meaning": "Другая из двух сумок",
+    "wrong": "The same bag",
+    "wrongMeaning": "Та же сумка",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Выбор второго из пары: передай факт карточки",
+    "recognitionScene": "Выбор второго из пары",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Другой из двух ключей",
+     "Другой из двух номеров"
+    ]
+   }
+  ]
+ },
+ "L-U02-011": {
+  "word": "another",
+  "cases": [
+   {
+    "expected": "Another ticket",
+    "meaning": "Ещё один билет",
+    "wrong": "The same ticket",
+    "wrongMeaning": "Тот же билет",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [],
+    "scene": "Запрос ещё одного: передай факт карточки",
+    "recognitionScene": "Запрос ещё одного",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ещё одна чашка",
+     "Ещё один номер"
+    ]
+   },
+   {
+    "expected": "Another cup",
+    "meaning": "Ещё одна чашка",
+    "wrong": "The same cup",
+    "wrongMeaning": "Та же чашка",
+    "lexical": [
+     {
+      "id": "L-K05-024",
+      "form": "cup"
+     }
+    ],
+    "grammar": [],
+    "scene": "Запрос ещё одного: передай факт карточки",
+    "recognitionScene": "Запрос ещё одного",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ещё один билет",
+     "Ещё один номер"
+    ]
+   },
+   {
+    "expected": "Another room",
+    "meaning": "Ещё один номер",
+    "wrong": "The same room",
+    "wrongMeaning": "Тот же номер",
+    "lexical": [
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [],
+    "scene": "Запрос ещё одного: передай факт карточки",
+    "recognitionScene": "Запрос ещё одного",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ещё один билет",
+     "Ещё одна чашка"
+    ]
+   }
+  ]
+ },
+ "L-U02-012": {
+  "word": "same",
+  "cases": [
+   {
+    "expected": "The same address",
+    "meaning": "Тот же адрес",
+    "wrong": "A different address",
+    "wrongMeaning": "Другой адрес",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-002",
+      "form": "address"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Совпадение предметов: передай факт карточки",
+    "recognitionScene": "Совпадение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Тот же номер",
+     "Та же цена"
+    ]
+   },
+   {
+    "expected": "The same number",
+    "meaning": "Тот же номер",
+    "wrong": "A different number",
+    "wrongMeaning": "Другой номер",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-T01-005",
+      "form": "number"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Совпадение предметов: передай факт карточки",
+    "recognitionScene": "Совпадение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Тот же адрес",
+     "Та же цена"
+    ]
+   },
+   {
+    "expected": "The same price",
+    "meaning": "Та же цена",
+    "wrong": "A different price",
+    "wrongMeaning": "Другая цена",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K06-018",
+      "form": "price"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Совпадение предметов: передай факт карточки",
+    "recognitionScene": "Совпадение предметов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Тот же адрес",
+     "Тот же номер"
+    ]
+   }
+  ]
+ },
+ "L-Z01-004": {
+  "word": "last",
+  "cases": [
+   {
+    "expected": "The last train",
+    "meaning": "Последний поезд",
+    "wrong": "The next train",
+    "wrongMeaning": "Следующий поезд",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-003",
+      "form": "train"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Последний в последовательности: передай факт карточки",
+    "recognitionScene": "Последний в последовательности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Последний автобус",
+     "Последний день"
+    ]
+   },
+   {
+    "expected": "The last bus",
+    "meaning": "Последний автобус",
+    "wrong": "The next bus",
+    "wrongMeaning": "Следующий автобус",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-002",
+      "form": "bus"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Последний в последовательности: передай факт карточки",
+    "recognitionScene": "Последний в последовательности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Последний поезд",
+     "Последний день"
+    ]
+   },
+   {
+    "expected": "The last day",
+    "meaning": "Последний день",
+    "wrong": "The next day",
+    "wrongMeaning": "Следующий день",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-C03-027",
+      "form": "day"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Последний в последовательности: передай факт карточки",
+    "recognitionScene": "Последний в последовательности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Последний поезд",
+     "Последний автобус"
+    ]
+   }
+  ]
+ },
+ "L-U02-040": {
+  "word": "own",
+  "cases": [
+   {
+    "expected": "My own room",
+    "meaning": "Моя собственная комната",
+    "wrong": "Your own room",
+    "wrongMeaning": "Ваша собственная комната",
+    "lexical": [
+     {
+      "id": "L-P06-003",
+      "form": "my"
+     },
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Личная принадлежность: передай факт карточки",
+    "recognitionScene": "Личная принадлежность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Ваш собственный телефон",
+     "Наша собственная квартира"
+    ]
+   },
+   {
+    "expected": "Your own phone",
+    "meaning": "Ваш собственный телефон",
+    "wrong": "My own phone",
+    "wrongMeaning": "Мой собственный телефон",
+    "lexical": [
+     {
+      "id": "L-P06-004",
+      "form": "your"
+     },
+     {
+      "id": "L-P04-001",
+      "form": "phone"
+     }
+    ],
+    "grammar": [
+     "G02.your"
+    ],
+    "scene": "Личная принадлежность: передай факт карточки",
+    "recognitionScene": "Личная принадлежность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Моя собственная комната",
+     "Наша собственная квартира"
+    ]
+   },
+   {
+    "expected": "Our own flat",
+    "meaning": "Наша собственная квартира",
+    "wrong": "Their own flat",
+    "wrongMeaning": "Их собственная квартира",
+    "lexical": [
+     {
+      "id": "L-A06-009",
+      "form": "our"
+     },
+     {
+      "id": "L-K12-037",
+      "form": "flat"
+     }
+    ],
+    "grammar": [
+     "G19.our"
+    ],
+    "scene": "Личная принадлежность: передай факт карточки",
+    "recognitionScene": "Личная принадлежность",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Моя собственная комната",
+     "Ваш собственный телефон"
+    ]
+   }
+  ]
+ },
+ "L-D01-003": {
+  "word": "behind",
+  "cases": [
+   {
+    "expected": "Behind the hotel",
+    "meaning": "За гостиницей",
+    "wrong": "In front of the hotel",
+    "wrongMeaning": "Перед гостиницей",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение ориентира: передай факт карточки",
+    "recognitionScene": "Положение ориентира",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "За банком",
+     "За музеем"
+    ]
+   },
+   {
+    "expected": "Behind the bank",
+    "meaning": "За банком",
+    "wrong": "In front of the bank",
+    "wrongMeaning": "Перед банком",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение ориентира: передай факт карточки",
+    "recognitionScene": "Положение ориентира",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "За гостиницей",
+     "За музеем"
+    ]
+   },
+   {
+    "expected": "Behind the museum",
+    "meaning": "За музеем",
+    "wrong": "In front of the museum",
+    "wrongMeaning": "Перед музеем",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-017",
+      "form": "museum"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение ориентира: передай факт карточки",
+    "recognitionScene": "Положение ориентира",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "За гостиницей",
+     "За банком"
+    ]
+   }
+  ]
+ },
+ "L-D01-004": {
+  "word": "across from",
+  "cases": [
+   {
+    "expected": "Across from the bank",
+    "meaning": "На другой стороне от банка",
+    "wrong": "Next to the bank",
+    "wrongMeaning": "Рядом с банком",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение через дорогу: передай факт карточки",
+    "recognitionScene": "Положение через дорогу",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На другой стороне от гостиницы",
+     "На другой стороне от магазина"
+    ]
+   },
+   {
+    "expected": "Across from the hotel",
+    "meaning": "На другой стороне от гостиницы",
+    "wrong": "Next to the hotel",
+    "wrongMeaning": "Рядом с гостиницей",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение через дорогу: передай факт карточки",
+    "recognitionScene": "Положение через дорогу",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На другой стороне от банка",
+     "На другой стороне от магазина"
+    ]
+   },
+   {
+    "expected": "Across from the shop",
+    "meaning": "На другой стороне от магазина",
+    "wrong": "Next to the shop",
+    "wrongMeaning": "Рядом с магазином",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-015",
+      "form": "shop"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение через дорогу: передай факт карточки",
+    "recognitionScene": "Положение через дорогу",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На другой стороне от банка",
+     "На другой стороне от гостиницы"
+    ]
+   }
+  ]
+ },
+ "L-U02-007": {
+  "word": "into",
+  "cases": [
+   {
+    "expected": "Into the room",
+    "meaning": "Внутрь комнаты",
+    "wrong": "Out of the room",
+    "wrongMeaning": "Из комнаты наружу",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение внутрь: передай факт карточки",
+    "recognitionScene": "Движение внутрь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Внутрь кухни",
+     "Внутрь магазина"
+    ]
+   },
+   {
+    "expected": "Into the kitchen",
+    "meaning": "Внутрь кухни",
+    "wrong": "Out of the kitchen",
+    "wrongMeaning": "Из кухни наружу",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-014",
+      "form": "kitchen"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение внутрь: передай факт карточки",
+    "recognitionScene": "Движение внутрь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Внутрь комнаты",
+     "Внутрь магазина"
+    ]
+   },
+   {
+    "expected": "Into the shop",
+    "meaning": "Внутрь магазина",
+    "wrong": "Out of the shop",
+    "wrongMeaning": "Из магазина наружу",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-015",
+      "form": "shop"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение внутрь: передай факт карточки",
+    "recognitionScene": "Движение внутрь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Внутрь комнаты",
+     "Внутрь кухни"
+    ]
+   }
+  ]
+ },
+ "L-U02-009": {
+  "word": "over",
+  "cases": [
+   {
+    "expected": "Over the table",
+    "meaning": "Над столом",
+    "wrong": "Under the table",
+    "wrongMeaning": "Под столом",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-008",
+      "form": "table"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение выше: передай факт карточки",
+    "recognitionScene": "Положение выше",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Над дверью",
+     "Над кроватью"
+    ]
+   },
+   {
+    "expected": "Over the door",
+    "meaning": "Над дверью",
+    "wrong": "Under the door",
+    "wrongMeaning": "Под дверью",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-006",
+      "form": "door"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение выше: передай факт карточки",
+    "recognitionScene": "Положение выше",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Над столом",
+     "Над кроватью"
+    ]
+   },
+   {
+    "expected": "Over the bed",
+    "meaning": "Над кроватью",
+    "wrong": "Under the bed",
+    "wrongMeaning": "Под кроватью",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-010",
+      "form": "bed"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Положение выше: передай факт карточки",
+    "recognitionScene": "Положение выше",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Над столом",
+     "Над дверью"
+    ]
+   }
+  ]
+ },
+ "L-U02-028": {
+  "word": "through",
+  "cases": [
+   {
+    "expected": "Through the door",
+    "meaning": "Через дверь",
+    "wrong": "Behind the door",
+    "wrongMeaning": "За дверью",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-006",
+      "form": "door"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение насквозь: передай факт карточки",
+    "recognitionScene": "Движение насквозь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Через парк",
+     "Через вокзал"
+    ]
+   },
+   {
+    "expected": "Through the park",
+    "meaning": "Через парк",
+    "wrong": "Around the park",
+    "wrongMeaning": "Вокруг парка",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение насквозь: передай факт карточки",
+    "recognitionScene": "Движение насквозь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Через дверь",
+     "Через вокзал"
+    ]
+   },
+   {
+    "expected": "Through the station",
+    "meaning": "Через вокзал",
+    "wrong": "Around the station",
+    "wrongMeaning": "Вокруг вокзала",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение насквозь: передай факт карточки",
+    "recognitionScene": "Движение насквозь",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Через дверь",
+     "Через парк"
+    ]
+   }
+  ]
+ },
+ "L-U02-032": {
+  "word": "around",
+  "cases": [
+   {
+    "expected": "Around the park",
+    "meaning": "Вокруг парка",
+    "wrong": "Through the park",
+    "wrongMeaning": "Через парк",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение вокруг: передай факт карточки",
+    "recognitionScene": "Движение вокруг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вокруг дома",
+     "Вокруг вокзала"
+    ]
+   },
+   {
+    "expected": "Around the house",
+    "meaning": "Вокруг дома",
+    "wrong": "Into the house",
+    "wrongMeaning": "Внутрь дома",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K12-038",
+      "form": "house"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение вокруг: передай факт карточки",
+    "recognitionScene": "Движение вокруг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вокруг парка",
+     "Вокруг вокзала"
+    ]
+   },
+   {
+    "expected": "Around the station",
+    "meaning": "Вокруг вокзала",
+    "wrong": "Through the station",
+    "wrongMeaning": "Через вокзал",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Движение вокруг: передай факт карточки",
+    "recognitionScene": "Движение вокруг",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вокруг парка",
+     "Вокруг дома"
+    ]
+   }
+  ]
+ },
+ "L-U02-033": {
+  "word": "as",
+  "cases": [
+   {
+    "expected": "As a driver",
+    "meaning": "В качестве водителя",
+    "wrong": "With a driver",
+    "wrongMeaning": "С водителем",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-K09-004",
+      "form": "driver"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Роль человека: передай факт карточки",
+    "recognitionScene": "Роль человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В качестве учителя",
+     "В качестве гостя"
+    ]
+   },
+   {
+    "expected": "As a teacher",
+    "meaning": "В качестве учителя",
+    "wrong": "With a teacher",
+    "wrongMeaning": "С учителем",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-K01-007",
+      "form": "teacher"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Роль человека: передай факт карточки",
+    "recognitionScene": "Роль человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В качестве водителя",
+     "В качестве гостя"
+    ]
+   },
+   {
+    "expected": "As a guest",
+    "meaning": "В качестве гостя",
+    "wrong": "With a guest",
+    "wrongMeaning": "С гостем",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-H01-004",
+      "form": "guest"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Роль человека: передай факт карточки",
+    "recognitionScene": "Роль человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В качестве водителя",
+     "В качестве учителя"
+    ]
+   }
+  ]
+ },
+ "L-U06-003": {
+  "word": "for",
+  "cases": [
+   {
+    "expected": "For the guest",
+    "meaning": "Для гостя",
+    "wrong": "From the guest",
+    "wrongMeaning": "От гостя",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-H01-004",
+      "form": "guest"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Предназначение: передай факт карточки",
+    "recognitionScene": "Предназначение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Для учителя",
+     "Для моего друга"
+    ]
+   },
+   {
+    "expected": "For the teacher",
+    "meaning": "Для учителя",
+    "wrong": "From the teacher",
+    "wrongMeaning": "От учителя",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-007",
+      "form": "teacher"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Предназначение: передай факт карточки",
+    "recognitionScene": "Предназначение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Для гостя",
+     "Для моего друга"
+    ]
+   },
+   {
+    "expected": "For my friend",
+    "meaning": "Для моего друга",
+    "wrong": "From my friend",
+    "wrongMeaning": "От моего друга",
+    "lexical": [
+     {
+      "id": "L-P06-003",
+      "form": "my"
+     },
+     {
+      "id": "L-K01-004",
+      "form": "friend"
+     }
+    ],
+    "grammar": [
+     "G02.my"
+    ],
+    "scene": "Предназначение: передай факт карточки",
+    "recognitionScene": "Предназначение",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Для гостя",
+     "Для учителя"
+    ]
+   }
+  ]
+ },
+ "L-U06-001": {
+  "word": "to",
+  "cases": [
+   {
+    "expected": "To the bank",
+    "meaning": "К банку",
+    "wrong": "From the bank",
+    "wrongMeaning": "От банка",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G18.the"
+    ],
+    "scene": "Направление к месту: передай факт карточки",
+    "recognitionScene": "Направление к месту",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "К парку",
+     "К музею"
+    ]
+   },
+   {
+    "expected": "To the park",
+    "meaning": "К парку",
+    "wrong": "From the park",
+    "wrongMeaning": "От парка",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-018",
+      "form": "park"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G18.the"
+    ],
+    "scene": "Направление к месту: передай факт карточки",
+    "recognitionScene": "Направление к месту",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "К банку",
+     "К музею"
+    ]
+   },
+   {
+    "expected": "To the museum",
+    "meaning": "К музею",
+    "wrong": "From the museum",
+    "wrongMeaning": "От музея",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-017",
+      "form": "museum"
+     }
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G18.the"
+    ],
+    "scene": "Направление к месту: передай факт карточки",
+    "recognitionScene": "Направление к месту",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "К банку",
+     "К парку"
+    ]
+   }
+  ]
+ },
+ "L-U06-002": {
+  "word": "from",
+  "cases": [
+   {
+    "expected": "From the station",
+    "meaning": "От вокзала",
+    "wrong": "To the station",
+    "wrongMeaning": "К вокзалу",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G45.from",
+     "G18.the"
+    ],
+    "scene": "Место отправления: передай факт карточки",
+    "recognitionScene": "Место отправления",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "От гостиницы",
+     "Из аэропорта"
+    ]
+   },
+   {
+    "expected": "From the hotel",
+    "meaning": "От гостиницы",
+    "wrong": "To the hotel",
+    "wrongMeaning": "К гостинице",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-014",
+      "form": "hotel"
+     }
+    ],
+    "grammar": [
+     "G45.from",
+     "G18.the"
+    ],
+    "scene": "Место отправления: передай факт карточки",
+    "recognitionScene": "Место отправления",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "От вокзала",
+     "Из аэропорта"
+    ]
+   },
+   {
+    "expected": "From the airport",
+    "meaning": "Из аэропорта",
+    "wrong": "To the airport",
+    "wrongMeaning": "В аэропорт",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-A04-001",
+      "form": "airport"
+     }
+    ],
+    "grammar": [
+     "G45.from",
+     "G18.the"
+    ],
+    "scene": "Место отправления: передай факт карточки",
+    "recognitionScene": "Место отправления",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "От вокзала",
+     "От гостиницы"
+    ]
+   }
+  ]
+ },
+ "L-A06-001": {
+  "word": "in",
+  "cases": [
+   {
+    "expected": "In the bag",
+    "meaning": "В сумке",
+    "wrong": "On the bag",
+    "wrongMeaning": "На сумке",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G15.in",
+     "G18.the"
+    ],
+    "scene": "Предмет внутри: передай факт карточки",
+    "recognitionScene": "Предмет внутри",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В комнате",
+     "В коробке"
+    ]
+   },
+   {
+    "expected": "In the room",
+    "meaning": "В комнате",
+    "wrong": "Outside the room",
+    "wrongMeaning": "Вне комнаты",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-005",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G15.in",
+     "G18.the"
+    ],
+    "scene": "Предмет внутри: передай факт карточки",
+    "recognitionScene": "Предмет внутри",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В сумке",
+     "В коробке"
+    ]
+   },
+   {
+    "expected": "In the box",
+    "meaning": "В коробке",
+    "wrong": "On the box",
+    "wrongMeaning": "На коробке",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-Z02-001",
+      "form": "box"
+     }
+    ],
+    "grammar": [
+     "G15.in",
+     "G18.the"
+    ],
+    "scene": "Предмет внутри: передай факт карточки",
+    "recognitionScene": "Предмет внутри",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "В сумке",
+     "В комнате"
+    ]
+   }
+  ]
+ },
+ "L-A06-002": {
+  "word": "on",
+  "cases": [
+   {
+    "expected": "On the chair",
+    "meaning": "На стуле",
+    "wrong": "Under the chair",
+    "wrongMeaning": "Под стулом",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-009",
+      "form": "chair"
+     }
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the"
+    ],
+    "scene": "Предмет на поверхности: передай факт карточки",
+    "recognitionScene": "Предмет на поверхности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На столе",
+     "На полке"
+    ]
+   },
+   {
+    "expected": "On the table",
+    "meaning": "На столе",
+    "wrong": "Under the table",
+    "wrongMeaning": "Под столом",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K04-008",
+      "form": "table"
+     }
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the"
+    ],
+    "scene": "Предмет на поверхности: передай факт карточки",
+    "recognitionScene": "Предмет на поверхности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На стуле",
+     "На полке"
+    ]
+   },
+   {
+    "expected": "On the shelf",
+    "meaning": "На полке",
+    "wrong": "Under the shelf",
+    "wrongMeaning": "Под полкой",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K13-014",
+      "form": "shelf"
+     }
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the"
+    ],
+    "scene": "Предмет на поверхности: передай факт карточки",
+    "recognitionScene": "Предмет на поверхности",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На стуле",
+     "На столе"
+    ]
+   }
+  ]
+ },
+ "L-A06-003": {
+  "word": "at",
+  "cases": [
+   {
+    "expected": "At the bank",
+    "meaning": "У банка",
+    "wrong": "In the bank",
+    "wrongMeaning": "Внутри банка",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G15.at",
+     "G18.the"
+    ],
+    "scene": "Точка маршрута: передай факт карточки",
+    "recognitionScene": "Точка маршрута",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "На вокзале",
+     "В аэропорту"
+    ]
+   },
+   {
+    "expected": "At the station",
+    "meaning": "На вокзале",
+    "wrong": "Near the station",
+    "wrongMeaning": "Рядом с вокзалом",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-001",
+      "form": "station"
+     }
+    ],
+    "grammar": [
+     "G15.at",
+     "G18.the"
+    ],
+    "scene": "Точка маршрута: передай факт карточки",
+    "recognitionScene": "Точка маршрута",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "У банка",
+     "В аэропорту"
+    ]
+   },
+   {
+    "expected": "At the airport",
+    "meaning": "В аэропорту",
+    "wrong": "Near the airport",
+    "wrongMeaning": "Рядом с аэропортом",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-A04-001",
+      "form": "airport"
+     }
+    ],
+    "grammar": [
+     "G15.at",
+     "G18.the"
+    ],
+    "scene": "Точка маршрута: передай факт карточки",
+    "recognitionScene": "Точка маршрута",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "У банка",
+     "На вокзале"
+    ]
+   }
+  ]
+ },
+ "L-A06-006": {
+  "word": "his",
+  "cases": [
+   {
+    "expected": "His bag",
+    "meaning": "Его сумка",
+    "wrong": "Her bag",
+    "wrongMeaning": "Её сумка",
+    "lexical": [
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G19.his"
+    ],
+    "scene": "Принадлежность мужчине: передай факт карточки",
+    "recognitionScene": "Принадлежность мужчине",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его паспорт",
+     "Его зарядное устройство"
+    ]
+   },
+   {
+    "expected": "His passport",
+    "meaning": "Его паспорт",
+    "wrong": "Her passport",
+    "wrongMeaning": "Её паспорт",
+    "lexical": [
+     {
+      "id": "L-P04-003",
+      "form": "passport"
+     }
+    ],
+    "grammar": [
+     "G19.his"
+    ],
+    "scene": "Принадлежность мужчине: передай факт карточки",
+    "recognitionScene": "Принадлежность мужчине",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его сумка",
+     "Его зарядное устройство"
+    ]
+   },
+   {
+    "expected": "His charger",
+    "meaning": "Его зарядное устройство",
+    "wrong": "Her charger",
+    "wrongMeaning": "Её зарядное устройство",
+    "lexical": [
+     {
+      "id": "L-P05-003",
+      "form": "charger"
+     }
+    ],
+    "grammar": [
+     "G19.his"
+    ],
+    "scene": "Принадлежность мужчине: передай факт карточки",
+    "recognitionScene": "Принадлежность мужчине",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его сумка",
+     "Его паспорт"
+    ]
+   }
+  ]
+ },
+ "L-A06-008": {
+  "word": "its",
+  "cases": [
+   {
+    "expected": "Its door",
+    "meaning": "Его дверь (часть здания)",
+    "wrong": "His door",
+    "wrongMeaning": "Его личная дверь (мужчины)",
+    "lexical": [
+     {
+      "id": "L-K04-006",
+      "form": "door"
+     }
+    ],
+    "grammar": [
+     "G19.its"
+    ],
+    "scene": "Часть предмета: передай факт карточки",
+    "recognitionScene": "Часть предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его окно (часть здания)",
+     "Его ключ (от устройства)"
+    ]
+   },
+   {
+    "expected": "Its window",
+    "meaning": "Его окно (часть здания)",
+    "wrong": "Her window",
+    "wrongMeaning": "Её личное окно (женщины)",
+    "lexical": [
+     {
+      "id": "L-K04-007",
+      "form": "window"
+     }
+    ],
+    "grammar": [
+     "G19.its"
+    ],
+    "scene": "Часть предмета: передай факт карточки",
+    "recognitionScene": "Часть предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его дверь (часть здания)",
+     "Его ключ (от устройства)"
+    ]
+   },
+   {
+    "expected": "Its key",
+    "meaning": "Его ключ (от устройства)",
+    "wrong": "My key",
+    "wrongMeaning": "Мой ключ",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G19.its"
+    ],
+    "scene": "Часть предмета: передай факт карточки",
+    "recognitionScene": "Часть предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Его дверь (часть здания)",
+     "Его окно (часть здания)"
+    ]
+   }
+  ]
+ },
+ "L-A02-005": {
+  "word": "a",
+  "cases": [
+   {
+    "expected": "A ticket",
+    "meaning": "Один билет, не уточнённый",
+    "wrong": "The ticket",
+    "wrongMeaning": "Конкретный известный билет",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Одна сумка, не уточнённая",
+     "Одна книга, не уточнённая"
+    ]
+   },
+   {
+    "expected": "A bag",
+    "meaning": "Одна сумка, не уточнённая",
+    "wrong": "The bag",
+    "wrongMeaning": "Конкретная известная сумка",
+    "lexical": [
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Один билет, не уточнённый",
+     "Одна книга, не уточнённая"
+    ]
+   },
+   {
+    "expected": "A book",
+    "meaning": "Одна книга, не уточнённая",
+    "wrong": "The book",
+    "wrongMeaning": "Конкретная известная книга",
+    "lexical": [
+     {
+      "id": "L-P04-005",
+      "form": "book"
+     }
+    ],
+    "grammar": [
+     "G07.a"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Один билет, не уточнённый",
+     "Одна сумка, не уточнённая"
+    ]
+   }
+  ]
+ },
+ "L-A02-006": {
+  "word": "an",
+  "cases": [
+   {
+    "expected": "An egg",
+    "meaning": "Одно яйцо, не уточнённое",
+    "wrong": "The egg",
+    "wrongMeaning": "Конкретное известное яйцо",
+    "lexical": [
+     {
+      "id": "L-K05-008",
+      "form": "egg"
+     }
+    ],
+    "grammar": [
+     "G07.an"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Одно яблоко, не уточнённое",
+     "Один зонт, не уточнённый"
+    ]
+   },
+   {
+    "expected": "An apple",
+    "meaning": "Одно яблоко, не уточнённое",
+    "wrong": "The apple",
+    "wrongMeaning": "Конкретное известное яблоко",
+    "lexical": [
+     {
+      "id": "L-K05-015",
+      "form": "apple"
+     }
+    ],
+    "grammar": [
+     "G07.an"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Одно яйцо, не уточнённое",
+     "Один зонт, не уточнённый"
+    ]
+   },
+   {
+    "expected": "An umbrella",
+    "meaning": "Один зонт, не уточнённый",
+    "wrong": "The umbrella",
+    "wrongMeaning": "Конкретный известный зонт",
+    "lexical": [
+     {
+      "id": "L-K04-001",
+      "form": "umbrella"
+     }
+    ],
+    "grammar": [
+     "G07.an"
+    ],
+    "scene": "Неопределённый предмет: передай факт карточки",
+    "recognitionScene": "Неопределённый предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Одно яйцо, не уточнённое",
+     "Одно яблоко, не уточнённое"
+    ]
+   }
+  ]
+ },
+ "L-A02-007": {
+  "word": "the",
+  "cases": [
+   {
+    "expected": "The passport",
+    "meaning": "Конкретный известный паспорт",
+    "wrong": "A passport",
+    "wrongMeaning": "Некий паспорт",
+    "lexical": [
+     {
+      "id": "L-P04-003",
+      "form": "passport"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Известный предмет: передай факт карточки",
+    "recognitionScene": "Известный предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Конкретный известный ключ",
+     "Конкретное известное окно"
+    ]
+   },
+   {
+    "expected": "The key",
+    "meaning": "Конкретный известный ключ",
+    "wrong": "A key",
+    "wrongMeaning": "Некий ключ",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Известный предмет: передай факт карточки",
+    "recognitionScene": "Известный предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Конкретный известный паспорт",
+     "Конкретное известное окно"
+    ]
+   },
+   {
+    "expected": "The window",
+    "meaning": "Конкретное известное окно",
+    "wrong": "A window",
+    "wrongMeaning": "Некое окно",
+    "lexical": [
+     {
+      "id": "L-K04-007",
+      "form": "window"
+     }
+    ],
+    "grammar": [
+     "G18.the"
+    ],
+    "scene": "Известный предмет: передай факт карточки",
+    "recognitionScene": "Известный предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Конкретный известный паспорт",
+     "Конкретный известный ключ"
+    ]
+   }
+  ]
+ },
+ "L-A02-001": {
+  "word": "this",
+  "cases": [
+   {
+    "expected": "This key",
+    "meaning": "Этот ключ рядом",
+    "wrong": "That key",
+    "wrongMeaning": "Тот ключ вдали",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "key"
+     }
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "scene": "Ближний предмет: передай факт карточки",
+    "recognitionScene": "Ближний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Этот телефон рядом",
+     "Эта книга рядом"
+    ]
+   },
+   {
+    "expected": "This phone",
+    "meaning": "Этот телефон рядом",
+    "wrong": "That phone",
+    "wrongMeaning": "Тот телефон вдали",
+    "lexical": [
+     {
+      "id": "L-P04-001",
+      "form": "phone"
+     }
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "scene": "Ближний предмет: передай факт карточки",
+    "recognitionScene": "Ближний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Этот ключ рядом",
+     "Эта книга рядом"
+    ]
+   },
+   {
+    "expected": "This book",
+    "meaning": "Эта книга рядом",
+    "wrong": "That book",
+    "wrongMeaning": "Та книга вдали",
+    "lexical": [
+     {
+      "id": "L-P04-005",
+      "form": "book"
+     }
+    ],
+    "grammar": [
+     "G06.this"
+    ],
+    "scene": "Ближний предмет: передай факт карточки",
+    "recognitionScene": "Ближний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Этот ключ рядом",
+     "Этот телефон рядом"
+    ]
+   }
+  ]
+ },
+ "L-A02-002": {
+  "word": "that",
+  "cases": [
+   {
+    "expected": "That bag",
+    "meaning": "Та сумка вдали",
+    "wrong": "This bag",
+    "wrongMeaning": "Эта сумка рядом",
+    "lexical": [
+     {
+      "id": "L-P04-002",
+      "form": "bag"
+     }
+    ],
+    "grammar": [
+     "G06.that"
+    ],
+    "scene": "Дальний предмет: передай факт карточки",
+    "recognitionScene": "Дальний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Тот билет вдали",
+     "Тот стул вдали"
+    ]
+   },
+   {
+    "expected": "That ticket",
+    "meaning": "Тот билет вдали",
+    "wrong": "This ticket",
+    "wrongMeaning": "Этот билет рядом",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [
+     "G06.that"
+    ],
+    "scene": "Дальний предмет: передай факт карточки",
+    "recognitionScene": "Дальний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Та сумка вдали",
+     "Тот стул вдали"
+    ]
+   },
+   {
+    "expected": "That chair",
+    "meaning": "Тот стул вдали",
+    "wrong": "This chair",
+    "wrongMeaning": "Этот стул рядом",
+    "lexical": [
+     {
+      "id": "L-K04-009",
+      "form": "chair"
+     }
+    ],
+    "grammar": [
+     "G06.that"
+    ],
+    "scene": "Дальний предмет: передай факт карточки",
+    "recognitionScene": "Дальний предмет",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Та сумка вдали",
+     "Тот билет вдали"
+    ]
+   }
+  ]
+ },
+ "L-A02-003": {
+  "word": "these",
+  "cases": [
+   {
+    "expected": "These keys",
+    "meaning": "Эти ключи рядом",
+    "wrong": "Those keys",
+    "wrongMeaning": "Те ключи вдали",
+    "lexical": [
+     {
+      "id": "L-P04-004",
+      "form": "keys"
+     }
+    ],
+    "grammar": [
+     "G17.these",
+     "G16.s"
+    ],
+    "scene": "Ближние предметы: передай факт карточки",
+    "recognitionScene": "Ближние предметы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Эти книги рядом",
+     "Эти билеты рядом"
+    ]
+   },
+   {
+    "expected": "These books",
+    "meaning": "Эти книги рядом",
+    "wrong": "Those books",
+    "wrongMeaning": "Те книги вдали",
+    "lexical": [
+     {
+      "id": "L-P04-005",
+      "form": "books"
+     }
+    ],
+    "grammar": [
+     "G17.these",
+     "G16.s"
+    ],
+    "scene": "Ближние предметы: передай факт карточки",
+    "recognitionScene": "Ближние предметы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Эти ключи рядом",
+     "Эти билеты рядом"
+    ]
+   },
+   {
+    "expected": "These tickets",
+    "meaning": "Эти билеты рядом",
+    "wrong": "Those tickets",
+    "wrongMeaning": "Те билеты вдали",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "tickets"
+     }
+    ],
+    "grammar": [
+     "G17.these",
+     "G16.s"
+    ],
+    "scene": "Ближние предметы: передай факт карточки",
+    "recognitionScene": "Ближние предметы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Эти ключи рядом",
+     "Эти книги рядом"
+    ]
+   }
+  ]
+ },
+ "L-A01-003": {
+  "word": "it",
+  "cases": [
+   {
+    "expected": "It is heavy",
+    "meaning": "Он тяжёлый (предмет)",
+    "wrong": "It is light",
+    "wrongMeaning": "Он лёгкий (предмет)",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-U04-002",
+      "form": "heavy"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred"
+    ],
+    "scene": "Свойство предмета: передай факт карточки",
+    "recognitionScene": "Свойство предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Он маленький (предмет)",
+     "Он чистый (предмет)"
+    ]
+   },
+   {
+    "expected": "It is small",
+    "meaning": "Он маленький (предмет)",
+    "wrong": "It is big",
+    "wrongMeaning": "Он большой (предмет)",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-K08-012",
+      "form": "small"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred"
+    ],
+    "scene": "Свойство предмета: передай факт карточки",
+    "recognitionScene": "Свойство предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Он тяжёлый (предмет)",
+     "Он чистый (предмет)"
+    ]
+   },
+   {
+    "expected": "It is clean",
+    "meaning": "Он чистый (предмет)",
+    "wrong": "It is dirty",
+    "wrongMeaning": "Он грязный (предмет)",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-H01-010",
+      "form": "clean"
+     }
+    ],
+    "grammar": [
+     "G04.itref",
+     "G21.pred"
+    ],
+    "scene": "Свойство предмета: передай факт карточки",
+    "recognitionScene": "Свойство предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Он тяжёлый (предмет)",
+     "Он маленький (предмет)"
+    ]
+   }
+  ]
+ },
+ "L-A01-005": {
+  "word": "we",
+  "cases": [
+   {
+    "expected": "We are tired",
+    "meaning": "Мы устали",
+    "wrong": "They are tired",
+    "wrongMeaning": "Они устали",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-K08-021",
+      "form": "tired"
+     }
+    ],
+    "grammar": [
+     "G05.we",
+     "G21.pred"
+    ],
+    "scene": "Состояние группы: передай факт карточки",
+    "recognitionScene": "Состояние группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мы готовы",
+     "Мы голодны"
+    ]
+   },
+   {
+    "expected": "We are ready",
+    "meaning": "Мы готовы",
+    "wrong": "They are ready",
+    "wrongMeaning": "Они готовы",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-K08-020",
+      "form": "ready"
+     }
+    ],
+    "grammar": [
+     "G05.we",
+     "G21.pred"
+    ],
+    "scene": "Состояние группы: передай факт карточки",
+    "recognitionScene": "Состояние группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мы устали",
+     "Мы голодны"
+    ]
+   },
+   {
+    "expected": "We are hungry",
+    "meaning": "Мы голодны",
+    "wrong": "They are hungry",
+    "wrongMeaning": "Они голодны",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-K08-022",
+      "form": "hungry"
+     }
+    ],
+    "grammar": [
+     "G05.we",
+     "G21.pred"
+    ],
+    "scene": "Состояние группы: передай факт карточки",
+    "recognitionScene": "Состояние группы",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мы устали",
+     "Мы готовы"
+    ]
+   }
+  ]
+ },
+ "L-A01-007": {
+  "word": "be",
+  "cases": [
+   {
+    "expected": "You must be ready",
+    "meaning": "Вы должны быть готовы",
+    "wrong": "You must be careful",
+    "wrongMeaning": "Вы должны быть осторожны",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-E02-004",
+      "form": "must"
+     },
+     {
+      "id": "L-K08-020",
+      "form": "ready"
+     }
+    ],
+    "grammar": [
+     "G63.must"
+    ],
+    "scene": "Необходимое состояние: передай факт карточки",
+    "recognitionScene": "Необходимое состояние",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Мы должны быть тихими",
+     "Я должен быть осторожным"
+    ]
+   },
+   {
+    "expected": "We must be quiet",
+    "meaning": "Мы должны быть тихими",
+    "wrong": "We must be careful",
+    "wrongMeaning": "Мы должны быть осторожными",
+    "lexical": [
+     {
+      "id": "L-A01-005",
+      "form": "we"
+     },
+     {
+      "id": "L-E02-004",
+      "form": "must"
+     },
+     {
+      "id": "L-K08-014",
+      "form": "quiet"
+     }
+    ],
+    "grammar": [
+     "G63.must"
+    ],
+    "scene": "Необходимое состояние: передай факт карточки",
+    "recognitionScene": "Необходимое состояние",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы должны быть готовы",
+     "Я должен быть осторожным"
+    ]
+   },
+   {
+    "expected": "I must be careful",
+    "meaning": "Я должен быть осторожным",
+    "wrong": "I must be quiet",
+    "wrongMeaning": "Я должен быть тихим",
+    "lexical": [
+     {
+      "id": "L-P06-001",
+      "form": "I"
+     },
+     {
+      "id": "L-E02-004",
+      "form": "must"
+     },
+     {
+      "id": "L-K13-033",
+      "form": "careful"
+     }
+    ],
+    "grammar": [
+     "G63.must"
+    ],
+    "scene": "Необходимое состояние: передай факт карточки",
+    "recognitionScene": "Необходимое состояние",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы должны быть готовы",
+     "Мы должны быть тихими"
+    ]
+   }
+  ]
+ },
+ "L-A08-004": {
+  "word": "I'd like",
+  "cases": [
+   {
+    "expected": "I'd like a cup",
+    "meaning": "Я хотел бы чашку",
+    "wrong": "I'd like a glass",
+    "wrongMeaning": "Я хотел бы стакан",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-K05-024",
+      "form": "cup"
+     }
+    ],
+    "grammar": [
+     "G32.noun",
+     "G07.a"
+    ],
+    "scene": "Вежливый заказ: передай факт карточки",
+    "recognitionScene": "Вежливый заказ",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я хотел бы сэндвич",
+     "Я хотел бы немного риса"
+    ]
+   },
+   {
+    "expected": "I'd like a sandwich",
+    "meaning": "Я хотел бы сэндвич",
+    "wrong": "I'd like a salad",
+    "wrongMeaning": "Я хотел бы салат",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-K05-018",
+      "form": "sandwich"
+     }
+    ],
+    "grammar": [
+     "G32.noun",
+     "G07.a"
+    ],
+    "scene": "Вежливый заказ: передай факт карточки",
+    "recognitionScene": "Вежливый заказ",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я хотел бы чашку",
+     "Я хотел бы немного риса"
+    ]
+   },
+   {
+    "expected": "I'd like some rice",
+    "meaning": "Я хотел бы немного риса",
+    "wrong": "I'd like some soup",
+    "wrongMeaning": "Я хотел бы немного супа",
+    "lexical": [
+     {
+      "id": "L-R02-001",
+      "form": "some"
+     },
+     {
+      "id": "L-K05-007",
+      "form": "rice"
+     }
+    ],
+    "grammar": [
+     "G32.noun"
+    ],
+    "scene": "Вежливый заказ: передай факт карточки",
+    "recognitionScene": "Вежливый заказ",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Я хотел бы чашку",
+     "Я хотел бы сэндвич"
+    ]
+   }
+  ]
+ },
+ "L-A08-001": {
+  "word": "do",
+  "cases": [
+   {
+    "expected": "Do you work here?",
+    "meaning": "Вы работаете здесь?",
+    "wrong": "Do you study here?",
+    "wrongMeaning": "Вы учитесь здесь?",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-006",
+      "form": "work"
+     },
+     {
+      "id": "L-A01-008",
+      "form": "here"
+     }
+    ],
+    "grammar": [
+     "G26.question"
+    ],
+    "scene": "Вопрос о действии: передай факт карточки",
+    "recognitionScene": "Вопрос о действии",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы водите машину?",
+     "Вы говорите по-английски?"
+    ]
+   },
+   {
+    "expected": "Do you drive?",
+    "meaning": "Вы водите машину?",
+    "wrong": "Do you walk?",
+    "wrongMeaning": "Вы ходите пешком?",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-012",
+      "form": "drive"
+     }
+    ],
+    "grammar": [
+     "G26.question"
+    ],
+    "scene": "Вопрос о действии: передай факт карточки",
+    "recognitionScene": "Вопрос о действии",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы работаете здесь?",
+     "Вы говорите по-английски?"
+    ]
+   },
+   {
+    "expected": "Do you speak English?",
+    "meaning": "Вы говорите по-английски?",
+    "wrong": "Do you speak Russian?",
+    "wrongMeaning": "Вы говорите по-русски?",
+    "lexical": [
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-010",
+      "form": "speak"
+     },
+     {
+      "id": "L-U03-002",
+      "form": "English"
+     }
+    ],
+    "grammar": [
+     "G26.question"
+    ],
+    "scene": "Вопрос о действии: передай факт карточки",
+    "recognitionScene": "Вопрос о действии",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Вы работаете здесь?",
+     "Вы водите машину?"
+    ]
+   }
+  ]
+ },
+ "L-A03-001": {
+  "word": "what",
+  "cases": [
+   {
+    "expected": "What is this?",
+    "meaning": "Что это (ближний предмет)?",
+    "wrong": "What is that?",
+    "wrongMeaning": "Что то (дальний предмет)?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-A02-001",
+      "form": "this"
+     }
+    ],
+    "grammar": [
+     "G13.what"
+    ],
+    "scene": "Уточнение предмета: передай факт карточки",
+    "recognitionScene": "Уточнение предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Что вам нужно?",
+     "Что вы покупаете?"
+    ]
+   },
+   {
+    "expected": "What do you need?",
+    "meaning": "Что вам нужно?",
+    "wrong": "What do you want?",
+    "wrongMeaning": "Что вы хотите?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-P07-001",
+      "form": "need"
+     }
+    ],
+    "grammar": [
+     "G13.what",
+     "G26.question"
+    ],
+    "scene": "Уточнение предмета: передай факт карточки",
+    "recognitionScene": "Уточнение предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Что это (ближний предмет)?",
+     "Что вы покупаете?"
+    ]
+   },
+   {
+    "expected": "What do you buy?",
+    "meaning": "Что вы покупаете?",
+    "wrong": "What do you sell?",
+    "wrongMeaning": "Что вы продаёте?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K02-028",
+      "form": "buy"
+     }
+    ],
+    "grammar": [
+     "G13.what",
+     "G26.question"
+    ],
+    "scene": "Уточнение предмета: передай факт карточки",
+    "recognitionScene": "Уточнение предмета",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Что это (ближний предмет)?",
+     "Что вам нужно?"
+    ]
+   }
+  ]
+ },
+ "L-A03-002": {
+  "word": "where",
+  "cases": [
+   {
+    "expected": "Where do you work?",
+    "meaning": "Где вы работаете?",
+    "wrong": "Where do you study?",
+    "wrongMeaning": "Где вы учитесь?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-006",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G28.where",
+     "G26.question"
+    ],
+    "scene": "Уточнение места: передай факт карточки",
+    "recognitionScene": "Уточнение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Где вы живёте?",
+     "Где банк?"
+    ]
+   },
+   {
+    "expected": "Where do you live?",
+    "meaning": "Где вы живёте?",
+    "wrong": "Where do you stay?",
+    "wrongMeaning": "Где вы останавливаетесь?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-Z02-006",
+      "form": "live"
+     }
+    ],
+    "grammar": [
+     "G28.where",
+     "G26.question"
+    ],
+    "scene": "Уточнение места: передай факт карточки",
+    "recognitionScene": "Уточнение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Где вы работаете?",
+     "Где банк?"
+    ]
+   },
+   {
+    "expected": "Where is the bank?",
+    "meaning": "Где банк?",
+    "wrong": "Where is the hotel?",
+    "wrongMeaning": "Где гостиница?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K07-011",
+      "form": "bank"
+     }
+    ],
+    "grammar": [
+     "G28.where",
+     "G18.the"
+    ],
+    "scene": "Уточнение места: передай факт карточки",
+    "recognitionScene": "Уточнение места",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Где вы работаете?",
+     "Где вы живёте?"
+    ]
+   }
+  ]
+ },
+ "L-A03-003": {
+  "word": "who",
+  "cases": [
+   {
+    "expected": "Who is he?",
+    "meaning": "Кто он?",
+    "wrong": "Who is she?",
+    "wrongMeaning": "Кто она?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-A01-001",
+      "form": "he"
+     }
+    ],
+    "grammar": [
+     "G13.who"
+    ],
+    "scene": "Уточнение человека: передай факт карточки",
+    "recognitionScene": "Уточнение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Кто они?",
+     "Кто водитель?"
+    ]
+   },
+   {
+    "expected": "Who are they?",
+    "meaning": "Кто они?",
+    "wrong": "Who are you?",
+    "wrongMeaning": "Кто вы?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "are"
+     },
+     {
+      "id": "L-A01-006",
+      "form": "they"
+     }
+    ],
+    "grammar": [
+     "G13.who"
+    ],
+    "scene": "Уточнение человека: передай факт карточки",
+    "recognitionScene": "Уточнение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Кто он?",
+     "Кто водитель?"
+    ]
+   },
+   {
+    "expected": "Who is the driver?",
+    "meaning": "Кто водитель?",
+    "wrong": "Who is the teacher?",
+    "wrongMeaning": "Кто учитель?",
+    "lexical": [
+     {
+      "id": "L-A01-007",
+      "form": "is"
+     },
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K09-004",
+      "form": "driver"
+     }
+    ],
+    "grammar": [
+     "G13.who",
+     "G18.the"
+    ],
+    "scene": "Уточнение человека: передай факт карточки",
+    "recognitionScene": "Уточнение человека",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Кто он?",
+     "Кто они?"
+    ]
+   }
+  ]
+ },
+ "L-A03-004": {
+  "word": "when",
+  "cases": [
+   {
+    "expected": "When do you leave?",
+    "meaning": "Когда вы уезжаете?",
+    "wrong": "When do you arrive?",
+    "wrongMeaning": "Когда вы приезжаете?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G28.when",
+     "G26.question"
+    ],
+    "scene": "Уточнение времени: передай факт карточки",
+    "recognitionScene": "Уточнение времени",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Когда вы работаете?",
+     "Когда вы звоните?"
+    ]
+   },
+   {
+    "expected": "When do you work?",
+    "meaning": "Когда вы работаете?",
+    "wrong": "When do you study?",
+    "wrongMeaning": "Когда вы учитесь?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-U06-006",
+      "form": "work"
+     }
+    ],
+    "grammar": [
+     "G28.when",
+     "G26.question"
+    ],
+    "scene": "Уточнение времени: передай факт карточки",
+    "recognitionScene": "Уточнение времени",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Когда вы уезжаете?",
+     "Когда вы звоните?"
+    ]
+   },
+   {
+    "expected": "When do you call?",
+    "meaning": "Когда вы звоните?",
+    "wrong": "When do you pay?",
+    "wrongMeaning": "Когда вы платите?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K02-031",
+      "form": "call"
+     }
+    ],
+    "grammar": [
+     "G28.when",
+     "G26.question"
+    ],
+    "scene": "Уточнение времени: передай факт карточки",
+    "recognitionScene": "Уточнение времени",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Когда вы уезжаете?",
+     "Когда вы работаете?"
+    ]
+   }
+  ]
+ },
+ "L-A03-005": {
+  "word": "why",
+  "cases": [
+   {
+    "expected": "Why do you wait?",
+    "meaning": "Почему вы ждёте?",
+    "wrong": "When do you wait?",
+    "wrongMeaning": "Когда вы ждёте?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K02-021",
+      "form": "wait"
+     }
+    ],
+    "grammar": [
+     "G28.why",
+     "G26.question"
+    ],
+    "scene": "Уточнение причины: передай факт карточки",
+    "recognitionScene": "Уточнение причины",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Почему вы путешествуете?",
+     "Почему вы уходите?"
+    ]
+   },
+   {
+    "expected": "Why do you travel?",
+    "meaning": "Почему вы путешествуете?",
+    "wrong": "When do you travel?",
+    "wrongMeaning": "Когда вы путешествуете?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-019",
+      "form": "travel"
+     }
+    ],
+    "grammar": [
+     "G28.why",
+     "G26.question"
+    ],
+    "scene": "Уточнение причины: передай факт карточки",
+    "recognitionScene": "Уточнение причины",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Почему вы ждёте?",
+     "Почему вы уходите?"
+    ]
+   },
+   {
+    "expected": "Why do you leave?",
+    "meaning": "Почему вы уходите?",
+    "wrong": "When do you leave?",
+    "wrongMeaning": "Когда вы уходите?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-021",
+      "form": "leave"
+     }
+    ],
+    "grammar": [
+     "G28.why",
+     "G26.question"
+    ],
+    "scene": "Уточнение причины: передай факт карточки",
+    "recognitionScene": "Уточнение причины",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Почему вы ждёте?",
+     "Почему вы путешествуете?"
+    ]
+   }
+  ]
+ },
+ "L-A03-006": {
+  "word": "how",
+  "cases": [
+   {
+    "expected": "How do you pay?",
+    "meaning": "Как вы платите?",
+    "wrong": "When do you pay?",
+    "wrongMeaning": "Когда вы платите?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K02-029",
+      "form": "pay"
+     }
+    ],
+    "grammar": [
+     "G28.how",
+     "G26.question"
+    ],
+    "scene": "Уточнение способа: передай факт карточки",
+    "recognitionScene": "Уточнение способа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Как вы путешествуете?",
+     "Как вы учитесь?"
+    ]
+   },
+   {
+    "expected": "How do you travel?",
+    "meaning": "Как вы путешествуете?",
+    "wrong": "When do you travel?",
+    "wrongMeaning": "Когда вы путешествуете?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-019",
+      "form": "travel"
+     }
+    ],
+    "grammar": [
+     "G28.how",
+     "G26.question"
+    ],
+    "scene": "Уточнение способа: передай факт карточки",
+    "recognitionScene": "Уточнение способа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Как вы платите?",
+     "Как вы учитесь?"
+    ]
+   },
+   {
+    "expected": "How do you study?",
+    "meaning": "Как вы учитесь?",
+    "wrong": "When do you study?",
+    "wrongMeaning": "Когда вы учитесь?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "do"
+     },
+     {
+      "id": "L-P06-002",
+      "form": "you"
+     },
+     {
+      "id": "L-K09-006",
+      "form": "study"
+     }
+    ],
+    "grammar": [
+     "G28.how",
+     "G26.question"
+    ],
+    "scene": "Уточнение способа: передай факт карточки",
+    "recognitionScene": "Уточнение способа",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Как вы платите?",
+     "Как вы путешествуете?"
+    ]
+   }
+  ]
+ },
+ "L-A03-007": {
+  "word": "which",
+  "cases": [
+   {
+    "expected": "Which ticket?",
+    "meaning": "Который из билетов?",
+    "wrong": "Which key?",
+    "wrongMeaning": "Который из ключей?",
+    "lexical": [
+     {
+      "id": "L-P01-003",
+      "form": "ticket"
+     }
+    ],
+    "grammar": [
+     "G13.which"
+    ],
+    "scene": "Выбор из вариантов: передай факт карточки",
+    "recognitionScene": "Выбор из вариантов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Который из номеров?",
+     "Которое из пальто?"
+    ]
+   },
+   {
+    "expected": "Which room?",
+    "meaning": "Который из номеров?",
+    "wrong": "Which bag?",
+    "wrongMeaning": "Которая из сумок?",
+    "lexical": [
+     {
+      "id": "L-U06-017",
+      "form": "room"
+     }
+    ],
+    "grammar": [
+     "G13.which"
+    ],
+    "scene": "Выбор из вариантов: передай факт карточки",
+    "recognitionScene": "Выбор из вариантов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Который из билетов?",
+     "Которое из пальто?"
+    ]
+   },
+   {
+    "expected": "Which coat?",
+    "meaning": "Которое из пальто?",
+    "wrong": "Which jacket?",
+    "wrongMeaning": "Которая из курток?",
+    "lexical": [
+     {
+      "id": "L-K08-001",
+      "form": "coat"
+     }
+    ],
+    "grammar": [
+     "G13.which"
+    ],
+    "scene": "Выбор из вариантов: передай факт карточки",
+    "recognitionScene": "Выбор из вариантов",
+    "accepted": [],
+    "alternatives": [],
+    "extraDistractors": [
+     "Который из билетов?",
+     "Который из номеров?"
+    ]
+   }
+  ]
+ },
+
  "L-E02-001": {
   "word": "will",
   "cases": [
