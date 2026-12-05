@@ -3,6 +3,404 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
+ "L-C03-003": {
+  "word": "at",
+  "cases": [
+   {
+    "expected": "At five",
+    "meaning": "В пять часов",
+    "wrong": "Until five",
+    "wrongMeaning": "До пяти часов",
+    "lexical": [
+     "L-P10-006"
+    ],
+    "grammar": [
+     "G42.at"
+    ],
+    "scene": "Время регистрации: 05:00",
+    "recognitionScene": "Сверка времени регистрации",
+    "extraDistractors": [
+     "После пяти часов",
+     "В девять часов"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "At eleven",
+    "meaning": "В одиннадцать часов",
+    "wrong": "Until eleven",
+    "wrongMeaning": "До одиннадцати часов",
+    "lexical": [
+     "L-P11-001"
+    ],
+    "grammar": [
+     "G42.at"
+    ],
+    "scene": "Время отправления: 11:00",
+    "recognitionScene": "Сверка расписания транспорта",
+    "extraDistractors": [
+     "После одиннадцати часов",
+     "В двенадцать часов"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "At eight",
+    "meaning": "В восемь часов",
+    "wrong": "Until eight",
+    "wrongMeaning": "До восьми часов",
+    "lexical": [
+     "L-P10-009"
+    ],
+    "grammar": [
+     "G42.at"
+    ],
+    "scene": "Время открытия: 08:00",
+    "recognitionScene": "Сверка часов работы",
+    "extraDistractors": [
+     "После восьми часов",
+     "В семь часов"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-004": {
+  "word": "on",
+  "cases": [
+   {
+    "expected": "On Tuesday",
+    "meaning": "Во вторник",
+    "wrong": "Until Tuesday",
+    "wrongMeaning": "До вторника",
+    "lexical": [
+     "L-C01-002"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "scene": "Занятие назначено на вторник",
+    "recognitionScene": "Сверка дней занятий",
+    "extraDistractors": [
+     "После вторника",
+     "В четверг"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "On Wednesday",
+    "meaning": "В среду",
+    "wrong": "Until Wednesday",
+    "wrongMeaning": "До среды",
+    "lexical": [
+     "L-C01-003"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "scene": "Встреча назначена на среду",
+    "recognitionScene": "Сверка дней встреч",
+    "extraDistractors": [
+     "После среды",
+     "В пятницу"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "On Saturday",
+    "meaning": "В субботу",
+    "wrong": "Until Saturday",
+    "wrongMeaning": "До субботы",
+    "lexical": [
+     "L-C01-006"
+    ],
+    "grammar": [
+     "G43.on"
+    ],
+    "scene": "Поездка назначена на субботу",
+    "recognitionScene": "Сверка дней поездок",
+    "extraDistractors": [
+     "После субботы",
+     "В воскресенье"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-C03-005": {
+  "word": "in",
+  "cases": [
+   {
+    "expected": "In April",
+    "meaning": "В апреле",
+    "wrong": "Before April",
+    "wrongMeaning": "До апреля",
+    "lexical": [
+     "L-C02-004"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "scene": "Месяц поездки — апрель",
+    "recognitionScene": "Сверка месяцев поездки",
+    "extraDistractors": [
+     "После апреля",
+     "В июне"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "In August",
+    "meaning": "В августе",
+    "wrong": "Before August",
+    "wrongMeaning": "До августа",
+    "lexical": [
+     "L-C02-008"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "scene": "Месяц переезда — август",
+    "recognitionScene": "Сверка месяцев переезда",
+    "extraDistractors": [
+     "После августа",
+     "В сентябре"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "In November",
+    "meaning": "В ноябре",
+    "wrong": "Before November",
+    "wrongMeaning": "До ноября",
+    "lexical": [
+     "L-C02-011"
+    ],
+    "grammar": [
+     "G43.in"
+    ],
+    "scene": "Месяц визита — ноябрь",
+    "recognitionScene": "Сверка месяцев визита",
+    "extraDistractors": [
+     "После ноября",
+     "В декабре"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E09-009": {
+  "word": "until",
+  "cases": [
+   {
+    "expected": "Until nine",
+    "meaning": "До девяти часов",
+    "wrong": "At nine",
+    "wrongMeaning": "В девять часов",
+    "lexical": [
+     "L-P10-010"
+    ],
+    "grammar": [
+     "G80.until"
+    ],
+    "scene": "Ожидание продолжается до 09:00",
+    "recognitionScene": "Сверка границ ожидания",
+    "extraDistractors": [
+     "После девяти часов",
+     "До семи часов"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Until Friday",
+    "meaning": "До пятницы",
+    "wrong": "On Friday",
+    "wrongMeaning": "В пятницу",
+    "lexical": [
+     "L-C01-005"
+    ],
+    "grammar": [
+     "G80.until"
+    ],
+    "scene": "Бронь действует до пятницы",
+    "recognitionScene": "Сверка срока брони",
+    "extraDistractors": [
+     "После пятницы",
+     "До субботы"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Until dinner",
+    "meaning": "До ужина",
+    "wrong": "After dinner",
+    "wrongMeaning": "После ужина",
+    "lexical": [
+     "L-K05-021"
+    ],
+    "grammar": [
+     "G80.until"
+    ],
+    "scene": "Герой остаётся на месте до ужина",
+    "recognitionScene": "Сверка продолжительности пребывания",
+    "extraDistractors": [
+     "Во время ужина",
+     "До завтрака"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E09-010": {
+  "word": "before",
+  "cases": [
+   {
+    "expected": "Before breakfast",
+    "meaning": "До завтрака",
+    "wrong": "After breakfast",
+    "wrongMeaning": "После завтрака",
+    "lexical": [
+     "L-K05-019"
+    ],
+    "grammar": [
+     "G80.before"
+    ],
+    "scene": "Уточни, когда герою нужно выйти: раньше завтрака",
+    "recognitionScene": "Сверка порядка утренних дел",
+    "extraDistractors": [
+     "Во время завтрака",
+     "До ужина"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Before the flight",
+    "meaning": "До рейса",
+    "wrong": "After the flight",
+    "wrongMeaning": "После рейса",
+    "lexical": [
+     "L-A02-007",
+     "L-A04-002"
+    ],
+    "grammar": [
+     "G80.before",
+     "G18.the"
+    ],
+    "scene": "Уточни срок действия: до конкретного рейса",
+    "recognitionScene": "Сверка порядка действий в поездке",
+    "extraDistractors": [
+     "Во время рейса",
+     "До встречи"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "Before the appointment",
+    "meaning": "До назначенного приёма",
+    "wrong": "After the appointment",
+    "wrongMeaning": "После назначенного приёма",
+    "lexical": [
+     "L-A02-007",
+     "L-E07-007"
+    ],
+    "grammar": [
+     "G80.before",
+     "G18.the"
+    ],
+    "scene": "Герою нужно заполнить анкету раньше назначенного приёма",
+    "recognitionScene": "Сверка порядка действий перед приёмом",
+    "extraDistractors": [
+     "Во время приёма",
+     "До ужина"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
+ "L-E09-011": {
+  "word": "after",
+  "cases": [
+   {
+    "expected": "After lunch",
+    "meaning": "После обеда",
+    "wrong": "Before lunch",
+    "wrongMeaning": "До обеда",
+    "lexical": [
+     "L-K05-020"
+    ],
+    "grammar": [
+     "G80.after"
+    ],
+    "scene": "Герой возвращается позже обеда",
+    "recognitionScene": "Сверка порядка дневных дел",
+    "extraDistractors": [
+     "Во время обеда",
+     "После завтрака"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "After the class",
+    "meaning": "После занятия",
+    "wrong": "Before the class",
+    "wrongMeaning": "До занятия",
+    "lexical": [
+     "L-A02-007",
+     "L-U03-024"
+    ],
+    "grammar": [
+     "G80.after",
+     "G18.the"
+    ],
+    "scene": "Встреча состоится после конкретного занятия",
+    "recognitionScene": "Сверка порядка занятий и встреч",
+    "extraDistractors": [
+     "Во время занятия",
+     "После ужина"
+    ],
+    "accepted": [],
+    "alternatives": []
+   },
+   {
+    "expected": "After the meeting",
+    "meaning": "После встречи",
+    "wrong": "Before the meeting",
+    "wrongMeaning": "До встречи",
+    "lexical": [
+     "L-A02-007",
+     "L-U03-025"
+    ],
+    "grammar": [
+     "G80.after",
+     "G18.the"
+    ],
+    "scene": "Звонок запланирован позже конкретной встречи",
+    "recognitionScene": "Сверка порядка рабочих дел",
+    "extraDistractors": [
+     "Во время встречи",
+     "После поездки"
+    ],
+    "accepted": [],
+    "alternatives": []
+   }
+  ]
+ },
  "L-A01-002": {
   "word": "she",
   "cases": [
