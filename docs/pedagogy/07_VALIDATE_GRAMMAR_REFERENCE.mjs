@@ -21,7 +21,7 @@ check('591 existing source cases for 197 declared target/channel obligations',()
  const k2=t.evaluator.lexicalTarget;if(k2){assert(L.get(k2.key).forms.includes(k2.base));assert(L.get(k2.key).forms.includes(k2.form));}
  const old=bindings.get(t.id);if(old)assert(t.chapter>=old.candidateMinimumChapter,t.id);
  if(!t.evaluator.fixedShortAnswer&&!t.evaluator.fixedFormula&&!t.evaluator.recognition){assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');}
- if(!t.evaluator.recognition&&!t.evaluator.fixedFormula)assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');else {assert(!('evaluator' in bank.view(t.id)));assert(!JSON.stringify(bank.view(t.id)).includes('choiceId'));if(t.target.modality==='L')assert(!JSON.stringify(bank.view(t.id)).includes(t.delivery.audioScript));}}
+ if(!t.evaluator.recognition&&!t.evaluator.fixedFormula)assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');else {assert(!('evaluator' in bank.view(t.id)));assert(!JSON.stringify(bank.view(t.id)).includes('choiceId'));if(t.target.modality==='L'){const v=bank.view(t.id);assert(!('stimulus' in v.visible)&&!('audioScript'in v.visible)&&!('transcript'in v.visible));if(!t.evaluator.sourceReview)assert(!JSON.stringify(v).includes(t.delivery.audioScript));}}}
  assert.equal(groups.size,197);
  for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);if(!a[0].evaluator.fixedShortAnswer&&!a[0].evaluator.fixedFormula)assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);else if(a[0].evaluator.fixedShortAnswer){assert(a.every(t=>t.evaluator.fixedShortAnswer));assert.equal(new Set(a.map(t=>t.visible.stimulus)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.stimulusFact.card)).size,3);}assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
 });
@@ -80,7 +80,7 @@ check('all remaining 162 original foundation IDs, real modalities and fixed form
  const source=read('07_FOUNDATION_GRAMMAR_CANDIDATES.json').cases.filter(s=>!s.referenceTask),rows=bank.tasks.filter(t=>t.evaluator.sourceReview==='foundation_original_contract');
  assert.equal(source.length,162);assert.deepEqual(rows.map(t=>t.id).sort(),source.map(s=>s.id).sort());
  for(const t of rows){const s=source.find(s=>s.id===t.id),k=t.evaluator,ch=t.target.modality;assert(s.targetId===t.target.id&&s.channel===ch);assert(t.chapter>=s.minimumChapter);
-  if(k.recognition){assert(t.visible.choices.some(c=>c.id===k.choiceId));if(ch==='L')assert(!JSON.stringify(bank.view(t.id)).includes(t.delivery.audioScript));}
+  if(k.recognition){assert(t.visible.choices.some(c=>c.id===k.choiceId));if(ch==='L'){const v=bank.view(t.id);assert(!('stimulus'in v.visible)&&!('audioScript'in v.visible)&&!('transcript'in v.visible));}}
   if(k.fixedFormula){assert(standard.get(t.target.id).assessmentPolicy.includes('fixed_formula')||t.target.id==='F06.hundred');}
   if(t.phase!=='independent')continue;
   const p=seed(t,model.profileAt([],now),now),u=fixture(t);
