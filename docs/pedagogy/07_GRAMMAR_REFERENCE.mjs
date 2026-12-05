@@ -67,9 +67,14 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
   const outputChannel=ch==='I-oral'?'S':ch==='I-text'?'W':ch;const deps=[],assessedLexicalMarkers=[];
   // The explicitly tested grammatical marker is an assessment target, not a prerequisite
   // requiring its own prior independent pass. Other lexical and grammar dependencies remain.
-  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when','G52.was':'was','G52.were':'were'};
+  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when','G52.was':'was','G52.were':'were','G26.question':'do','G45.tofrom':'to'};
   const finite=['G03.am','G03.are','G04.he','G04.she','G05.we','G05.they'].includes(id);
   for(const [key,form] of info.lex){
+   // The regular -ed / participle / -ing grammar probe tests the inflection itself.
+   // Preserve the exact base lexical sense; the tested surface is evaluator-only
+   // and does not award separate form credit. No general dependency relaxation.
+   const testedInflection=(['G46.ing','G46.sing','G46.plural'].includes(id)&&form.endsWith('ing')||['G54.ed','G76.regular'].includes(id)&&form.endsWith('ed'))&&L.get(key)?.forms[0]!==form&&norm(info.expected).split(/\s+/).includes(form);
+   if(testedInflection){const base=L.get(key).forms[0];addLex(deps,key,base,outputChannel);assessedLexicalMarkers.push({id:key,form,sourceForm:form,modality:outputChannel});continue;}
    const surface=finite&&key==='L-A01-007'&&form==='be'?info.lexicalTarget?.form:markers[id]===form?form:null;
    if(surface&&norm(info.expected).split(/\s+/).includes(surface)){
     if(!L.get(key)?.forms.includes(surface)||!L.get(key).channels.includes(outputChannel))throw Error('invalid assessed marker '+key+' '+surface);
