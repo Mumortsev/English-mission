@@ -152,7 +152,7 @@ export function makePriorityLexicalReference(source,map,route,model){
    ];
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%3;
    const choices=[...choiceRows.slice(shift),...choiceRows.slice(0,shift)].map((c,j)=>({...c,id:'option-'+(j+1)}));
-   const choiceId=choices.find(c=>c.owner===mod.owner&&c.item===r.item).id;
+   const choiceId=choices.find(c=>c.owner===mod.owner&&c.item===fact).id;
    const related=r.kind==='relation',record=r.kind==='record';
    const prompt=related?(productive?'От лица Алисы назови родственную или социальную связь и укажи, с кем она связана. Ответь коротким английским словосочетанием.':'Выбери карточку с нужной связью и нужным человеком.'):record?(productive?'От лица Алисы назови вид контактных данных и человека, к которому они относятся, коротким английским словосочетанием.':'Выбери карточку с нужным видом контактных данных и нужным человеком.'):(productive?'Ответь от лица Алисы: назови выделенный предмет вместе с принадлежностью одним коротким английским словосочетанием.':'Определи указанный предмет и кому он выделен. Выбери одну карточку.');
    const visible={scene:productive?r.scenes[i]:r.scenes[i].split(':')[0]+' — сверка трёх карточек',role:'Алиса разговаривает с собеседником; третье лицо — Макс.',prompt,
