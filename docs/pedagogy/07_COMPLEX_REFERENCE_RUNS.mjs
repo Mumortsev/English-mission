@@ -1,9 +1,20 @@
 // Reference design only: trusted instrumentation/verifier are injected. No production ASR or registry activation.
 export function referenceSpec(spec,data){
- const copy=structuredClone(spec);
+ const copy=structuredClone(spec),seen=new Set();
  for(const t of [...data.contracts,...(data.branchCases??[])])if(t.overlayCaseId){
+  // The reference registry must never admit a draft, foreign path, or unsupported branch.
+  const key=t.pathId+"|"+t.overlayCaseId;
+  const allowed={A201:["match","mismatch"],A203:["clear","replacement_clear","replacement_unavailable"]};
+  if(t.authorValidated!==true||t.registryStatus!=="reference_only"||t.pathId!==t.outcomeId||
+     !spec.mandatoryOverlayPaths.includes(t.pathId)||t.overlayVersion!=="2.1-audit"||
+     !allowed[t.pathId]?.includes(t.branch)||typeof t.contextKey!=="string"||
+     !t.contextKey.startsWith(t.pathId+"|")||!t.overlayCaseId.startsWith("07-A09-"+t.pathId+"-")||seen.has(key))
+   throw Error("Invalid stage 07 reference overlay: "+t.overlayCaseId);
+  seen.add(key);
   const a=copy.overlayCases[t.pathId]??=[];
-  if(!a.some(x=>x.id===t.overlayCaseId))a.push({id:t.overlayCaseId,visibleKey:t.contextKey,branch:t.branch});
+  const visibleKey=t.contextKey.slice(t.pathId.length+1),existing=a.find(x=>x.id===t.overlayCaseId);
+  if(existing&&(existing.visibleKey!==visibleKey||existing.branch!==t.branch))throw Error("Conflicting overlay: "+t.overlayCaseId);
+  if(!existing)a.push({id:t.overlayCaseId,visibleKey,branch:t.branch});
  }
  return copy;
 }
