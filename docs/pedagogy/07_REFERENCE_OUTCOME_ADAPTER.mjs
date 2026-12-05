@@ -16,6 +16,28 @@ export function makeReferenceBank(data,model){
    if(input.readingDisplayed===true&&input.documentMatchesTask===true&&input.actualSelection===true){
     for(const slot of ["place","time","item"]){const selected=input.selections?.[slot];if(t.visible.controls.options[slot].some(c=>c.id===selected))observations.push(ev("R",slot,selected===e.answers[slot]?"correct":"incorrect",{actualMode:"reading_observation"}));}
    }
+  }else if(t.outcomeId==="A106"){
+   const a=input.action,allowed=t.visible.controls.actions;
+   if(input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true&&input.firstCommittedAction===true&&input.stateTransition===true&&a&&allowed.some(x=>x.verb===a.verb&&x.object===a.object&&x.destination===a.destination)){
+    observations.push(ev("L","action",a.verb===e.expected.verb&&a.destination===e.expected.destination?"correct":"incorrect",{actualMode:"audio_observation",audioPlayed:true}));
+    observations.push(ev("L","object",a.object===e.expected.object?"correct":"incorrect",{actualMode:"audio_observation",audioPlayed:true}));
+   }
+  }else if(t.outcomeId==="A108"){
+   if(input.readingDisplayed===true&&input.actualTyping===true&&input.paste!==true&&input.autofilled!==true&&input.fieldsMatchTask===true){
+    const norm=s=>typeof s==="string"?s.trim().toLowerCase().replace(/\\s+/g," "):"";
+    const name=norm(input.fields?.name),date=norm(input.fields?.date),address=norm(input.fields?.address);
+    const day=String(e.day),month=e.month.toLowerCase(),suffix=e.day%100>=11&&e.day%100<=13?"th":({1:"st",2:"nd",3:"rd"}[e.day%10]??"th");
+    const dates=[day+" "+month,day+suffix+" "+month,month+" "+day,month+" "+day+suffix];
+    const addr=norm(e.number+" "+e.streetName+" "+e.streetType);
+    for(const [slot,value,correct] of [["name",name,name===norm(e.name)],["date",date,dates.includes(date)],["address",address,address===addr]])if(value)observations.push(ev("W",slot,correct?"correct":"incorrect",{actualMode:"constrained_form_fill"}));
+   }
+  }else if(t.outcomeId==="A109"){
+   if(input.actualTyping===true&&input.paste!==true&&input.autofilled!==true&&typeof input.text==="string"){
+    const norm=s=>s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().trim().replace(/[.!]$/,"").replace(/\\s+/g," ");
+    const value=norm(input.text),match=value.match(/^(?:meet )?(?:at the )?(park|cafe|station)(?: at |, )(\\d{1,2}:\\d{2})$/);
+    if(match){const time=match[2].padStart(5,"0");observations.push(ev("W","place",match[1]===norm(e.place)?"correct":"incorrect",{actualMode:"authored_text"}));observations.push(ev("W","time",time===e.time?"correct":"incorrect",{actualMode:"authored_text"}));}
+    else if(input.semanticVerifier===true&&input.verifierText===input.text&&input.authoredMessage===true){for(const slot of ["place","time"])if(["correct","incorrect"].includes(input.semantic?.[slot]))observations.push(ev("W",slot,input.semantic[slot],{actualMode:"authored_text"}));}
+   }
   }else if(t.outcomeId==="R03"){
    const verified=input.calibratedVerifier===true&&input.introRecorded===true&&input.introImitated!==true;
    for(const [key,slot] of [["name","name"],["greeting","greeting"]])if(verified&&["correct","incorrect"].includes(input.intro?.[key]))observations.push(ev("S",slot,input.intro[key],{actualMode:"recorded_speech",calibratedVerifier:true}));

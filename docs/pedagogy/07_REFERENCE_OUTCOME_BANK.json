@@ -1,5 +1,5 @@
 {
-  "version": "0.22-reference",
+  "version": "0.25",
   "status": "nine_author_reviewed_reference_contracts_not_production",
   "policy": "Реестр авторской проектной приёмки конкретных девяти контрактов R03/R04/A104. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
   "contracts": [
@@ -1313,6 +1313,1043 @@
         "allowSharedFunctionalLabels": true
       },
       "notes": "Проверяется понимание конкретной записи и цифрового времени в 24-часовом формате. F05/F06 — чтение цифр; G42.digital относится к S/W и не становится обязательным устным или письменным барьером для этого R-задания. Не выдавать за чтение времени словами, письмо или речь."
+    },
+    {
+      "id": "A106-07-REF-01",
+      "outcomeId": "A106",
+      "band": "A1",
+      "chapter": 10,
+      "contextKey": "A106-07-room",
+      "factKey": "A106-07-close-door",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-K02-025",
+          "form": "close",
+          "modality": "L"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "L"
+        },
+        {
+          "id": "L-K04-006",
+          "form": "door",
+          "modality": "L"
+        }
+      ],
+      "visible": {
+        "setting": "Комната",
+        "instruction": "Выслушай инструкцию и выполни её одним действием. Текст инструкции не показывается.",
+        "objects": [
+          {
+            "id": "door",
+            "initial": "open"
+          },
+          {
+            "id": "window",
+            "initial": "open"
+          },
+          {
+            "id": "bag",
+            "initial": "floor"
+          }
+        ],
+        "controls": {
+          "actions": [
+            {
+              "verb": "open",
+              "object": "door",
+              "destination": null
+            },
+            {
+              "verb": "close",
+              "object": "door",
+              "destination": null
+            },
+            {
+              "verb": "open",
+              "object": "window",
+              "destination": null
+            },
+            {
+              "verb": "close",
+              "object": "window",
+              "destination": null
+            },
+            {
+              "verb": "move",
+              "object": "bag",
+              "destination": "aside"
+            }
+          ]
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "Close the door.",
+        "expected": {
+          "verb": "close",
+          "object": "door",
+          "destination": null
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "action"
+          },
+          {
+            "modality": "L",
+            "slot": "object"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualAudioOnly": true,
+        "firstCommittedAction": true,
+        "requiresStateTransition": true,
+        "noTextOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A106",
+        "sourceCandidate": "O07-A106-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Узнавание повелительной конструкции G34.positive и определённого артикля G18.the, в третьем случае G15.on; эти микро-ID имеют только S/W, не ставим их продуктивное освоение условием проверки L. Точные слуховые словоформы указаны. Варианты исходного 04 Open the door / Close the window отличаются фактом; действие и объект оцениваются отдельно."
+    },
+    {
+      "id": "A106-07-REF-02",
+      "outcomeId": "A106",
+      "band": "A1",
+      "chapter": 10,
+      "contextKey": "A106-07-counter",
+      "factKey": "A106-07-open-window",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-K02-024",
+          "form": "open",
+          "modality": "L"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "L"
+        },
+        {
+          "id": "L-K04-007",
+          "form": "window",
+          "modality": "L"
+        }
+      ],
+      "visible": {
+        "setting": "Стойка",
+        "instruction": "Выслушай инструкцию и выполни её одним действием. Текст инструкции не показывается.",
+        "objects": [
+          {
+            "id": "window",
+            "initial": "closed"
+          },
+          {
+            "id": "door",
+            "initial": "closed"
+          },
+          {
+            "id": "box",
+            "initial": "floor"
+          }
+        ],
+        "controls": {
+          "actions": [
+            {
+              "verb": "open",
+              "object": "window",
+              "destination": null
+            },
+            {
+              "verb": "close",
+              "object": "window",
+              "destination": null
+            },
+            {
+              "verb": "open",
+              "object": "door",
+              "destination": null
+            },
+            {
+              "verb": "close",
+              "object": "door",
+              "destination": null
+            }
+          ]
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "Open the window.",
+        "expected": {
+          "verb": "open",
+          "object": "window",
+          "destination": null
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "action"
+          },
+          {
+            "modality": "L",
+            "slot": "object"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualAudioOnly": true,
+        "firstCommittedAction": true,
+        "requiresStateTransition": true,
+        "noTextOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A106",
+        "sourceCandidate": "O07-A106-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Узнавание повелительной конструкции G34.positive и определённого артикля G18.the, в третьем случае G15.on; эти микро-ID имеют только S/W, не ставим их продуктивное освоение условием проверки L. Точные слуховые словоформы указаны. Варианты исходного 04 Open the door / Close the window отличаются фактом; действие и объект оцениваются отдельно."
+    },
+    {
+      "id": "A106-07-REF-03",
+      "outcomeId": "A106",
+      "band": "A1",
+      "chapter": 10,
+      "contextKey": "A106-07-waiting",
+      "factKey": "A106-07-bag-on-chair",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "L"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "L-U01-010",
+          "form": "put",
+          "modality": "L"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "L"
+        },
+        {
+          "id": "L-P04-002",
+          "form": "bag",
+          "modality": "L"
+        },
+        {
+          "id": "L-A06-002",
+          "form": "on",
+          "modality": "L"
+        },
+        {
+          "id": "L-K04-009",
+          "form": "chair",
+          "modality": "L"
+        }
+      ],
+      "visible": {
+        "setting": "Зал ожидания",
+        "instruction": "Выслушай инструкцию и выполни её одним действием. Текст инструкции не показывается.",
+        "objects": [
+          {
+            "id": "bag",
+            "initial": "floor"
+          },
+          {
+            "id": "chair",
+            "initial": "floor"
+          },
+          {
+            "id": "table",
+            "initial": "floor"
+          }
+        ],
+        "controls": {
+          "actions": [
+            {
+              "verb": "move",
+              "object": "bag",
+              "destination": "chair"
+            },
+            {
+              "verb": "move",
+              "object": "bag",
+              "destination": "table"
+            }
+          ]
+        }
+      },
+      "evaluatorOnly": {
+        "npcAudio": "Put the bag on the chair.",
+        "expected": {
+          "verb": "move",
+          "object": "bag",
+          "destination": "chair"
+        },
+        "slots": [
+          {
+            "modality": "L",
+            "slot": "action"
+          },
+          {
+            "modality": "L",
+            "slot": "object"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualAudioOnly": true,
+        "firstCommittedAction": true,
+        "requiresStateTransition": true,
+        "noTextOrSpeechCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A106",
+        "sourceCandidate": "O07-A106-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Узнавание повелительной конструкции G34.positive и определённого артикля G18.the, в третьем случае G15.on; эти микро-ID имеют только S/W, не ставим их продуктивное освоение условием проверки L. Точные слуховые словоформы указаны. Варианты исходного 04 Open the door / Close the window отличаются фактом; действие и объект оцениваются отдельно."
+    },
+    {
+      "id": "A108-07-REF-01",
+      "outcomeId": "A108",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A108-07-club",
+      "factKey": "A108-07-eva-12-may-8-king",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "form": "name",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-004",
+          "form": "date",
+          "modality": "R"
+        },
+        {
+          "id": "L-K01-002",
+          "form": "address",
+          "modality": "R"
+        },
+        {
+          "id": "L-C02-005",
+          "form": "May",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-007",
+          "form": "street",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Пропуск в клуб",
+        "role": {
+          "name": "Eva Hill",
+          "day": 12,
+          "month": "мая",
+          "number": 8,
+          "streetName": "King",
+          "streetType": "улица"
+        },
+        "instruction": "Заполни три поля по карточке роли. Имена собственные и цифры предоставлены; месяц и тип улицы напиши по-английски.",
+        "fields": [
+          {
+            "id": "address",
+            "label": "Address"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "name",
+            "label": "Name"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Eva Hill",
+        "day": 12,
+        "month": "May",
+        "number": 8,
+        "streetName": "King",
+        "streetType": "Street",
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "name"
+          },
+          {
+            "modality": "W",
+            "slot": "date"
+          },
+          {
+            "modality": "W",
+            "slot": "address"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "constrained_form_fill",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A108",
+        "sourceCandidate": "O07-A108-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Имена собственные и числа предоставлены по 04. Полные английские значения даты и адреса скрыты. Распознавание полей, самостоятельное извлечение месяца и типа улицы, фактическое заполнение. Принимаются день–месяц и месяц–день, обычные числовые порядковые суффиксы; не подтверждает свободное письмо. Не требуем произнесения чисел/букв для цифрового поля."
+    },
+    {
+      "id": "A108-07-REF-02",
+      "outcomeId": "A108",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A108-07-library",
+      "factKey": "A108-07-noah-3-june-16-park",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "form": "name",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-004",
+          "form": "date",
+          "modality": "R"
+        },
+        {
+          "id": "L-K01-002",
+          "form": "address",
+          "modality": "R"
+        },
+        {
+          "id": "L-C02-006",
+          "form": "June",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-008",
+          "form": "road",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Библиотечная анкета",
+        "role": {
+          "name": "Noah Lee",
+          "day": 3,
+          "month": "июня",
+          "number": 16,
+          "streetName": "Park",
+          "streetType": "дорога"
+        },
+        "instruction": "Заполни три поля по карточке роли. Имена собственные и цифры предоставлены; месяц и тип улицы напиши по-английски.",
+        "fields": [
+          {
+            "id": "date",
+            "label": "Date"
+          },
+          {
+            "id": "name",
+            "label": "Name"
+          },
+          {
+            "id": "address",
+            "label": "Address"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Noah Lee",
+        "day": 3,
+        "month": "June",
+        "number": 16,
+        "streetName": "Park",
+        "streetType": "Road",
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "name"
+          },
+          {
+            "modality": "W",
+            "slot": "date"
+          },
+          {
+            "modality": "W",
+            "slot": "address"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "constrained_form_fill",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A108",
+        "sourceCandidate": "O07-A108-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Имена собственные и числа предоставлены по 04. Полные английские значения даты и адреса скрыты. Распознавание полей, самостоятельное извлечение месяца и типа улицы, фактическое заполнение. Принимаются день–месяц и месяц–день, обычные числовые порядковые суффиксы; не подтверждает свободное письмо. Не требуем произнесения чисел/букв для цифрового поля."
+    },
+    {
+      "id": "A108-07-REF-03",
+      "outcomeId": "A108",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A108-07-hotel",
+      "factKey": "A108-07-mia-21-july-4-green",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "form": "name",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-004",
+          "form": "date",
+          "modality": "R"
+        },
+        {
+          "id": "L-K01-002",
+          "form": "address",
+          "modality": "R"
+        },
+        {
+          "id": "L-C02-007",
+          "form": "July",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-007",
+          "form": "street",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Форма гостиницы",
+        "role": {
+          "name": "Mia Fox",
+          "day": 21,
+          "month": "июля",
+          "number": 4,
+          "streetName": "Green",
+          "streetType": "улица"
+        },
+        "instruction": "Заполни три поля по карточке роли. Имена собственные и цифры предоставлены; месяц и тип улицы напиши по-английски.",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name"
+          },
+          {
+            "id": "address",
+            "label": "Address"
+          },
+          {
+            "id": "date",
+            "label": "Date"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Mia Fox",
+        "day": 21,
+        "month": "July",
+        "number": 4,
+        "streetName": "Green",
+        "streetType": "Street",
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "name"
+          },
+          {
+            "modality": "W",
+            "slot": "date"
+          },
+          {
+            "modality": "W",
+            "slot": "address"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "constrained_form_fill",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "A108",
+        "sourceCandidate": "O07-A108-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Имена собственные и числа предоставлены по 04. Полные английские значения даты и адреса скрыты. Распознавание полей, самостоятельное извлечение месяца и типа улицы, фактическое заполнение. Принимаются день–месяц и месяц–день, обычные числовые порядковые суффиксы; не подтверждает свободное письмо. Не требуем произнесения чисел/букв для цифрового поля."
+    },
+    {
+      "id": "A109-07-REF-01",
+      "outcomeId": "A109",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A109-07-neighbor",
+      "factKey": "A109-07-park-17",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "G15.at",
+          "modality": "W"
+        },
+        {
+          "id": "G18.the",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-018",
+          "form": "park",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Записка соседу",
+        "role": {
+          "place": "встреча в/у парке",
+          "time": "17:00"
+        },
+        "instruction": "Оставь короткую записку на английском с местом и временем встречи. Можно записать время цифрами в 24-часовом формате."
+      },
+      "evaluatorOnly": {
+        "place": "park",
+        "time": "17:00",
+        "examples": [
+          "At the park at 17:00.",
+          "park, 17:00."
+        ],
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "place"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "authored_message",
+        "semanticAlternativesAllowed": true,
+        "unknownAlternative": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "A109",
+        "sourceCandidate": "O07-A109-1-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Переработан существующий кандидат: цифровая запись времени вместо обязательного AM/PM, которое в 06 имеет только R/L. В записке допустима краткая форма с двумя фактами; неизвестная формулировка не автоматически ошибка, проверяется отдельно. Не засчитывать выбор готовой фразы."
+    },
+    {
+      "id": "A109-07-REF-02",
+      "outcomeId": "A109",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A109-07-friend",
+      "factKey": "A109-07-cafe-10",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "G15.at",
+          "modality": "W"
+        },
+        {
+          "id": "G18.the",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "W"
+        },
+        {
+          "id": "L-R01-002",
+          "form": "café",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Записка другу",
+        "role": {
+          "place": "встреча в/у кафе",
+          "time": "10:00"
+        },
+        "instruction": "Оставь короткую записку на английском с местом и временем встречи. Можно записать время цифрами в 24-часовом формате."
+      },
+      "evaluatorOnly": {
+        "place": "café",
+        "time": "10:00",
+        "examples": [
+          "At the café at 10:00.",
+          "café, 10:00."
+        ],
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "place"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "authored_message",
+        "semanticAlternativesAllowed": true,
+        "unknownAlternative": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "A109",
+        "sourceCandidate": "O07-A109-2-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Переработан существующий кандидат: цифровая запись времени вместо обязательного AM/PM, которое в 06 имеет только R/L. В записке допустима краткая форма с двумя фактами; неизвестная формулировка не автоматически ошибка, проверяется отдельно. Не засчитывать выбор готовой фразы."
+    },
+    {
+      "id": "A109-07-REF-03",
+      "outcomeId": "A109",
+      "band": "A1",
+      "chapter": 11,
+      "contextKey": "A109-07-colleague",
+      "factKey": "A109-07-station-07",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "G15.at",
+          "modality": "W"
+        },
+        {
+          "id": "G18.the",
+          "modality": "W",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "W"
+            }
+          }
+        },
+        {
+          "id": "G42.at",
+          "modality": "W",
+          "prerequisites": {
+            "F05.say": {
+              "id": "F05.say",
+              "modality": "W",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                },
+                "F05.teens": {
+                  "id": "F05.teens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "L-A06-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-C03-003",
+          "form": "at",
+          "modality": "W"
+        },
+        {
+          "id": "L-A02-007",
+          "form": "the",
+          "modality": "W"
+        },
+        {
+          "id": "L-K07-001",
+          "form": "station",
+          "modality": "W"
+        }
+      ],
+      "visible": {
+        "setting": "Записка коллеге",
+        "role": {
+          "place": "встреча в/у станции",
+          "time": "07:00"
+        },
+        "instruction": "Оставь короткую записку на английском с местом и временем встречи. Можно записать время цифрами в 24-часовом формате."
+      },
+      "evaluatorOnly": {
+        "place": "station",
+        "time": "07:00",
+        "examples": [
+          "At the station at 07:00.",
+          "station, 07:00."
+        ],
+        "slots": [
+          {
+            "modality": "W",
+            "slot": "place"
+          },
+          {
+            "modality": "W",
+            "slot": "time"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "actualTyping": true,
+        "noPaste": true,
+        "noAutofill": true,
+        "writingScope": "authored_message",
+        "semanticAlternativesAllowed": true,
+        "unknownAlternative": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "A109",
+        "sourceCandidate": "O07-A109-3-V2",
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Переработан существующий кандидат: цифровая запись времени вместо обязательного AM/PM, которое в 06 имеет только R/L. В записке допустима краткая форма с двумя фактами; неизвестная формулировка не автоматически ошибка, проверяется отдельно. Не засчитывать выбор готовой фразы."
     }
   ]
 }
