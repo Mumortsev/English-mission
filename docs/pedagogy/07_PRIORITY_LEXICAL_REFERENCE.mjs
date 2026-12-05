@@ -2,6 +2,1496 @@
 // Facts are shared between channels; these do not add story missions or count as learner evidence.
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
+const explicitPhraseReviews={
+ "L-T01-012": {
+  "word": "change",
+  "cases": [
+   {
+    "expected": "my change",
+    "meaning": "моя сдача после оплаты",
+    "wrong": "my money",
+    "wrongMeaning": "мои деньги до оплаты",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "your change",
+    "meaning": "ваша сдача за поездку",
+    "wrong": "your ticket",
+    "wrongMeaning": "ваш билет",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   },
+   {
+    "expected": "the change",
+    "meaning": "сдача с купюры в киоске",
+    "wrong": "the price",
+    "wrongMeaning": "цена товара",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-H01-008": {
+  "word": "hot water",
+  "cases": [
+   {
+    "expected": "some hot water",
+    "meaning": "немного горячей воды из душа",
+    "wrong": "some cold water",
+    "wrongMeaning": "немного холодной воды",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ]
+   },
+   {
+    "expected": "I need hot water",
+    "meaning": "мне нужна горячая вода из крана",
+    "wrong": "I need cold water",
+    "wrongMeaning": "мне нужна холодная вода",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-001"
+    ],
+    "grammar": [
+     "G22.base"
+    ]
+   },
+   {
+    "expected": "the hot water",
+    "meaning": "горячая вода в ванной, о которой говорим",
+    "wrong": "the cold water",
+    "wrongMeaning": "холодная вода в ванной",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-R01-004": {
+  "word": "order",
+  "cases": [
+   {
+    "expected": "my order",
+    "meaning": "мой заказ еды",
+    "wrong": "my bill",
+    "wrongMeaning": "мой счёт",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "your order",
+    "meaning": "ваш заказ блюд, который проверяют",
+    "wrong": "your menu",
+    "wrongMeaning": "ваше меню",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   },
+   {
+    "expected": "the order",
+    "meaning": "оформленный заказ гостя на кухне",
+    "wrong": "the dish",
+    "wrongMeaning": "блюдо, а не заказ",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-R01-014": {
+  "word": "tea",
+  "cases": [
+   {
+    "expected": "a tea",
+    "meaning": "одна порция чая в кафе",
+    "wrong": "a coffee",
+    "wrongMeaning": "одна порция кофе",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "one tea",
+    "meaning": "ровно одна порция чая за завтраком",
+    "wrong": "one coffee",
+    "wrongMeaning": "ровно одна порция кофе",
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "I want a tea",
+    "meaning": "я хочу одну порцию чая в киоске",
+    "wrong": "I want a coffee",
+    "wrongMeaning": "я хочу одну порцию кофе",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-003",
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G09.want"
+    ]
+   }
+  ]
+ },
+ "L-R01-015": {
+  "word": "coffee",
+  "cases": [
+   {
+    "expected": "a coffee",
+    "meaning": "одна порция кофе в кафе",
+    "wrong": "a tea",
+    "wrongMeaning": "одна порция чая",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "one coffee",
+    "meaning": "ровно одна порция кофе на вокзале",
+    "wrong": "one tea",
+    "wrongMeaning": "ровно одна порция чая",
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "I want a coffee",
+    "meaning": "я хочу одну порцию кофе за завтраком",
+    "wrong": "I want a tea",
+    "wrongMeaning": "я хочу одну порцию чая",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-003",
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G09.want"
+    ]
+   }
+  ]
+ },
+ "L-M01-004": {
+  "word": "cold",
+  "cases": [
+   {
+    "expected": "I have a cold",
+    "meaning": "у меня простуда (учебный герой)",
+    "wrong": "I have a headache",
+    "wrongMeaning": "у меня головная боль",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-002",
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G09.have"
+    ]
+   },
+   {
+    "expected": "a bad cold",
+    "meaning": "сильная простуда (вымышленная карточка)",
+    "wrong": "a bad cough",
+    "wrongMeaning": "сильный кашель",
+    "lexical": [
+     "L-A02-005",
+     "L-K08-019"
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "his cold",
+    "meaning": "простуда Макса, не температура воздуха",
+    "wrong": "his headache",
+    "wrongMeaning": "головная боль Макса",
+    "lexical": [
+     "L-A06-006"
+    ],
+    "grammar": [
+     "G19.his"
+    ]
+   }
+  ]
+ },
+ "L-E03-006": {
+  "word": "drink",
+  "cases": [
+   {
+    "expected": "a drink",
+    "meaning": "один напиток из меню",
+    "wrong": "a dish",
+    "wrongMeaning": "одно блюдо",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "my drink",
+    "meaning": "мой напиток в стакане на подносе",
+    "wrong": "my food",
+    "wrongMeaning": "моя еда",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "the drink",
+    "meaning": "напиток, указанный в заказе",
+    "wrong": "the dessert",
+    "wrongMeaning": "десерт из заказа",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-A03-009": {
+  "word": "name",
+  "cases": [
+   {
+    "expected": "your name",
+    "meaning": "ваше личное имя при знакомстве",
+    "wrong": "your address",
+    "wrongMeaning": "ваш адрес",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   },
+   {
+    "expected": "his name",
+    "meaning": "личное имя гостя Макса",
+    "wrong": "his phone number",
+    "wrongMeaning": "номер телефона Макса",
+    "lexical": [
+     "L-A06-006"
+    ],
+    "grammar": [
+     "G19.his"
+    ]
+   },
+   {
+    "expected": "my name",
+    "meaning": "моё личное имя в анкете",
+    "wrong": "my surname",
+    "wrongMeaning": "моя фамилия",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   }
+  ]
+ },
+ "L-S01-012": {
+  "word": "jeans",
+  "cases": [
+   {
+    "expected": "my jeans",
+    "meaning": "мои джинсы из денима",
+    "wrong": "my trousers",
+    "wrongMeaning": "мои брюки, не обязательно джинсы",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "blue jeans",
+    "meaning": "синие джинсы",
+    "wrong": "blue shoes",
+    "wrongMeaning": "синие туфли",
+    "lexical": [
+     "L-S01-002"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "these jeans",
+    "meaning": "эти джинсы рядом, с заклёпками",
+    "wrong": "those jeans",
+    "wrongMeaning": "те джинсы вдали",
+    "lexical": [
+     "L-A02-003"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-C03-027": {
+  "word": "day",
+  "cases": [
+   {
+    "expected": "one day",
+    "meaning": "ровно один день, 24 часа",
+    "wrong": "one hour",
+    "wrongMeaning": "ровно один час",
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "for a day",
+    "meaning": "на один день поездки",
+    "wrong": "for a week",
+    "wrongMeaning": "на неделю поездки",
+    "lexical": [
+     "L-B01-001",
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "this day",
+    "meaning": "этот календарный день",
+    "wrong": "this week",
+    "wrongMeaning": "эта неделя",
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ]
+   }
+  ]
+ },
+ "L-K03-013": {
+  "word": "people",
+  "cases": [
+   {
+    "expected": "some people",
+    "meaning": "несколько людей в зале",
+    "wrong": "some chairs",
+    "wrongMeaning": "несколько стульев",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.someplural"
+    ]
+   },
+   {
+    "expected": "many people",
+    "meaning": "много людей на улице",
+    "wrong": "many cars",
+    "wrongMeaning": "много машин",
+    "lexical": [
+     "L-K11-003"
+    ],
+    "grammar": [
+     "G40.many"
+    ]
+   },
+   {
+    "expected": "these people",
+    "meaning": "эти люди на встрече",
+    "wrong": "those people",
+    "wrongMeaning": "те люди вдали",
+    "lexical": [
+     "L-A02-003"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-K03-014": {
+  "word": "woman",
+  "cases": [
+   {
+    "expected": "a woman",
+    "meaning": "одна взрослая женщина",
+    "wrong": "a man",
+    "wrongMeaning": "один взрослый мужчина",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "the woman",
+    "meaning": "женщина у стойки, о которой говорим",
+    "wrong": "the man",
+    "wrongMeaning": "мужчина у стойки",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "that woman",
+    "meaning": "та женщина на семейном фото",
+    "wrong": "that man",
+    "wrongMeaning": "тот мужчина на фото",
+    "lexical": [
+     "L-A02-002"
+    ],
+    "grammar": [
+     "G06.that"
+    ]
+   }
+  ]
+ },
+ "L-K03-015": {
+  "word": "man",
+  "cases": [
+   {
+    "expected": "a man",
+    "meaning": "один взрослый мужчина",
+    "wrong": "a woman",
+    "wrongMeaning": "одна взрослая женщина",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "the man",
+    "meaning": "мужчина на остановке, о котором говорим",
+    "wrong": "the woman",
+    "wrongMeaning": "женщина на остановке",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "that man",
+    "meaning": "тот мужчина в офисе",
+    "wrong": "that woman",
+    "wrongMeaning": "та женщина в офисе",
+    "lexical": [
+     "L-A02-002"
+    ],
+    "grammar": [
+     "G06.that"
+    ]
+   }
+  ]
+ },
+ "L-K04-004": {
+  "word": "glasses",
+  "cases": [
+   {
+    "expected": "my glasses",
+    "meaning": "мои очки для зрения",
+    "wrong": "my shoes",
+    "wrongMeaning": "мои туфли",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "your glasses",
+    "meaning": "ваши очки для чтения",
+    "wrong": "your book",
+    "wrongMeaning": "ваша книга",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   },
+   {
+    "expected": "his glasses",
+    "meaning": "очки Макса на лице",
+    "wrong": "his hat",
+    "wrongMeaning": "шляпа Макса",
+    "lexical": [
+     "L-A06-006"
+    ],
+    "grammar": [
+     "G19.his"
+    ]
+   }
+  ]
+ },
+ "L-K04-005": {
+  "word": "room",
+  "cases": [
+   {
+    "expected": "a room",
+    "meaning": "одна комната в доме",
+    "wrong": "a house",
+    "wrongMeaning": "один дом целиком",
+    "lexical": [
+     "L-A02-005"
+    ],
+    "grammar": [
+     "G07.a"
+    ]
+   },
+   {
+    "expected": "the room",
+    "meaning": "комната с дверью, о которой говорим",
+    "wrong": "the door",
+    "wrongMeaning": "сама дверь",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "my room",
+    "meaning": "моя комната в квартире",
+    "wrong": "my flat",
+    "wrongMeaning": "моя квартира целиком",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   }
+  ]
+ },
+ "L-K05-014": {
+  "word": "vegetables",
+  "cases": [
+   {
+    "expected": "some vegetables",
+    "meaning": "немного овощей, например морковь и картофель",
+    "wrong": "some fruit",
+    "wrongMeaning": "немного фруктов",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.someplural"
+    ]
+   },
+   {
+    "expected": "fresh vegetables",
+    "meaning": "свежие овощи для супа",
+    "wrong": "fresh fruit",
+    "wrongMeaning": "свежие фрукты",
+    "lexical": [
+     "L-R01-022"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "the vegetables",
+    "meaning": "те овощи на рынке",
+    "wrong": "the potatoes",
+    "wrongMeaning": "только картофель",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-K08-003": {
+  "word": "shoes",
+  "cases": [
+   {
+    "expected": "my shoes",
+    "meaning": "мои туфли для обеих ног",
+    "wrong": "my boots",
+    "wrongMeaning": "мои сапоги",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "black shoes",
+    "meaning": "чёрные туфли для работы",
+    "wrong": "black trousers",
+    "wrongMeaning": "чёрные брюки",
+    "lexical": [
+     "L-S01-005"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "a pair of shoes",
+    "meaning": "пара туфель",
+    "wrong": "a pair of socks",
+    "wrongMeaning": "пара носков",
+    "lexical": [
+     "L-A02-005",
+     "L-S01-011",
+     "L-R02-005"
+    ],
+    "grammar": [
+     "G39.unit",
+     "G07.a"
+    ]
+   }
+  ]
+ },
+ "L-K08-004": {
+  "word": "trousers",
+  "cases": [
+   {
+    "expected": "my trousers",
+    "meaning": "мои брюки (британское название)",
+    "wrong": "my jeans",
+    "wrongMeaning": "мои джинсы",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "new trousers",
+    "meaning": "новые брюки в лондонском магазине",
+    "wrong": "new shoes",
+    "wrongMeaning": "новые туфли",
+    "lexical": [
+     "L-K08-016"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "black trousers",
+    "meaning": "чёрные классические брюки",
+    "wrong": "black boots",
+    "wrongMeaning": "чёрные сапоги",
+    "lexical": [
+     "L-S01-005"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   }
+  ]
+ },
+ "L-K12-017": {
+  "word": "boots",
+  "cases": [
+   {
+    "expected": "my boots",
+    "meaning": "мои высокие ботинки",
+    "wrong": "my shoes",
+    "wrongMeaning": "мои туфли",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "warm boots",
+    "meaning": "тёплые ботинки для зимней прогулки",
+    "wrong": "warm socks",
+    "wrongMeaning": "тёплые носки",
+    "lexical": [
+     "L-Z02-004"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "these boots",
+    "meaning": "эти сапоги для дождя",
+    "wrong": "those boots",
+    "wrongMeaning": "те сапоги вдали",
+    "lexical": [
+     "L-A02-003"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-K12-023": {
+  "word": "cloud",
+  "cases": [
+   {
+    "expected": "a white cloud",
+    "meaning": "одно белое облако в небе",
+    "wrong": "white snow",
+    "wrongMeaning": "белый снег",
+    "lexical": [
+     "L-A02-005",
+     "L-S01-004"
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "a big cloud",
+    "meaning": "одно большое облако над горой",
+    "wrong": "a big mountain",
+    "wrongMeaning": "одна большая гора",
+    "lexical": [
+     "L-A02-005",
+     "L-K08-013"
+    ],
+    "grammar": [
+     "G07.a",
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "the cloud",
+    "meaning": "то облако перед солнцем",
+    "wrong": "the sun",
+    "wrongMeaning": "само солнце",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-K12-028": {
+  "word": "grass",
+  "cases": [
+   {
+    "expected": "green grass",
+    "meaning": "зелёная трава газона",
+    "wrong": "green trees",
+    "wrongMeaning": "зелёные деревья",
+    "lexical": [
+     "L-S01-003"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "the grass",
+    "meaning": "та трава на лугу",
+    "wrong": "the flowers",
+    "wrongMeaning": "те цветы",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "on the grass",
+    "meaning": "на траве в парке",
+    "wrong": "on the road",
+    "wrongMeaning": "на дороге",
+    "lexical": [
+     "L-A06-002",
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G15.on",
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-K12-041": {
+  "word": "light",
+  "cases": [
+   {
+    "expected": "the light",
+    "meaning": "свет в комнате, само освещение",
+    "wrong": "the lamp",
+    "wrongMeaning": "лампа как предмет",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "some light",
+    "meaning": "немного света от окна",
+    "wrong": "some water",
+    "wrongMeaning": "немного воды",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ]
+   },
+   {
+    "expected": "more light",
+    "meaning": "больше света для чтения",
+    "wrong": "more time",
+    "wrongMeaning": "больше времени",
+    "lexical": [
+     "L-K11-006"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-Z01-003": {
+  "word": "back",
+  "cases": [
+   {
+    "expected": "my back",
+    "meaning": "моя спина, задняя часть туловища",
+    "wrong": "my face",
+    "wrongMeaning": "моё лицо",
+    "lexical": [
+     "L-P06-003"
+    ],
+    "grammar": [
+     "G02.my"
+    ]
+   },
+   {
+    "expected": "your back",
+    "meaning": "ваша спина под рюкзаком",
+    "wrong": "your bag",
+    "wrongMeaning": "ваша сумка",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   },
+   {
+    "expected": "his back",
+    "meaning": "спина Макса на спинке кресла",
+    "wrong": "his head",
+    "wrongMeaning": "голова Макса",
+    "lexical": [
+     "L-A06-006"
+    ],
+    "grammar": [
+     "G19.his"
+    ]
+   }
+  ]
+ },
+ "L-Z01-009": {
+  "word": "tea",
+  "cases": [
+   {
+    "expected": "some tea",
+    "meaning": "немного чая как жидкости, без счёта чашек",
+    "wrong": "some coffee",
+    "wrongMeaning": "немного кофе",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ]
+   },
+   {
+    "expected": "hot tea",
+    "meaning": "горячий чай в чайнике",
+    "wrong": "hot water",
+    "wrongMeaning": "горячая вода",
+    "lexical": [
+     "L-U04-003"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "tea with milk",
+    "meaning": "чай с молоком",
+    "wrong": "coffee with milk",
+    "wrongMeaning": "кофе с молоком",
+    "lexical": [
+     "L-K11-009",
+     "L-K05-004"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-Z01-010": {
+  "word": "coffee",
+  "cases": [
+   {
+    "expected": "some coffee",
+    "meaning": "немного кофе как жидкости, без счёта чашек",
+    "wrong": "some tea",
+    "wrongMeaning": "немного чая",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ]
+   },
+   {
+    "expected": "coffee with milk",
+    "meaning": "кофе с молоком",
+    "wrong": "tea with milk",
+    "wrongMeaning": "чай с молоком",
+    "lexical": [
+     "L-K11-009",
+     "L-K05-004"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "hot coffee",
+    "meaning": "горячий кофе в кофейнике",
+    "wrong": "hot water",
+    "wrongMeaning": "горячая вода",
+    "lexical": [
+     "L-U04-003"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   }
+  ]
+ },
+ "L-U03-002": {
+  "word": "English",
+  "cases": [
+   {
+    "expected": "learn English",
+    "meaning": "изучать английский язык в курсе",
+    "wrong": "learn Russian",
+    "wrongMeaning": "изучать русский язык",
+    "lexical": [
+     "L-K09-007"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   },
+   {
+    "expected": "speak English",
+    "meaning": "говорить по-английски в Лондоне",
+    "wrong": "speak Russian",
+    "wrongMeaning": "говорить по-русски",
+    "lexical": [
+     "L-K09-010"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   },
+   {
+    "expected": "study English",
+    "meaning": "изучать английский язык как предмет",
+    "wrong": "study Russian",
+    "wrongMeaning": "изучать русский язык как предмет",
+    "lexical": [
+     "L-K09-006"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   }
+  ]
+ },
+ "L-U03-003": {
+  "word": "Russian",
+  "cases": [
+   {
+    "expected": "in Russian",
+    "meaning": "на русском языке, об инструкции",
+    "wrong": "in English",
+    "wrongMeaning": "на английском языке",
+    "lexical": [
+     "L-A06-001"
+    ],
+    "grammar": [
+     "G15.in"
+    ]
+   },
+   {
+    "expected": "study Russian",
+    "meaning": "изучать русский язык как предмет",
+    "wrong": "study English",
+    "wrongMeaning": "изучать английский язык как предмет",
+    "lexical": [
+     "L-K09-006"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   },
+   {
+    "expected": "speak Russian",
+    "meaning": "говорить по-русски",
+    "wrong": "speak English",
+    "wrongMeaning": "говорить по-английски",
+    "lexical": [
+     "L-K09-010"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   }
+  ]
+ },
+ "L-U03-012": {
+  "word": "weather",
+  "cases": [
+   {
+    "expected": "the weather",
+    "meaning": "погода на улице",
+    "wrong": "the road",
+    "wrongMeaning": "дорога",
+    "lexical": [
+     "L-A02-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "good weather",
+    "meaning": "хорошая погода по прогнозу",
+    "wrong": "bad weather",
+    "wrongMeaning": "плохая погода",
+    "lexical": [
+     "L-K08-018"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "bad weather",
+    "meaning": "плохая погода во время поездки",
+    "wrong": "good weather",
+    "wrongMeaning": "хорошая погода",
+    "lexical": [
+     "L-K08-019"
+    ],
+    "grammar": [
+     "G21.attr"
+    ]
+   }
+  ]
+ },
+ "L-U03-013": {
+  "word": "football",
+  "cases": [
+   {
+    "expected": "play football",
+    "meaning": "играть в футбол с мячом и воротами",
+    "wrong": "play tennis",
+    "wrongMeaning": "играть в теннис",
+    "lexical": [
+     "L-K09-016"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   },
+   {
+    "expected": "watch football",
+    "meaning": "смотреть футбол на стадионе",
+    "wrong": "watch TV",
+    "wrongMeaning": "смотреть телевизор",
+    "lexical": [
+     "L-K09-015"
+    ],
+    "grammar": [
+     "G34.positive"
+    ]
+   },
+   {
+    "expected": "I like football",
+    "meaning": "мне нравится футбол во дворе",
+    "wrong": "I like music",
+    "wrongMeaning": "мне нравится музыка",
+    "lexical": [
+     "L-P06-001",
+     "L-K02-010"
+    ],
+    "grammar": [
+     "G22.base"
+    ]
+   }
+  ]
+ },
+ "L-U03-028": {
+  "word": "noon",
+  "cases": [
+   {
+    "expected": "at noon",
+    "meaning": "ровно в полдень, в 12 часов дня",
+    "wrong": "at midnight",
+    "wrongMeaning": "в полночь",
+    "lexical": [
+     "L-C03-003"
+    ],
+    "grammar": [
+     "G42.at"
+    ]
+   },
+   {
+    "expected": "before noon",
+    "meaning": "до полудня",
+    "wrong": "after noon",
+    "wrongMeaning": "после полудня",
+    "lexical": [
+     "L-E09-010"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "after noon",
+    "meaning": "после полудня в расписании",
+    "wrong": "before noon",
+    "wrongMeaning": "до полудня",
+    "lexical": [
+     "L-E09-011"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-U03-029": {
+  "word": "midnight",
+  "cases": [
+   {
+    "expected": "at midnight",
+    "meaning": "ровно в полночь, в 00:00",
+    "wrong": "at noon",
+    "wrongMeaning": "в полдень",
+    "lexical": [
+     "L-C03-003"
+    ],
+    "grammar": [
+     "G42.at"
+    ]
+   },
+   {
+    "expected": "before midnight",
+    "meaning": "до полуночи, до смены суток",
+    "wrong": "after midnight",
+    "wrongMeaning": "после полуночи",
+    "lexical": [
+     "L-E09-010"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "after midnight",
+    "meaning": "после полуночи по расписанию",
+    "wrong": "before midnight",
+    "wrongMeaning": "до полуночи",
+    "lexical": [
+     "L-E09-011"
+    ],
+    "grammar": []
+   }
+  ]
+ },
+ "L-U03-046": {
+  "word": "side",
+  "cases": [
+   {
+    "expected": "the left side",
+    "meaning": "левая сторона дороги",
+    "wrong": "the right side",
+    "wrongMeaning": "правая сторона дороги",
+    "lexical": [
+     "L-A02-007",
+     "L-K07-019"
+    ],
+    "grammar": [
+     "G18.the",
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "the right side",
+    "meaning": "правая сторона коробки",
+    "wrong": "the left side",
+    "wrongMeaning": "левая сторона коробки",
+    "lexical": [
+     "L-A02-007",
+     "L-Z02-009"
+    ],
+    "grammar": [
+     "G18.the",
+     "G21.attr"
+    ]
+   },
+   {
+    "expected": "this side",
+    "meaning": "эта сторона здания",
+    "wrong": "that side",
+    "wrongMeaning": "та сторона здания",
+    "lexical": [
+     "L-A02-001"
+    ],
+    "grammar": [
+     "G06.this"
+    ]
+   }
+  ]
+ },
+ "L-U03-050": {
+  "word": "end",
+  "cases": [
+   {
+    "expected": "the end of the route",
+    "meaning": "конец маршрута",
+    "wrong": "the start of the route",
+    "wrongMeaning": "начало маршрута",
+    "lexical": [
+     "L-A02-007",
+     "L-R02-005",
+     "L-U03-041"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "the end of the class",
+    "meaning": "конец занятия",
+    "wrong": "the start of the class",
+    "wrongMeaning": "начало занятия",
+    "lexical": [
+     "L-A02-007",
+     "L-R02-005",
+     "L-U03-024"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   },
+   {
+    "expected": "the end of the street",
+    "meaning": "конец улицы",
+    "wrong": "the start of the street",
+    "wrongMeaning": "начало улицы",
+    "lexical": [
+     "L-A02-007",
+     "L-R02-005",
+     "L-K07-007"
+    ],
+    "grammar": [
+     "G18.the"
+    ]
+   }
+  ]
+ },
+ "L-U06-006": {
+  "word": "work",
+  "cases": [
+   {
+    "expected": "at work",
+    "meaning": "на работе, о месте деятельности",
+    "wrong": "at home",
+    "wrongMeaning": "дома",
+    "lexical": [
+     "L-A06-003"
+    ],
+    "grammar": [
+     "G15.at",
+     "G18.places"
+    ]
+   },
+   {
+    "expected": "from work",
+    "meaning": "с работы",
+    "wrong": "from school",
+    "wrongMeaning": "из школы",
+    "lexical": [
+     "L-U06-002"
+    ],
+    "grammar": [
+     "G45.from",
+     "G18.places"
+    ]
+   },
+   {
+    "expected": "to work",
+    "meaning": "на работу",
+    "wrong": "to school",
+    "wrongMeaning": "в школу",
+    "lexical": [
+     "L-U06-001"
+    ],
+    "grammar": [
+     "G45.tofrom",
+     "G18.places"
+    ]
+   }
+  ]
+ },
+ "L-U06-014": {
+  "word": "time",
+  "cases": [
+   {
+    "expected": "one time",
+    "meaning": "один раз посещения",
+    "wrong": "one day",
+    "wrongMeaning": "один день",
+    "lexical": [
+     "L-P10-002"
+    ],
+    "grammar": []
+   },
+   {
+    "expected": "the second time",
+    "meaning": "второй раз поездки",
+    "wrong": "the first time",
+    "wrongMeaning": "первый раз",
+    "lexical": [
+     "L-A02-007",
+     "L-C03-007"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ]
+   },
+   {
+    "expected": "the third time",
+    "meaning": "третий раз звонка",
+    "wrong": "the second time",
+    "wrongMeaning": "второй раз",
+    "lexical": [
+     "L-A02-007",
+     "L-C03-008"
+    ],
+    "grammar": [
+     "G18.the",
+     "G43.ordinal"
+    ]
+   }
+  ]
+ },
+ "L-U06-015": {
+  "word": "help",
+  "cases": [
+   {
+    "expected": "I need help",
+    "meaning": "мне нужна помощь",
+    "wrong": "I need money",
+    "wrongMeaning": "мне нужны деньги",
+    "lexical": [
+     "L-P06-001",
+     "L-P07-001"
+    ],
+    "grammar": [
+     "G22.base"
+    ]
+   },
+   {
+    "expected": "some help",
+    "meaning": "немного помощи, которую просят",
+    "wrong": "some money",
+    "wrongMeaning": "немного денег",
+    "lexical": [
+     "L-R02-001"
+    ],
+    "grammar": [
+     "G38.some"
+    ]
+   },
+   {
+    "expected": "your help",
+    "meaning": "ваша помощь, которую получаю",
+    "wrong": "your money",
+    "wrongMeaning": "ваши деньги",
+    "lexical": [
+     "L-P06-004"
+    ],
+    "grammar": [
+     "G02.your"
+    ]
+   }
+  ]
+ }
+};
 const fixedLexicalReviews={
  "L-D02-001": {
   "word": "entrance",
@@ -4421,6 +5911,24 @@ export function makePriorityLexicalReference(source,map,route,model){
    const visible={scene:r.settings[i],role:productive?'Самостоятельная короткая реплика без английского образца.':key.startsWith('L-E05-')||key.startsWith('L-M02-')?'Только понимание вымышленной учебной надписи; не инструкция к применению.':'Определи смысл надписи или реплики в этой ситуации.',prompt:productive?r.cues[i]:'Выбери значение услышанной или прочитанной надписи или реплики.',...(productive?{}:{choices,...(ch==='R'?{reading:expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
    tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies:[],contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'fixed_unit_context_only',visible,evaluator:{expected,accepted:[expected],meaningAlternatives:r.alternatives??[],wrong:r.wrong??[],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
+  }
+ }
+ // Explicit phrase contexts: exact lexical identities rather than inferred word spelling.
+ for(const [key,r] of Object.entries(explicitPhraseReviews)){
+  const s=source.entries.find(x=>x.key===key),l=L.get(key);
+  if(!s||!l||s.headword!==r.word||l.forms[0]!==r.word||s.contexts.length!==3||r.cases.length!==3)throw Error('phrase source '+key);
+  for(const ch of s.channels)for(let i=0;i<3;i++){
+   const c=s.contexts[i],q=r.cases[i],next=r.cases[(i+1)%3],productive=ch==='S'||ch==='W';
+   const dependencies=[...q.lexical.map(id=>({id,modality:ch,form:L.get(id).forms[0]})),...(productive?q.grammar.map(id=>grammarDep(id,ch)):[])];
+   const chapter=Math.max(l.chapter,s.chapter,...q.lexical.map(id=>L.get(id).chapter),...q.grammar.map(id=>M.get(id).chapter));
+   const raw=[q.meaning,q.wrongMeaning,next.meaning,next.wrongMeaning];
+   if(new Set(raw).size!==4)throw Error('ambiguous choice '+key);
+   const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
+   const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((item,j)=>({item,id:'option-'+(j+1)}));
+   const choiceId=choices.find(v=>v.item===q.meaning).id;
+   const visible={scene:'Существующая контекстная карточка '+(i+1),role:'Смысловая проверка конкретной лексической единицы в словосочетании.',prompt:productive?'Передай указанный факт коротким английским словосочетанием или репликой.':'Выбери точное значение английского словосочетания.',...(productive?{card:{item:q.meaning}}:{choices,...(ch==='R'?{reading:q.expected}:{})})};
+   const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
+   tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'explicit_phrase_context',visible,evaluator:{expected:q.expected,accepted:[q.expected],meaningAlternatives:[],wrong:[q.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?q.expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
