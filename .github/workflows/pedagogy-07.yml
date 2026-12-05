@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       require_accepted:
-        description: 'Require final Stage 07 acceptance (currently blocked)'
+        description: 'Require final Stage 07 author-design acceptance'
         type: boolean
         default: false
 permissions:
@@ -51,5 +51,4 @@ jobs:
           echo '## Stage 07 candidate verification' >> "$GITHUB_STEP_SUMMARY"
           echo 'A successful candidate verification run is not final acceptance. The independent bank and strict acceptance gate are separate.' >> "$GITHUB_STEP_SUMMARY"
       - name: Require strict acceptance
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.require_accepted }}
         run: node docs/pedagogy/07_VALIDATE_CURRENT_INVENTORY.mjs --require-accepted
