@@ -2,6 +2,1080 @@
 // Facts are shared between channels; these do not add story missions or count as learner evidence.
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
+const adjectiveContrasts={"dirty":"есть грязь","clean":"нет грязи","quiet":"почти нет шума","occupied":"место занято","expensive":"цена высокая","empty":"ничего внутри нет","full":"заполнено до предела","tasteless":"вкус отсутствует","salty":"солёный вкус","stale":"продукт залежался","well":"чувствует себя хорошо","ill":"нездоров","steady":"головокружения нет","working":"исправно работает","unavailable":"нельзя получить или заказать","meaty":"содержит мясо","mild":"вкус не острый","non-allergic":"аллергии нет","right":"правильно","wrong":"неправильно","blue":"синий цвет","red":"красный цвет","black":"чёрный цвет","white":"белый цвет","brown":"коричневый цвет","grey":"серый цвет","short":"малая длина","long":"большая длина","cheap":"цена низкая","big":"большой размер","small":"малый размер","noisy":"много шума","free":"нет дел, есть время","old":"давно используется","new":"недавно приобретено","bad":"отрицательное качество","good":"положительное качество","unprepared":"не подготовился","rested":"отдохнул","satisfied":"жажды нет","uncomfortable":"неудобно","comfortable":"удобно","dangerous":"есть опасность","safe":"нет угрозы","usual":"обычное","unusual":"необычное","impossible":"невыполнимо","possible":"осуществимо","unimportant":"не имеет важности","optional":"не обязательно","useless":"не приносит пользы","careless":"невнимателен","calm":"не тревожится","bored":"испытывает скуку","interested":"проявляет интерес","interesting":"вызывает интерес","hot":"высокая температура","cold":"низкая температура","difficult":"требует усилий","light":"малый вес","low":"низкий уровень","high":"высокий уровень","dry":"не намокло","ugly":"некрасивый вид","unfriendly":"недружелюбен","unkind":"недобр","boring":"вызывает скуку","ordinary":"обычное","invalid":"не действует","foreign":"из другого места","private":"не для общего доступа","unsure":"не уверен","closed":"закрыто","open":"открыто","busy":"занят делами","late":"поздно","early":"рано"};
+const adjectiveReviews={
+ "L-H01-010": {
+  "word": "clean",
+  "wrong": "dirty",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: простыня после уборки, пятен нет",
+   "кухня: тарелка вымыта, остатков еды нет",
+   "гостиница: стекло окна без грязи"
+  ],
+  "person": false
+ },
+ "L-H01-011": {
+  "word": "dirty",
+  "wrong": "clean",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: на ковре грязные следы",
+   "кафе: стакан не вымыт",
+   "прогулка: обувь испачкана грязью"
+  ],
+  "person": false
+ },
+ "L-H01-012": {
+  "word": "noisy",
+  "wrong": "quiet",
+  "alternatives": [
+   "loud"
+  ],
+  "scenes": [
+   "гостиница: в комнате громко играет музыка",
+   "город: на улице непрерывный гул машин",
+   "кафе: посетители очень громко разговаривают"
+  ],
+  "person": false
+ },
+ "L-H01-013": {
+  "word": "free",
+  "wrong": "occupied",
+  "alternatives": [
+   "available",
+   "unoccupied"
+  ],
+  "scenes": [
+   "гостиница: столик никем не занят, цена не обсуждается",
+   "автобус: место никем не занято, цена не обсуждается",
+   "гостиница: комната не занята, цена не обсуждается"
+  ],
+  "person": false
+ },
+ "L-H01-014": {
+  "word": "free",
+  "wrong": "expensive",
+  "alternatives": [
+   "free of charge"
+  ],
+  "scenes": [
+   "гостиница: интернет без оплаты, занятость не обсуждается",
+   "музей: вход стоит ноль, занятость не обсуждается",
+   "кафе: вода без оплаты, занятость не обсуждается"
+  ],
+  "person": false
+ },
+ "L-H01-015": {
+  "word": "full",
+  "wrong": "empty",
+  "alternatives": [],
+  "scenes": [
+   "кафе: стакан заполнен до краёв",
+   "автобус: больше пассажиров не помещается",
+   "переезд: в сумке не осталось места"
+  ],
+  "person": false
+ },
+ "L-H01-016": {
+  "word": "empty",
+  "wrong": "full",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: на полке нет вещей",
+   "кафе: в стакане нет жидкости",
+   "город: в зале нет посетителей"
+  ],
+  "person": false
+ },
+ "L-R01-020": {
+  "word": "delicious",
+  "wrong": "tasteless",
+  "alternatives": [
+   "tasty"
+  ],
+  "scenes": [
+   "кафе: вкус блюда превосходный",
+   "кафе: вкус пирога очень понравился",
+   "ресторан: вкус супа хочется похвалить"
+  ],
+  "person": false
+ },
+ "L-R01-021": {
+  "word": "sweet",
+  "wrong": "salty",
+  "alternatives": [],
+  "scenes": [
+   "кафе: чай с сахаром",
+   "магазин: конфета имеет сахарный вкус",
+   "ресторан: десерт сахарный на вкус"
+  ],
+  "person": false
+ },
+ "L-R01-022": {
+  "word": "fresh",
+  "wrong": "stale",
+  "alternatives": [],
+  "scenes": [
+   "кафе: хлеб испечён сегодня",
+   "рынок: овощи только что собрали",
+   "кафе: сок приготовлен только что"
+  ],
+  "person": false
+ },
+ "L-M01-012": {
+  "word": "ill",
+  "wrong": "well",
+  "alternatives": [
+   "sick",
+   "unwell"
+  ],
+  "scenes": [
+   "учебная аптека: говорящий нездоров",
+   "учебная карточка: собеседник заболел",
+   "учебная карточка: Макс нездоров"
+  ],
+  "person": true
+ },
+ "L-M01-013": {
+  "word": "well",
+  "wrong": "ill",
+  "alternatives": [
+   "healthy"
+  ],
+  "scenes": [
+   "учебная аптека: говорящий чувствует себя хорошо",
+   "учебная карточка: собеседник сообщает о хорошем самочувствии",
+   "учебная карточка: Макс здоров, чувствует себя хорошо"
+  ],
+  "person": true
+ },
+ "L-M01-014": {
+  "word": "sick",
+  "wrong": "well",
+  "alternatives": [
+   "ill",
+   "unwell"
+  ],
+  "scenes": [
+   "учебная аптека: говорящий нездоров",
+   "встреча: собеседник не пришёл из-за болезни",
+   "учебная карточка: Макс нездоров"
+  ],
+  "person": true
+ },
+ "L-M01-015": {
+  "word": "dizzy",
+  "wrong": "steady",
+  "alternatives": [],
+  "scenes": [
+   "учебная аптека: говорящему кажется, что всё вокруг кружится",
+   "учебная карточка: собеседник жалуется на головокружение",
+   "учебная карточка: Макс ощущает вращение пространства"
+  ],
+  "person": true
+ },
+ "L-E01-018": {
+  "word": "broken",
+  "wrong": "working",
+  "alternatives": [
+   "damaged"
+  ],
+  "scenes": [
+   "гостиница: чайник сломался и не работает",
+   "гостиница: ключ-карта физически повреждена",
+   "гостиница: замок сломан"
+  ],
+  "person": false
+ },
+ "L-E01-019": {
+  "word": "available",
+  "wrong": "unavailable",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: комнату можно забронировать на завтра",
+   "услуга: у мастера есть свободное время для заказа",
+   "покупки: товар можно заказать со склада"
+  ],
+  "person": false
+ },
+ "L-E03-008": {
+  "word": "vegetarian",
+  "wrong": "meaty",
+  "alternatives": [],
+  "scenes": [
+   "учебное меню: блюдо без мяса и рыбы, содержит молоко",
+   "ресторан: блюдо без мяса и рыбы, содержит сыр",
+   "учебное меню: блюдо без мяса и рыбы, содержит яйца"
+  ],
+  "person": false
+ },
+ "L-E03-009": {
+  "word": "vegan",
+  "wrong": "meaty",
+  "alternatives": [
+   "plant-based"
+  ],
+  "scenes": [
+   "учебное меню: блюдо без продуктов животного происхождения",
+   "ресторан: блюдо без мяса, рыбы, молока и яиц",
+   "учебное меню: полностью растительное блюдо"
+  ],
+  "person": false
+ },
+ "L-E03-010": {
+  "word": "spicy",
+  "wrong": "mild",
+  "alternatives": [
+   "hot"
+  ],
+  "scenes": [
+   "кафе: соус жгучий из-за перца",
+   "ресторан: блюдо вызывает жжение от перца",
+   "меню: острота вкуса, а не температура"
+  ],
+  "person": false
+ },
+ "L-E03-011": {
+  "word": "allergic",
+  "wrong": "non-allergic",
+  "alternatives": [],
+  "scenes": [
+   "учебное меню: говорящий имеет аллергию",
+   "ролевая карточка: собеседник имеет аллергию на продукт",
+   "учебная карточка: Макс имеет аллергию"
+  ],
+  "person": true
+ },
+ "L-E03-012": {
+  "word": "wrong",
+  "wrong": "right",
+  "alternatives": [
+   "incorrect"
+  ],
+  "scenes": [
+   "ресторан: принесли не заказанное блюдо",
+   "поездка: водитель ввёл неверный адрес",
+   "аэропорт: в билете ошибочное имя"
+  ],
+  "person": false
+ },
+ "L-E03-013": {
+  "word": "right",
+  "wrong": "wrong",
+  "alternatives": [
+   "correct"
+  ],
+  "scenes": [
+   "поездка: водитель ввёл верный адрес",
+   "кафе: в счёте правильная сумма",
+   "ресторан: принесли именно заказанное блюдо"
+  ],
+  "person": false
+ },
+ "L-S01-001": {
+  "word": "red",
+  "wrong": "blue",
+  "alternatives": [],
+  "scenes": [
+   "магазин: цвет спелой клубники",
+   "город: цвет сигнала остановки",
+   "парк: цвет красного мака"
+  ],
+  "person": false
+ },
+ "L-S01-002": {
+  "word": "blue",
+  "wrong": "red",
+  "alternatives": [],
+  "scenes": [
+   "город: цвет ясного дневного неба",
+   "магазин: синяя краска на куртке",
+   "город: синий указатель"
+  ],
+  "person": false
+ },
+ "L-S01-003": {
+  "word": "green",
+  "wrong": "red",
+  "alternatives": [],
+  "scenes": [
+   "парк: цвет свежей травы",
+   "парк: цвет листьев летом",
+   "город: цвет разрешающего сигнала"
+  ],
+  "person": false
+ },
+ "L-S01-004": {
+  "word": "white",
+  "wrong": "black",
+  "alternatives": [],
+  "scenes": [
+   "город: цвет снега",
+   "учёба: цвет белой бумаги",
+   "кафе: цвет молока"
+  ],
+  "person": false
+ },
+ "L-S01-005": {
+  "word": "black",
+  "wrong": "white",
+  "alternatives": [],
+  "scenes": [
+   "магазин: цвет угля",
+   "учёба: цвет чёрных чернил",
+   "магазин: цвет чёрной обуви"
+  ],
+  "person": false
+ },
+ "L-S01-006": {
+  "word": "grey",
+  "wrong": "brown",
+  "alternatives": [
+   "gray"
+  ],
+  "scenes": [
+   "город: цвет серого асфальта",
+   "погода: цвет пасмурного неба",
+   "магазин: цвет серой шерсти"
+  ],
+  "person": false
+ },
+ "L-S01-007": {
+  "word": "brown",
+  "wrong": "grey",
+  "alternatives": [],
+  "scenes": [
+   "парк: цвет коры дерева",
+   "кафе: цвет молочного шоколада",
+   "магазин: цвет коричневой кожи"
+  ],
+  "person": false
+ },
+ "L-S01-008": {
+  "word": "yellow",
+  "wrong": "blue",
+  "alternatives": [],
+  "scenes": [
+   "кафе: цвет лимона",
+   "город: цвет жёлтого автобуса",
+   "парк: цвет подсолнуха"
+  ],
+  "person": false
+ },
+ "L-S01-009": {
+  "word": "long",
+  "wrong": "short",
+  "alternatives": [],
+  "scenes": [
+   "магазин: шарф до колен",
+   "магазин: рукав до запястья",
+   "город: дорога большой длины"
+  ],
+  "person": false
+ },
+ "L-S01-010": {
+  "word": "short",
+  "wrong": "long",
+  "alternatives": [],
+  "scenes": [
+   "магазин: шорты выше колена",
+   "магазин: короткий рукав",
+   "дом: верёвка малой длины"
+  ],
+  "person": false
+ },
+ "L-K08-010": {
+  "word": "cheap",
+  "wrong": "expensive",
+  "alternatives": [
+   "inexpensive"
+  ],
+  "scenes": [
+   "магазин: товар по низкой цене",
+   "поездка: недорогой билет",
+   "кафе: недорогой обед"
+  ],
+  "person": false
+ },
+ "L-K08-011": {
+  "word": "expensive",
+  "wrong": "cheap",
+  "alternatives": [
+   "costly"
+  ],
+  "scenes": [
+   "магазин: товар по высокой цене",
+   "магазин: дорогая куртка",
+   "поездка: дорогая гостиница"
+  ],
+  "person": false
+ },
+ "L-K08-012": {
+  "word": "small",
+  "wrong": "big",
+  "alternatives": [
+   "little"
+  ],
+  "scenes": [
+   "переезд: сумка малого размера",
+   "гостиница: маленькая комната",
+   "кафе: небольшой стакан"
+  ],
+  "person": false
+ },
+ "L-K08-013": {
+  "word": "big",
+  "wrong": "small",
+  "alternatives": [
+   "large"
+  ],
+  "scenes": [
+   "переезд: чемодан большого размера",
+   "гостиница: большая комната",
+   "переезд: большая коробка"
+  ],
+  "person": false
+ },
+ "L-K08-014": {
+  "word": "quiet",
+  "wrong": "noisy",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: в комнате мало шума",
+   "город: тихая улица",
+   "кафе: посетители не шумят"
+  ],
+  "person": false
+ },
+ "L-K08-015": {
+  "word": "busy",
+  "wrong": "free",
+  "alternatives": [
+   "occupied"
+  ],
+  "scenes": [
+   "работа: говорящий занят работой",
+   "встреча: у собеседника нет времени из-за дел",
+   "работа: Макс занят разговором"
+  ],
+  "person": true
+ },
+ "L-K08-016": {
+  "word": "new",
+  "wrong": "old",
+  "alternatives": [],
+  "scenes": [
+   "покупки: только что купленный телефон",
+   "поездка: новая машина",
+   "учёба: новая книга"
+  ],
+  "person": false
+ },
+ "L-K08-017": {
+  "word": "old",
+  "wrong": "new",
+  "alternatives": [],
+  "scenes": [
+   "дом: предмет давно используется",
+   "дом: старый телефон",
+   "магазин: старое пальто"
+  ],
+  "person": false
+ },
+ "L-K08-018": {
+  "word": "good",
+  "wrong": "bad",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: положительное качество услуги",
+   "кафе: хорошая еда",
+   "учёба: хороший результат"
+  ],
+  "person": false
+ },
+ "L-K08-019": {
+  "word": "bad",
+  "wrong": "good",
+  "alternatives": [
+   "poor"
+  ],
+  "scenes": [
+   "гостиница: отрицательное качество услуги",
+   "кафе: плохая еда",
+   "учёба: плохой результат"
+  ],
+  "person": false
+ },
+ "L-K08-020": {
+  "word": "ready",
+  "wrong": "unprepared",
+  "alternatives": [
+   "prepared"
+  ],
+  "scenes": [
+   "поездка: говорящий подготовился к выходу",
+   "переезд: собеседник собрал сумку и готов",
+   "учёба: Макс подготовился к уроку"
+  ],
+  "person": true
+ },
+ "L-K08-021": {
+  "word": "tired",
+  "wrong": "rested",
+  "alternatives": [
+   "exhausted"
+  ],
+  "scenes": [
+   "работа: говорящий устал после долгой работы",
+   "поездка: у собеседника нет сил после поездки",
+   "прогулка: Макс устал"
+  ],
+  "person": true
+ },
+ "L-K08-022": {
+  "word": "hungry",
+  "wrong": "full",
+  "alternatives": [],
+  "scenes": [
+   "кафе: говорящий хочет есть",
+   "поездка: собеседник давно не ел",
+   "кафе: Макс голоден перед обедом"
+  ],
+  "person": true
+ },
+ "L-K08-023": {
+  "word": "thirsty",
+  "wrong": "satisfied",
+  "alternatives": [],
+  "scenes": [
+   "кафе: говорящий хочет пить",
+   "прогулка: собеседнику хочется воды",
+   "спорт: Макс испытывает жажду"
+  ],
+  "person": true
+ },
+ "L-K13-020": {
+  "word": "comfortable",
+  "wrong": "uncomfortable",
+  "alternatives": [
+   "comfy"
+  ],
+  "scenes": [
+   "дом: кресло, в котором удобно сидеть",
+   "гостиница: удобная кровать",
+   "магазин: удобная обувь"
+  ],
+  "person": false
+ },
+ "L-K13-021": {
+  "word": "uncomfortable",
+  "wrong": "comfortable",
+  "alternatives": [],
+  "scenes": [
+   "дом: стул, на котором неудобно сидеть",
+   "магазин: неудобная обувь",
+   "гостиница: неудобная кровать"
+  ],
+  "person": false
+ },
+ "L-K13-022": {
+  "word": "safe",
+  "wrong": "dangerous",
+  "alternatives": [],
+  "scenes": [
+   "город: место без угрозы для героя",
+   "маршрут: безопасный путь",
+   "учебная игра: безопасная зона"
+  ],
+  "person": false
+ },
+ "L-K13-023": {
+  "word": "dangerous",
+  "wrong": "safe",
+  "alternatives": [
+   "unsafe"
+  ],
+  "scenes": [
+   "город: опасный участок дороги",
+   "учебная игра: опасная ситуация",
+   "маршрут: опасное место для прохода"
+  ],
+  "person": false
+ },
+ "L-K13-024": {
+  "word": "strange",
+  "wrong": "usual",
+  "alternatives": [
+   "odd",
+   "unusual"
+  ],
+  "scenes": [
+   "гостиница: непривычный непонятный звук",
+   "встреча: непривычное поведение персонажа",
+   "город: странная ситуация"
+  ],
+  "person": false
+ },
+ "L-K13-025": {
+  "word": "usual",
+  "wrong": "unusual",
+  "alternatives": [
+   "normal",
+   "ordinary"
+  ],
+  "scenes": [
+   "город: обычный ежедневный маршрут",
+   "кафе: обычный завтрак",
+   "работа: обычное расписание"
+  ],
+  "person": false
+ },
+ "L-K13-028": {
+  "word": "possible",
+  "wrong": "impossible",
+  "alternatives": [
+   "feasible"
+  ],
+  "scenes": [
+   "маршрут: путь можно выполнить",
+   "встреча: встреча возможна",
+   "работа: задача осуществима"
+  ],
+  "person": false
+ },
+ "L-K13-029": {
+  "word": "impossible",
+  "wrong": "possible",
+  "alternatives": [],
+  "scenes": [
+   "маршрут: путь нельзя выполнить",
+   "встреча: встреча невозможна",
+   "работа: задача неосуществима"
+  ],
+  "person": false
+ },
+ "L-K13-030": {
+  "word": "important",
+  "wrong": "unimportant",
+  "alternatives": [
+   "significant"
+  ],
+  "scenes": [
+   "аренда: важное условие договора",
+   "работа: важная встреча",
+   "общение: важное сообщение"
+  ],
+  "person": false
+ },
+ "L-K13-031": {
+  "word": "necessary",
+  "wrong": "optional",
+  "alternatives": [
+   "essential",
+   "required"
+  ],
+  "scenes": [
+   "аренда: необходимый документ",
+   "поездка: необходимая вещь",
+   "аренда: необходимое условие"
+  ],
+  "person": false
+ },
+ "L-K13-032": {
+  "word": "useful",
+  "wrong": "useless",
+  "alternatives": [
+   "helpful"
+  ],
+  "scenes": [
+   "город: полезная карта",
+   "общение: полезный совет",
+   "работа: полезный инструмент"
+  ],
+  "person": false
+ },
+ "L-K13-033": {
+  "word": "careful",
+  "wrong": "careless",
+  "alternatives": [
+   "cautious"
+  ],
+  "scenes": [
+   "город: говорящий внимателен при переходе улицы",
+   "переезд: собеседник осторожен с хрупкой коробкой",
+   "работа: Макс внимательно проверяет данные"
+  ],
+  "person": true
+ },
+ "L-K13-034": {
+  "word": "worried",
+  "wrong": "calm",
+  "alternatives": [
+   "concerned"
+  ],
+  "scenes": [
+   "поездка: говорящий беспокоится о задержке",
+   "аэропорт: собеседник обеспокоен потерей билета",
+   "встреча: Макс тревожится"
+  ],
+  "person": true
+ },
+ "L-K13-035": {
+  "word": "excited",
+  "wrong": "bored",
+  "alternatives": [
+   "thrilled"
+  ],
+  "scenes": [
+   "поездка: говорящий радостно взволнован",
+   "праздник: собеседник в радостном предвкушении",
+   "встреча: Макс радостно ждёт встречи"
+  ],
+  "person": true
+ },
+ "L-K13-036": {
+  "word": "bored",
+  "wrong": "interested",
+  "alternatives": [],
+  "scenes": [
+   "поездка: говорящему скучно ждать",
+   "учёба: собеседнику скучно на занятии",
+   "встреча: Макс испытывает скуку"
+  ],
+  "person": true
+ },
+ "L-K13-037": {
+  "word": "boring",
+  "wrong": "interesting",
+  "alternatives": [
+   "dull"
+  ],
+  "scenes": [
+   "досуг: фильм вызывает скуку",
+   "учёба: занятие скучное",
+   "поездка: скучное ожидание"
+  ],
+  "person": false
+ },
+ "L-Z01-001": {
+  "word": "cold",
+  "wrong": "hot",
+  "alternatives": [],
+  "scenes": [
+   "кафе: вода низкой температуры",
+   "гостиница: холодная комната",
+   "город: холодная погода"
+  ],
+  "person": false
+ },
+ "L-Z02-004": {
+  "word": "warm",
+  "wrong": "cold",
+  "alternatives": [],
+  "scenes": [
+   "кафе: вода приятно нагрета, не горячая",
+   "магазин: тёплый свитер",
+   "город: тёплый воздух"
+  ],
+  "person": false
+ },
+ "L-U04-001": {
+  "word": "easy",
+  "wrong": "difficult",
+  "alternatives": [
+   "simple"
+  ],
+  "scenes": [
+   "работа: задача не требует больших усилий",
+   "учёба: простое упражнение",
+   "анкета: лёгкий вопрос"
+  ],
+  "person": false
+ },
+ "L-U04-002": {
+  "word": "heavy",
+  "wrong": "light",
+  "alternatives": [],
+  "scenes": [
+   "переезд: большой вес чемодана",
+   "переезд: тяжёлая коробка",
+   "поездка: тяжёлая сумка"
+  ],
+  "person": false
+ },
+ "L-U04-003": {
+  "word": "hot",
+  "wrong": "cold",
+  "alternatives": [],
+  "scenes": [
+   "кафе: высокая температура напитка",
+   "ресторан: горячая еда",
+   "гостиница: горячая вода"
+  ],
+  "person": false
+ },
+ "L-U04-004": {
+  "word": "high",
+  "wrong": "low",
+  "alternatives": [],
+  "scenes": [
+   "покупки: высокий уровень цены",
+   "дом: высокая полка",
+   "поездка: высокая гора"
+  ],
+  "person": false
+ },
+ "L-U04-005": {
+  "word": "low",
+  "wrong": "high",
+  "alternatives": [],
+  "scenes": [
+   "покупки: низкий уровень цены",
+   "дом: низкая полка",
+   "город: низкий уровень воды"
+  ],
+  "person": false
+ },
+ "L-U04-007": {
+  "word": "wet",
+  "wrong": "dry",
+  "alternatives": [],
+  "scenes": [
+   "прогулка: одежда намокла",
+   "город: мокрая дорога",
+   "гостиница: мокрое полотенце"
+  ],
+  "person": false
+ },
+ "L-U04-008": {
+  "word": "beautiful",
+  "wrong": "ugly",
+  "alternatives": [
+   "pretty",
+   "lovely"
+  ],
+  "scenes": [
+   "город: красивый вид города",
+   "парк: красивый цветок",
+   "поездка: красивый пейзаж"
+  ],
+  "person": false
+ },
+ "L-U04-009": {
+  "word": "friendly",
+  "wrong": "unfriendly",
+  "alternatives": [],
+  "scenes": [
+   "гостиница: дружелюбный сотрудник",
+   "дом: дружелюбный сосед",
+   "встреча: дружелюбный гость"
+  ],
+  "person": false
+ },
+ "L-U04-010": {
+  "word": "kind",
+  "wrong": "unkind",
+  "alternatives": [
+   "nice"
+  ],
+  "scenes": [
+   "встреча: человек добр и помогает другим",
+   "дом: добрый сосед",
+   "учёба: добрая учительница"
+  ],
+  "person": false
+ },
+ "L-U04-011": {
+  "word": "great",
+  "wrong": "bad",
+  "alternatives": [
+   "excellent",
+   "wonderful"
+  ],
+  "scenes": [
+   "поездка: замечательная поездка",
+   "работа: замечательная идея",
+   "учёба: отличный результат"
+  ],
+  "person": false
+ },
+ "L-U04-012": {
+  "word": "young",
+  "wrong": "old",
+  "alternatives": [],
+  "scenes": [
+   "знакомство: человек небольшого возраста",
+   "учёба: молодой преподаватель",
+   "поездка: молодой герой"
+  ],
+  "person": false
+ },
+ "L-U04-013": {
+  "word": "large",
+  "wrong": "small",
+  "alternatives": [
+   "big"
+  ],
+  "scenes": [
+   "покупки: предмет большого размера",
+   "поездка: большой чемодан",
+   "переезд: большая коробка"
+  ],
+  "person": false
+ },
+ "L-U04-014": {
+  "word": "interesting",
+  "wrong": "boring",
+  "alternatives": [],
+  "scenes": [
+   "досуг: книга вызывает интерес",
+   "кино: интересный фильм",
+   "город: интересная экскурсия"
+  ],
+  "person": false
+ },
+ "L-U04-015": {
+  "word": "interested",
+  "wrong": "bored",
+  "alternatives": [],
+  "scenes": [
+   "общение: говорящий проявляет интерес к предмету",
+   "учёба: собеседник заинтересован в языке",
+   "музей: Макс заинтересован в истории"
+  ],
+  "person": true
+ },
+ "L-U04-016": {
+  "word": "special",
+  "wrong": "ordinary",
+  "alternatives": [],
+  "scenes": [
+   "праздник: особый день",
+   "покупки: особенное предложение",
+   "общение: особая причина"
+  ],
+  "person": false
+ },
+ "L-U04-017": {
+  "word": "valid",
+  "wrong": "invalid",
+  "alternatives": [],
+  "scenes": [
+   "поездка: билет действует",
+   "аренда: документ имеет действующий статус",
+   "покупки: купон действителен"
+  ],
+  "person": false
+ },
+ "L-U04-018": {
+  "word": "local",
+  "wrong": "foreign",
+  "alternatives": [],
+  "scenes": [
+   "город: магазин этого района",
+   "знакомство: житель этого района",
+   "работа: компания этого района"
+  ],
+  "person": false
+ },
+ "L-U04-019": {
+  "word": "public",
+  "wrong": "private",
+  "alternatives": [],
+  "scenes": [
+   "город: место открыто для общества",
+   "поездка: общественный транспорт",
+   "учёба: общественная библиотека"
+  ],
+  "person": false
+ },
+ "L-U04-020": {
+  "word": "sure",
+  "wrong": "unsure",
+  "alternatives": [
+   "certain"
+  ],
+  "scenes": [
+   "учёба: говорящий уверен в ответе",
+   "поездка: собеседник уверен во времени",
+   "работа: Макс уверен в решении"
+  ],
+  "person": true
+ },
+ "L-U06-007": {
+  "word": "open",
+  "wrong": "closed",
+  "alternatives": [],
+  "scenes": [
+   "магазин: открыт для покупателей",
+   "дом: дверь в открытом состоянии",
+   "гостиница: окно открыто"
+  ],
+  "person": false
+ },
+ "L-U06-008": {
+  "word": "closed",
+  "wrong": "open",
+  "alternatives": [
+   "shut"
+  ],
+  "scenes": [
+   "магазин: закрыт для покупателей",
+   "дом: дверь закрыта",
+   "гостиница: окно закрыто"
+  ],
+  "person": false
+ },
+ "L-U06-013": {
+  "word": "free",
+  "wrong": "busy",
+  "alternatives": [
+   "available"
+  ],
+  "scenes": [
+   "работа: говорящий свободен по времени, не о цене",
+   "встреча: собеседник не занят вечером",
+   "встреча: Макс имеет время для встречи"
+  ],
+  "person": true
+ },
+ "L-U06-018": {
+  "word": "busy",
+  "wrong": "quiet",
+  "alternatives": [
+   "crowded"
+  ],
+  "scenes": [
+   "город: оживлённая многолюдная улица",
+   "поездка: оживлённый вокзал",
+   "кафе: многолюдное кафе"
+  ],
+  "person": false
+ },
+ "L-U06-019": {
+  "word": "early",
+  "wrong": "late",
+  "alternatives": [],
+  "scenes": [
+   "аэропорт: рейс отправляется рано",
+   "встреча: встреча назначена на раннее время",
+   "вокзал: поезд отправляется рано"
+  ],
+  "person": false
+ },
+ "L-U06-020": {
+  "word": "late",
+  "wrong": "early",
+  "alternatives": [],
+  "scenes": [
+   "встреча: говорящий опоздал",
+   "поездка: собеседник пришёл поздно",
+   "учёба: Макс опоздал на урок"
+  ],
+  "person": true
+ }
+};
 const reviewed={
  "L-E01-013":{"scenes":["гостиница: уборка, предоставленная клиенту","доставка: услуга доставки вещей","ремонт: работа мастера для клиента"],"item":"услуга","other":"товар","wrong":"product","alternatives":[],"kind":"association","facts":["уборка, предоставленная клиенту","услуга доставки вещей","работа мастера для клиента"]},
  "L-E01-017":{"scenes":["гостиница: система охлаждения воздуха в комнате","автобус: система поддержания прохлады","гостиница: неработающая система охлаждения"],"item":"кондиционирование","other":"отопление","wrong":"heating","alternatives":["AC"],"kind":"association","facts":["система охлаждения воздуха в комнате","система поддержания прохлады","неработающая система охлаждения"]},
@@ -318,6 +1392,39 @@ export function makePriorityLexicalReference(source,map,route,model){
     ...(productive?{card:{owner:mod.owner,item:fact},situation:place?mod.ownerInstruction:related||record||body||association?'Назови указанный факт именно относительно человека из карточки.':mod.ownerInstruction}:{choices,...(ch==='R'?{reading:expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1),factKey=c.factGroup;
    tasks.push({id,target:{id:key,modality:ch,form:s.headword},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected,...(r.expanded??[]).map(x=>mod.word+' '+x)],meaningAlternatives:r.alternatives.map(x=>mod.word+' '+x),wrong:[otherMod.word+' '+s.headword,mod.word+' '+r.wrong],choiceId,form:s.headword,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
+  }
+ }
+ // Contextual predicative adjectives. A repeated spelling is not a shared lexical sense.
+ const personFrames=[
+  {prefix:'I am',subject:'L-P06-001',form:'I',be:'am',grammar:'G03.am',owner:'говорящий'},
+  {prefix:'you are',subject:'L-P06-002',form:'you',be:'are',grammar:'G03.are',owner:'собеседник'},
+  {prefix:'he is',subject:'L-A01-001',form:'he',be:'is',grammar:'G04.he',owner:'Макс'}
+ ];
+ const objectFrames=[
+  {prefix:'it is',subject:'L-A01-003',form:'it',be:'is',grammar:'G04.itref',owner:'выделенный предмет'},
+  {prefix:'this is',subject:'L-A02-001',form:'this',be:'is',grammar:'G06.this',owner:'ближний предмет'},
+  {prefix:'that is',subject:'L-A02-002',form:'that',be:'is',grammar:'G06.that',owner:'дальний предмет'}
+ ];
+ for(const [key,r] of Object.entries(adjectiveReviews)){
+  const s=source.entries.find(x=>x.key===key),l=L.get(key);
+  if(!s||!l||s.kind!=='adjective'||s.headword!==r.word||l.forms[0]!==r.word||s.contexts.length!==3)throw Error('adjective source '+key);
+  const frames=r.person?personFrames:objectFrames;
+  for(const ch of s.channels)for(let i=0;i<3;i++){
+   const mod=frames[i],other=frames[(i+1)%3],c=s.contexts[i],productive=['S','W'].includes(ch),expected=mod.prefix+' '+r.word;
+   const dependencies=[{id:mod.subject,modality:ch,form:mod.form},{id:'L-A01-007',modality:ch,form:mod.be},...(productive?[grammarDep(mod.grammar,ch),grammarDep('G21.pred',ch),...(key==='L-K13-036'||key==='L-U04-015'?[grammarDep('G21.ed',ch)]:key==='L-K13-037'||key==='L-U04-014'?[grammarDep('G21.ing',ch)]:[])]:[])];
+   const chapter=Math.max(l.chapter,s.chapter,...dependencies.map(d=>(L.get(d.id)??M.get(d.id)).chapter));
+   const fact=r.scenes[i].split(': ')[1],contrast='противоположное качество: '+r.wrong;
+   // Contrast is authored in Russian below, not exposed as English answer material.
+   const opposite=adjectiveContrasts[r.wrong];if(!opposite)throw Error('missing contrast '+key);
+   const contrastFact=opposite;
+   const raw=[{owner:mod.owner,item:fact},{owner:other.owner,item:fact},{owner:mod.owner,item:contrastFact},{owner:other.owner,item:contrastFact}];
+   const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
+   const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((v,j)=>({...v,id:'option-'+(j+1)}));
+   const choiceId=choices.find(v=>v.owner===mod.owner&&v.item===fact).id;
+   const visible={scene:r.scenes[i].split(':')[0],role:r.person?'Говорящий, собеседник и Макс сверяют карточки состояния.':'Герой сверяет выделенный, ближний и дальний предметы.',prompt:productive?'Опиши качество или состояние указанного референта коротким английским предложением.':'Выбери карточку, соответствующую референту и качеству.',...(productive?{card:{owner:mod.owner,item:fact}}:{choices,...(ch==='R'?{reading:expected}:{})})};
+   const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
+   const contracted=mod.prefix==='I am'?"I'm":mod.prefix==='you are'?"you're":mod.prefix==='he is'?"he's":mod.prefix==='it is'?"it's":mod.prefix==='that is'?"that's":null;
+   tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected,...(contracted?[contracted+' '+r.word]:[])],meaningAlternatives:r.alternatives.map(x=>mod.prefix+' '+x),wrong:[other.prefix+' '+r.word,mod.prefix+' '+r.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }
  }
  const groups=new Map();for(const t of tasks){const k=model.key(t.target.id,t.target.modality,t.target.form),a=groups.get(k)??[];a.push(t);groups.set(k,a);}
