@@ -1,0 +1,50 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+import {makeModel,DAY} from './06_ADAPTIVE_ENGINE.mjs';
+import {makeGrammarReference} from './07_GRAMMAR_REFERENCE.mjs';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
+const early=read('07_A1_GRAMMAR_G03_G21_CANDIDATES.json'),later=read('07_A1_GRAMMAR_G22_PLUS_AUTHOR_SOURCE.json'),map=read('07_CAMPAIGN_MAP.json'),route=read('07_EDUCATIONAL_ROUTE.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),model=makeModel(spec),bank=makeGrammarReference(early,later,map,route,model);
+const groups=new Map(),M=new Map(map.micro.map(x=>[x.id,x])),L=new Map(map.lexical.map(x=>[x.key,x])),bindings=new Map(read('07_GRAMMAR_CONTEXT_BINDINGS.json').rows.map(x=>[x.id,x]));
+const standard=new Map([...read('02_MICROSKILLS_R_A1.json').micros,...read('02_MICROSKILLS_A2_B1.json').micros].map(x=>[x.id,x]));
+const norm=s=>s?.trim().toLowerCase().replace(/’/g,"'").replace(/[.!?]+$/,'');
+const checks=[];function check(n,f){f();checks.push(n)}
+const now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
+function seed(t,p,at){const add=d=>{p.skills[model.key(d.id,d.modality,d.form)]={status:'retained',dueAt:at+10*DAY};Object.values(d.prerequisites??{}).forEach(add)};t.dependencies.forEach(add);return p;}
+function fixture(t,answer=t.evaluator.exactForm){return {trustedAdapter:true,presentedTaskId:t.id,support:'H0',actualTyping:true,text:answer,recordedSpeech:true,calibratedVerifier:true,verified:true,recordingId:t.id+':recording',verifierRecordingId:t.id+':recording',verifierTaskId:t.id,transcript:answer};}
+function grade(t,p,at,input=fixture(t),chapter=t.chapter,suffix=''){return bank.grade(t.id,input,{id:t.id+':'+at+suffix,attemptId:t.id+':'+at+suffix,at},p,cap,chapter);}
+check('60 existing source cases for 20 declared target/channel obligations',()=>{
+ assert.equal(bank.tasks.length,60);assert.equal(new Set(bank.tasks.map(t=>t.id)).size,60);
+ for(const t of bank.tasks){const k=t.target.id+'|'+t.target.modality;const a=groups.get(k)??[];a.push(t);groups.set(k,a);
+ const m=M.get(t.target.id);assert(m.channels.includes(t.target.modality));assert(t.chapter>=m.chapter&&t.chapter>=t.sourceMinimum);assert(route.chapters[t.chapter].episodes.some(e=>e.id===t.checkpoint));
+ assert(!t.dependencies.some(d=>d.id===m.id));assert(m.requiresAll.every(id=>t.dependencies.some(d=>d.id===id)));
+ function validate(d){const l=L.get(d.id),g=M.get(d.id);assert((l??g).channels.includes(d.modality),d.id+' '+d.modality);assert(t.chapter>=(l??g).chapter);if(l)assert(l.forms.includes(d.form));else {assert(g.requiresAll.every(z=>d.prerequisites[z]?.id===z));Object.values(d.prerequisites).forEach(validate);}}
+ t.dependencies.forEach(validate);
+ const k2=t.evaluator.lexicalTarget;if(k2){assert(L.get(k2.key).forms.includes(k2.base));assert(L.get(k2.key).forms.includes(k2.form));}
+ const old=bindings.get(t.id);if(old)assert(t.chapter>=old.candidateMinimumChapter,t.id);
+ assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).example),t.id+' repeated teaching example');assert.notEqual(norm(t.evaluator.exactForm),norm(standard.get(t.target.id).transferModel),t.id+' repeated teaching transfer');
+ assert(!JSON.stringify(bank.view(t.id)).includes(t.evaluator.exactForm),t.id+' leaked answer');}
+ assert.equal(groups.size,20);
+ for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>norm(t.evaluator.exactForm))).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));}
+});
+check('all 20 obligations replay independent and delayed retained on 06',()=>{
+ for(const a of groups.values()){const [x,y,z]=a;
+ const p0=seed(x,model.profileAt([],now),now),e1=grade(x,p0,now);assert(e1&&model.classify(e1)==='correct',x.id);
+ const p1=seed(y,model.profileAt([e1],now+1),now+1),e2=grade(y,p1,now+1);assert(e2&&model.classify(e2)==='correct',y.id);
+ const key=model.key(z.target.id,z.target.modality),p2=seed(z,model.profileAt([e1,e2],now+1),now+1);
+ assert.equal(p2.skills[key].status,'independent');assert(!bank.eligible(z,p2,now+1,cap,z.chapter));
+ const at=now+1+DAY,p3=seed(z,model.profileAt([e1,e2],at),at),e3=grade(z,p3,at);assert(e3&&model.classify(e3)==='correct',z.id);
+ assert.equal(model.profileAt([e1,e2,e3],at).skills[key].status,'retained');
+ assert(!bank.eligible(x,seed(x,model.profileAt([e1,e2,e3],at),at),at,cap,x.chapter));}
+});
+check('wrong fact, unknown alternatives, full/contraction distinction and exact channel boundaries',()=>{
+ for(const t of bank.tasks.filter(t=>t.phase==='independent')){
+ const p=seed(t,model.profileAt([],now),now),good=fixture(t);
+ assert(!bank.eligible(t,model.profileAt([],now),now,cap,t.chapter));assert(!bank.eligible(t,p,now,cap,t.chapter-1));
+ for(const patch of [{support:'H3'},{trustedAdapter:false},{presentedTaskId:'wrong'},{answerLeak:true},{copy:true},{imitation:true},{sameTrainingAnswer:true}])assert.equal(grade(t,p,now,{...good,...patch}),null,t.id);
+ const wrong=grade(t,p,now,fixture(t,t.evaluator.wrong[0]));assert.equal(wrong.semantic,'incorrect',t.id);assert.equal(wrong.targetForm,'incorrect');
+ assert.equal(model.classify(grade(t,p,now,fixture(t,'zzzz unknown'))),'technical');
+ for(const alt of t.evaluator.meaningAlternatives){const v=grade(t,p,now,fixture(t,alt));assert.equal(v.semantic,'correct',t.id);assert.equal(v.targetForm,'incorrect');}
+ if(t.target.modality==='S'){assert(!bank.eligible(t,p,now,{...cap,microphone:false},t.chapter));for(const patch of [{recordedSpeech:false},{calibratedVerifier:false},{verifierRecordingId:'different'},{verifierTaskId:'different'}])assert.equal(model.classify(grade(t,p,now,{...good,...patch})),'technical',t.id);}
+ else assert.equal(model.classify(grade(t,p,now,{...good,actualTyping:false})),'technical');
+ }
+});
+console.log(JSON.stringify({version:'0.41',checks,referenceCases:bank.tasks.length,grammarObligations:groups.size,grammarTargets:new Set(bank.tasks.map(t=>t.target.id)).size,productionVerified:false,stageAccepted:false},null,2));
