@@ -41,7 +41,7 @@ export function makeChapter00Bank(grammar,lexical,model,map){
     }else{
      const s=ch==='S',recorded=s&&input.recordedSpeech===true&&input.calibratedVerifier===true&&input.verified===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id;
      const value=s?(recorded?input.transcript:null):(input.actualTyping===true?input.text:null),answer=norm(value?.replace(/’/g,"'"));
-     if(answer){const actOK=!k.speechAct||(s?input.verifiedSpeechAct===k.speechAct&&input.verifiedProsody===k.prosody:k.speechAct==='repair'?/\\?\\s*$/.test(value):!/\\?\\s*$/.test(value));
+     if(answer){const actOK=!k.speechAct||(s?input.verifiedSpeechAct===k.speechAct&&input.verifiedProsody===k.prosody:k.speechAct==='repair'?value.trim().endsWith('?'):!value.trim().endsWith('?'));
       if(!actOK){semantic='incorrect';targetForm='incorrect';}
       else if(k.acceptedTypedForms.some(x=>norm(x)===answer)){semantic='correct';targetForm=ch==='W'&&t.target.form==='I'&&value.trim()!=='I'?'incorrect':'correct';}
       else if(k.alternatives.some(x=>norm(x)===answer)){semantic='correct';targetForm='incorrect';}
