@@ -3,6 +3,211 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
+// search for: governed preposition belongs to the target construction, not the separate purpose/duration senses of for.
+
+ "L-U01-029": {
+  "word": "search",
+  "cases": [
+   {
+    "expected": "Search for the address",
+    "meaning": "Поищи адрес",
+    "wrong": "Check the address",
+    "wrongMeaning": "Проверь адрес",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-K01-002",
+      "form": "address"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Поиск нужных сведений: передай факт карточки",
+    "recognitionScene": "Поиск нужных сведений",
+    "accepted": [],
+    "alternatives": [
+     "Look for the address"
+    ],
+    "extraDistractors": [
+     "Поищи слово",
+     "Поищи сообщение"
+    ]
+   },
+   {
+    "expected": "Search for a word",
+    "meaning": "Поищи слово",
+    "wrong": "Read a word",
+    "wrongMeaning": "Прочитай слово",
+    "lexical": [
+     {
+      "id": "L-A02-005",
+      "form": "a"
+     },
+     {
+      "id": "L-U03-020",
+      "form": "word"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G07.a"
+    ],
+    "scene": "Поиск нужных сведений: передай факт карточки",
+    "recognitionScene": "Поиск нужных сведений",
+    "accepted": [],
+    "alternatives": [
+     "Look for a word"
+    ],
+    "extraDistractors": [
+     "Поищи адрес",
+     "Поищи сообщение"
+    ]
+   },
+   {
+    "expected": "Search for the message",
+    "meaning": "Поищи сообщение",
+    "wrong": "Read the message",
+    "wrongMeaning": "Прочитай сообщение",
+    "lexical": [
+     {
+      "id": "L-A02-007",
+      "form": "the"
+     },
+     {
+      "id": "L-U03-006",
+      "form": "message"
+     }
+    ],
+    "grammar": [
+     "G34.positive",
+     "G18.the"
+    ],
+    "scene": "Поиск нужных сведений: передай факт карточки",
+    "recognitionScene": "Поиск нужных сведений",
+    "accepted": [],
+    "alternatives": [
+     "Look for the message"
+    ],
+    "extraDistractors": [
+     "Поищи адрес",
+     "Поищи слово"
+    ]
+   }
+  ]
+ },
+ "L-E06-001": {
+  "word": "hurt",
+  "cases": [
+   {
+    "expected": "Does your arm hurt?",
+    "meaning": "У вас болит рука?",
+    "wrong": "Does your arm feel better?",
+    "wrongMeaning": "Вашей руке стало лучше?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "does"
+     },
+     {
+      "id": "L-P06-004",
+      "form": "your"
+     },
+     {
+      "id": "L-K12-008",
+      "form": "arm"
+     }
+    ],
+    "grammar": [
+     "G27.question",
+     "G02.your"
+    ],
+    "scene": "Вымышленный диалог о самочувствии: передай факт карточки",
+    "recognitionScene": "Вымышленный диалог о самочувствии",
+    "accepted": [],
+    "alternatives": [
+     "Do you have pain in your arm?"
+    ],
+    "extraDistractors": [
+     "У вас болит нога?",
+     "У вас болит спина?"
+    ]
+   },
+   {
+    "expected": "Does your leg hurt?",
+    "meaning": "У вас болит нога?",
+    "wrong": "Does your leg feel better?",
+    "wrongMeaning": "Вашей ноге стало лучше?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "does"
+     },
+     {
+      "id": "L-P06-004",
+      "form": "your"
+     },
+     {
+      "id": "L-K12-009",
+      "form": "leg"
+     }
+    ],
+    "grammar": [
+     "G27.question",
+     "G02.your"
+    ],
+    "scene": "Вымышленный диалог о самочувствии: передай факт карточки",
+    "recognitionScene": "Вымышленный диалог о самочувствии",
+    "accepted": [],
+    "alternatives": [
+     "Do you have pain in your leg?"
+    ],
+    "extraDistractors": [
+     "У вас болит рука?",
+     "У вас болит спина?"
+    ]
+   },
+   {
+    "expected": "Does your back hurt?",
+    "meaning": "У вас болит спина?",
+    "wrong": "Does your back feel better?",
+    "wrongMeaning": "Вашей спине стало лучше?",
+    "lexical": [
+     {
+      "id": "L-A08-001",
+      "form": "does"
+     },
+     {
+      "id": "L-P06-004",
+      "form": "your"
+     },
+     {
+      "id": "L-Z01-003",
+      "form": "back"
+     }
+    ],
+    "grammar": [
+     "G27.question",
+     "G02.your"
+    ],
+    "scene": "Вымышленный диалог о самочувствии: передай факт карточки",
+    "recognitionScene": "Вымышленный диалог о самочувствии",
+    "accepted": [],
+    "alternatives": [
+     "Do you have pain in your back?"
+    ],
+    "extraDistractors": [
+     "У вас болит рука?",
+     "У вас болит нога?"
+    ]
+   }
+  ]
+ }
+,
 
  "L-A03-008": {
   "word": "from",
