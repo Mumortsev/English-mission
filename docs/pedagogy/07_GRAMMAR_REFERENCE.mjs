@@ -450,7 +450,8 @@ export function makeGrammarReference(early,later,map,route,model){
  'G15.on':['table','chair','bed','notebook','book','sofa'],
  'G15.under':['table','chair','bed','box','notebook','sofa']};
  // A shelf is a surface, not a container; use suitcase instead of shelf for in.
- locRows['G15.in'][5]='suitcase';
+ locRows['G15.in'][5]='car';
+ locNouns.car=['L-T01-001','машины'];
  const locKeys={in:'L-A06-001',on:'L-A06-002',under:'L-A06-004'};
  const locRu={in:'внутри',on:'на верхней поверхности',under:'под'};
  for(const [id,words] of Object.entries(locRows)){
