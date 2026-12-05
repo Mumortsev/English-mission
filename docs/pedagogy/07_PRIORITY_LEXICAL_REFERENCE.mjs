@@ -2,7 +2,7 @@
 // Facts are shared between channels; these do not add story missions or count as learner evidence.
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
-const adjectiveContrasts={"dirty":"есть грязь","clean":"нет грязи","quiet":"почти нет шума","occupied":"место занято","expensive":"цена высокая","empty":"ничего внутри нет","full":"заполнено до предела","tasteless":"вкус отсутствует","salty":"солёный вкус","stale":"продукт залежался","well":"чувствует себя хорошо","ill":"нездоров","steady":"головокружения нет","working":"исправно работает","unavailable":"нельзя получить или заказать","meaty":"содержит мясо","mild":"вкус не острый","non-allergic":"аллергии нет","right":"правильно","wrong":"неправильно","blue":"синий цвет","red":"красный цвет","black":"чёрный цвет","white":"белый цвет","brown":"коричневый цвет","grey":"серый цвет","short":"малая длина","long":"большая длина","cheap":"цена низкая","big":"большой размер","small":"малый размер","noisy":"много шума","free":"нет дел, есть время","old":"давно используется","new":"недавно приобретено","bad":"отрицательное качество","good":"положительное качество","unprepared":"не подготовился","rested":"отдохнул","satisfied":"жажды нет","uncomfortable":"неудобно","comfortable":"удобно","dangerous":"есть опасность","safe":"нет угрозы","usual":"обычное","unusual":"необычное","impossible":"невыполнимо","possible":"осуществимо","unimportant":"не имеет важности","optional":"не обязательно","useless":"не приносит пользы","careless":"невнимателен","calm":"не тревожится","bored":"испытывает скуку","interested":"проявляет интерес","interesting":"вызывает интерес","hot":"высокая температура","cold":"низкая температура","difficult":"требует усилий","light":"малый вес","low":"низкий уровень","high":"высокий уровень","dry":"не намокло","ugly":"некрасивый вид","unfriendly":"недружелюбен","unkind":"недобр","boring":"вызывает скуку","ordinary":"обычное","invalid":"не действует","foreign":"из другого места","private":"не для общего доступа","unsure":"не уверен","closed":"закрыто","open":"открыто","busy":"занят делами","late":"поздно","early":"рано"};
+const adjectiveContrasts={"dirty":"есть грязь","clean":"нет грязи","quiet":"почти нет шума","occupied":"место занято","expensive":"цена высокая","empty":"ничего внутри нет","full":"заполнено до предела","tasteless":"вкус отсутствует","salty":"солёный вкус","stale":"продукт залежался","well":"чувствует себя хорошо","ill":"нездоров","steady":"головокружения нет","working":"исправно работает","unavailable":"нельзя получить или заказать","meaty":"содержит мясо","mild":"вкус не острый","non-allergic":"аллергии нет","not allergic":"аллергии нет","right":"правильно","wrong":"неправильно","blue":"синий цвет","red":"красный цвет","black":"чёрный цвет","white":"белый цвет","brown":"коричневый цвет","grey":"серый цвет","short":"малая длина","long":"большая длина","cheap":"цена низкая","big":"большой размер","small":"малый размер","noisy":"много шума","free":"нет дел, есть время","old":"давно используется","new":"недавно приобретено","bad":"отрицательное качество","good":"положительное качество","unprepared":"не подготовился","rested":"отдохнул","satisfied":"жажды нет","uncomfortable":"неудобно","comfortable":"удобно","dangerous":"есть опасность","safe":"нет угрозы","usual":"обычное","unusual":"необычное","impossible":"невыполнимо","possible":"осуществимо","unimportant":"не имеет важности","optional":"не обязательно","useless":"не приносит пользы","careless":"невнимателен","calm":"не тревожится","bored":"испытывает скуку","interested":"проявляет интерес","interesting":"вызывает интерес","hot":"высокая температура","cold":"низкая температура","difficult":"требует усилий","light":"малый вес","low":"низкий уровень","high":"высокий уровень","dry":"не намокло","ugly":"некрасивый вид","unfriendly":"недружелюбен","unkind":"недобр","boring":"вызывает скуку","ordinary":"обычное","invalid":"не действует","foreign":"из другого места","private":"не для общего доступа","unsure":"не уверен","closed":"закрыто","open":"открыто","busy":"занят делами","late":"поздно","early":"рано"};
 const adjectiveReviews={
  "L-H01-010": {
   "word": "clean",
@@ -13,7 +13,8 @@ const adjectiveReviews={
    "кухня: тарелка вымыта, остатков еды нет",
    "гостиница: стекло окна без грязи"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется отсутствие грязи, не действие уборки."
  },
  "L-H01-011": {
   "word": "dirty",
@@ -51,7 +52,8 @@ const adjectiveReviews={
    "автобус: место никем не занято, цена не обсуждается",
    "гостиница: комната не занята, цена не обсуждается"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется занятость конкретного места, не его цена."
  },
  "L-H01-014": {
   "word": "free",
@@ -64,7 +66,8 @@ const adjectiveReviews={
    "музей: вход стоит ноль, занятость не обсуждается",
    "кафе: вода без оплаты, занятость не обсуждается"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется отсутствие платы, не занятость места."
  },
  "L-H01-015": {
   "word": "full",
@@ -118,7 +121,7 @@ const adjectiveReviews={
   "alternatives": [],
   "scenes": [
    "кафе: хлеб испечён сегодня",
-   "рынок: овощи только что собрали",
+   "рынок: один огурец только что сорвали",
    "кафе: сок приготовлен только что"
   ],
   "person": false
@@ -148,7 +151,8 @@ const adjectiveReviews={
    "учебная карточка: собеседник сообщает о хорошем самочувствии",
    "учебная карточка: Макс здоров, чувствует себя хорошо"
   ],
-  "person": true
+  "person": true,
+  "sense": "Проверяется самочувствие человека, не качество выполнения действия."
  },
  "L-M01-014": {
   "word": "sick",
@@ -238,7 +242,7 @@ const adjectiveReviews={
  },
  "L-E03-011": {
   "word": "allergic",
-  "wrong": "non-allergic",
+  "wrong": "not allergic",
   "alternatives": [],
   "scenes": [
    "учебное меню: говорящий имеет аллергию",
@@ -271,7 +275,8 @@ const adjectiveReviews={
    "кафе: в счёте правильная сумма",
    "ресторан: принесли именно заказанное блюдо"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется правильность, не направление движения."
  },
  "L-S01-001": {
   "word": "red",
@@ -379,7 +384,7 @@ const adjectiveReviews={
   "wrong": "long",
   "alternatives": [],
   "scenes": [
-   "магазин: шорты выше колена",
+   "магазин: пара шорт выше колена",
    "магазин: короткий рукав",
    "дом: верёвка малой длины"
   ],
@@ -459,7 +464,8 @@ const adjectiveReviews={
    "встреча: у собеседника нет времени из-за дел",
    "работа: Макс занят разговором"
   ],
-  "person": true
+  "person": true,
+  "sense": "Проверяется занятость человека делами."
  },
  "L-K08-016": {
   "word": "new",
@@ -564,7 +570,7 @@ const adjectiveReviews={
   "scenes": [
    "дом: кресло, в котором удобно сидеть",
    "гостиница: удобная кровать",
-   "магазин: удобная обувь"
+   "магазин: один ботинок удобно сидит на ноге"
   ],
   "person": false
  },
@@ -574,7 +580,7 @@ const adjectiveReviews={
   "alternatives": [],
   "scenes": [
    "дом: стул, на котором неудобно сидеть",
-   "магазин: неудобная обувь",
+   "магазин: один ботинок неудобно сидит на ноге",
    "гостиница: неудобная кровать"
   ],
   "person": false
@@ -767,7 +773,8 @@ const adjectiveReviews={
    "гостиница: холодная комната",
    "город: холодная погода"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется низкая температура, не заболевание."
  },
  "L-Z02-004": {
   "word": "warm",
@@ -842,7 +849,7 @@ const adjectiveReviews={
   "wrong": "dry",
   "alternatives": [],
   "scenes": [
-   "прогулка: одежда намокла",
+   "прогулка: куртка намокла",
    "город: мокрая дорога",
    "гостиница: мокрое полотенце"
   ],
@@ -884,7 +891,8 @@ const adjectiveReviews={
    "дом: добрый сосед",
    "учёба: добрая учительница"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется доброжелательное качество человека, не разновидность чего-либо."
  },
  "L-U04-011": {
   "word": "great",
@@ -1012,7 +1020,8 @@ const adjectiveReviews={
    "дом: дверь в открытом состоянии",
    "гостиница: окно открыто"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется открытое состояние, не действие открытия."
  },
  "L-U06-008": {
   "word": "closed",
@@ -1038,7 +1047,8 @@ const adjectiveReviews={
    "встреча: собеседник не занят вечером",
    "встреча: Макс имеет время для встречи"
   ],
-  "person": true
+  "person": true,
+  "sense": "Проверяется свободное время человека, не стоимость услуги."
  },
  "L-U06-018": {
   "word": "busy",
@@ -1051,7 +1061,8 @@ const adjectiveReviews={
    "поездка: оживлённый вокзал",
    "кафе: многолюдное кафе"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется многолюдность места, а не занятость человека."
  },
  "L-U06-019": {
   "word": "early",
@@ -1062,7 +1073,8 @@ const adjectiveReviews={
    "встреча: встреча назначена на раннее время",
    "вокзал: поезд отправляется рано"
   ],
-  "person": false
+  "person": false,
+  "sense": "Проверяется раннее время события."
  },
  "L-U06-020": {
   "word": "late",
@@ -1413,7 +1425,7 @@ export function makePriorityLexicalReference(source,map,route,model){
    const mod=frames[i],other=frames[(i+1)%3],c=s.contexts[i],productive=['S','W'].includes(ch),expected=mod.prefix+' '+r.word;
    const dependencies=[{id:mod.subject,modality:ch,form:mod.form},{id:'L-A01-007',modality:ch,form:mod.be},...(productive?[grammarDep(mod.grammar,ch),grammarDep('G21.pred',ch),...(key==='L-K13-036'||key==='L-U04-015'?[grammarDep('G21.ed',ch)]:key==='L-K13-037'||key==='L-U04-014'?[grammarDep('G21.ing',ch)]:[])]:[])];
    const chapter=Math.max(l.chapter,s.chapter,...dependencies.map(d=>(L.get(d.id)??M.get(d.id)).chapter));
-   const fact=r.scenes[i].split(': ')[1],contrast='противоположное качество: '+r.wrong;
+   const fact=r.scenes[i].split(': ')[1];
    // Contrast is authored in Russian below, not exposed as English answer material.
    const opposite=adjectiveContrasts[r.wrong];if(!opposite)throw Error('missing contrast '+key);
    const contrastFact=opposite;
@@ -1421,7 +1433,7 @@ export function makePriorityLexicalReference(source,map,route,model){
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
    const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((v,j)=>({...v,id:'option-'+(j+1)}));
    const choiceId=choices.find(v=>v.owner===mod.owner&&v.item===fact).id;
-   const visible={scene:r.scenes[i].split(':')[0],role:r.person?'Говорящий, собеседник и Макс сверяют карточки состояния.':'Герой сверяет выделенный, ближний и дальний предметы.',prompt:productive?'Опиши качество или состояние указанного референта коротким английским предложением.':'Выбери карточку, соответствующую референту и качеству.',...(productive?{card:{owner:mod.owner,item:fact}}:{choices,...(ch==='R'?{reading:expected}:{})})};
+   const visible={scene:r.scenes[i].split(':')[0],role:(r.person?'Говорящий, собеседник и Макс сверяют карточки состояния.':'Герой сверяет выделенный, ближний и дальний предметы.')+(r.sense?' '+r.sense:''),prompt:productive?'Опиши качество или состояние указанного референта коротким английским предложением.':'Выбери карточку, соответствующую референту и качеству.',...(productive?{card:{owner:mod.owner,item:fact}}:{choices,...(ch==='R'?{reading:expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
    const contracted=mod.prefix==='I am'?"I'm":mod.prefix==='you are'?"you're":mod.prefix==='he is'?"he's":mod.prefix==='it is'?"it's":mod.prefix==='that is'?"that's":null;
    tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible,evaluator:{expected,accepted:[expected,...(contracted?[contracted+' '+r.word]:[])],meaningAlternatives:r.alternatives.map(x=>mod.prefix+' '+x),wrong:[other.prefix+' '+r.word,mod.prefix+' '+r.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?expected:null,stimulusId:id+':stimulus'},checkpoint:null});

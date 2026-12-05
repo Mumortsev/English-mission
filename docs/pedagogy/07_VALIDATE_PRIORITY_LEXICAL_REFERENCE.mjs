@@ -26,7 +26,7 @@ check('exact existing 350 lexical keys, 1400 channel obligations and 1050 shared
  }
  // Distinct lexical senses of identical spellings retain different source keys and facts.
  for(const keys of [['L-H01-013','L-H01-014','L-U06-013'],['L-K08-015','L-U06-018']]){
-  const ts=bank.tasks.filter(x=>keys.includes(x.target.id));assert.equal(ts.length,keys.length*12);assert.equal(new Set(ts.map(x=>x.factKey)).size,keys.length*3);
+  const ts=bank.tasks.filter(x=>keys.includes(x.target.id));assert.equal(ts.length,keys.length*12);assert.equal(new Set(ts.map(x=>x.factKey)).size,keys.length*3);assert.equal(new Set(keys.map(k=>ts.find(x=>x.target.id===k).visible.role)).size,keys.length);
  }
  assert.equal(groups.size,1400);for(const a of groups.values()){assert.equal(a.length,3);assert.equal(new Set(a.map(t=>t.factKey)).size,3);assert.equal(new Set(a.map(t=>t.contextKey)).size,3);assert.equal(new Set(a.map(t=>t.evaluator.expected)).size,3);assert.equal(a[2].phase,'review');assert(a[2].chapter>=Math.max(a[0].chapter,a[1].chapter));if(a[0].visible.choices)assert.equal(new Set(a.map(t=>t.evaluator.choiceId)).size,3);}
 });
