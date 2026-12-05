@@ -6,7 +6,7 @@ function buildStage07(d){
  const c=d["06_ADAPTIVE_CONTRACT.json"],g=d["02_GRAMMAR_GRAPH.json"],lex=d["03_LEXICAL_MAP.json"],bind=d["03_MICRO_LEXICAL_BINDINGS.json"],portfolio=d["04_SITUATION_PORTFOLIO.json"],ph=d["05_PHONOLOGY_MAP.json"],overlay=d["A09_DESIGN_AMENDMENTS.json"];
  const paths=[...["01","02","03","04"].flatMap(n=>d["04_PATH_CONTRACTS_"+n+".json"].paths),...d["04_OUTCOME_AND_SKILL_PROBES_V2.json"].paths];
  const chapters=[
- [0,"R","Билет в один конец","Герой решает переехать, выбирает билет, проверяет бронь и начинает сборы."],
+ [0,"R","Билет в новую жизнь","Герой решает переехать, выбирает билет, проверяет бронь и начинает сборы."],
  [1,"R","Последние приготовления","Телефон, цифры, профиль и подготовка к путешествию."],
  [2,"A1","День вылета","Чемодан, регистрация, посадка, багаж."],
  [3,"A1","Первые улицы","Такси от аэропорта, адрес и оплата."],
