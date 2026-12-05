@@ -1,4 +1,4 @@
-name: Pedagogy 07 allocation
+name: Pedagogy 07 candidate verification
 on:
   push:
     paths:
@@ -9,6 +9,11 @@ on:
       - 'docs/pedagogy/**'
       - '.github/workflows/pedagogy-07.yml'
   workflow_dispatch:
+    inputs:
+      require_accepted:
+        description: 'Require final Stage 07 acceptance (currently blocked)'
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -28,3 +33,14 @@ jobs:
       - run: node docs/pedagogy/07_ACCEPTANCE_GATE.mjs
       - run: node docs/pedagogy/07_VALIDATE_DRAFTS.mjs
       - run: node docs/pedagogy/07_VALIDATE_GRAMMAR_READINESS.mjs
+      - run: node docs/pedagogy/07_VALIDATE_VARIANT_SCOPE.mjs
+      - run: node docs/pedagogy/07_VALIDATE_FORM_CHANNEL_TRACE.mjs
+      - run: node docs/pedagogy/07_VALIDATE_HEADWORD_COVERAGE.mjs
+      - run: node docs/pedagogy/07_VALIDATE_CURRENT_INVENTORY.mjs
+      - name: Record acceptance boundary
+        run: |
+          echo '## Stage 07 candidate verification' >> "$GITHUB_STEP_SUMMARY"
+          echo 'A successful candidate verification run is not final acceptance. The independent bank and strict acceptance gate are separate.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Require strict acceptance
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.require_accepted }}
+        run: node docs/pedagogy/07_VALIDATE_CURRENT_INVENTORY.mjs --require-accepted

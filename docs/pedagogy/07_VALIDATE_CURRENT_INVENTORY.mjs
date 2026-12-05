@@ -32,7 +32,8 @@ function audit(d){
  return {version:"0.15",status:"candidate_inventory_complete_not_accepted",counts:{lexicalKeys:l.rows.length,lexicalContextCues:l.counts.contextCues,headwordChannels:l.counts.headwordChannels,grammarRows:g.counts.rows,grammarLaterRows:g.counts.selectedLaterRows,grammarRepeatedSurfaceRows:g.counts.sourceRowsWithRepeatedSurfaceWithinChannel,lexicalFormChannelPositions:f.counts.positions,lexicalScopeUnresolved:f.counts.positionsByStatus.form_channel_scope_unresolved,skillComponents:c.groups.length,componentCases:cc.length,componentLaterCases:c.groups.flatMap(x=>x.cases.filter(y=>y.readiness.notBeforeChapter>x.chapter)).length,outcomeFamilies:independent.length,outcomeCandidateRuns:old.reduce((s,x)=>s+x.fullCandidates,0)+oc.length,newOutcomeEvents:ev.length,newOutcomeRequiredPairs:oc.reduce((s,x)=>s+x.requiredPairs.length,0),outcomeCasesWithReferenceRepeats:o.counts.referenceRepeatCases,approvedIndependentContracts:0,diagnosticAxes:a.diagnostics.length,phonologyTargets:m.phonology.length},checks,blockers:[{id:"B07-01",status:"open",reason:"Exact surface dependencies, fresh facts, semantic alternatives, and 151 later grammar candidates require review."},{id:"B07-02",status:"open",reason:"2991 headword cues are not executable independent tasks; 2947 form-channel scope decisions remain unresolved."},{id:"B07-03",status:"open",reason:"339 component candidates require semantic review, exact modality selection and 129 later-candidate dispositions."},{id:"B07-04",status:"open",reason:"All 32 independent outcome families have candidates; exact dependencies, fresh facts, alternatives and actual behavior remain unapproved."},{id:"B07-05",status:"open",reason:"Diagnostic and phonology probes require route-specific authoring and review."},{id:"B07-06",status:"open",reason:"No new case registry activation or actual adaptive replay acceptance."},{id:"B07-07",status:"open",reason:"Structural checks do not substitute for final independent semantic and pedagogical acceptance."}],stageAccepted:false};
 }
 let report=audit(d);const negative=[];
-function mutate(name,fn){const x=JSON.parse(JSON.stringify(d));fn(x);try{audit(x);throw Error("accepted mutation: "+name)}catch(e){if(e.message.startsWith("accepted mutation"))throw e;negative.push({id:name,rejectedBy:e.message})}}
+const expectedRejections={missing_outcome:"three_new_contexts_per_family",incorrect_slot:"outcome_required_pairs",leaked_answer:"no_productive_model_in_visible_fields",missing_component:"component_inventory",wrong_component_mode:"component_samples",early_retention:"component_samples",false_approval:"outcome_no_false_approval",missing_lexical_key:"lexical_headword_coverage"};
+function mutate(name,fn){const x=JSON.parse(JSON.stringify(d));fn(x);let rejection;try{audit(x)}catch(e){rejection=e.message}if(rejection!==expectedRejections[name])throw Error("unexpected mutation result: "+name+" expected "+expectedRejections[name]+" got "+rejection);negative.push({id:name,rejectedBy:rejection})}
 mutate("missing_outcome",x=>x[files[0]].cases.pop());
 mutate("incorrect_slot",x=>x[files[0]].cases[0].events[0].evaluatorOnly.observations[0].slot="wrong");
 mutate("leaked_answer",x=>x[files[0]].cases[0].events[0].visible.model="answer");
@@ -42,5 +43,9 @@ mutate("early_retention",x=>x[files[1]].groups[0].cases[2].execution.minimumHour
 mutate("false_approval",x=>x[files[0]].cases[0].review.approved=true);
 mutate("missing_lexical_key",x=>x[files[4]].rows.pop());
 report.negativeChecks=negative;
-console.log(JSON.stringify(report,null,2));
+const snapshot=path.join(dir,"07_CURRENT_INVENTORY_AUDIT.json");
+const output=JSON.stringify(report,null,2)+"\n";
+if(process.argv.includes("--write"))fs.writeFileSync(snapshot,output);
+else if(JSON.stringify(JSON.parse(fs.readFileSync(snapshot,"utf8")))!==JSON.stringify(report))throw Error("07 current inventory audit stale");
+console.log(output);
 if(process.argv.includes('--require-accepted')&&!report.stageAccepted)process.exitCode=1;

@@ -4,7 +4,8 @@
   "policy": {
     "diagnostics": "Maximum 3 per axis, stop/advance by 06 thresholds; D08 only if D02,D03,D04,D06 exact baseline; unavailable channel = unverified/skip; no mastery credit. Exact dependencies and choice sets must be reviewed before deployment.",
     "phonology": "Role/prompt learner-visible; targetForm and blindListenerKey evaluator-only; no accent penalty; no recording/reviewer = unverified; separate segment/form and meaning. Calibration and fresh retention samples remain open.",
-    "privacy": "All data fictional. No production ASR or audio claimed."
+    "privacy": "All data fictional. No production ASR or audio claimed.",
+    "reviewBoundary": "Уточнённые подсказки, полные реплики и ключи остаются кандидатами; выбор картинок и разметка каналов требуют исполняемого контракта, проверка W при копировании не переносится на самостоятельное письмо. Не засчитывать целевой грамматический маркер автоматически за смысловой эквивалент."
   },
   "axes": [
     {
@@ -31,9 +32,9 @@
           "id": "DG07-D01-2",
           "factId": "DGFACT-D01-2",
           "modality": "W",
-          "prompt": "Введи имя с пропуска, не исправляя написание.",
+          "prompt": "Перепиши имя с бейджа точно, сохранив порядок букв. Это проверка копирования, а не самостоятельного написания.",
           "stimulus": "LINA",
-          "hiddenKey": "LINA",
+          "hiddenKey": "LINA; только точность копирования, без зачёта самостоятельного W",
           "credit": "baseline_only",
           "authorValidated": false
         },
@@ -63,7 +64,7 @@
           "id": "DG07-D02-1",
           "factId": "DGFACT-D02-1",
           "modality": "R",
-          "prompt": "Выбери картинку, соответствующую надписи.",
+          "prompt": "Выбери картинку, соответствующую надписи: билет, паспорт или ключ.",
           "stimulus": "ticket",
           "hiddenKey": "ticket (билет), а не паспорт или ключ",
           "credit": "baseline_only",
@@ -73,7 +74,7 @@
           "id": "DG07-D02-2",
           "factId": "DGFACT-D02-2",
           "modality": "R",
-          "prompt": "Выбери картинку, соответствующую надписи.",
+          "prompt": "Выбери картинку, соответствующую надписи: билет, телефон или сумка.",
           "stimulus": "bag",
           "hiddenKey": "bag (сумка), а не билет или телефон",
           "credit": "baseline_only",
@@ -83,7 +84,7 @@
           "id": "DG07-D02-3",
           "factId": "DGFACT-D02-3",
           "modality": "R",
-          "prompt": "Найди поле, соответствующее ярлыку.",
+          "prompt": "Выбери подходящее поле: дата, город или имя.",
           "stimulus": "city",
           "hiddenKey": "поле города, а не даты или имени",
           "credit": "baseline_only",
@@ -147,9 +148,9 @@
           "id": "DG07-D04-1",
           "factId": "DGFACT-D04-1",
           "modality": "W",
-          "prompt": "По карточке напиши, что сумка твоя.",
+          "prompt": "По карточке напиши полное предложение, что сумка твоя.",
           "stimulus": "Изображение собственной сумки, без английского образца.",
-          "hiddenKey": "my bag / This is my bag",
+          "hiddenKey": "This is my bag / It is my bag / The bag is mine — смысл верен; отдельно фиксировать my + noun; фрагмент my bag не подтверждает полное предложение.",
           "credit": "baseline_only",
           "authorValidated": false
         },
@@ -157,9 +158,9 @@
           "id": "DG07-D04-2",
           "factId": "DGFACT-D04-2",
           "modality": "W",
-          "prompt": "Напиши, что билет принадлежит мужчине.",
+          "prompt": "Напиши полное предложение, что билет принадлежит мужчине.",
           "stimulus": "Изображение мужчины с билетом.",
-          "hiddenKey": "his ticket / It is his ticket",
+          "hiddenKey": "It is his ticket / This is his ticket / The ticket is his — смысл верен; his + noun отдельно; фрагмент his ticket не подтверждает полное предложение.",
           "credit": "baseline_only",
           "authorValidated": false
         },
@@ -192,7 +193,7 @@
           "modality": "S",
           "prompt": "Представься по карточке.",
           "stimulus": "Имя Luca, английского образца нет.",
-          "hiddenKey": "Luca; самостоятельная реплика представления",
+          "hiddenKey": "I'm Luca / My name is Luca или смысловой эквивалент с самостоятельной фразой; одиночное Luca — только частичное свидетельство, не полная продукция.",
           "credit": "baseline_only",
           "authorValidated": false
         },
@@ -202,7 +203,7 @@
           "modality": "S",
           "prompt": "Скажи, что тебе нужен билет.",
           "stimulus": "Изображение билета и потребности.",
-          "hiddenKey": "ticket request",
+          "hiddenKey": "I need a ticket / I'd like a ticket / Can I have a ticket? либо иной понятный самостоятельный запрос билета; одно ticket — частично.",
           "credit": "baseline_only",
           "authorValidated": false
         },
@@ -212,7 +213,7 @@
           "modality": "S",
           "prompt": "Назови, где живёшь по роли.",
           "stimulus": "Герой живёт в York.",
-          "hiddenKey": "York; личный факт",
+          "hiddenKey": "I live in York / I am living in York либо смысловой эквивалент; одиночное York — факт без подтверждения самостоятельной фразы.",
           "credit": "baseline_only",
           "authorValidated": false
         }
@@ -275,7 +276,7 @@
           "factId": "DGFACT-D07-1",
           "modality": "R",
           "prompt": "Найди время отправления.",
-          "stimulus": "York / 10:20 / Gate 3",
+          "stimulus": "Destination: York / Departure: 10:20 / Gate: 3",
           "hiddenKey": "10:20",
           "credit": "baseline_only",
           "authorValidated": false
@@ -295,7 +296,7 @@
           "factId": "DGFACT-D07-3",
           "modality": "R",
           "prompt": "Найди пункт назначения.",
-          "stimulus": "Bath / 8:10 / Gate 5",
+          "stimulus": "Destination: Bath / Departure: 8:10 / Gate: 5",
           "hiddenKey": "Bath",
           "credit": "baseline_only",
           "authorValidated": false
@@ -339,8 +340,8 @@
           "factId": "DGFACT-D08-3",
           "modality": "W",
           "prompt": "Напиши короткое сообщение по карточке.",
-          "stimulus": "Встреча в кафе отменена, предложи завтра в 5.",
-          "hiddenKey": "отмена; завтра 17:00; новое предложение",
+          "stimulus": "Встреча в кафе отменена, предложи завтра в 17:00.",
+          "hiddenKey": "отмена; завтра 17:00 (5 pm); новое предложение; не требовать конкретной грамматической формулы при сохранённом смысле",
           "credit": "baseline_only",
           "authorValidated": false
         }
@@ -671,9 +672,9 @@
       "id": "PG07-P-WEAK-FORMS",
       "targetId": "P-WEAK-FORMS",
       "band": "A1",
-      "prompt": "Изображение ключа; попроси его, не показывать английский текст.",
-      "targetForm": "key",
-      "blindListenerKey": "ключ",
+      "prompt": "Изображение ключа и стойки выдачи; вежливо попроси ключ целой фразой. Английский образец не показывать.",
+      "targetForm": "Can I have a key?",
+      "blindListenerKey": "просьба дать ключ; наблюдать связность и безударные служебные слова can/a отдельно, не штрафовать понятную полную форму или другой естественный запрос",
       "sourceExamples": [
         {
           "lexicalId": "L-A08-003",
