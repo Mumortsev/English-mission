@@ -43,27 +43,30 @@ export function makePluralBank(data,campaign,model,route,trainingSurfaces=[]){
   const p=f.numberTask;if(!p)continue;
   const prefix='PL07-'+e.key+'-'+p.plural.replaceAll(' ','_'),g=groupScenes[e.key.split('-')[1]];
   if(!g)throw Error('missing source scene group '+e.key);
-  const isMoney=p.rule==='money_value'||p.rule==='individual_coins';
-  // "quarter" in time expressions needs a construction-specific review; do not
-  // misread "our quarters" as a quarter-hour, or grant candidate evidence.
-  const held=e.key==='L-C03-002';
+  const isMoney=p.rule==='money_value'||p.rule==='individual_coins',isQuarter=e.key==='L-C03-002',explicitQuantity=isMoney||isQuarter;
+  // A quarter-hour is assessed only inside an explicit hourly schedule partition.
+  // Never confuse it with lodging, a coin, or a fraction of another unit.
   for(const ch of p.channels){
    const rec=ch==='R'||ch==='L',channel=byChannel[ch],usedCounts=new Set();
    for(let i=0;i<3;i++){
     const [mod,modKey]=mods[i];
-    let n=countSeeds[ch][i];
-    for(let k=0;k<9&&(usedCounts.has(n)||trained.has(norm(nums[n]+' '+p.plural)));k++)n=2+(n-1)%9;
-    if(usedCounts.has(n)||trained.has(norm(nums[n]+' '+p.plural)))throw Error('no fresh quantity '+prefix);
+    let n=isQuarter?2+i:countSeeds[ch][i];
+    for(let k=0;k<9&&!isQuarter&&(usedCounts.has(n)||trained.has(norm(nums[n]+' '+p.plural)));k++)n=2+(n-1)%9;
+    if(usedCounts.has(n)||(!isQuarter&&trained.has(norm(nums[n]+' '+p.plural))))throw Error('no fresh quantity '+prefix);
     usedCounts.add(n);
-    const deps=[lx(e.key,p.singular,ch),...(rec&&!isMoney?[lx(modKey,mod,ch)]:[lx(numKey(n),nums[n],ch)]),...(!rec?p.grammar.map(id=>dep(id==='G16.y'&&ch==='S'?'G16.s':id,ch)):[])];
+    const deps=[lx(e.key,p.singular,ch),...(rec&&!explicitQuantity?[lx(modKey,mod,ch)]:[lx(numKey(n),nums[n],ch)]),...(isQuarter?[lx('L-R02-005','of',ch),lx('L-A02-006','an',ch),lx('L-A04-011','hour',ch),...(!rec?[dep('G07.an',ch)]:[])]:[]),...(!rec?p.grammar.map(id=>dep(id==='G16.y'&&ch==='S'?'G16.s':id,ch)):[])];
     const chapter=Math.max(p.chapter,g[0],...deps.map(d=>lex.get(d.id)?.chapter??micro.get(d.id)?.chapter??0));
     const checkpoint=route?.chapters[chapter]?.episodes.at(-1)?.id??null;
     const people=channel.people;
     // The groups name actual distinct referents in each source context. The Russian
     // category cue supplies sense, not the grammatical number or selected owner.
-    const expected=rec&&!isMoney?mod+' '+p.plural:nums[n]+' '+p.plural;
-    if(!held&&trained.has(norm(expected)))throw Error('repeated teaching stimulus '+prefix+' '+ch);
-    const amount=p.rule==='money_value',other=(i+1)%3,baseChoices=isMoney?[
+    const expected=isQuarter?nums[n]+' quarters of an hour':rec&&!isMoney?mod+' '+p.plural:nums[n]+' '+p.plural;
+    if(trained.has(norm(expected)))throw Error('repeated teaching stimulus '+prefix+' '+ch);
+    const amount=p.rule==='money_value',other=(i+1)%3,baseChoices=isQuarter?[
+     {fact:'correct',label:n*15+' минут ('+n+' равных 15-минутных частей часа).'},
+     {fact:'wrong_unit',label:n+' полных часа.'},
+     {fact:'wrong_number',label:(n===4?3:4)*15+' минут (другое число частей часа).'}
+    ]:isMoney?[
      {fact:'correct',label:amount?'Денежная сумма '+n+' пенсов (количество монет неизвестно).':'Ровно '+n+' отдельных монет по одному пенсу.'},
      {fact:'wrong_kind',label:amount?'Ровно '+n+' отдельных монет по одному пенсу.':'Денежная сумма '+n+' пенсов (количество монет неизвестно).'},
      {fact:'wrong_number',label:amount?'Денежная сумма '+(n===10?9:n+1)+' пенсов.':'Ровно '+(n===10?9:n+1)+' отдельных монет по одному пенсу.'}
@@ -76,19 +79,19 @@ export function makePluralBank(data,campaign,model,route,trainingSurfaces=[]){
     const choices=baseChoices.map((_,j)=>({...baseChoices[(j+shift)%3],id:'opt'+j}));
     const choiceId=choices.find(c=>c.fact==='correct').id;
     const visibleChoices=choices.map(({fact,...c})=>c);
-    const cue=neutralCue(e,p);
-    const prompt=rec?(isMoney?'Определи, какая именно запись соответствует услышанной или прочитанной фразе.':'Сотрудник обозначил запись одной из групп. Выбери группу и различи одну и несколько единиц. Не требуется определять точное число.'):isMoney?(amount?'Назови сумму в британских пенсах, не число монет.':'Назови точное количество отдельных монет по одному пенсу.'):'Назови точное количество и категорию по карточке на английском, числительным и существительным во множественном числе.';
+    const cue=isQuarter?'Один час разделён на четыре равные части по 15 минут.':neutralCue(e,p);
+    const prompt=isQuarter?(rec?'Определи длительность выделенных частей часа по английской фразе.':'Назови число выделенных четвертей именно одного часа, используя числительное и существительное во множественном числе в выражении длительности.') :rec?(isMoney?'Определи, какая именно запись соответствует услышанной или прочитанной фразе.':'Сотрудник обозначил запись одной из групп. Выбери группу и различи одну и несколько единиц. Не требуется определять точное число.'):isMoney?(amount?'Назови сумму в британских пенсах, не число монет.':'Назови точное количество отдельных монет по одному пенсу.'):'Назови точное количество и категорию по карточке на английском, числительным и существительным во множественном числе.';
     const id=prefix+'-'+ch+'-'+(i+1),countText=nums[n],phase=i===2?'review':'independent';
-    const accepted=[expected,...(rec?[]:[String(n)+' '+p.plural,...p.typedVariants.flatMap(v=>[countText+' '+v,String(n)+' '+v])])];
-    const alternatives=rec?[]:[...(isMoney?[]:[countText+' '+p.singular,String(n)+' '+p.singular]),...p.alternatives.flatMap(v=>[countText+' '+v,String(n)+' '+v]),...(p.rule==='count_servings'?[countText+' cups of '+p.singular]:[])];
-    const wrong=rec?[]:[...nums.slice(2).filter(v=>v!==countText).map(v=>v+' '+p.plural),...nums.slice(2).map((_,j)=>j+2).filter(v=>v!==n).map(v=>String(v)+' '+p.plural),...(isMoney?[countText+' '+(amount?'pennies':'pence'),String(n)+' '+(amount?'pennies':'pence')]:[]),p.singular];
+    const accepted=isQuarter?[expected,...(rec?[]:[String(n)+' quarters of an hour'])]:[expected,...(rec?[]:[String(n)+' '+p.plural,...p.typedVariants.flatMap(v=>[countText+' '+v,String(n)+' '+v])])];
+    const alternatives=rec?[]:isQuarter?[n===2?'half an hour':n===3?'forty-five minutes':'an hour',String(n*15)+' minutes',countText+' quarter of an hour']:[...(isMoney?[]:[countText+' '+p.singular,String(n)+' '+p.singular]),...p.alternatives.flatMap(v=>[countText+' '+v,String(n)+' '+v]),...(p.rule==='count_servings'?[countText+' cups of '+p.singular]:[])];
+    const wrong=rec?[]:isQuarter?[countText+' hours',nums[n===4?3:4]+' quarters of an hour','one quarter of an hour']:[...nums.slice(2).filter(v=>v!==countText).map(v=>v+' '+p.plural),...nums.slice(2).map((_,j)=>j+2).filter(v=>v!==n).map(v=>String(v)+' '+p.plural),...(isMoney?[countText+' '+(amount?'pennies':'pence'),String(n)+' '+(amount?'pennies':'pence')]:[]),p.singular];
     const visible={setting:g[1]+' / '+channel.setting[i],meaningScope:!rec&&isMoney?p.cue:cue,prompt,
-     ...(rec?{groups:isMoney?null:people,choices:visibleChoices,reading:ch==='R'?expected:null}:{quantity:n,record:people[i]})};
+     ...(rec?{groups:explicitQuantity?null:people,choices:visibleChoices,reading:ch==='R'?expected:null}:{quantity:n,record:people[i],...(isQuarter?{allocatedMinutes:n*15}: {})})};
     tasks.push({id,target:{id:e.key,modality:ch,form:p.plural},band:campaign.chapters[chapter].band,scope:p.scope,chapter,checkpoint,phase,channels:[ch],dependencies:deps,
      sourceContextKey:prefix+'-CTX-'+(i+1),sourceFactKey:prefix+'-FACT-'+(i+1),contextKey:prefix+'-CTX-'+ch+'-'+(i+1),factKey:prefix+'-FACT-'+ch+'-'+(i+1),
-     minimumHoursAfterIndependent:i===2?24:0,visible,evaluator:{exactForm:p.plural,expected,meaning:p.meaning,acceptedTypedForms:accepted,alternatives,rejected:wrong,choiceId:rec?choiceId:null,fact:{group:people[i],quantity:rec&&!isMoney?'multiple':n,meaning:p.meaning,rule:p.rule}},
+     minimumHoursAfterIndependent:i===2?24:0,visible,evaluator:{exactForm:p.plural,expected,meaning:p.meaning,acceptedTypedForms:accepted,alternatives,rejected:wrong,choiceId:rec?choiceId:null,fact:{group:people[i],quantity:rec&&!explicitQuantity?'multiple':n,meaning:p.meaning,rule:p.rule}},
      delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audioScript:ch==='L'?expected:null,stimulusId:id+':stimulus',requireActualObservation:true,requireCalibratedSpeech:ch==='S',hideEvaluator:true},
-     authorValidated:!held,fresh:!held,exactDependenciesComplete:true,reviewScope:'author_reference_only',hold:held?'Quarter-hour construction needs exact contextual authoring; not approved.':null});
+     authorValidated:true,fresh:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',hold:null});
    }
   }
  }
