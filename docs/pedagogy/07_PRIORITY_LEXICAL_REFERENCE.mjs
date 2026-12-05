@@ -3,7 +3,6 @@
 import {DAY} from './06_ADAPTIVE_ENGINE.mjs';
 const norm=s=>typeof s==='string'?s.normalize('NFKC').replace(/’/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,''):null;
 const explicitPhraseReviews={
-
  "L-A01-002": {
   "word": "she",
   "cases": [
@@ -30,7 +29,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "She's ready"
-    ]
+    ],
+    "recognitionScene": "Сравнение состояния Анны и Бена"
    },
    {
     "expected": "She is tired",
@@ -55,7 +55,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "She's tired"
-    ]
+    ],
+    "recognitionScene": "Сравнение состояния мамы и папы"
    },
    {
     "expected": "She is busy",
@@ -80,7 +81,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "She's busy"
-    ]
+    ],
+    "recognitionScene": "Рабочая смена Мии и Макса"
    }
   ]
  },
@@ -110,7 +112,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "They're ready"
-    ]
+    ],
+    "recognitionScene": "Гости перед выездом"
    },
    {
     "expected": "They are busy",
@@ -135,31 +138,37 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "They're busy"
-    ]
+    ],
+    "recognitionScene": "Соседи и говорящий"
    },
    {
-    "expected": "They are here",
-    "meaning": "Они здесь (пассажиры)",
-    "wrong": "We are here",
-    "wrongMeaning": "Мы здесь",
+    "expected": "They are at the station",
+    "meaning": "Они на вокзале (пассажиры)",
+    "wrong": "We are at the station",
+    "wrongMeaning": "Мы на вокзале",
     "lexical": [
      {
       "id": "L-A01-007",
       "form": "are"
      },
-     "L-A01-008"
+     "L-A06-003",
+     "L-A02-007",
+     "L-K07-001"
     ],
     "grammar": [
-     "G05.they"
+     "G05.they",
+     "G15.at",
+     "G18.the"
     ],
-    "scene": "Три других пассажира пришли к месту встречи",
+    "scene": "Три других пассажира пришли на вокзал",
     "extraDistractors": [
-     "Они там",
-     "Мы там"
+     "Они в гостинице",
+     "Мы в гостинице"
     ],
     "accepted": [
-     "They're here"
-    ]
+     "They're at the station"
+    ],
+    "recognitionScene": "Пассажиры на вокзале"
    }
   ]
  },
@@ -189,7 +198,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Вон те предметы — книги",
      "Вот эти предметы — книги"
-    ]
+    ],
+    "recognitionScene": "Сверка предметов на разных расстояниях"
    },
    {
     "expected": "Those are houses",
@@ -214,7 +224,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Вон те здания — гостиницы",
      "Вот эти здания — гостиницы"
-    ]
+    ],
+    "recognitionScene": "Сверка зданий на разных расстояниях"
    },
    {
     "expected": "Those are books",
@@ -239,7 +250,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Вон те предметы — сумки",
      "Вот эти предметы — сумки"
-    ]
+    ],
+    "recognitionScene": "Сверка предметов на полках"
    }
   ]
  },
@@ -247,29 +259,34 @@ const explicitPhraseReviews={
   "word": "not",
   "cases": [
    {
-    "expected": "I am not ready",
-    "meaning": "Я не готов",
-    "wrong": "I am ready",
-    "wrongMeaning": "Я готов",
+    "expected": "She is not ready",
+    "meaning": "Она не готова",
+    "wrong": "She is ready",
+    "wrongMeaning": "Она готова",
     "lexical": [
-     "L-P06-001",
+     "L-A01-002",
      {
       "id": "L-A01-007",
-      "form": "am"
+      "form": "is"
      },
      "L-K08-020"
     ],
     "grammar": [
-     "G10.am",
+     "G10.is",
+     "G04.she",
      "G21.pred"
     ],
-    "scene": "Перед выходом: сборы ещё не закончены",
+    "scene": "Анна перед выходом: сборы ещё не закончены",
     "extraDistractors": [
-     "Я не устал",
-     "Я устал"
+     "Она не устала",
+     "Она устала"
     ],
     "accepted": [
-     "I'm not ready"
+     "She's not ready"
+    ],
+    "recognitionScene": "Сборы перед выходом",
+    "alternatives": [
+     "She isn't ready"
     ]
    },
    {
@@ -297,7 +314,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "I don't have the key"
-    ]
+    ],
+    "recognitionScene": "Проверка вещей у двери"
    },
    {
     "expected": "The car is not here",
@@ -325,7 +343,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "The car isn't here"
-    ]
+    ],
+    "recognitionScene": "Ожидание транспорта"
    }
   ]
  },
@@ -333,22 +352,28 @@ const explicitPhraseReviews={
   "word": "can",
   "cases": [
    {
-    "expected": "I can swim",
-    "meaning": "Я умею плавать",
-    "wrong": "I cannot swim",
-    "wrongMeaning": "Я не умею плавать",
+    "expected": "I can swim in the sea",
+    "meaning": "Я умею плавать в море",
+    "wrong": "I cannot swim in the sea",
+    "wrongMeaning": "Я не умею плавать в море",
     "lexical": [
      "L-P06-001",
-     "L-K09-013"
+     "L-K09-013",
+     "L-A06-001",
+     "L-A02-007",
+     "L-K12-034"
     ],
     "grammar": [
-     "G30.can"
+     "G30.can",
+     "G15.in",
+     "G18.the"
     ],
-    "scene": "Анкета о навыках: плавание",
+    "scene": "Анкета о навыках: плавание в море",
     "extraDistractors": [
-     "Я умею водить",
-     "Я не умею водить"
-    ]
+     "Я умею плавать в бассейне",
+     "Я не умею плавать в бассейне"
+    ],
+    "recognitionScene": "Анкета о спортивных навыках"
    },
    {
     "expected": "I can drive",
@@ -366,7 +391,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Я умею плавать",
      "Я не умею плавать"
-    ]
+    ],
+    "recognitionScene": "Анкета о транспортных навыках"
    },
    {
     "expected": "I can read English",
@@ -388,7 +414,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "I can read in English"
-    ]
+    ],
+    "recognitionScene": "Языковая анкета"
    }
   ]
  },
@@ -414,26 +441,32 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Можно мне открыть дверь?",
      "Можешь открыть окно?"
-    ]
+    ],
+    "recognitionScene": "Разговор у двери"
    },
    {
-    "expected": "Can I sit here?",
-    "meaning": "Можно мне здесь сесть?",
-    "wrong": "Can I sit there?",
-    "wrongMeaning": "Можно мне там сесть?",
+    "expected": "Can I sit on the chair?",
+    "meaning": "Можно мне сесть на стул?",
+    "wrong": "Can you sit on the chair?",
+    "wrongMeaning": "Можешь сесть на стул?",
     "lexical": [
      "L-P06-001",
      "L-U01-001",
-     "L-A01-008"
+     "L-A06-002",
+     "L-A02-007",
+     "L-K04-009"
     ],
     "grammar": [
-     "G31.permission"
+     "G31.permission",
+     "G15.on",
+     "G18.the"
     ],
-    "scene": "Свободный стул рядом",
+    "scene": "Зал ожидания: разрешение занять свободный стул",
     "extraDistractors": [
-     "Можешь здесь сесть?",
-     "Можно мне здесь стоять?"
-    ]
+     "Можно мне сесть на кровать?",
+     "Можешь встать со стула?"
+    ],
+    "recognitionScene": "Разговор в зале ожидания"
    },
    {
     "expected": "Can you help me?",
@@ -459,7 +492,8 @@ const explicitPhraseReviews={
     ],
     "alternatives": [
      "Could you help me?"
-    ]
+    ],
+    "recognitionScene": "Разговор с собеседником"
    }
   ]
  },
@@ -487,7 +521,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "There's a chair"
-    ]
+    ],
+    "recognitionScene": "Осмотр мебели"
    },
    {
     "expected": "There is a key",
@@ -510,7 +545,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "There's a key"
-    ]
+    ],
+    "recognitionScene": "Сверка предметов на стойке"
    },
    {
     "expected": "There is a door",
@@ -533,7 +569,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "There's a door"
-    ]
+    ],
+    "recognitionScene": "Осмотр помещения"
    }
   ]
  },
@@ -541,26 +578,32 @@ const explicitPhraseReviews={
   "word": "there are",
   "cases": [
    {
-    "expected": "There are two chairs",
-    "meaning": "Здесь есть два стула",
-    "wrong": "There are three chairs",
-    "wrongMeaning": "Здесь есть три стула",
+    "expected": "There are two chairs in the room",
+    "meaning": "В комнате есть два стула",
+    "wrong": "There are three chairs in the room",
+    "wrongMeaning": "В комнате есть три стула",
     "lexical": [
      "L-P10-003",
      {
       "id": "L-K04-009",
       "form": "chairs"
-     }
+     },
+     "L-A06-001",
+     "L-A02-007",
+     "L-K04-005"
     ],
     "grammar": [
      "G35.plural",
-     "G16.s"
+     "G16.s",
+     "G15.in",
+     "G18.the"
     ],
     "scene": "Осмотр комнаты: два стула",
     "extraDistractors": [
-     "Здесь есть один стул",
-     "Здесь есть два стола"
-    ]
+     "В комнате есть один стул",
+     "В комнате есть два стола"
+    ],
+    "recognitionScene": "Осмотр мебели"
    },
    {
     "expected": "There are three keys",
@@ -582,7 +625,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Здесь есть один ключ",
      "Здесь есть три билета"
-    ]
+    ],
+    "recognitionScene": "Сверка предметов на стойке"
    },
    {
     "expected": "There are four windows",
@@ -604,7 +648,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Здесь есть одно окно",
      "Здесь есть четыре двери"
-    ]
+    ],
+    "recognitionScene": "Осмотр помещения"
    }
   ]
  },
@@ -630,16 +675,17 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Можно мне немного сахара?",
      "Можно мне немного сока?"
-    ]
+    ],
+    "recognitionScene": "Заказ в кафе"
    },
    {
-    "expected": "Can I have some milk?",
-    "meaning": "Можно мне немного молока?",
-    "wrong": "Can I have some water?",
-    "wrongMeaning": "Можно мне немного воды?",
+    "expected": "Can we have some milk?",
+    "meaning": "Можно нам немного молока?",
+    "wrong": "Can we have some water?",
+    "wrongMeaning": "Можно нам немного воды?",
     "lexical": [
      "L-A08-003",
-     "L-P06-001",
+     "L-A01-005",
      "L-P07-002",
      "L-K05-004"
     ],
@@ -647,11 +693,12 @@ const explicitPhraseReviews={
      "G31.have",
      "G39.request"
     ],
-    "scene": "Завтрак: просьба о молоке",
+    "scene": "Завтрак вдвоём: просьба о молоке",
     "extraDistractors": [
-     "Можно мне немного чая?",
-     "Можно мне немного кофе?"
-    ]
+     "Можно нам немного чая?",
+     "Можно нам немного кофе?"
+    ],
+    "recognitionScene": "Завтрак в кафе"
    },
    {
     "expected": "Can I have some sugar?",
@@ -672,7 +719,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Можно мне немного молока?",
      "Можно мне немного воды?"
-    ]
+    ],
+    "recognitionScene": "Заказ напитка"
    }
   ]
  },
@@ -700,7 +748,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Есть ли вообще сахар?",
      "Воды совсем нет"
-    ]
+    ],
+    "recognitionScene": "Запасы на кухне"
    },
    {
     "expected": "Are there any free seats?",
@@ -729,7 +778,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Есть ли занятые места?",
      "Свободных мест нет"
-    ]
+    ],
+    "recognitionScene": "Зал ожидания"
    },
    {
     "expected": "Is there any sugar?",
@@ -752,7 +802,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Есть ли вообще молоко?",
      "Сахара совсем нет"
-    ]
+    ],
+    "recognitionScene": "Запасы на кухне"
    }
   ]
  },
@@ -783,7 +834,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "I don't have any water"
-    ]
+    ],
+    "recognitionScene": "Сверка запасов"
    },
    {
     "expected": "I do not have any tickets",
@@ -813,7 +865,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "I don't have any tickets"
-    ]
+    ],
+    "recognitionScene": "Сверка вещей перед поездкой"
    },
    {
     "expected": "I do not have any sugar",
@@ -839,7 +892,8 @@ const explicitPhraseReviews={
     ],
     "accepted": [
      "I don't have any sugar"
-    ]
+    ],
+    "recognitionScene": "Сверка запасов"
    }
   ]
  },
@@ -865,28 +919,34 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько сумок?",
      "Сколько стоит билет?"
-    ]
+    ],
+    "recognitionScene": "Разговор у кассы"
    },
    {
-    "expected": "How many apples?",
-    "meaning": "Сколько яблок?",
-    "wrong": "How many bags?",
-    "wrongMeaning": "Сколько сумок?",
+    "expected": "How many apples do you have?",
+    "meaning": "Сколько у вас яблок?",
+    "wrong": "How many bags do you have?",
+    "wrongMeaning": "Сколько у вас сумок?",
     "lexical": [
      {
       "id": "L-K05-015",
       "form": "apples"
-     }
+     },
+     "L-A08-001",
+     "L-P06-002",
+     "L-P07-002"
     ],
     "grammar": [
      "G40.many",
-     "G16.s"
+     "G16.s",
+     "G26.question"
     ],
-    "scene": "Рынок: уточнение числа яблок",
+    "scene": "Рынок: уточнение числа яблок у продавца",
     "extraDistractors": [
-     "Сколько груш?",
+     "Сколько у вас груш?",
      "Сколько стоит яблоко?"
-    ]
+    ],
+    "recognitionScene": "Разговор на рынке"
    },
    {
     "expected": "How many rooms?",
@@ -907,7 +967,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько окон?",
      "Сколько стоит комната?"
-    ]
+    ],
+    "recognitionScene": "Разговор в гостинице"
    }
   ]
  },
@@ -915,21 +976,26 @@ const explicitPhraseReviews={
   "word": "how much",
   "cases": [
    {
-    "expected": "How much water?",
-    "meaning": "Сколько воды (объём)?",
-    "wrong": "How much milk?",
-    "wrongMeaning": "Сколько молока (объём)?",
+    "expected": "How much water do you have?",
+    "meaning": "Сколько у вас воды (объём)?",
+    "wrong": "How much milk do you have?",
+    "wrongMeaning": "Сколько у вас молока (объём)?",
     "lexical": [
-     "L-K05-001"
+     "L-K05-001",
+     "L-A08-001",
+     "L-P06-002",
+     "L-P07-002"
     ],
     "grammar": [
-     "G40.much"
+     "G40.much",
+     "G26.question"
     ],
-    "scene": "Наполнение ёмкости: уточнение объёма воды",
+    "scene": "Запасы: уточнение объёма воды у собеседника",
     "extraDistractors": [
-     "Сколько сахара?",
+     "Сколько у вас сахара?",
      "Сколько стоит вода?"
-    ]
+    ],
+    "recognitionScene": "Заполнение ёмкости"
    },
    {
     "expected": "How much rice?",
@@ -946,7 +1012,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько воды?",
      "Сколько стоит рис?"
-    ]
+    ],
+    "recognitionScene": "Разговор на кухне"
    },
    {
     "expected": "How much milk?",
@@ -963,7 +1030,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько сахара?",
      "Сколько стоит молоко?"
-    ]
+    ],
+    "recognitionScene": "Завтрак"
    }
   ]
  },
@@ -991,7 +1059,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько стоит гостиница?",
      "Сколько поездок?"
-    ]
+    ],
+    "recognitionScene": "Разговор о поездке"
    },
    {
     "expected": "How much is the jacket?",
@@ -1014,7 +1083,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько стоит рубашка?",
      "Сколько курток?"
-    ]
+    ],
+    "recognitionScene": "Разговор в магазине"
    },
    {
     "expected": "How much is the ticket?",
@@ -1037,7 +1107,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Сколько стоит сумка?",
      "Сколько билетов?"
-    ]
+    ],
+    "recognitionScene": "Разговор у кассы"
    }
   ]
  },
@@ -1045,28 +1116,35 @@ const explicitPhraseReviews={
   "word": "one",
   "cases": [
    {
-    "expected": "The blue one",
-    "meaning": "Синий из двух (сумка)",
-    "wrong": "The red one",
-    "wrongMeaning": "Красный из двух (сумка)",
+    "expected": "I want the blue one",
+    "meaning": "Я хочу синюю из двух сумок",
+    "wrong": "I want the red one",
+    "wrongMeaning": "Я хочу красную из двух сумок",
     "lexical": [
+     "L-P06-001",
+     "L-P07-003",
      "L-A02-007",
      "L-S01-002"
     ],
     "grammar": [
      "G69.one",
-     "G21.attr"
+     "G21.attr",
+     "G08.want"
     ],
     "scene": "Выбор одной сумки; не повторять название предмета",
     "extraDistractors": [
-     "Чёрный из двух",
-     "Обе сумки"
+     "Я хочу чёрную из двух сумок",
+     "Я хочу обе сумки"
     ],
-    "accepted": [],
+    "accepted": [
+     "I'd like the blue one"
+    ],
     "alternatives": [
+     "I want the blue bag",
      "The blue bag",
-     "The blue"
-    ]
+     "The blue one"
+    ],
+    "recognitionScene": "Выбор сумки"
    },
    {
     "expected": "The big one",
@@ -1090,7 +1168,8 @@ const explicitPhraseReviews={
     "alternatives": [
      "The big glass",
      "The big"
-    ]
+    ],
+    "recognitionScene": "Выбор стакана"
    },
    {
     "expected": "The long one",
@@ -1114,7 +1193,8 @@ const explicitPhraseReviews={
     "alternatives": [
      "The long jacket",
      "The long"
-    ]
+    ],
+    "recognitionScene": "Выбор куртки"
    }
   ]
  },
@@ -1142,7 +1222,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "The blue bags"
-    ]
+    ],
+    "recognitionScene": "Выбор сумок"
    },
    {
     "expected": "The big ones",
@@ -1165,7 +1246,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "The big cups"
-    ]
+    ],
+    "recognitionScene": "Выбор чашек"
    },
    {
     "expected": "The long ones",
@@ -1188,7 +1270,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "The long socks"
-    ]
+    ],
+    "recognitionScene": "Выбор носков"
    }
   ]
  },
@@ -1218,7 +1301,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some apples"
-    ]
+    ],
+    "recognitionScene": "Рынок"
    },
    {
     "expected": "A few tickets",
@@ -1243,7 +1327,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some tickets"
-    ]
+    ],
+    "recognitionScene": "Касса"
    },
    {
     "expected": "A few chairs",
@@ -1268,7 +1353,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some chairs"
-    ]
+    ],
+    "recognitionScene": "Зал"
    }
   ]
  },
@@ -1294,7 +1380,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some water"
-    ]
+    ],
+    "recognitionScene": "Кухня"
    },
    {
     "expected": "A little milk",
@@ -1315,7 +1402,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some milk"
-    ]
+    ],
+    "recognitionScene": "Завтрак"
    },
    {
     "expected": "A little time",
@@ -1336,7 +1424,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Some time"
-    ]
+    ],
+    "recognitionScene": "Расписание"
    }
   ]
  },
@@ -1358,7 +1447,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Нет багажа",
      "Много пассажиров"
-    ]
+    ],
+    "recognitionScene": "Аэропорт"
    },
    {
     "expected": "A lot of guests",
@@ -1383,7 +1473,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Many guests"
-    ]
+    ],
+    "recognitionScene": "Отель"
    },
    {
     "expected": "A lot of water",
@@ -1404,7 +1495,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Lots of water"
-    ]
+    ],
+    "recognitionScene": "Запасы"
    }
   ]
  },
@@ -1426,7 +1518,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно сахара",
      "Слишком много соли"
-    ]
+    ],
+    "recognitionScene": "Приготовление напитка"
    },
    {
     "expected": "Too much water",
@@ -1443,7 +1536,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно воды",
      "Слишком много молока"
-    ]
+    ],
+    "recognitionScene": "Заполнение ёмкости"
    },
    {
     "expected": "Too much time",
@@ -1460,7 +1554,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно времени",
      "Слишком много денег"
-    ]
+    ],
+    "recognitionScene": "Планирование задачи"
    }
   ]
  },
@@ -1486,7 +1581,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно билетов",
      "Слишком много ключей"
-    ]
+    ],
+    "recognitionScene": "Покупка билетов"
    },
    {
     "expected": "Too many bags",
@@ -1507,7 +1603,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно сумок",
      "Слишком много коробок"
-    ]
+    ],
+    "recognitionScene": "Багаж"
    },
    {
     "expected": "Too many guests",
@@ -1528,7 +1625,8 @@ const explicitPhraseReviews={
     "extraDistractors": [
      "Достаточно гостей",
      "Слишком много стульев"
-    ]
+    ],
+    "recognitionScene": "Зал"
    }
   ]
  },
@@ -1561,7 +1659,8 @@ const explicitPhraseReviews={
      "It is mine",
      "It's mine"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The phone is mine",
@@ -1589,7 +1688,8 @@ const explicitPhraseReviews={
      "It is mine",
      "It's mine"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The bag is mine",
@@ -1617,7 +1717,8 @@ const explicitPhraseReviews={
      "It is mine",
      "It's mine"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -1650,7 +1751,8 @@ const explicitPhraseReviews={
      "It is yours",
      "It's yours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The ticket is yours",
@@ -1678,7 +1780,8 @@ const explicitPhraseReviews={
      "It is yours",
      "It's yours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The bag is yours",
@@ -1706,7 +1809,8 @@ const explicitPhraseReviews={
      "It is yours",
      "It's yours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -1739,15 +1843,16 @@ const explicitPhraseReviews={
      "It is his",
      "It's his"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
-    "expected": "The phone is his",
-    "meaning": "Телефон — принадлежит ему",
-    "wrong": "The phone is hers",
-    "wrongMeaning": "Телефон — принадлежит ей",
+    "expected": "That phone is his",
+    "meaning": "Тот телефон принадлежит ему",
+    "wrong": "That phone is hers",
+    "wrongMeaning": "Тот телефон принадлежит ей",
     "lexical": [
-     "L-A02-007",
+     "L-A02-002",
      "L-P04-001",
      {
       "id": "L-A01-007",
@@ -1756,18 +1861,19 @@ const explicitPhraseReviews={
     ],
     "grammar": [
      "G68.his",
-     "G18.the"
+     "G06.that"
     ],
-    "scene": "Телефон отца; Алиса уточняет владельца",
+    "scene": "Телефон отца на другом конце стола",
     "extraDistractors": [
-     "Телефон — принадлежит сотруднику гостиницы",
-     "Телефон — не принадлежит никому"
+     "Тот телефон принадлежит сотруднику гостиницы",
+     "Тот телефон не принадлежит никому"
     ],
     "accepted": [
      "It is his",
      "It's his"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The key is his",
@@ -1795,7 +1901,8 @@ const explicitPhraseReviews={
      "It is his",
      "It's his"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -1828,7 +1935,8 @@ const explicitPhraseReviews={
      "It is hers",
      "It's hers"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The phone is hers",
@@ -1856,7 +1964,8 @@ const explicitPhraseReviews={
      "It is hers",
      "It's hers"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The ticket is hers",
@@ -1884,7 +1993,8 @@ const explicitPhraseReviews={
      "It is hers",
      "It's hers"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -1917,7 +2027,8 @@ const explicitPhraseReviews={
      "It is ours",
      "It's ours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The key is ours",
@@ -1945,7 +2056,8 @@ const explicitPhraseReviews={
      "It is ours",
      "It's ours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The car is ours",
@@ -1973,7 +2085,8 @@ const explicitPhraseReviews={
      "It is ours",
      "It's ours"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -2010,7 +2123,8 @@ const explicitPhraseReviews={
      "They are theirs",
      "They're theirs"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The car is theirs",
@@ -2038,7 +2152,8 @@ const explicitPhraseReviews={
      "It is theirs",
      "It's theirs"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    },
    {
     "expected": "The tickets are theirs",
@@ -2070,7 +2185,8 @@ const explicitPhraseReviews={
      "They are theirs",
      "They're theirs"
     ],
-    "alternatives": []
+    "alternatives": [],
+    "recognitionScene": "Сверка принадлежности вещей"
    }
   ]
  },
@@ -2078,25 +2194,29 @@ const explicitPhraseReviews={
   "word": "half past",
   "cases": [
    {
-    "expected": "Half past six",
-    "meaning": "6:30 (половина седьмого)",
-    "wrong": "Half past seven",
-    "wrongMeaning": "7:30 (половина восьмого)",
+    "expected": "At half past six",
+    "meaning": "В 6:30 (в половине седьмого)",
+    "wrong": "At half past seven",
+    "wrongMeaning": "В 7:30 (в половине восьмого)",
     "lexical": [
+     "L-C03-003",
      "L-P10-007"
     ],
     "grammar": [
-     "G42.past"
+     "G42.past",
+     "G42.at"
     ],
-    "scene": "Часы: уточнение времени",
+    "scene": "Расписание: рейс отправляется в 06:30; ответь, во сколько",
     "extraDistractors": [
-     "06:15",
-     "06:45"
+     "В 06:15",
+     "В 06:45"
     ],
     "accepted": [],
     "alternatives": [
-     "Six thirty"
-    ]
+     "At six thirty",
+     "Half past six"
+    ],
+    "recognitionScene": "Расписание"
    },
    {
     "expected": "Half past nine",
@@ -2117,7 +2237,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Nine thirty"
-    ]
+    ],
+    "recognitionScene": "Расписание"
    },
    {
     "expected": "Half past two",
@@ -2138,7 +2259,8 @@ const explicitPhraseReviews={
     "accepted": [],
     "alternatives": [
      "Two thirty"
-    ]
+    ],
+    "recognitionScene": "Расписание"
    }
   ]
  },
@@ -2166,7 +2288,8 @@ const explicitPhraseReviews={
     ],
     "alternatives": [
      "Eight forty-five"
-    ]
+    ],
+    "recognitionScene": "Расписание"
    },
    {
     "expected": "Quarter to eleven",
@@ -2189,30 +2312,35 @@ const explicitPhraseReviews={
     ],
     "alternatives": [
      "Ten forty-five"
-    ]
+    ],
+    "recognitionScene": "Расписание"
    },
    {
-    "expected": "Quarter to six",
-    "meaning": "5:45 (без четверти шесть)",
-    "wrong": "Quarter past six",
-    "wrongMeaning": "6:15 (четверть седьмого)",
+    "expected": "At quarter to six",
+    "meaning": "В 5:45 (без четверти шесть)",
+    "wrong": "At quarter past six",
+    "wrongMeaning": "В 6:15 (в четверть седьмого)",
     "lexical": [
+     "L-C03-003",
      "L-P10-007"
     ],
     "grammar": [
-     "G42.to"
+     "G42.to",
+     "G42.at"
     ],
-    "scene": "Часы: уточнение времени",
+    "scene": "Расписание: поезд отправляется в 05:45; ответь, во сколько",
     "extraDistractors": [
-     "06:45",
-     "05:15"
+     "В 06:45",
+     "В 05:15"
     ],
     "accepted": [
-     "A quarter to six"
+     "At a quarter to six"
     ],
     "alternatives": [
-     "Five forty-five"
-    ]
+     "At five forty-five",
+     "Quarter to six"
+    ],
+    "recognitionScene": "Расписание"
    }
   ]
  },
@@ -15168,7 +15296,7 @@ export function makePriorityLexicalReference(source,map,route,model){
    const shift=(i+key.charCodeAt(key.length-1)+(ch==='L'?1:0))%4;
    const choices=[...raw.slice(shift),...raw.slice(0,shift)].map((item,j)=>({item,id:'option-'+(j+1)}));
    const choiceId=choices.find(v=>v.item===q.meaning).id;
-   const visible={scene:q.scene,role:'Смысловая проверка конкретной лексической единицы в словосочетании.',prompt:productive?'Передай указанный факт коротким английским словосочетанием или репликой.':'Выбери точное значение английского словосочетания.',...(productive?{card:{item:q.meaning}}:{choices,...(ch==='R'?{reading:q.expected}:{})})};
+   const visible={scene:productive?q.scene:q.recognitionScene??q.scene,role:'Смысловая проверка конкретной лексической единицы в словосочетании.',prompt:productive?'Передай указанный факт коротким английским словосочетанием или репликой.':'Выбери точное значение английского словосочетания.',...(productive?{card:{item:q.meaning}}:{choices,...(ch==='R'?{reading:q.expected}:{})})};
    const id='LX07-INDEX-'+key+'-'+ch+'-'+(i+1);
    tasks.push({id,target:{id:key,modality:ch,form:r.word},band:map.chapters[chapter].band,scope:l.scope,chapter,phase:i===2?'review':'independent',channels:[ch],dependencies,contextKey:c.id,factKey:c.factGroup,sourceCue:c.cueRu,minimumHoursAfterIndependent:i===2?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',lexicalTransfer:'explicit_phrase_context',visible,evaluator:{expected:q.expected,accepted:[q.expected,...(q.accepted??[])],meaningAlternatives:q.alternatives??[],wrong:[q.wrong],choiceId,form:r.word,meaning:s.meaningRu},delivery:{mode:ch==='R'?'reading_observation':ch==='L'?'audio_observation':ch==='S'?'recorded_speech':'authored_text',audio:ch==='L'?q.expected:null,stimulusId:id+':stimulus'},checkpoint:null});
   }

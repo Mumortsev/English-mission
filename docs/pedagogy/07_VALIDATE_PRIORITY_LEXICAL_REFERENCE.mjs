@@ -49,6 +49,12 @@ check('explicit contextual contrasts and mixed-channel grammar prerequisite iden
   }
  }
 });
+check('quantity, possession and basic construction recognition scenes do not expose source answers',()=>{
+ const keys=new Set(["L-A01-002","L-A01-006","L-A02-004","L-A02-008","L-A08-002","L-A08-003","L-A08-005","L-A08-006","L-R02-002","L-R02-003","L-R02-004","L-R02-006","L-R02-007","L-R02-008","L-E04-001","L-E04-002","L-E04-003","L-E04-004","L-E04-005","L-E04-006","L-E04-007","L-E04-008","L-E04-009","L-E04-010","L-E04-011","L-E04-012","L-E04-013","L-C03-001","L-U05-026"]);const qs=bank.tasks.filter(t=>keys.has(t.target.id));assert.equal(qs.length,348);
+ for(const q of qs.filter(t=>['R','L'].includes(t.target.modality))){
+  const peer=bank.tasks.find(t=>t.target.id===q.target.id&&t.factKey===q.factKey&&t.target.modality==='W');assert(peer);assert(!('card' in q.visible));assert(q.visible.scene!==peer.visible.scene||q.visible.scene==='Расписание');if(q.target.id==='L-C03-001'||q.target.id==='L-U05-026')assert(!/\d/.test(q.visible.scene));
+ }
+});
 check('calendar names and ordinal positions retain original lexical identity and written capitalization',()=>{
  const calendar=bank.tasks.filter(t=>/^L-C0[12]-/.test(t.target.id)&&t.lexicalTransfer==='explicit_phrase_context');
  assert.equal(new Set(calendar.map(t=>t.target.id)).size,19);
@@ -88,4 +94,4 @@ check('exact owner and object, no answer leaks, actual channel, independent obse
  }
  }
 });
-console.log(JSON.stringify({version:'0.62',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
+console.log(JSON.stringify({version:'0.62.1',checks,referenceCases:bank.tasks.length,headwordObligations:groups.size,reviewedKeys:new Set(bank.tasks.map(t=>t.target.id)).size,distinctSharedFacts:new Set(bank.tasks.map(t=>t.factKey)).size,productionVerified:false,reviewedObligationIds:[...groups.values()].map(a=>[a[0].target.id,a[0].target.modality,a[0].target.form]),stageAccepted:false},null,2));
