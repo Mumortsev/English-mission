@@ -1,0 +1,2920 @@
+{
+  "version": "0.17",
+  "status": "executable_diagnostic_reference_and_phonology_candidates",
+  "policy": {
+    "diagnostic": "No prior mastery dependencies; baseline only; stop at two correct or incorrect, max 3 per axis, D08 conditional on exact baseline. Rubric tasks require verified adapter; no self-reported marks.",
+    "phonology": "Two candidate samples and a delayed candidate per target; these are target-focused probes, not complete independent contracts. Some are contrast items and do not by themselves establish the target contrast. Same word in fresh context is not automatically fresh independent evidence. All require calibration and semantic acceptance.",
+    "privacy": "Fictional data, no production learner data."
+  },
+  "diagnostics": [
+    {
+      "id": "DG07-D01-1",
+      "axis": "D01",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D01-1",
+      "contextKey": "DG07-D01-1",
+      "visible": {
+        "prompt": "Покажи строчные соответствия A, B, M, N, T, S.",
+        "stimulus": "A, B, M, N, T, S",
+        "options": [
+          "a",
+          "n",
+          "s",
+          "b",
+          "t",
+          "m"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "ordered",
+        "correct": [
+          "a",
+          "b",
+          "m",
+          "n",
+          "t",
+          "s"
+        ],
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D01-2",
+      "axis": "D01",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D01-2",
+      "contextKey": "DG07-D01-2",
+      "visible": {
+        "prompt": "Перепиши имя с бейджа точно, сохранив порядок букв. Это проверка копирования, а не самостоятельного написания.",
+        "stimulus": "LINA",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "copy",
+        "correct": "LINA",
+        "slots": [],
+        "examples": [],
+        "scope": "copy_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D01-3",
+      "axis": "D01",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D01-3",
+      "contextKey": "DG07-D01-3",
+      "visible": {
+        "prompt": "Соотнеси m, t, a, s, n, b с прописными буквами.",
+        "stimulus": "m, t, a, s, n, b",
+        "options": [
+          "T",
+          "N",
+          "A",
+          "M",
+          "B",
+          "S"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "ordered",
+        "correct": [
+          "M",
+          "T",
+          "A",
+          "S",
+          "N",
+          "B"
+        ],
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D02-1",
+      "axis": "D02",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D02-1",
+      "contextKey": "DG07-D02-1",
+      "visible": {
+        "prompt": "Выбери картинку, соответствующую надписи: билет, паспорт или ключ.",
+        "stimulus": "ticket",
+        "options": [
+          "key_picture",
+          "passport_picture",
+          "ticket_picture"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "ticket_picture",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D02-2",
+      "axis": "D02",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D02-2",
+      "contextKey": "DG07-D02-2",
+      "visible": {
+        "prompt": "Выбери картинку, соответствующую надписи: билет, телефон или сумка.",
+        "stimulus": "bag",
+        "options": [
+          "ticket_picture",
+          "bag_picture",
+          "phone_picture"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "bag_picture",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D02-3",
+      "axis": "D02",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D02-3",
+      "contextKey": "DG07-D02-3",
+      "visible": {
+        "prompt": "Выбери подходящее поле: дата, город или имя.",
+        "stimulus": "city",
+        "options": [
+          "date_field",
+          "name_field",
+          "city_field"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "city_field",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D03-1",
+      "axis": "D03",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "L"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D03-1",
+      "contextKey": "DG07-D03-1",
+      "visible": {
+        "prompt": "Выбери услышанный предмет из картинок: сумка, ключ, билет.",
+        "stimulus": null,
+        "options": [
+          "bag_picture",
+          "key_picture",
+          "ticket_picture"
+        ]
+      },
+      "delivery": {
+        "audioScript": "key",
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "key_picture",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D03-2",
+      "axis": "D03",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "L"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D03-2",
+      "contextKey": "DG07-D03-2",
+      "visible": {
+        "prompt": "Выбери число из 13, 30, 3.",
+        "stimulus": null,
+        "options": [
+          "30",
+          "3",
+          "13"
+        ]
+      },
+      "delivery": {
+        "audioScript": "thirteen",
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "13",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D03-3",
+      "axis": "D03",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "L"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D03-3",
+      "contextKey": "DG07-D03-3",
+      "visible": {
+        "prompt": "Выбери предмет из картинок: вода, чай, хлеб.",
+        "stimulus": null,
+        "options": [
+          "bread_picture",
+          "tea_picture",
+          "water_picture"
+        ]
+      },
+      "delivery": {
+        "audioScript": "tea",
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "tea_picture",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D04-1",
+      "axis": "D04",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D04-1",
+      "contextKey": "DG07-D04-1",
+      "visible": {
+        "prompt": "По карточке напиши полное предложение, что сумка твоя.",
+        "stimulus": "Сумка принадлежит тебе.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "ownership_self",
+          "bag",
+          "complete_clause"
+        ],
+        "examples": [
+          "This is my bag.",
+          "The bag is mine."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": "my + noun"
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D04-2",
+      "axis": "D04",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D04-2",
+      "contextKey": "DG07-D04-2",
+      "visible": {
+        "prompt": "Напиши полное предложение, что билет принадлежит мужчине.",
+        "stimulus": "Билет принадлежит мужчине.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "ownership_male",
+          "ticket",
+          "complete_clause"
+        ],
+        "examples": [
+          "It is his ticket.",
+          "The ticket is his."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": "his + noun"
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D04-3",
+      "axis": "D04",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D04-3",
+      "contextKey": "DG07-D04-3",
+      "visible": {
+        "prompt": "Напиши, что тебе нужна вода.",
+        "stimulus": "Тебе нужна вода.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "need_or_request",
+          "water",
+          "complete_clause"
+        ],
+        "examples": [
+          "I need water.",
+          "I'd like some water."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": "I need + noun"
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D05-1",
+      "axis": "D05",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "S"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D05-1",
+      "contextKey": "DG07-D05-1",
+      "visible": {
+        "prompt": "Представься по карточке.",
+        "stimulus": "Имя героя: Luca.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "name_luca",
+          "self_introduction_clause"
+        ],
+        "examples": [
+          "I'm Luca.",
+          "My name is Luca."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D05-2",
+      "axis": "D05",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "S"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D05-2",
+      "contextKey": "DG07-D05-2",
+      "visible": {
+        "prompt": "Скажи, что тебе нужен билет.",
+        "stimulus": "Тебе нужен билет.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "ticket",
+          "request_clause"
+        ],
+        "examples": [
+          "I need a ticket.",
+          "Can I have a ticket?"
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D05-3",
+      "axis": "D05",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "S"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D05-3",
+      "contextKey": "DG07-D05-3",
+      "visible": {
+        "prompt": "Назови, где живёшь по роли.",
+        "stimulus": "Герой живёт в York.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "york",
+          "residence_clause"
+        ],
+        "examples": [
+          "I live in York.",
+          "I am living in York."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D06-1",
+      "axis": "D06",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "I-oral"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D06-1",
+      "contextKey": "DG07-D06-1",
+      "visible": {
+        "prompt": "Ответь собеседнику по карточке (имя Erin, номер 21).",
+        "stimulus": "Имя Erin, номер 21.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": "What's your name?",
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "name_erin"
+        ],
+        "examples": [
+          "Erin.",
+          "My name is Erin."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D06-2",
+      "axis": "D06",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "I-oral"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D06-2",
+      "contextKey": "DG07-D06-2",
+      "visible": {
+        "prompt": "Карточка: имя Rob, номер 36. Ответь на вопрос.",
+        "stimulus": "Имя Rob, номер 36.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": "What's your number?",
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "number_36"
+        ],
+        "examples": [
+          "Thirty-six."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D06-3",
+      "axis": "D06",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "I-oral"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D06-3",
+      "contextKey": "DG07-D06-3",
+      "visible": {
+        "prompt": "В реплике NPC неразборчивое слово. Покажи, что не понял, дождись повтора.",
+        "stimulus": "Сотрудник обращается к тебе; слово неразборчиво.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": "Your [masked], please.",
+        "followupAudio": "Your ticket, please.",
+        "maskInitialFact": true,
+        "followupOnlyAfterLearnerAction": true,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "user_initiated_repair",
+          "appropriate_ticket_response"
+        ],
+        "examples": [
+          "Sorry?",
+          "Here you are."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D07-1",
+      "axis": "D07",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D07-1",
+      "contextKey": "DG07-D07-1",
+      "visible": {
+        "prompt": "Найди время отправления.",
+        "stimulus": "Destination: York / Departure: 10:20 / Gate: 3",
+        "options": [
+          "York",
+          "10:20",
+          "3"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "10:20",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D07-2",
+      "axis": "D07",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D07-2",
+      "contextKey": "DG07-D07-2",
+      "visible": {
+        "prompt": "Заполни два поля по вымышленной карточке.",
+        "stimulus": "Карточка: Nia Reed, 4 May. Поля Name и Date.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "fields",
+        "correct": {
+          "name": "Nia Reed",
+          "date": "4 May"
+        },
+        "slots": [],
+        "examples": [],
+        "scope": "form_copy_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D07-3",
+      "axis": "D07",
+      "phase": "diagnostic",
+      "band": "R",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D07-3",
+      "contextKey": "DG07-D07-3",
+      "visible": {
+        "prompt": "Найди пункт назначения.",
+        "stimulus": "Destination: Bath / Departure: 8:10 / Gate: 5",
+        "options": [
+          "5",
+          "Bath",
+          "8:10"
+        ]
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "choice",
+        "correct": "Bath",
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D08-1",
+      "axis": "D08",
+      "phase": "diagnostic",
+      "band": "A2",
+      "channels": [
+        "I-oral"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D08-1",
+      "contextKey": "DG07-D08-1",
+      "visible": {
+        "prompt": "Попроси изменить назначенную встречу, выслушай альтернативу и подтверди.",
+        "stimulus": "Не можешь прийти в 9 утра. Договорись о другом времени.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": "How about eleven?",
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": true,
+        "requiresRecordedSpeech": true
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "reschedule_request",
+          "eleven_confirmed",
+          "agreement"
+        ],
+        "examples": [
+          "Can we meet later?",
+          "Eleven is fine."
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D08-2",
+      "axis": "D08",
+      "phase": "diagnostic",
+      "band": "A2",
+      "channels": [
+        "R"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D08-2",
+      "contextKey": "DG07-D08-2",
+      "visible": {
+        "prompt": "Прочитай сообщение, определи суть и время.",
+        "stimulus": "The shop is closed this morning. It opens at two in the afternoon.",
+        "options": {
+          "morning": [
+            "open",
+            "closed"
+          ],
+          "opening": [
+            "02:00",
+            "12:00",
+            "14:00"
+          ]
+        }
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "fields",
+        "correct": {
+          "morning": "closed",
+          "opening": "14:00"
+        },
+        "slots": [],
+        "examples": [],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    },
+    {
+      "id": "DG07-D08-3",
+      "axis": "D08",
+      "phase": "diagnostic",
+      "band": "A2",
+      "channels": [
+        "W"
+      ],
+      "dependencies": [],
+      "factKey": "DGFACT-D08-3",
+      "contextKey": "DG07-D08-3",
+      "visible": {
+        "prompt": "Напиши короткое сообщение по карточке.",
+        "stimulus": "Встреча в кафе отменена. Предложи завтра в 17:00.",
+        "options": null
+      },
+      "delivery": {
+        "audioScript": null,
+        "followupAudio": null,
+        "maskInitialFact": false,
+        "followupOnlyAfterLearnerAction": false,
+        "requiresRecordedSpeech": false
+      },
+      "evaluatorOnly": {
+        "kind": "rubric",
+        "correct": null,
+        "slots": [
+          "cancelled",
+          "tomorrow",
+          "17_00",
+          "new_proposal"
+        ],
+        "examples": [
+          "Our meeting is cancelled. Can we meet tomorrow at five pm?"
+        ],
+        "scope": "axis_baseline_only",
+        "formTarget": null
+      },
+      "credit": "baseline_only",
+      "authorValidated": false
+    }
+  ],
+  "phonology": [
+    {
+      "id": "P07-P-W-V-1",
+      "targetId": "P-W-V",
+      "band": "A1",
+      "contextId": "P07-P-W-V-cafeteria",
+      "factId": "P07-P-W-V-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На стойке кафе покажи на воду и назови напиток одним словом."
+      },
+      "evaluatorOnly": {
+        "model": "water",
+        "meaning": "вода",
+        "focus": "начальное /w/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K05-001",
+            "form": "water",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-W-V-2",
+      "targetId": "P-W-V",
+      "band": "A1",
+      "contextId": "P07-P-W-V-station",
+      "factId": "P07-P-W-V-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На табло задержка. Одним английским словом скажи спутнику подождать."
+      },
+      "evaluatorOnly": {
+        "model": "wait",
+        "meaning": "подождать",
+        "focus": "начальное /w/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K02-021",
+            "form": "wait",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-W-V-3",
+      "targetId": "P-W-V",
+      "band": "A1",
+      "contextId": "P07-P-W-V-temperature",
+      "factId": "P07-P-W-V-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке шкала с крайней степенью. Назови английское слово «очень»."
+      },
+      "evaluatorOnly": {
+        "model": "very",
+        "meaning": "очень",
+        "focus": "начальное /v/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K11-005",
+            "form": "very",
+            "chapter": 8
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-UNVOICED-1",
+      "targetId": "P-TH-UNVOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-UNVOICED-museum",
+      "factId": "P07-P-TH-UNVOICED-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке три жетона. Назови количество."
+      },
+      "evaluatorOnly": {
+        "model": "three",
+        "meaning": "3",
+        "focus": "начальное /θ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P10-004",
+            "form": "three",
+            "chapter": 1
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-UNVOICED-2",
+      "targetId": "P-TH-UNVOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-UNVOICED-park",
+      "factId": "P07-P-TH-UNVOICED-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "Назови предмет на картинке: дерево."
+      },
+      "evaluatorOnly": {
+        "model": "tree",
+        "meaning": "дерево",
+        "focus": "начальное /tr/, не /θ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K12-025",
+            "form": "tree",
+            "chapter": 9
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-UNVOICED-3",
+      "targetId": "P-TH-UNVOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-UNVOICED-notice",
+      "factId": "P07-P-TH-UNVOICED-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке знак бесплатного входа. Назови слово «бесплатно»."
+      },
+      "evaluatorOnly": {
+        "model": "free",
+        "meaning": "бесплатно",
+        "focus": "начальное /fr/, не /θ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-H01-013",
+            "form": "free",
+            "chapter": 3
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-VOICED-1",
+      "targetId": "P-TH-VOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-VOICED-market",
+      "factId": "P07-P-TH-VOICED-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "Покажи на ближайшую вещь и произнеси указательное слово «это»."
+      },
+      "evaluatorOnly": {
+        "model": "this",
+        "meaning": "ближний предмет",
+        "focus": "начальное /ð/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A02-001",
+            "form": "this",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-VOICED-2",
+      "targetId": "P-TH-VOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-VOICED-group",
+      "factId": "P07-P-TH-VOICED-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На фото группа людей. Назови местоимение для них."
+      },
+      "evaluatorOnly": {
+        "model": "they",
+        "meaning": "они",
+        "focus": "начальное /ð/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A01-006",
+            "form": "they",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TH-VOICED-3",
+      "targetId": "P-TH-VOICED",
+      "band": "A1",
+      "contextId": "P07-P-TH-VOICED-calendar",
+      "factId": "P07-P-TH-VOICED-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке один календарный день. Назови единицу времени."
+      },
+      "evaluatorOnly": {
+        "model": "day",
+        "meaning": "день",
+        "focus": "начальное /d/, не /ð/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-C03-027",
+            "form": "day",
+            "chapter": 5
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-I-VOWELS-1",
+      "targetId": "P-I-VOWELS",
+      "band": "A1",
+      "contextId": "P07-P-I-VOWELS-waiting_room",
+      "factId": "P07-P-I-VOWELS-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На картинке человек садится. Назови действие одним словом."
+      },
+      "evaluatorOnly": {
+        "model": "sit",
+        "meaning": "сидеть/садиться",
+        "focus": "гласный /ɪ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-U01-001",
+            "form": "sit",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-I-VOWELS-2",
+      "targetId": "P-I-VOWELS",
+      "band": "A1",
+      "contextId": "P07-P-I-VOWELS-theatre",
+      "factId": "P07-P-I-VOWELS-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На плане театра выделено место для зрителя. Назови предмет."
+      },
+      "evaluatorOnly": {
+        "model": "seat",
+        "meaning": "место для сидения",
+        "focus": "гласный /i/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A04-005",
+            "form": "seat",
+            "chapter": 2
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-I-VOWELS-3",
+      "targetId": "P-I-VOWELS",
+      "band": "A1",
+      "contextId": "P07-P-I-VOWELS-departure",
+      "factId": "P07-P-I-VOWELS-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке человек покидает помещение. Назови действие «уходить»."
+      },
+      "evaluatorOnly": {
+        "model": "leave",
+        "meaning": "уходить",
+        "focus": "гласный /i/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K09-021",
+            "form": "leave",
+            "chapter": 8
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-AE-E-1",
+      "targetId": "P-AE-E",
+      "band": "A1",
+      "contextId": "P07-P-AE-E-furniture",
+      "factId": "P07-P-AE-E-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке кровать. Назови предмет."
+      },
+      "evaluatorOnly": {
+        "model": "bed",
+        "meaning": "кровать",
+        "focus": "гласный /ɛ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K04-010",
+            "form": "bed",
+            "chapter": 4
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-AE-E-2",
+      "targetId": "P-AE-E",
+      "band": "A1",
+      "contextId": "P07-P-AE-E-luggage",
+      "factId": "P07-P-AE-E-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке дорожная сумка. Назови предмет."
+      },
+      "evaluatorOnly": {
+        "model": "bag",
+        "meaning": "сумка",
+        "focus": "гласный /æ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P04-002",
+            "form": "bag",
+            "chapter": 0
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-AE-E-3",
+      "targetId": "P-AE-E",
+      "band": "A1",
+      "contextId": "P07-P-AE-E-review",
+      "factId": "P07-P-AE-E-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке оценка качества «плохой». Назови прилагательное."
+      },
+      "evaluatorOnly": {
+        "model": "bad",
+        "meaning": "плохой",
+        "focus": "гласный /æ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K08-019",
+            "form": "bad",
+            "chapter": 8
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FINAL-VOICING-1",
+      "targetId": "P-FINAL-VOICING",
+      "band": "A1",
+      "contextId": "P07-P-FINAL-VOICING-cloakroom",
+      "factId": "P07-P-FINAL-VOICING-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке маленькая сумка. Назови её."
+      },
+      "evaluatorOnly": {
+        "model": "bag",
+        "meaning": "сумка",
+        "focus": "конечный /ɡ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P04-002",
+            "form": "bag",
+            "chapter": 0
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FINAL-VOICING-2",
+      "targetId": "P-FINAL-VOICING",
+      "band": "A1",
+      "contextId": "P07-P-FINAL-VOICING-anatomy",
+      "factId": "P07-P-FINAL-VOICING-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На рисунке выделена спина. Назови часть тела."
+      },
+      "evaluatorOnly": {
+        "model": "back",
+        "meaning": "спина",
+        "focus": "конечный /k/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-Z01-003",
+            "form": "back",
+            "chapter": 9
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FINAL-VOICING-3",
+      "targetId": "P-FINAL-VOICING",
+      "band": "A1",
+      "contextId": "P07-P-FINAL-VOICING-lost_property",
+      "factId": "P07-P-FINAL-VOICING-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме забытых вещей выделена сумка. Назови предмет."
+      },
+      "evaluatorOnly": {
+        "model": "bag",
+        "meaning": "сумка",
+        "focus": "конечный /ɡ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P04-002",
+            "form": "bag",
+            "chapter": 0
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-CLUSTERS-1",
+      "targetId": "P-CLUSTERS",
+      "band": "A1",
+      "contextId": "P07-P-CLUSTERS-junction",
+      "factId": "P07-P-CLUSTERS-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме стрелка влево. Назови направление."
+      },
+      "evaluatorOnly": {
+        "model": "left",
+        "meaning": "налево",
+        "focus": "конечный /ft/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K07-019",
+            "form": "left",
+            "chapter": 6
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-CLUSTERS-2",
+      "targetId": "P-CLUSTERS",
+      "band": "A1",
+      "contextId": "P07-P-CLUSTERS-avenue",
+      "factId": "P07-P-CLUSTERS-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карте выделена городская улица. Назови тип объекта."
+      },
+      "evaluatorOnly": {
+        "model": "street",
+        "meaning": "улица",
+        "focus": "начальное /str/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K07-007",
+            "form": "street",
+            "chapter": 3
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-CLUSTERS-3",
+      "targetId": "P-CLUSTERS",
+      "band": "A1",
+      "contextId": "P07-P-CLUSTERS-walkway",
+      "factId": "P07-P-CLUSTERS-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме стрелка прямо. Назови направление."
+      },
+      "evaluatorOnly": {
+        "model": "straight",
+        "meaning": "прямо",
+        "focus": "начальное /str/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K07-020",
+            "form": "straight",
+            "chapter": 7
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TEEN-TENS-1",
+      "targetId": "P-TEEN-TENS",
+      "band": "R",
+      "contextId": "P07-P-TEEN-TENS-queue",
+      "factId": "P07-P-TEEN-TENS-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 1,
+      "visible": {
+        "prompt": "На талоне номер 13. Продиктуй число."
+      },
+      "evaluatorOnly": {
+        "model": "thirteen",
+        "meaning": "13",
+        "focus": "-teen, отличить от 30",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P11-003",
+            "form": "thirteen",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "F05.teens",
+            "chapter": 0
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TEEN-TENS-2",
+      "targetId": "P-TEEN-TENS",
+      "band": "R",
+      "contextId": "P07-P-TEEN-TENS-platform",
+      "factId": "P07-P-TEEN-TENS-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 1,
+      "visible": {
+        "prompt": "На табличке номер 40. Продиктуй число."
+      },
+      "evaluatorOnly": {
+        "model": "forty",
+        "meaning": "40",
+        "focus": "-ty, отличить от 14",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P12-002",
+            "form": "forty",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "F06.tens",
+            "chapter": 0
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-TEEN-TENS-3",
+      "targetId": "P-TEEN-TENS",
+      "band": "R",
+      "contextId": "P07-P-TEEN-TENS-locker",
+      "factId": "P07-P-TEEN-TENS-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 1,
+      "visible": {
+        "prompt": "На ячейке номер 15. Продиктуй число."
+      },
+      "evaluatorOnly": {
+        "model": "fifteen",
+        "meaning": "15",
+        "focus": "-teen, отличить от 50",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P11-005",
+            "form": "fifteen",
+            "chapter": 1
+          }
+        ],
+        "grammar": [
+          {
+            "id": "F05.teens",
+            "chapter": 0
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PLURAL-1",
+      "targetId": "P-PLURAL",
+      "band": "A1",
+      "contextId": "P07-P-PLURAL-rail",
+      "factId": "P07-P-PLURAL-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке несколько билетов. Назови предметы во множественном числе."
+      },
+      "evaluatorOnly": {
+        "model": "tickets",
+        "meaning": "билеты",
+        "focus": "окончание /s/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P01-003",
+            "form": "tickets",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G16.s",
+            "chapter": 2
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PLURAL-2",
+      "targetId": "P-PLURAL",
+      "band": "A1",
+      "contextId": "P07-P-PLURAL-storage",
+      "factId": "P07-P-PLURAL-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке несколько сумок. Назови предметы во множественном числе."
+      },
+      "evaluatorOnly": {
+        "model": "bags",
+        "meaning": "сумки",
+        "focus": "окончание /z/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P04-002",
+            "form": "bags",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G16.s",
+            "chapter": 2
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PLURAL-3",
+      "targetId": "P-PLURAL",
+      "band": "A1",
+      "contextId": "P07-P-PLURAL-picnic",
+      "factId": "P07-P-PLURAL-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке несколько сэндвичей. Назови предметы во множественном числе."
+      },
+      "evaluatorOnly": {
+        "model": "sandwiches",
+        "meaning": "сэндвичи",
+        "focus": "окончание /ɪz/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K05-018",
+            "form": "sandwiches",
+            "chapter": 5
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G16.es",
+            "chapter": 4
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WORD-STRESS-1",
+      "targetId": "P-WORD-STRESS",
+      "band": "A1",
+      "contextId": "P07-P-WORD-STRESS-machine",
+      "factId": "P07-P-WORD-STRESS-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На картинке проездной билет. Назови предмет."
+      },
+      "evaluatorOnly": {
+        "model": "ticket",
+        "meaning": "билет",
+        "focus": "первый слог",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P01-003",
+            "form": "ticket",
+            "chapter": 0
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WORD-STRESS-2",
+      "targetId": "P-WORD-STRESS",
+      "band": "A1",
+      "contextId": "P07-P-WORD-STRESS-building",
+      "factId": "P07-P-WORD-STRESS-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На картинке гостиница с ресепшеном. Назови тип здания."
+      },
+      "evaluatorOnly": {
+        "model": "hotel",
+        "meaning": "гостиница",
+        "focus": "второй слог",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K07-014",
+            "form": "hotel",
+            "chapter": 6
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WORD-STRESS-3",
+      "targetId": "P-WORD-STRESS",
+      "band": "A1",
+      "contextId": "P07-P-WORD-STRESS-booking",
+      "factId": "P07-P-WORD-STRESS-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На карточке подтверждение брони. Назови понятие «бронь»."
+      },
+      "evaluatorOnly": {
+        "model": "reservation",
+        "meaning": "бронь",
+        "focus": "слог /veɪ/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-H01-001",
+            "form": "reservation",
+            "chapter": 3
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WEAK-FORMS-1",
+      "targetId": "P-WEAK-FORMS",
+      "band": "A1",
+      "contextId": "P07-P-WEAK-FORMS-reception",
+      "factId": "P07-P-WEAK-FORMS-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "У стойки выдачи попроси ключ полной вежливой фразой."
+      },
+      "evaluatorOnly": {
+        "model": "Can I have a key?",
+        "meaning": "просьба дать ключ",
+        "focus": "безударные can/a допустимы; ключ — смысловой центр",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A08-003",
+            "form": "can",
+            "chapter": 2
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-P07-002",
+            "form": "have",
+            "chapter": 2
+          },
+          {
+            "key": "L-A02-005",
+            "form": "a",
+            "chapter": 2
+          },
+          {
+            "key": "L-P04-004",
+            "form": "key",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G31.have",
+            "chapter": 2
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WEAK-FORMS-2",
+      "targetId": "P-WEAK-FORMS",
+      "band": "A1",
+      "contextId": "P07-P-WEAK-FORMS-counter",
+      "factId": "P07-P-WEAK-FORMS-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "У кассы попроси билет полной вежливой фразой."
+      },
+      "evaluatorOnly": {
+        "model": "Can I have a ticket?",
+        "meaning": "просьба дать билет",
+        "focus": "безударные can/a допустимы; билет — смысловой центр",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A08-003",
+            "form": "can",
+            "chapter": 2
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-P07-002",
+            "form": "have",
+            "chapter": 2
+          },
+          {
+            "key": "L-A02-005",
+            "form": "a",
+            "chapter": 2
+          },
+          {
+            "key": "L-P01-003",
+            "form": "ticket",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G31.have",
+            "chapter": 2
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-WEAK-FORMS-3",
+      "targetId": "P-WEAK-FORMS",
+      "band": "A1",
+      "contextId": "P07-P-WEAK-FORMS-hotel_desk",
+      "factId": "P07-P-WEAK-FORMS-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На новой стойке выдачи ключей попроси ключ полной фразой."
+      },
+      "evaluatorOnly": {
+        "model": "Can I have a key?",
+        "meaning": "просьба дать ключ",
+        "focus": "различимость предмета; слабые формы не обязательны",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-A08-003",
+            "form": "can",
+            "chapter": 2
+          },
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-P07-002",
+            "form": "have",
+            "chapter": 2
+          },
+          {
+            "key": "L-A02-005",
+            "form": "a",
+            "chapter": 2
+          },
+          {
+            "key": "L-P04-004",
+            "form": "key",
+            "chapter": 0
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G31.have",
+            "chapter": 2
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FACT-PROMINENCE-1",
+      "targetId": "P-FACT-PROMINENCE",
+      "band": "A1",
+      "contextId": "P07-P-FACT-PROMINENCE-taxi",
+      "factId": "P07-P-FACT-PROMINENCE-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "Твой номер 30. На экране ошибочно указан 20. Произнеси только правильное число, подчеркнув исправление."
+      },
+      "evaluatorOnly": {
+        "model": "thirty",
+        "meaning": "30, не 20",
+        "focus": "смысловое выделение числа",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P12-001",
+            "form": "thirty",
+            "chapter": 1
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FACT-PROMINENCE-2",
+      "targetId": "P-FACT-PROMINENCE",
+      "band": "A1",
+      "contextId": "P07-P-FACT-PROMINENCE-parcel",
+      "factId": "P07-P-FACT-PROMINENCE-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "Твой номер 40. На экране ошибочно указан 14. Произнеси только правильное число, подчеркнув исправление."
+      },
+      "evaluatorOnly": {
+        "model": "forty",
+        "meaning": "40, не 14",
+        "focus": "смысловое выделение числа",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P12-002",
+            "form": "forty",
+            "chapter": 0
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-FACT-PROMINENCE-3",
+      "targetId": "P-FACT-PROMINENCE",
+      "band": "A1",
+      "contextId": "P07-P-FACT-PROMINENCE-appointment",
+      "factId": "P07-P-FACT-PROMINENCE-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "Твой номер 50. На экране ошибочно указан 15. Произнеси только правильное число, подчеркнув исправление."
+      },
+      "evaluatorOnly": {
+        "model": "fifty",
+        "meaning": "50, не 15",
+        "focus": "смысловое выделение числа",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P12-003",
+            "form": "fifty",
+            "chapter": 1
+          }
+        ],
+        "grammar": [],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-NEGATION-1",
+      "targetId": "P-NEGATION",
+      "band": "A1",
+      "contextId": "P07-P-NEGATION-quiet_zone",
+      "factId": "P07-P-NEGATION-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "По карточке герой не может позвонить. Сообщи это от первого лица."
+      },
+      "evaluatorOnly": {
+        "model": "I can't call.",
+        "meaning": "звонок невозможен",
+        "focus": "отрицание слышно; не требовать конкретной реализации /t/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-A08-002",
+            "form": "can't",
+            "chapter": 2
+          },
+          {
+            "key": "L-K02-031",
+            "form": "call",
+            "chapter": 2
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G30.cant",
+            "chapter": 6
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-NEGATION-2",
+      "targetId": "P-NEGATION",
+      "band": "A1",
+      "contextId": "P07-P-NEGATION-waiting",
+      "factId": "P07-P-NEGATION-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "По карточке герой может подождать. Сообщи это от первого лица."
+      },
+      "evaluatorOnly": {
+        "model": "I can wait.",
+        "meaning": "ожидание возможно",
+        "focus": "утверждение, не отрицание",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-A08-003",
+            "form": "can",
+            "chapter": 2
+          },
+          {
+            "key": "L-K02-021",
+            "form": "wait",
+            "chapter": 2
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G30.can",
+            "chapter": 5
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-NEGATION-3",
+      "targetId": "P-NEGATION",
+      "band": "A1",
+      "contextId": "P07-P-NEGATION-bus",
+      "factId": "P07-P-NEGATION-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "По карточке герой не может ждать. Сообщи это от первого лица."
+      },
+      "evaluatorOnly": {
+        "model": "I can't wait.",
+        "meaning": "ожидание невозможно",
+        "focus": "отрицание слышно",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-P06-001",
+            "form": "I",
+            "chapter": 0
+          },
+          {
+            "key": "L-A08-002",
+            "form": "can't",
+            "chapter": 2
+          },
+          {
+            "key": "L-K02-021",
+            "form": "wait",
+            "chapter": 2
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G30.cant",
+            "chapter": 6
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PHRASING-1",
+      "targetId": "P-PHRASING",
+      "band": "A1",
+      "contextId": "P07-P-PHRASING-mall",
+      "factId": "P07-P-PHRASING-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме: налево, затем прямо. Дай две команды."
+      },
+      "evaluatorOnly": {
+        "model": "Turn left. Go straight.",
+        "meaning": "налево, затем прямо",
+        "focus": "граница двух команд",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-D01-005",
+            "form": "turn",
+            "chapter": 4
+          },
+          {
+            "key": "L-K07-019",
+            "form": "left",
+            "chapter": 6
+          },
+          {
+            "key": "L-K02-002",
+            "form": "go",
+            "chapter": 5
+          },
+          {
+            "key": "L-K07-020",
+            "form": "straight",
+            "chapter": 7
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G45.directions",
+            "chapter": 6
+          },
+          {
+            "id": "G45.straight",
+            "chapter": 8
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PHRASING-2",
+      "targetId": "P-PHRASING",
+      "band": "A1",
+      "contextId": "P07-P-PHRASING-station_map",
+      "factId": "P07-P-PHRASING-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме: прямо, затем налево. Дай две команды."
+      },
+      "evaluatorOnly": {
+        "model": "Go straight. Turn left.",
+        "meaning": "прямо, затем налево",
+        "focus": "порядок и граница команд",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-D01-005",
+            "form": "turn",
+            "chapter": 4
+          },
+          {
+            "key": "L-K07-019",
+            "form": "left",
+            "chapter": 6
+          },
+          {
+            "key": "L-K02-002",
+            "form": "go",
+            "chapter": 5
+          },
+          {
+            "key": "L-K07-020",
+            "form": "straight",
+            "chapter": 7
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G45.directions",
+            "chapter": 6
+          },
+          {
+            "id": "G45.straight",
+            "chapter": 8
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PHRASING-3",
+      "targetId": "P-PHRASING",
+      "band": "A1",
+      "contextId": "P07-P-PHRASING-hospital",
+      "factId": "P07-P-PHRASING-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 11,
+      "visible": {
+        "prompt": "На схеме коридора: налево, прямо, ещё налево. Дай три команды."
+      },
+      "evaluatorOnly": {
+        "model": "Turn left. Go straight. Turn left.",
+        "meaning": "налево, прямо, налево",
+        "focus": "группировка трёх действий",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-D01-005",
+            "form": "turn",
+            "chapter": 4
+          },
+          {
+            "key": "L-K07-019",
+            "form": "left",
+            "chapter": 6
+          },
+          {
+            "key": "L-K02-002",
+            "form": "go",
+            "chapter": 5
+          },
+          {
+            "key": "L-K07-020",
+            "form": "straight",
+            "chapter": 7
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G45.directions",
+            "chapter": 6
+          },
+          {
+            "id": "G45.straight",
+            "chapter": 8
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PAST-ED-1",
+      "targetId": "P-PAST-ED",
+      "band": "A2",
+      "contextId": "P07-P-PAST-ED-travel",
+      "factId": "P07-P-PAST-ED-fact-1",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 16,
+      "visible": {
+        "prompt": "На карточке вчерашняя бронь. Назови прошедшую форму глагола «бронировать» одним словом."
+      },
+      "evaluatorOnly": {
+        "model": "booked",
+        "meaning": "забронировал",
+        "focus": "/t/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-E01-001",
+            "form": "booked",
+            "chapter": 12
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G54.ed",
+            "chapter": 12
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PAST-ED-2",
+      "targetId": "P-PAST-ED",
+      "band": "A2",
+      "contextId": "P07-P-PAST-ED-phone",
+      "factId": "P07-P-PAST-ED-fact-2",
+      "sample": "independent_candidate",
+      "minimumHoursAfterIndependent": 0,
+      "notBeforeChapter": 16,
+      "visible": {
+        "prompt": "На карточке вчерашний звонок. Назови прошедшую форму «звонить» одним словом."
+      },
+      "evaluatorOnly": {
+        "model": "called",
+        "meaning": "позвонил",
+        "focus": "/d/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K02-031",
+            "form": "called",
+            "chapter": 2
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G54.ed",
+            "chapter": 12
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    },
+    {
+      "id": "P07-P-PAST-ED-3",
+      "targetId": "P-PAST-ED",
+      "band": "A2",
+      "contextId": "P07-P-PAST-ED-bus_stop",
+      "factId": "P07-P-PAST-ED-fact-3",
+      "sample": "delayed_candidate",
+      "minimumHoursAfterIndependent": 24,
+      "notBeforeChapter": 16,
+      "visible": {
+        "prompt": "На карточке вчерашнее ожидание. Назови прошедшую форму «ждать» одним словом."
+      },
+      "evaluatorOnly": {
+        "model": "waited",
+        "meaning": "ждал",
+        "focus": "/ɪd/",
+        "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+      },
+      "readiness": {
+        "lexical": [
+          {
+            "key": "L-K02-021",
+            "form": "waited",
+            "chapter": 2
+          }
+        ],
+        "grammar": [
+          {
+            "id": "G54.ed",
+            "chapter": 12
+          }
+        ],
+        "requiresCalibratedSpeech": true
+      },
+      "delivery": {
+        "mode": "recorded_speech",
+        "hideModel": true,
+        "blindListener": true,
+        "noImitation": true
+      },
+      "approved": false,
+      "independentCredit": false
+    }
+  ]
+}
