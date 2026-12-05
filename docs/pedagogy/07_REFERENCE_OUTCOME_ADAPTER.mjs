@@ -1,7 +1,8 @@
+import {makeComplexReference} from "./07_COMPLEX_REFERENCE_RUNS.mjs";
 import {makeOrderedReference} from "./07_ORDERED_REFERENCE_EVENTS.mjs";
 // Reference-only adapter. Runtime must supply trusted UI/speech observations, never learner assertions.
 export function makeReferenceBank(data,model){
- const entries=new Map(data.contracts.map(x=>[x.id,x]));
+ const entries=new Map([...data.contracts,...(data.branchCases??[])].map(x=>[x.id,x]));
  const get=id=>entries.get(id);
  function view(id){const t=get(id);if(!t)return null;return {id:t.id,visible:structuredClone(t.visible),channels:t.channels};}
  // Reveal only the new role facts, never listening keys or spoken model phrases.
@@ -19,9 +20,15 @@ export function makeReferenceBank(data,model){
   return {id:"changed-order",role:structuredClone(t.evaluatorOnly.updatedRole),instruction:"Заказ изменился. Ответь сотруднику с новым количеством."};
  }
  function eventView(id,index,input){
-  const t=get(id);if(!t||!t.evaluatorOnly.sequence||!Number.isInteger(index)||index<0||index>=t.evaluatorOnly.sequence.length)return null;
-  if(index>0){if(!input?.trustedAdapter||input.support!=="H0"||input.answerLeak||input.technicalFailure||input.events?.length!==index)return null;const p=makeOrderedReference({...t,evaluatorOnly:{...t.evaluatorOnly,sequence:t.evaluatorOnly.sequence.slice(0,index)}},input,()=>({}));if(!p.complete)return null;}
-  const s=t.evaluatorOnly.sequence[index];return {id:s.id,mode:s.mode,stimulusId:t.id+":"+s.id,visible:structuredClone(s.visible),...(s.options?{options:structuredClone(s.options)}:{})};
+  const t=get(id),e=t?.evaluatorOnly,seq=e?.sequence??e?.complexSequence;
+  if(!t||!seq||!Number.isInteger(index)||index<0||index>=seq.length)return null;
+  if(index>0){
+   if(!input?.trustedAdapter||input.support!=="H0"||input.answerLeak||input.technicalFailure||input.events?.length!==index)return null;
+   const prefix={...t,evaluatorOnly:{...e,...(e.sequence?{sequence:seq.slice(0,index)}:{complexSequence:seq.slice(0,index)})}};
+   const p=e.sequence?makeOrderedReference(prefix,input,()=>({})):makeComplexReference(prefix,input,()=>({}));
+   if(!p.complete)return null;
+  }
+  const s=seq[index];return {id:s.id,mode:s.mode??s.kind,stimulusId:t.id+":"+s.id,visible:structuredClone(s.visible??s.public),...(s.options?{options:structuredClone(s.options)}:{})};
  }
  function grade(id,input,identity,profile,cap){
   const t=get(id);if(!t||!t.authorValidated||!identity?.attemptId||!Number.isFinite(identity.at))return {status:"not_eligible",run:null};
@@ -29,7 +36,12 @@ export function makeReferenceBank(data,model){
   if(!input||input.trustedAdapter!==true||input.support!=="H0"||input.answerLeak||input.sameTrainingAnswer||input.linguisticHint||input.technicalFailure)return {status:"not_eligible",run:null};
   const e=t.evaluatorOnly,observations=[];
   const ev=(modality,slot,semantic,extra)=>({modality,slot,semantic,targetForm:"not_targeted",support:"H0",verification:semantic==="unverified"?"unverified":"verified",trustedAdapter:true,answerHidden:true,...extra});
-  if(e.sequence){
+  if(e.complexSequence){
+   const result=makeComplexReference(t,input,ev);
+   const run={schemaVersion:1,outcomeId:t.outcomeId,itemId:t.id,contextKey:t.contextKey,factKey:t.factKey,attemptId:identity.attemptId,at:identity.at,authorValidated:true,fresh:true,observations:result.observations,repairObserved:result.repairObserved,repairResolved:result.repairResolved,actions:result.actions,...(t.overlayCaseId?{overlayCaseId:t.overlayCaseId,overlayVersion:t.overlayVersion,branch:t.branch}:{})};
+   if(!result.complete)return {status:result.fault?"failed":"incomplete",run:null};
+   return {...model.gradeRun(run),run};
+  }else if(e.sequence){
    const result=makeOrderedReference(t,input,ev);
    const run={schemaVersion:1,outcomeId:t.outcomeId,itemId:t.id,contextKey:t.contextKey,factKey:t.factKey,attemptId:identity.attemptId,at:identity.at,authorValidated:true,fresh:true,observations:result.observations};
    const graded=model.gradeRun(run);
