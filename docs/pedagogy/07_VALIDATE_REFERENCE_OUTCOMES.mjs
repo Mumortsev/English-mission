@@ -4,7 +4,7 @@ import {makeModel,DAY} from './06_ADAPTIVE_ENGINE.mjs';
 import {referenceSpec} from "./07_COMPLEX_REFERENCE_RUNS.mjs";
 import {makeReferenceBank} from './07_REFERENCE_OUTCOME_ADAPTER.mjs';
 const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
-const data=read('07_REFERENCE_OUTCOME_BANK.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),map=read('07_CAMPAIGN_MAP.json'),model=makeModel(referenceSpec(spec,data)),baselineModel=makeModel(spec),bank=makeReferenceBank(data,model);
+const data=read('07_REFERENCE_OUTCOME_BANK.json'),spec=read('06_ADAPTIVE_CONTRACT.json'),map=read('07_CAMPAIGN_MAP.json'),model=makeModel(referenceSpec(spec,data,read('07_OVERLAY_CANDIDATES.json'))),baselineModel=makeModel(spec),bank=makeReferenceBank(data,model);
 const checks=[];function check(n,f){f();checks.push(n)}
 const same=(a,b)=>assert.deepEqual(a,b),now=1000000,cap={audio:true,microphone:true,speechVerifier:true,offlineVerifier:true,optionalB1:true};
 const ids=data.contracts.map(x=>x.id);
@@ -62,7 +62,7 @@ check('complex reference routes enforce actual ordered events, hidden informatio
 check('mandatory overlay alternative branches preserve repair requirement and safe cancellation, reference registry only',()=>{same(data.branchCases.length,9);for(const t of data.branchCases){same(run(t).status,t.evaluatorOnly.branchExpected);same(baselineModel.taskReady(t,profile(t,now),now,cap),false);assert(t.registryStatus==='reference_only');if(t.branch==='match')assert(run(t).missing.includes('I-oral:repair'));if(t.branch==='replacement_unavailable')assert(run(t).missing.includes('L:bill'));if(t.branch==='clear')same(run(t).status,'complete');}});
 check('complex numeric and time input accepts equivalent formatting',()=>{for(const t of data.contracts.filter(x=>x.evaluatorOnly.complexSequence)){const a=good(t);for(const [i,s] of t.evaluatorOnly.complexSequence.entries()){if(s.kind!=='action')continue;for(const [k,v] of Object.entries(s.expected)){if(typeof v==='number'||typeof v==='string'&&v.includes(' ')){const copy=structuredClone(a.events);copy[i].values[k]=typeof v==='number'?String(v):'  '+v.replaceAll(' ','  ')+'  ';same(run(t,{events:copy}).status,'complete');}}}}});
 check('reviewed overlay registry agrees exactly with original candidate identity and facts',()=>{
- const source=read('07_OVERLAY_CANDIDATES.json'),entries=[...data.contracts,...data.branchCases].filter(t=>t.overlayCaseId),overlay=referenceSpec(spec,data);
+ const source=read('07_OVERLAY_CANDIDATES.json'),entries=[...data.contracts,...data.branchCases].filter(t=>t.overlayCaseId),overlay=referenceSpec(spec,data,read('07_OVERLAY_CANDIDATES.json'));
  const ids=new Set();
  const canonical=x=>Array.isArray(x)?x.map(canonical):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,canonical(x[k])])):x;
  for(const t of entries){
@@ -80,8 +80,8 @@ check('reviewed overlay registry agrees exactly with original candidate identity
 check('reference registry fails closed on draft, wrong path/version/branch, bad context and duplicate ID',()=>{
  const i=data.contracts.findIndex(t=>t.overlayCaseId);assert(i>=0);
  for(const patch of [{authorValidated:false},{registryStatus:'draft'},{pathId:'A204'},{outcomeId:'A204'},{overlayVersion:'wrong'},{branch:'unsupported'},{contextKey:'other'},{overlayCaseId:'foreign'}]){
-  const d=structuredClone(data);Object.assign(d.contracts[i],patch);assert.throws(()=>referenceSpec(spec,d),/Invalid stage 07 reference overlay/);
+  const d=structuredClone(data);Object.assign(d.contracts[i],patch);assert.throws(()=>referenceSpec(spec,d,read('07_OVERLAY_CANDIDATES.json')),/Invalid stage 07 reference overlay/);
  }
- const dup=structuredClone(data);dup.branchCases.push(structuredClone(dup.contracts[i]));assert.throws(()=>referenceSpec(spec,dup),/Invalid stage 07 reference overlay/);
+ const dup=structuredClone(data);dup.branchCases.push(structuredClone(dup.contracts[i]));assert.throws(()=>referenceSpec(spec,dup,read('07_OVERLAY_CANDIDATES.json')),/Invalid stage 07 reference overlay/);
 });
 console.log(JSON.stringify({version:data.version,passed:checks.length,checks,authorReviewedReferenceContracts:96,referenceFamilies:32,productionSpeechVerified:false,stageAccepted:false},null,2));
