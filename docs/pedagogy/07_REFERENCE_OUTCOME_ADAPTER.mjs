@@ -11,6 +11,12 @@ export function makeReferenceBank(data,model){
   const s=t.evaluatorOnly.spoken;
   return {id:"new-card",role:{number:s.number,time:s.time,price:s.price,currency:"USD"},instruction:"Назови номер, утреннее время и цену голосом, отдельно."};
  }
+ // Reference delivery of a changed order; not the spoken answer.
+ function changedOrder(id,input){
+  const t=get(id);
+  if(!t||t.outcomeId!=="A105"||input?.trustedAdapter!==true||input.support!=="H0"||input.answerLeak||input.linguisticHint||input.technicalFailure||input.firstRecorded!==true||input.firstImitated===true||typeof input.firstRecordingId!=="string"||!input.firstRecordingId)return null;
+  return {id:"changed-order",role:structuredClone(t.evaluatorOnly.updatedRole),instruction:"Заказ изменился. Ответь сотруднику с новым количеством."};
+ }
  function grade(id,input,identity,profile,cap){
   const t=get(id);if(!t||!t.authorValidated||!identity?.attemptId||!Number.isFinite(identity.at))return {status:"not_eligible",run:null};
   if(!model.taskReady(t,profile,identity.at,cap))return {status:"not_eligible",run:null};
@@ -44,6 +50,21 @@ export function makeReferenceBank(data,model){
    if(nextCard(id,input)&&input.newCardAfterListening===true&&input.cardMatchesTask===true&&input.calibratedVerifier===true&&input.imitated!==true&&new Set(Object.values(input.recordings??{})).size===3){
     for(const slot of slotKeys)if(typeof input.recordings?.[slot]==="string"&&input.recordings[slot]&&input.verifierRecordingIds?.[slot]===input.recordings[slot]&&["correct","incorrect"].includes(input.spoken?.[slot]))observations.push(ev("S",slot,input.spoken[slot],{actualMode:"recorded_speech",calibratedVerifier:true}));
    }
+  }else if(t.outcomeId==="A105"||t.outcomeId==="A208"){
+   const first=input.firstRecorded===true&&input.firstImitated!==true&&input.calibratedVerifier===true&&typeof input.firstRecordingId==="string"&&input.firstRecordingId&&input.firstVerifierRecordingId===input.firstRecordingId;
+   const firstSlots=t.outcomeId==="A105"?["item","quantity"]:["personal_fact","routine","interest"];
+   if(first)for(const slot of firstSlots)if(["correct","incorrect"].includes(input.initial?.[slot]))observations.push(ev("S",slot,input.initial[slot],{actualMode:"recorded_speech",calibratedVerifier:true}));
+   const heard=input.firstRecorded===true&&input.audioAfterFirst===true&&input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true;
+   const selected=t.outcomeId==="A208"&&heard&&input.actualSelection===true&&input.firstCommittedSelection===true&&t.visible.controls.choices.some(c=>c.id===input.selected);
+   if(selected)observations.push(ev("L","interest",input.selected===e.heard?"correct":"incorrect",{actualMode:"audio_observation",audioPlayed:true}));
+   const ready=t.outcomeId==="A105"?changedOrder(id,input)&&input.changedOrderDisplayed===true&&input.changedOrderMatchesTask===true:selected;
+   if(ready&&heard&&input.replyRecorded===true&&input.replyAfterAudio===true&&input.replyImitated!==true&&input.calibratedVerifier===true&&typeof input.replyRecordingId==="string"&&input.replyRecordingId&&input.replyRecordingId!==input.firstRecordingId&&input.replyVerifierRecordingId===input.replyRecordingId){
+    for(const slot of t.outcomeId==="A105"?["item","quantity"]:["interest"])if(["correct","incorrect"].includes(input.reply?.[slot]))observations.push(ev("I-oral",slot,input.reply[slot],{actualMode:"recorded_speech",calibratedVerifier:true,audioPlayed:true,consequentialExchange:true}));
+   }
+  }else if(t.outcomeId==="A215"){
+   if(input.recorded===true&&input.imitated!==true&&input.calibratedVerifier===true&&typeof input.recordingId==="string"&&input.recordingId&&input.verifierRecordingId===input.recordingId){
+    for(const slot of ["topic","sequence","fact"])if(["correct","incorrect"].includes(input.semantic?.[slot]))observations.push(ev("S",slot,input.semantic[slot],{actualMode:"recorded_speech",calibratedVerifier:true}));
+   }
   }else if(t.outcomeId==="A106"){
    const a=input.action,allowed=t.visible.controls.actions;
    if(input.audioPlayed===true&&input.audioMatchesTask===true&&input.transcriptShown!==true&&input.firstCommittedAction===true&&input.stateTransition===true&&a&&allowed.some(x=>x.verb===a.verb&&x.object===a.object&&x.destination===a.destination)){
@@ -74,5 +95,5 @@ export function makeReferenceBank(data,model){
   const run={schemaVersion:1,outcomeId:t.outcomeId,itemId:t.id,contextKey:t.contextKey,factKey:t.factKey,attemptId:identity.attemptId,at:identity.at,authorValidated:true,fresh:true,observations};
   return {...model.gradeRun(run),run};
  }
- return {get,view,nextCard,grade};
+ return {get,view,nextCard,changedOrder,grade};
 }
