@@ -184,6 +184,177 @@ export function makeGrammarReference(early,later,map,route,model){
   }
  }
 
+
+ // Existing G13-G21 source rows. Each family has a specific meaning/form contrast.
+ const nouns2={
+ key:['L-P04-004','ключ','keys','ключи'],book:['L-P04-005','книга','books','книги'],
+ passport:['L-P04-003','паспорт','passports','паспорта'],wallet:['L-P05-002','кошелёк','wallets','кошельки'],
+ suitcase:['L-P05-001','чемодан','suitcases','чемоданы'],shirt:['L-P05-004','рубашка','shirts','рубашки'],
+ ticket:['L-P01-003','билет','tickets','билеты'],bag:['L-P04-002','сумка','bags','сумки'],
+ phone:['L-P04-001','телефон','phones','телефоны'],charger:['L-P05-003','зарядное устройство','chargers','зарядные устройства'],
+ umbrella:['L-K04-001','зонт','umbrellas','зонты'],map:['L-T01-004','карта улиц','maps','карты улиц'],
+ notebook:['L-K04-003','блокнот','notebooks','блокноты'],door:['L-K04-006','дверь','doors','двери'],
+ window:['L-K04-007','окно','windows','окна'],table:['L-K04-008','стол','tables','столы'],
+ chair:['L-K04-009','стул','chairs','стулья'],bed:['L-K04-010','кровать','beds','кровати'],
+ towel:['L-K04-013','полотенце','towels','полотенца'],car:['L-T01-001','машина','cars','машины'],
+ box:['L-Z02-001','коробка','boxes','коробки'],bus:['L-K07-002','автобус','buses','автобусы'],
+ glass:['L-K05-025','стакан','glasses','стаканы'],address:['L-K01-002','адрес','addresses','адреса'],
+ class:['L-U03-024','занятие','classes','занятия'],dish:['L-R01-006','блюдо','dishes','блюда'],
+ city:['L-P01-002','город','cities','города'],family:['L-K03-011','семья','families','семьи'],
+ country:['L-K01-001','страна','countries','страны'],child:['L-Z02-002','ребёнок','children','дети'],
+ man:['L-K03-015','мужчина','men','мужчины'],woman:['L-K03-014','женщина','women','женщины'],
+ flight:['L-A04-002','рейс','flights','рейсы'],meeting:['L-U03-025','встреча','meetings','встречи'],
+ appointment:['L-E07-007','запись на услугу','appointments','записи'],
+ breakfast:['L-K05-019','завтрак','breakfasts','завтраки'],lunch:['L-K05-020','обед','lunches','обеды'],
+ dinner:['L-K05-021','ужин','dinners','ужины'],room:['L-K04-005','комната','rooms','комнаты']
+ };
+ const words2={
+ 'G14.where':['passport','wallet','suitcase','shirt','ticket','key'],
+ 'G14.plural':['phone','book','ticket','wallet','shirt','passport'],
+ 'G17.these':['phone','book','ticket','wallet','shirt','passport'],
+ 'G17.those':['book','ticket','wallet','shirt','passport','suitcase'],
+ 'G18.the':['wallet','suitcase','shirt','charger','book','phone'],
+ 'G19.his':['key','book','passport','wallet','suitcase','shirt'],
+ 'G19.her':['book','passport','wallet','suitcase','shirt','ticket'],
+ 'G19.our':['map','charger','suitcase','umbrella','table','car'],
+ 'G19.their':['map','suitcase','charger','umbrella','table','car'],
+ 'G21.pred':['key','book','suitcase','wallet','box','shirt'],
+ 'G21.attr':['wallet','suitcase','shirt','box','towel','phone'],
+ 'G13.which':['charger','map','bag','phone','book','room'],
+ 'G13.when':['breakfast','lunch','class','appointment','dinner','class']
+ };
+ const lexDet={his:'L-A06-006',her:'L-A06-007',our:'L-A06-009',their:'L-A06-010'};
+ const scenePack=[
+ [2,'CH02-E1','S-PKG-06','поиск вещей перед вылетом'],
+ [2,'CH02-E2','S-AIR-02','сверка вещей у стойки'],
+ [2,'CH02-E4','S-AIR-07','получение вещей после перелёта'],
+ [2,'CH02-E1','S-PKG-04','переписка во время сборов'],
+ [2,'CH02-E2','S-AIR-02','письменная карточка пассажира'],
+ [2,'CH02-E4','S-AIR-07','сообщение после прилёта']];
+ const sceneHome=[
+ [9,'CH09-E2','S-HOM-01','осмотр жилья: первый предмет'],
+ [9,'CH09-E2','S-HOM-02','сверка совместного инвентаря'],
+ [9,'CH09-E2','S-HOM-03','новая карточка имущества'],
+ [9,'CH09-E2','S-HOM-01','письменный список имущества'],
+ [9,'CH09-E2','S-HOM-02','сообщение об общей вещи'],
+ [9,'CH09-E2','S-HOM-03','новое сообщение управляющему']];
+ const sceneShop=[
+ [7,'CH07-E1','S-SHP-01','выбор товара по размеру'],
+ [7,'CH07-E1','S-SHP-02','сравнение двух вариантов'],
+ [7,'CH07-E2','S-SHP-03','новый товар для примерки'],
+ [7,'CH07-E1','S-SHP-01','письменная карточка размера'],
+ [7,'CH07-E2','S-SHP-03','сообщение о новом товаре'],
+ [7,'CH07-E2','S-SHP-04','письменная сверка покупки']];
+ const sceneTime=[
+ [11,'CH11-E3','S-TIM-03','утренний распорядок'],
+ [11,'CH11-E3','S-TIM-04','план встречи на сегодня'],
+ [11,'CH11-E3','S-TIM-06','новое событие в расписании'],
+ [16,'CH16-E1','S-DIG-06','письменный запрос записи'],
+ [16,'CH16-E2','S-TIM-07','письменный план дня'],
+ [16,'CH16-E2','S-TIM-08','новый распорядок после изменения']];
+ const sceneChoice=[
+ [11,'CH11-E1','S-TKT-05','выбор из двух карточек'],
+ [11,'CH11-E2','S-DIG-04','уточнение нужного предмета'],
+ [11,'CH11-E4','S-IND-02','новый запрос помощи'],
+ [11,'CH11-E2','S-DIG-04','письменное уточнение выбора'],
+ [11,'CH11-E4','S-IND-03','сообщение о выборе предмета'],
+ [11,'CH11-E4','S-IND-02','новый письменный запрос']];
+ function sceneFor(id,i){
+  if(id==='G13.when')return sceneTime[i];
+  if(id==='G13.which')return sceneChoice[i];
+  if(id.startsWith('G21.'))return sceneShop[i];
+  if(id==='G14.plural'||id==='G17.those'||id.startsWith('G19.'))return sceneHome[i];
+  return scenePack[i];
+ }
+ function bindReviewed(id,ch,i,source,scene,info){
+  const [floor,checkpoint,storyStep,setting]=scene;
+  add(id,ch,i,source.id,source.minimumChapter,{...info,floor,checkpoint,storyStep,
+   prompt:setting+'. '+info.prompt,context:checkpoint+' / '+storyStep+' / '+(ch==='S'?'разговор':'сообщение')+' / '+info.fact});
+ }
+ for(const [id,words] of Object.entries(words2)){
+  for(let i=0;i<6;i++){
+   const ch=i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1));if(!source)throw Error(id);
+   const word=words[i],[key,ru,plural,pluralRu]=nouns2[word],other=word==='key'?'book':'key';
+   const out=ch==='S'?'Скажи по-английски.':'Напиши по-английски.';
+   let expected,prompt,lex,alternatives,wrong,fact;
+   if(id.startsWith('G14.')){
+    const pl=id==='G14.plural',n=pl?plural:word,b=pl?'are':'is';
+    expected='Where '+b+' my '+n;
+    prompt='Из поля зрения пропали твои вещи: '+(pl?pluralRu:ru)+'. Спроси о местонахождении '+(pl?'этих вещей.':'этого предмета.')+' '+out;
+    lex=[['L-A03-002','where'],['L-A01-007',b],['L-P06-003','my'],[key,n]];
+    alternatives=[(pl?'Where are':'Where is')+' your '+n]; // wrong owner is not a meaning-equivalent
+    alternatives=[];
+    wrong=['Where '+b+' my '+(pl?other+'s':other),'Where '+b+' your '+n];
+    fact='missing|my|'+n;
+   }else if(id.startsWith('G17.')){
+    const near=id==='G17.these',d=near?'these':'those',owner=near?'my':'your',otherOwner=near?'your':'my';
+    expected=d+' are '+owner+' '+plural;
+    prompt='На карточке два предмета ('+pluralRu+') '+(near?'рядом с тобой; они твои.':'вдали от тебя; они принадлежат собеседнику.')+' Назови их с указанием расстояния и владельца. '+out;
+    lex=[[near?'L-A02-003':'L-A02-004',d],['L-A01-007','are'],[near?'L-P06-003':'L-P06-004',owner],[key,plural]];
+    alternatives=[(near?'Here':'There')+' are '+owner+' '+plural];
+    wrong=[d+' are '+otherOwner+' '+plural];
+    fact=d+'|'+owner+'|'+plural;
+   }else if(id==='G18.the'){
+    expected='the '+word;
+    prompt='Вы с собеседником уже обсудили конкретный предмет ('+ru+'); на экране он один из нескольких похожих вещей и отмечен как тот самый. Назови именно ранее обсуждавшийся предмет с определённым артиклем. '+out;
+    lex=[['L-A02-007','the'],[key,word]];
+    alternatives=['that '+word];wrong=['the '+other];fact='previously_identified|'+word;
+   }else if(id.startsWith('G19.')){
+    const det=id.split('.')[1],owner={his:'мужчине, о котором вы говорите',her:'женщине, о которой вы говорите',our:'тебе и твоему другу вместе',their:'двум другим людям вместе'}[det];
+    expected=det+' '+word;
+    prompt='Указанный предмет ('+ru+') принадлежит '+owner+'. Назови предмет вместе с принадлежностью короткой именной группой. '+out;
+    lex=[[lexDet[det],det],[key,word]];
+    const pronoun={his:'him',her:'her',our:'us',their:'them'}[det];
+    alternatives=['the '+word+' belongs to '+pronoun];wrong=[(det==='his'?'her':'his')+' '+word];fact=det+'|'+word;
+   }else if(id.startsWith('G21.')){
+    const pred=id==='G21.pred',adj=i%2?'small':'big',opposite=adj==='big'?'small':'big';
+    expected=pred?'the '+word+' is '+adj:'a '+adj+' '+word;
+    prompt=pred?'Вы уже выбрали товар ('+ru+'). На карточке его размер '+(adj==='big'?'большой':'маленький')+'. Сообщи размер полным утверждением о выбранном товаре. ':'Среди товаров есть один '+(adj==='big'?'большой':'маленький')+' предмет ('+ru+'). Назови его с артиклем и прилагательным перед существительным. ';
+    prompt+=out;
+    lex=[['L-K08-'+(adj==='big'?'013':'012'),adj],[key,word],...(pred?[['L-A02-007','the'],['L-A01-007','is']]:[['L-A02-005','a']])];
+    alternatives=pred?['the '+adj+' '+word]:[];
+    wrong=[pred?'the '+word+' is '+opposite:'a '+opposite+' '+word];fact=adj+'|'+word;
+   }else if(id==='G13.which'){
+    expected='which '+word;prompt='Перед тобой два варианта одного предмета или места ('+ru+'). Уточни, какой именно из двух имеется в виду, коротким вопросом. '+out;
+    lex=[['L-A03-007','which'],[key,word]];alternatives=[];wrong=['which '+other];fact='choose_between_two|'+word;
+   }else {
+    expected='when is the '+word;prompt='Собеседник знает, о каком событии идёт речь ('+ru+'), но время не указано. Спроси, когда оно состоится. '+out;
+    lex=[['L-A03-004','when'],['L-A01-007','is'],['L-A02-007','the'],[key,word]];
+    alternatives=['what time is the '+word];wrong=['when is the '+(word==='class'?'flight':'class')];fact='time_of|'+word;
+   }
+   bindReviewed(id,ch,i,source,sceneFor(id,i),{expected,prompt,lex,alternatives,wrong,fact});
+  }
+ }
+ const identityNames=['Amir','Cora','Jules','Rosa','Emil','Mina'];
+ for(let i=0;i<6;i++){
+  const id='G13.name',ch=i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1)),name=identityNames[i];
+  bindReviewed(id,ch,i,source,scenePack[i],{expected:'My name is '+name,prompt:'На карточке персонажа имя '+name+'. Представься полным утверждением с выражением «моё имя».',lex:[['L-P06-003','my'],['L-A03-009','name'],['L-A01-007','is']],alternatives:["I'm "+name,'I am '+name],wrong:['My name is Alex'],fact:'identity|'+name});
+ }
+ const numberRules={
+ 'G16.s':['phone','book','ticket','wallet','shirt','passport'],
+ 'G16.es':['bus','glass','box','address','class','dish'],
+ 'G16.y':['city','family','country'],
+ 'G16.irreg':Array(6).fill('child'),
+ 'G16.men':Array(6).fill('man'),
+ 'G16.women':Array(6).fill('woman')};
+ const nums=['two','three','four','five','six','seven','eight','nine'];
+ const pluralScenes=[
+ [11,'CH11-E3','S-TIM-05','сверка количества в карточке'],
+ [11,'CH11-E1','S-TKT-05','сравнение количества в двух вариантах'],
+ [11,'CH11-E4','S-IND-03','новый факт: исправление количества'],
+ [11,'CH11-E3','S-TIM-05','письменный список количества'],
+ [11,'CH11-E3','S-TIM-06','сообщение о количестве'],
+ [11,'CH11-E4','S-IND-03','новая карточка количества']];
+ for(const [id,words] of Object.entries(numberRules)){
+  for(let i=0;i<words.length;i++){
+   const ch=id==='G16.y'?'W':i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1));if(!source)throw Error(id);
+   const word=words[i],[key,ru,plural,pluralRu]=nouns2[word],count=i+4,num=nums[count-2],numKey='L-P10-'+String(count+1).padStart(3,'0');
+   const expected=num+' '+plural;
+   const scene=id==='G16.s'?[[2,'CH02-E1','S-PKG-05','сверка вещей'],[2,'CH02-E1','S-PKG-05','список вещей'],[2,'CH02-E4','S-AIR-07','новый список багажа'],[2,'CH02-E1','S-PKG-05','письменный список'],[2,'CH02-E1','S-PKG-05','сообщение о количестве'],[2,'CH02-E4','S-AIR-07','новый список']][i]:pluralScenes[i];
+   bindReviewed(id,ch,i,source,scene,{expected,prompt:'На карточке '+count+' единиц: '+pluralRu+'. Назови точное количество и предмет во множественном числе. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[numKey,num],[key,word]],alternatives:[num+' '+word],wrong:[nums[(count-2+1)%nums.length]+' '+plural],fact:count+'|'+word,lexicalTarget:{key,base:word,form:plural}});
+  }
+ }
+
  for(const [id,rows] of Object.entries(present)){
   for(let i=0;i<6;i++){
    const ch=i<3?'S':'W',j=i%3+1,source=later.targets[id]?.[i];if(!source)throw Error(id);
