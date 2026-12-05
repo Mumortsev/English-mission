@@ -177,7 +177,7 @@ export function makeGrammarReference(early,later,map,route,model){
    add(id,ch,i,source.id,source.minimumChapter,{
     floor,checkpoint,storyStep,prompt,context:checkpoint+' / '+storyStep+' / '+(ch==='S'?'разговор':'сообщение')+' / '+word,
     fact:(verb??'one')+'|'+det+'|'+word,expected,
-    alternatives:isArticle?[word,'one '+word]:[[ 'I',verb,word].join(' ')],
+    alternatives:isArticle?[word,'one '+word]:poss?[verb==='need'?'My '+word+' is what I need':verb==='have'?'My '+word+' is with me':"I'd like my "+word]:['I '+verb+' one '+word],
     wrong:[[...(isArticle?[]:['I',verb]),det,wrongWord].join(' ')],
     lex:[...(isArticle?[]:[['L-P06-001','I'],[verbKey,verb]]),[detKey,det],[key,word]]
    });
