@@ -64,13 +64,13 @@ export function makeGrammarReference(early,later,map,route,model){
  function dep(id,ch){const g=M.get(id);if(!g)throw Error(id);const modality=g.channels.includes(ch)?ch:g.channels.includes('R')?'R':g.channels.includes('L')?'L':null;if(!modality)throw Error('no dependency channel '+id+' '+ch);const required=[...g.requiresAll,...(g.requiresAny[0]??[])];return {id,modality,prerequisites:Object.fromEntries([...new Set(required)].map(z=>[z,dep(z,modality)]))};}
  function add(id,ch,i,source,sourceMinimum,info){
   const g=M.get(id);if(!g.channels.includes(ch))throw Error(id);
-  const deps=[];for(const [key,form] of info.lex)addLex(deps,key,form,ch);
+  const deps=[];for(const [key,form] of info.lex)addLex(deps,key,form,ch);for(const [key,form] of info.readingLex??[])addLex(deps,key,form,'R');
   for(const z of [...new Set([...g.requiresAll,...(g.requiresAny[0]??[]),...(info.extraGrammar??[])])])deps.push(dep(z,ch));
   const chapter=Math.max(g.chapter,sourceMinimum,info.floor??0,...deps.map(d=>L.get(d.id)?.chapter??M.get(d.id)?.chapter??0));
   const sample=i%3,phase=sample===2?'review':'independent';
   const factKey='G07-fact:'+id+':'+info.fact,contextKey='G07-context:'+id+':'+ch+':'+info.context;
   if(!info.prompt||!info.expected||!info.fact)throw Error('missing semantic contract '+source);
-  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact},delivery:{mode:ch==='S'?'recorded_speech':'authored_text'},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
+  tasks.push({id:source,target:{id,modality:ch},band:map.chapters[chapter].band,chapter,phase,channels:[ch],dependencies:deps,sourceMinimum,contextKey,factKey,minimumHoursAfterIndependent:phase==='review'?24:0,fresh:true,authorValidated:true,exactDependenciesComplete:true,reviewScope:'author_reference_only',visible:{role:info.prompt,scene:info.context,...(info.card?{card:info.card}:{}),...(info.stimulus?{stimulus:info.stimulus}: {})},evaluator:{exactForm:info.expected,accepted:info.accepted??[info.expected],meaningAlternatives:info.alternatives??[],wrong:info.wrong,lexicalTarget:info.lexicalTarget??null,semanticFact:info.fact,...(info.fixedShortAnswer?{fixedShortAnswer:true,stimulusFact:info.stimulusFact}:{})},delivery:{mode:ch==='S'?'recorded_speech':'authored_text',...(info.stimulus?{stimulusId:source+':question',requireReading:true}:{})},checkpoint:info.checkpoint??null,storyStep:info.storyStep??null});
  }
  for(const [id,ns] of Object.entries(names)){
   for(let i=0;i<6;i++){
@@ -420,6 +420,63 @@ export function makeGrammarReference(early,later,map,route,model){
   const [adj,key,adv,advKey,ru]=data[i],tail=adv==='very'?adv+' '+adj:adj+' '+adv,full='It is '+tail;
   return {expected:full,accepted:[full,"It's "+tail,...(adv==='very'?[]:[adv+' it is '+adj,adv+" it's "+adj])],prompt:'На погодной карточке не о человеке, а о погоде сказано: «'+ru+'». Передай это полным английским утверждением. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A01-004','it'],['L-A01-007','is'],[key,adj],[advKey,adv]],alternatives:[tail],wrong:['It is '+(adv==='very'?'very ':'')+(adj==='hot'?'cold':'hot')+(adv==='very'?'':' '+adv)],fact:'weather|'+adj+'|'+adv};
  });
+
+ // Stage 02 explicitly permits repeated surface for fixed forms in changed facts.
+ // The short-answer targets must therefore observe a new real question and a
+ // separate truth card, rather than substituting an invented longer answer.
+ const shortQuestionFacts=[
+ ['early','L-U06-019','Встреча в 10:00; прибытие в 09:50.','Встреча в 10:00; прибытие в 10:10.'],
+ ['late','L-U06-020','Поездка назначена на 14:00; прибытие в 14:20.','Поездка назначена на 14:00; прибытие в 13:55.'],
+ ['first','L-C03-006','В списке очереди отмечено место 1.','В списке очереди отмечено место 4.'],
+ ['last','L-Z01-004','Очередь из 5 человек; отмечено место 5.','Очередь из 5 человек; отмечено место 2.'],
+ ['right','L-E03-013','Сверка: назван номер 23, в документе 23.','Сверка: назван номер 23, в документе 32.'],
+ ['next','L-Z01-005','Сейчас обслуживают талон 16; талон участника 17.','Сейчас обслуживают талон 16; талон участника 19.']
+ ];
+ const shortGroups=[
+ ['G11.yes',true,['I','I','I','I','I','I']],
+ ['G12.noam',false,['I','I','I','I','I','I']],
+ ['G11.yesis',true,['He','She','It','He','She','It']],
+ ['G12.nois',false,['He','She','It','He','She','It']],
+ ['G12.noare',false,['You','You','You','You','You','You']],
+ ['G11.yesare',true,['We','They','We','They','We','They']],
+ ['G12.nothey',false,['They','We','They','We','They','We']]
+ ];
+ const shortSubjectKey=sub=>sub==='It'?'L-A01-003':subjects[sub];
+ const shortBe=sub=>sub==='It'?'is':be[sub];
+ const questionSubject=sub=>sub==='I'||sub==='We'?'You':sub==='You'?'I':sub;
+ const answerRole={
+ I:'Карточка относится только к тебе.',
+ You:'Карточка относится к собеседнику, который задаёт вопрос о себе.',
+ He:'Карточка относится к конкретному мужчине, о котором вы говорите.',
+ She:'Карточка относится к конкретной женщине, о которой вы говорите.',
+ It:'Карточка относится к уже обсуждаемой комнате.',
+ We:'Карточка относится к вам с другом вместе; собеседник обращается к вашей группе.',
+ They:'Карточка относится к двум другим участникам вместе.'
+ };
+ for(const [id,positive,subs] of shortGroups){
+  reviewed6(id,scenes11,(i,ch)=>{
+   const sub=subs[i],qsub=questionSubject(sub),sv=shortBe(sub),qv=shortBe(qsub),qPron=qsub==='I'?'I':qsub.toLowerCase(),aPron=sub==='I'?'I':sub.toLowerCase();
+   let [adj,adjKey,yesFact,noFact]=shortQuestionFacts[i];
+   // Inanimate referents take an objectively observable property, not a human state.
+   if(sub==='It') [adj,adjKey,yesFact,noFact]=i<3?['clean','L-H01-010','В комнате нет грязи, стол и пол вымыты.','На полу и столе видна грязь.']:['noisy','L-H01-012','В комнате слышен громкий шум улицы.','В комнате тихо, шум не слышен.'];
+   // A group cannot be first in an individual queue: the card describes one
+   // shared group ticket, so the truth applies to both participants.
+   const question=qv[0].toUpperCase()+qv.slice(1)+' '+qPron+' '+adj+'?';
+   const answer=positive?'Yes, '+aPron+' '+sv:'No, '+aPron+' '+sv+' not';
+   const negative=sub==='I'?"No, I'm not":'No, '+aPron+' '+(sv==='is'?"isn't":"aren't");
+   const contractedSub=sub==='It'?"It's":short[sub];
+   const accepted=positive?[answer]:[answer,negative,'No, '+contractedSub+' not'];
+   const alternatives=[positive?'Yes':'No',aPron+' '+sv+' '+(positive?'':'not ')+adj];
+   // "yes/no" alone conveys polarity, but not the target short be construction.
+   const factCard=positive?yesFact:noFact;
+   return {expected:answer,accepted:[...new Set(accepted)],prompt:answerRole[sub]+' '+factCard+' Прочитай вопрос собеседника и дай короткий ответ по факту со связкой, а не одним словом. '+(ch==='S'?'Произнеси ответ.':'Напиши ответ.'),
+    stimulus:question,readingLex:[[shortSubjectKey(qsub),qPron],['L-A01-007',qv],[adjKey,adj]],
+    lex:[[positive?'L-P08-005':'L-P08-006',positive?'yes':'no'],[shortSubjectKey(sub),aPron],['L-A01-007',sv],...(!positive?[['L-A02-008','not']]:[])],
+    alternatives,wrong:[positive?negative:'Yes, '+aPron+' '+sv],
+    fact:sub+'|'+adj+'|'+(positive?'true':'false')+'|'+factCard, fixedShortAnswer:true,stimulusFact:{question,card:factCard,subject:sub,property:adj,truth:positive}};
+  });
+ }
+
  const whatRows=[
  ['your','L-P06-004','address','L-K01-002','адрес собеседника'],
  ['your','L-P06-004','phone number','L-K01-003','номер телефона собеседника'],
@@ -550,7 +607,7 @@ export function makeGrammarReference(early,later,map,route,model){
   if(input?.trustedAdapter!==true||input.presentedTaskId!==id||input.support!=='H0'||input.answerLeak||input.linguisticHint||input.copy||input.imitation||input.sameTrainingAnswer)return null;
   const ch=t.target.modality,k=t.evaluator;
   let answer=null,semantic='unverified',targetForm='not_targeted';
-  if(!input.technicalFailure){
+  if(!input.technicalFailure&&(!t.delivery.requireReading||input.stimulusDisplayed===true&&input.stimulusId===t.delivery.stimulusId)){
    if(ch==='W'&&input.actualTyping===true)answer=norm(input.text);
    if(ch==='S'&&input.recordedSpeech===true&&input.calibratedVerifier===true&&typeof input.recordingId==='string'&&input.recordingId&&input.verifierRecordingId===input.recordingId&&input.verifierTaskId===id&&input.verified===true)answer=norm(input.transcript);
    if(answer){
