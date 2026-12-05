@@ -1,0 +1,715 @@
+{
+  "version": "0.18-reference",
+  "status": "six_author_reviewed_reference_contracts_not_production",
+  "policy": "Реестр авторской проектной приёмки конкретных шести контрактов R03/R04. Не утверждает внешнюю валидность, полный 07, производство или независимый зачёт по старым кандидатам. Для речи доверенный калиброванный адаптер пока моделируется тестовыми наблюдениями; реальные записи и ASR относятся к этапам 09–10. Не активировать эти контракты в старом PWA.",
+  "contracts": [
+    {
+      "id": "R03-07-REF-01",
+      "outcomeId": "R03",
+      "band": "R",
+      "chapter": 1,
+      "contextKey": "R03-07-art_voice_board",
+      "factKey": "R03-07-name-Ravi",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "I-oral"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F01.hello",
+          "modality": "S"
+        },
+        {
+          "id": "F01.hello",
+          "modality": "I-oral"
+        },
+        {
+          "id": "F01.intro",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-001",
+          "modality": "S",
+          "form": "hello"
+        },
+        {
+          "id": "L-P08-002",
+          "modality": "S",
+          "form": "hi"
+        },
+        {
+          "id": "L-U05-001",
+          "modality": "S",
+          "form": "I'm"
+        },
+        {
+          "id": "L-P08-002",
+          "modality": "L",
+          "form": "hi"
+        }
+      ],
+      "visible": {
+        "setting": "Запись приветствия в аудиодневник кружка; затем тебя приветствует новый участник.",
+        "role": {
+          "name": "Ravi"
+        },
+        "instruction": "Сначала запиши приветствие и представься для группы. После завершения записи выслушай приветствие другого человека и ответь ему.",
+        "events": [
+          {
+            "id": "intro",
+            "mode": "S",
+            "prompt": "Поздоровайся и назови себя."
+          },
+          {
+            "id": "incoming",
+            "mode": "npc_audio",
+            "prompt": null
+          },
+          {
+            "id": "reply",
+            "mode": "I-oral",
+            "prompt": "Ответь на услышанное приветствие."
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Ravi",
+        "introExamples": [
+          "Hello! I'm Ravi.",
+          "Hi! I am Ravi."
+        ],
+        "npcAudio": "Hi!",
+        "replyExamples": [
+          "Hello!",
+          "Hi!"
+        ],
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "name"
+          },
+          {
+            "modality": "S",
+            "slot": "greeting"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "greeting"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "separateRecordings": true,
+        "requiresActualAudio": true,
+        "requiresCalibratedSpeech": true,
+        "replyAfterAudioOnly": true,
+        "noImitation": true,
+        "semanticAlternativesAllowed": true,
+        "unexpectedResponse": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "R03",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Повторение фонетической формулы в новом речевом действии естественно; отдельный самостоятельный ввод и ответ на нового собеседника не объединяются в один наблюдаемый канал. Привычные Hi/Hello не являются новыми словами."
+    },
+    {
+      "id": "R03-07-REF-02",
+      "outcomeId": "R03",
+      "band": "R",
+      "chapter": 1,
+      "contextKey": "R03-07-neighbour_intro",
+      "factKey": "R03-07-name-Lena",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "I-oral"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F01.hello",
+          "modality": "S"
+        },
+        {
+          "id": "F01.hello",
+          "modality": "I-oral"
+        },
+        {
+          "id": "F01.intro",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-001",
+          "modality": "S",
+          "form": "hello"
+        },
+        {
+          "id": "L-P08-002",
+          "modality": "S",
+          "form": "hi"
+        },
+        {
+          "id": "L-U05-001",
+          "modality": "S",
+          "form": "I'm"
+        },
+        {
+          "id": "L-P08-001",
+          "modality": "L",
+          "form": "hello"
+        }
+      ],
+      "visible": {
+        "setting": "Запись вступительного сообщения для доски жильцов; затем встреча с новым соседом.",
+        "role": {
+          "name": "Lena"
+        },
+        "instruction": "Сначала запиши приветствие и представься для группы. После завершения записи выслушай приветствие другого человека и ответь ему.",
+        "events": [
+          {
+            "id": "intro",
+            "mode": "S",
+            "prompt": "Поздоровайся и назови себя."
+          },
+          {
+            "id": "incoming",
+            "mode": "npc_audio",
+            "prompt": null
+          },
+          {
+            "id": "reply",
+            "mode": "I-oral",
+            "prompt": "Ответь на услышанное приветствие."
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Lena",
+        "introExamples": [
+          "Hello! I'm Lena.",
+          "Hi! I am Lena."
+        ],
+        "npcAudio": "Hello!",
+        "replyExamples": [
+          "Hello!",
+          "Hi!"
+        ],
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "name"
+          },
+          {
+            "modality": "S",
+            "slot": "greeting"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "greeting"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "separateRecordings": true,
+        "requiresActualAudio": true,
+        "requiresCalibratedSpeech": true,
+        "replyAfterAudioOnly": true,
+        "noImitation": true,
+        "semanticAlternativesAllowed": true,
+        "unexpectedResponse": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "R03",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Повторение фонетической формулы в новом речевом действии естественно; отдельный самостоятельный ввод и ответ на нового собеседника не объединяются в один наблюдаемый канал. Привычные Hi/Hello не являются новыми словами."
+    },
+    {
+      "id": "R03-07-REF-03",
+      "outcomeId": "R03",
+      "band": "R",
+      "chapter": 1,
+      "contextKey": "R03-07-library_welcome",
+      "factKey": "R03-07-name-Noel",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "S",
+        "I-oral"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F01.hello",
+          "modality": "S"
+        },
+        {
+          "id": "F01.hello",
+          "modality": "I-oral"
+        },
+        {
+          "id": "F01.intro",
+          "modality": "S"
+        },
+        {
+          "id": "L-P08-001",
+          "modality": "S",
+          "form": "hello"
+        },
+        {
+          "id": "L-P08-002",
+          "modality": "S",
+          "form": "hi"
+        },
+        {
+          "id": "L-U05-001",
+          "modality": "S",
+          "form": "I'm"
+        },
+        {
+          "id": "L-P08-002",
+          "modality": "L",
+          "form": "hi"
+        }
+      ],
+      "visible": {
+        "setting": "Запись приветствия для группы новых читателей; затем встреча с сотрудником.",
+        "role": {
+          "name": "Noel"
+        },
+        "instruction": "Сначала запиши приветствие и представься для группы. После завершения записи выслушай приветствие другого человека и ответь ему.",
+        "events": [
+          {
+            "id": "intro",
+            "mode": "S",
+            "prompt": "Поздоровайся и назови себя."
+          },
+          {
+            "id": "incoming",
+            "mode": "npc_audio",
+            "prompt": null
+          },
+          {
+            "id": "reply",
+            "mode": "I-oral",
+            "prompt": "Ответь на услышанное приветствие."
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "name": "Noel",
+        "introExamples": [
+          "Hello! I'm Noel.",
+          "Hi! I am Noel."
+        ],
+        "npcAudio": "Hi!",
+        "replyExamples": [
+          "Hello!",
+          "Hi!"
+        ],
+        "slots": [
+          {
+            "modality": "S",
+            "slot": "name"
+          },
+          {
+            "modality": "S",
+            "slot": "greeting"
+          },
+          {
+            "modality": "I-oral",
+            "slot": "greeting"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "separateRecordings": true,
+        "requiresActualAudio": true,
+        "requiresCalibratedSpeech": true,
+        "replyAfterAudioOnly": true,
+        "noImitation": true,
+        "semanticAlternativesAllowed": true,
+        "unexpectedResponse": "unverified_pending_semantic_review"
+      },
+      "freshness": {
+        "sourcePath": "R03",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Повторение фонетической формулы в новом речевом действии естественно; отдельный самостоятельный ввод и ответ на нового собеседника не объединяются в один наблюдаемый канал. Привычные Hi/Hello не являются новыми словами."
+    },
+    {
+      "id": "R04-07-REF-01",
+      "outcomeId": "R04",
+      "band": "R",
+      "chapter": 0,
+      "contextKey": "R04-07-ticket_machine",
+      "factKey": "R04-07-Tara-one_way",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "modality": "R",
+          "form": "name"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one way"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "return ticket"
+        }
+      ],
+      "visible": {
+        "setting": "Терминал речного трамвая",
+        "role": {
+          "name": "Tara",
+          "trip": "В одну сторону"
+        },
+        "instruction": "Выбери тип билета по английским ярлыкам, затем сам введи имя с карточки в пустое поле.",
+        "controls": {
+          "choices": [
+            {
+              "id": "choice0",
+              "label": "one way"
+            },
+            {
+              "id": "choice1",
+              "label": "return ticket"
+            }
+          ],
+          "field": {
+            "label": "Name",
+            "value": "",
+            "autofill": false,
+            "paste": false
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "choice": "choice0",
+        "name": "Tara",
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "trip_type"
+          },
+          {
+            "modality": "W",
+            "slot": "name"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "writingScope": "constrained_form_fill",
+        "requiresActualReadingSelection": true,
+        "requiresTypedInput": true,
+        "noAutofill": true,
+        "noPaste": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "R04",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Совпадение имени проверяет ввод реквизита, а не самостоятельное построение текста. Не выдавать за устное бронирование."
+    },
+    {
+      "id": "R04-07-REF-02",
+      "outcomeId": "R04",
+      "band": "R",
+      "chapter": 0,
+      "contextKey": "R04-07-bus_portal",
+      "factKey": "R04-07-Omar-return",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "modality": "R",
+          "form": "name"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "return ticket"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one way"
+        }
+      ],
+      "visible": {
+        "setting": "Приложение междугородних автобусов",
+        "role": {
+          "name": "Omar",
+          "trip": "Туда и обратно"
+        },
+        "instruction": "Выбери тип билета по английским ярлыкам, затем сам введи имя с карточки в пустое поле.",
+        "controls": {
+          "choices": [
+            {
+              "id": "choice0",
+              "label": "return ticket"
+            },
+            {
+              "id": "choice1",
+              "label": "one way"
+            }
+          ],
+          "field": {
+            "label": "Name",
+            "value": "",
+            "autofill": false,
+            "paste": false
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "choice": "choice0",
+        "name": "Omar",
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "trip_type"
+          },
+          {
+            "modality": "W",
+            "slot": "name"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "writingScope": "constrained_form_fill",
+        "requiresActualReadingSelection": true,
+        "requiresTypedInput": true,
+        "noAutofill": true,
+        "noPaste": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "R04",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Совпадение имени проверяет ввод реквизита, а не самостоятельное построение текста. Не выдавать за устное бронирование."
+    },
+    {
+      "id": "R04-07-REF-03",
+      "outcomeId": "R04",
+      "band": "R",
+      "chapter": 0,
+      "contextKey": "R04-07-rail_kiosk",
+      "factKey": "R04-07-Iris-return",
+      "authorValidated": true,
+      "reviewScope": "author_reference_contract_only",
+      "registryStatus": "reference_only",
+      "phase": "independent",
+      "channels": [
+        "R",
+        "W"
+      ],
+      "fresh": true,
+      "exactDependenciesComplete": true,
+      "dependencies": [
+        {
+          "id": "F03.labels",
+          "modality": "R"
+        },
+        {
+          "id": "F04.type",
+          "modality": "R",
+          "prerequisites": {
+            "F03.labels": {
+              "id": "F03.labels",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "F07.alphabet",
+          "modality": "R"
+        },
+        {
+          "id": "L-P01-001",
+          "modality": "R",
+          "form": "name"
+        },
+        {
+          "id": "L-P02-001",
+          "modality": "R",
+          "form": "one-way ticket"
+        },
+        {
+          "id": "L-P02-002",
+          "modality": "R",
+          "form": "round-trip ticket"
+        }
+      ],
+      "visible": {
+        "setting": "Терминал железной дороги с американскими ярлыками",
+        "role": {
+          "name": "Iris",
+          "trip": "Туда и обратно"
+        },
+        "instruction": "Выбери тип билета по английским ярлыкам, затем сам введи имя с карточки в пустое поле.",
+        "controls": {
+          "choices": [
+            {
+              "id": "choice0",
+              "label": "one-way ticket"
+            },
+            {
+              "id": "choice1",
+              "label": "round-trip ticket"
+            }
+          ],
+          "field": {
+            "label": "Name",
+            "value": "",
+            "autofill": false,
+            "paste": false
+          }
+        }
+      },
+      "evaluatorOnly": {
+        "choice": "choice1",
+        "name": "Iris",
+        "slots": [
+          {
+            "modality": "R",
+            "slot": "trip_type"
+          },
+          {
+            "modality": "W",
+            "slot": "name"
+          }
+        ]
+      },
+      "delivery": {
+        "support": "H0",
+        "writingScope": "constrained_form_fill",
+        "requiresActualReadingSelection": true,
+        "requiresTypedInput": true,
+        "noAutofill": true,
+        "noPaste": true,
+        "wrongChoice": "incorrect",
+        "missingSubmission": "unverified",
+        "noFreeWritingCredit": true
+      },
+      "freshness": {
+        "sourcePath": "R04",
+        "baselineNames": [
+          "Alex",
+          "Sam"
+        ],
+        "newCombination": true,
+        "allowSharedFunctionalLabels": true
+      },
+      "notes": "Совпадение имени проверяет ввод реквизита, а не самостоятельное построение текста. Не выдавать за устное бронирование."
+    }
+  ]
+}
