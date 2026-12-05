@@ -1357,7 +1357,7 @@
           },
           {
             "id": "window",
-            "initial": "open"
+            "initial": "closed"
           },
           {
             "id": "bag",
@@ -1367,22 +1367,12 @@
         "controls": {
           "actions": [
             {
-              "verb": "open",
-              "object": "door",
-              "destination": null
-            },
-            {
               "verb": "close",
               "object": "door",
               "destination": null
             },
             {
               "verb": "open",
-              "object": "window",
-              "destination": null
-            },
-            {
-              "verb": "close",
               "object": "window",
               "destination": null
             },
@@ -1470,7 +1460,7 @@
           },
           {
             "id": "door",
-            "initial": "closed"
+            "initial": "open"
           },
           {
             "id": "box",
@@ -1486,18 +1476,13 @@
             },
             {
               "verb": "close",
-              "object": "window",
-              "destination": null
-            },
-            {
-              "verb": "open",
               "object": "door",
               "destination": null
             },
             {
-              "verb": "close",
-              "object": "door",
-              "destination": null
+              "verb": "move",
+              "object": "box",
+              "destination": "aside"
             }
           ]
         }
@@ -1600,12 +1585,27 @@
             {
               "verb": "move",
               "object": "bag",
+              "destination": "aside"
+            },
+            {
+              "verb": "move",
+              "object": "bag",
               "destination": "chair"
             },
             {
               "verb": "move",
               "object": "bag",
               "destination": "table"
+            },
+            {
+              "verb": "move",
+              "object": "chair",
+              "destination": "aside"
+            },
+            {
+              "verb": "move",
+              "object": "table",
+              "destination": "aside"
             }
           ]
         }
