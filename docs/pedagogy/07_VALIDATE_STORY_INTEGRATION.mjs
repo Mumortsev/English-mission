@@ -1,0 +1,113 @@
+// Map-level project validation. Does not grant language evidence or implement the game.
+import fs from 'node:fs';import assert from 'node:assert/strict';
+const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
+const story=read('07_STORY_INTEGRATION.json'),route=read('07_EDUCATIONAL_ROUTE.json'),placement=read('07_LEARNING_PLACEMENT.json'),campaign=read('07_CAMPAIGN_MAP.json'),spec=read('06_ADAPTIVE_CONTRACT.json');
+const eq=(a,b)=>assert.deepEqual(a,b),sorted=a=>[...a].sort(),nonempty=x=>typeof x==='string'&&x.trim().length>0;
+const paths=new Map(campaign.paths.map(x=>[x.id,x])),micro=new Map(campaign.micro.map(x=>[x.id,x])),lex=new Map(campaign.lexical.map(x=>[x.key,x]));
+function validate(s){
+ assert.equal(s.status,'author_story_map_not_final_stage_acceptance');eq(s.chapters.map(x=>x.id),route.chapters.map(x=>x.id));
+ assert.equal(s.chapters.length,18);eq(s.chapters.filter(x=>x.optional).map(x=>x.id),['CH17']);
+ const known=new Set(Object.keys(s.initialState)),allSteps=[],allEpisodes=[],allG=[],allL=[],anchors=[],usedRoles=new Set(),counts={};let previous='decision';
+ assert(known.has(previous));assert(!('evidence' in s.initialState));
+ for(const [i,c] of s.chapters.entries()){
+  const source=route.chapters[i],p=placement.chapters[i];
+  eq([c.title,c.band,c.optional,c.next,c.optionalNext],[source.title,source.band,source.optional,source.next,source.optionalNext]);
+  assert(nonempty(c.arc)&&nonempty(c.transition));eq(c.entryState,previous);
+  eq(c.episodes.map(x=>x.id),source.episodes.map(x=>x.id));eq(c.assessment.paths,source.otherReferencePaths);eq(c.assessment.outcomes,source.outcomeIds);eq(c.assessment.gates,source.gates);eq(c.assessment.phonology,source.assessmentPhonology);
+  eq(c.assessment.anchors.map(x=>x.id),c.assessment.paths);eq(sorted(c.assessment.paths),sorted(p.assessmentPaths));
+  for(const a of c.assessment.anchors){assert(c.episodes.some(e=>e.id===a.episode)&&paths.has(a.id)&&nonempty(a.context));assert.equal(a.storyRequired,false);assert.equal(a.independentCredit,'only_on_06_A09_validated_evidence');assert.equal(a.freshness,'new_source_contract_fact_not_replay');anchors.push(a.id);}
+  for(const [j,e] of c.episodes.entries()){
+   const src=source.episodes[j],pl=p.episodes[j];allEpisodes.push(e.id);eq(e.entryState,previous);
+   eq(e.mechanic,src.mechanic);eq(e.goal,src.goal);assert(nonempty(e.location)&&nonempty(e.obstacle)&&nonempty(e.actor));assert(s.roles.includes(e.actorRole)&&nonempty(s.actors[e.actorRole]));usedRoles.add(e.actorRole);
+   assert(e.carry.every(k=>known.has(k)),e.id);eq(e.steps.map(x=>x.id),src.situations.map(x=>x.id));
+   eq(e.learning.placementRef,'07_LEARNING_PLACEMENT.json#'+e.id);
+   eq(e.learning.assessmentRefs,c.assessment.anchors.filter(a=>a.episode===e.id).map(a=>a.id));
+   for(const kind of ['grammar','lexical']){
+    eq(e.learning[kind].map(x=>x.id),pl[kind].map(x=>x.target));
+    for(const [n,x] of e.learning[kind].entries()){
+     const y=pl[kind][n],original=(kind==='grammar'?micro:lex).get(x.id);
+     assert(original&&original.chapter===i);eq(x.entry,y.learningEntry);eq(x.scope,y.scope);eq(x.channels,y.channels);eq(x.credit,'training_only_no_independent_evidence');
+     const same=y.referenceUses.filter(z=>z.chapter===i&&z.episode===j+1),chapter=y.referenceUses.filter(z=>z.chapter===i),later=y.referenceUses.filter(z=>z.chapter>i);
+     const activation=same.length?'scene_language_on_demand':chapter.length?'prepare_for_chapter_reference':later.length?'supported_preparation_for_later_reference':y.referenceUses.length?'source_exception_only_no_early_credit':'supported_source_context_no_direct_reference';
+     eq(x.activation,activation);
+     const refs=same.length?same:chapter.length?chapter:later.length?later.filter(z=>z.chapter===Math.min(...later.map(t=>t.chapter))):y.referenceUses;
+     eq(x.anchorRefs,refs);assert(x.anchorRefs.every(z=>paths.has(z.path)));
+     if(kind==='grammar'){eq(x.requiresAll,y.requiresAll);eq(x.requiresAny,y.requiresAny);eq(x.modelLexicalKeys,y.modelLexicalKeys);eq(x.sourcePurpose,y.reason);allG.push(x.id);}
+     else {eq(x.sourceContext,y.sourceContext);eq(x.reviewContexts,y.reviewContexts);eq(x.formPolicy,y.formPolicy);allL.push(x.id);}
+     counts[kind+':'+activation]=(counts[kind+':'+activation]??0)+1;
+    }
+   }
+   for(const [k,t] of e.steps.entries()){
+    const origin=src.situations[k];allSteps.push(t.id);
+    assert([t.stimulus,t.action,t.repair,t.result.key,t.result.value].every(nonempty),t.id);
+    eq(t.kind,'step_of_existing_episode');eq(t.referencePath,origin.referencePath);eq(t.learningSource.routeSituation,origin.id);eq(t.learningSource.placementEpisode,e.id);eq(t.learningSource.skillIds,origin.skillIds);eq(t.learningSource.criticalSlots,origin.criticalSlots);eq(t.learningSource.readiness,origin.readiness);eq(t.result.observedSlots,origin.criticalSlots);
+    eq(t.completionPolicy,'story_result_separate_from_independent_credit');
+    eq(t.requires,[...new Set([previous,...(k===0?e.carry:[])])]);assert(t.requires.every(k=>known.has(k)),t.id);
+    assert(!known.has(t.result.key),t.result.key);known.add(t.result.key);previous=t.result.key;
+    eq(t.branches.correct,'commit_observed_world_result');eq(t.branches.incorrect,'keep_previous_state_offer_specific_repair');eq(t.branches.supported,'commit_only_after_supported_action_or_npc_resolution_no_credit');eq(t.branches.unavailable,'offer_supported_text_visual_or_npc_resolution_no_channel_credit');
+    if(t.id==='S-CAF-06')eq(t.branches.unresolvedRestriction,'record_unknown_no_order');
+    if(t.id==='S-CAF-07')eq(t.branches.safeCancellation,'record_cancelled_no_order');
+    if(t.id==='S-CAF-08')eq(t.branches.priorCancellation,'skip_bill_no_bill_evidence');
+    if(['S-MED-05','S-MED-07','S-MED-08'].includes(t.id))eq(t.branches.safeAbstention,'record_safe_clarification_or_refusal_no_medical_action');
+   }
+   eq(e.exitState,previous);
+  }
+  eq(c.exitState,previous);
+ }
+ eq(allSteps,campaign.missions.map(x=>x.id));eq(allSteps.length,128);eq(new Set(allSteps).size,128);eq(allEpisodes.length,45);eq(new Set(allEpisodes).size,45);eq(sorted(allG),sorted(campaign.micro.map(x=>x.id)));eq(sorted(allL),sorted(campaign.lexical.map(x=>x.key)));
+ eq(sorted(anchors),sorted(route.chapters.flatMap(x=>x.otherReferencePaths)));eq(new Set(anchors).size,anchors.length);
+ eq(sorted([...usedRoles]),sorted(s.roles));eq(sorted(Object.keys(s.actors)),sorted(s.roles));
+ eq(s.chapters[16].exitState,'mainStoryComplete');eq(s.chapters[16].next,null);eq(s.chapters[16].optionalNext,'CH17');eq(s.chapters[17].entryState,'mainStoryComplete');eq(s.chapters[17].exitState,'extensionComplete');
+ eq(s.exitPolicy.ids,campaign.exits.map(x=>x.id));eq(s.exitPolicy.storyFinalRequiresEvidence,false);eq(s.exitPolicy.chapter,'CH16');eq(s.exitPolicy.storyFinal,'mainStoryComplete');
+ eq(sorted(s.chapters[16].assessment.anchors.filter(a=>a.mode==='existing_exit_reference_revisit').map(a=>a.id)),sorted(campaign.exits.map(e=>e.outcomeId)));
+ eq(sorted(s.chapters.flatMap(c=>c.assessment.gates)),sorted(campaign.gates.map(g=>g.id)));eq(sorted(s.chapters.flatMap(c=>c.assessment.phonology)),sorted(campaign.phonology.map(p=>p.id)));
+ eq(sorted(s.chapters.flatMap(c=>c.assessment.outcomes)),sorted(spec.outcomes.map(o=>o.id)));
+ return {chapters:s.chapters.length,episodes:allEpisodes.length,situations:allSteps.length,grammarTargets:allG.length,lexicalKeys:allL.length,assessmentAnchors:anchors.length,gates:campaign.gates.length,exits:campaign.exits.length,activationCounts:counts};
+}
+// Symbolic reachability of designed state changes only. A successful observed action
+// or completed supported resolution is an input to the model, not an actual grade.
+function initial(s){return {world:Object.fromEntries(Object.entries(s.initialState).map(([k,v])=>[k,{value:v,via:'initial'}])),completed:[],evidence:[]};}
+function advance(t,state,event){
+ if(state.completed.includes(t.id)||!t.requires.every(k=>Object.hasOwn(state.world,k)))return null;
+ if(!['correct','incorrect','supported','unavailable','safe_cancel','safe_abstain','skip_bill'].includes(event.kind))return null;
+ if(event.kind==='incorrect'||event.kind==='unavailable'||event.resolved!==true)return structuredClone(state);
+ if(event.kind==='safe_cancel'&&t.id!=='S-CAF-07')return null;
+ if(event.kind==='safe_abstain'&&!t.branches.safeAbstention)return null;
+ const canceled=state.world.foodReplacement?.via==='safe_cancel';
+ if(t.id==='S-CAF-08'&&canceled&&event.kind!=='skip_bill')return null;
+ if(event.kind==='skip_bill'&&!(t.id==='S-CAF-08'&&canceled))return null;
+ const out=structuredClone(state);
+ const value=event.kind==='safe_cancel'?'Заказ отменён; еда не заказана':event.kind==='skip_bill'?'Счёт отсутствует, оплата не совершалась':event.kind==='safe_abstain'?'Безопасный отказ от действия, медицинское действие отсутствует':t.result.value;
+ out.world[t.result.key]={value,via:event.kind};out.completed.push(t.id);return out;
+}
+const checks=[],report=validate(story);checks.push('all source chapter, episode, situation, language and reference identities preserved');
+const steps=story.chapters.flatMap(c=>c.episodes.flatMap(e=>e.steps)),core=story.chapters.filter(c=>!c.optional).flatMap(c=>c.episodes.flatMap(e=>e.steps));
+function run(list,mode){let state=initial(story);for(const t of list){
+ if(mode==='support'){eq(advance(t,state,{kind:'incorrect',resolved:true}),state);eq(advance(t,state,{kind:'unavailable',resolved:true}),state);eq(advance(t,state,{kind:'supported',resolved:false}),state);}
+ const next=advance(t,state,{kind:mode==='support'?'supported':'correct',resolved:true});assert(next&&next.completed.length===state.completed.length+1,t.id);assert.equal(advance(t,next,{kind:'correct',resolved:true}),null);state=next;
+ }return state;}
+for(const mode of ['correct','support']){const c=run(core,mode);assert(c.world.mainStoryComplete&&!c.world.extensionComplete);eq(c.completed.length,120);eq(c.evidence,[]);const a=run(steps,mode);assert(a.world.mainStoryComplete&&a.world.extensionComplete);eq(a.completed.length,128);eq(a.evidence,[]);}
+checks.push('main story and optional B1 reachable with completed independent or fully supported world actions, no evidence generated');
+assert.equal(advance(steps[1],initial(story),{kind:'correct',resolved:true}),null);assert.equal(advance(steps.at(-1),initial(story),{kind:'supported',resolved:true}),null);
+let state=initial(story);
+for(const t of core){
+ let kind='correct';if(t.id==='S-CAF-07')kind='safe_cancel';if(t.id==='S-CAF-08'){assert.equal(advance(t,state,{kind:'correct',resolved:true}),null);kind='skip_bill';}
+ if(t.branches.safeAbstention)kind='safe_abstain';
+ state=advance(t,state,{kind,resolved:true});assert(state,t.id);
+}
+assert(state.world.mainStoryComplete);eq(state.world.foodResolution.via,'skip_bill');eq(state.world.foodResolution.value,'Счёт отсутствует, оплата не совершалась');eq(state.world.pharmacySafe.via,'safe_abstain');eq(state.evidence,[]);
+checks.push('cancellation and safe refusal reach main ending without fictitious bill or medical action');
+const negative=[];
+function reject(name,mutate){const copy=structuredClone(story);mutate(copy);assert.throws(()=>validate(copy));negative.push(name);}
+reject('missing source step',s=>s.chapters[0].episodes[0].steps.pop());
+reject('new episode',s=>s.chapters[0].episodes.push(structuredClone(s.chapters[0].episodes[0])));
+reject('future story prerequisite',s=>s.chapters[0].episodes[0].steps[0].requires.push('mainStoryComplete'));
+reject('reused state result',s=>s.chapters[0].episodes[0].steps[1].result.key=s.chapters[0].episodes[0].steps[0].result.key);
+reject('lost lexical target',s=>s.chapters[0].episodes[0].learning.lexical.pop());
+reject('invented reference',s=>s.chapters[0].episodes[0].learning.grammar[0].anchorRefs.push({path:'FAKE'}));
+reject('fake learning evidence',s=>s.chapters[0].episodes[0].learning.grammar[0].credit='independent');
+reject('B1 forced',s=>s.chapters[16].next='CH17');
+reject('assessment as story barrier',s=>s.chapters[16].assessment.anchors[0].storyRequired=true);
+reject('removed food cancellation',s=>delete s.chapters[13].episodes[0].steps[2].branches.priorCancellation);
+reject('lost exit',s=>s.exitPolicy.ids.pop());
+console.log(JSON.stringify({version:'0.43',scope:'educational_story_map_integration_only',...report,coreSituations:core.length,optionalSituations:steps.length-core.length,checks,negative,remainingUnmappedStorySituations:0,remainingUnmappedEpisodes:0,remainingUnmappedChapters:0,independentEvidenceGenerated:0,stageAccepted:false},null,2));
