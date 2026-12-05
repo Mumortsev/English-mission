@@ -355,6 +355,171 @@ export function makeGrammarReference(early,later,map,route,model){
   }
  }
 
+
+ // B07-01: remaining productive early A1 source families, preserving their IDs.
+ // Every row specifies a fresh semantic fact, source channel, exact lexical
+ // sense, and an existing episode where that fact can be independently elicited.
+ const scenes11=[
+ [11,'CH11-E3','S-TIM-03','сверка текущего распорядка'],
+ [11,'CH11-E1','S-TKT-05','уточнение перед новой поездкой'],
+ [11,'CH11-E4','S-IND-03','исправление предположения собеседника'],
+ [11,'CH11-E3','S-TIM-04','письменная договорённость'],
+ [11,'CH11-E2','S-DIG-04','уточнение в сообщении'],
+ [11,'CH11-E4','S-IND-03','новая сверка сведений']];
+ const scenes9=[
+ [9,'CH09-E1','S-SOC-01','знакомство с новым человеком'],
+ [9,'CH09-E1','S-SOC-02','разговор с новым знакомым'],
+ [9,'CH09-E1','S-SOC-04','новая встреча'],
+ [9,'CH09-E1','S-SOC-01','письменная карточка знакомства'],
+ [9,'CH09-E1','S-SOC-03','сообщение знакомому'],
+ [9,'CH09-E1','S-SOC-05','новая переписка']];
+ const scenes10=[
+ [10,'CH10-E1','S-WRK-01','знакомство на новом месте'],
+ [10,'CH10-E1','S-WRK-02','разговор во время перерыва'],
+ [10,'CH10-E2','S-WRK-04','новый вопрос об интересах'],
+ [10,'CH10-E1','S-WRK-01','письменная анкета'],
+ [10,'CH10-E2','S-WRK-04','сообщение о предпочтениях'],
+ [10,'CH10-E2','S-WRK-05','новый обмен сведениями']];
+ function reviewed6(id,scenes,build){
+  for(let i=0;i<6;i++){
+   const ch=i<3?'S':'W',source=early.items.find(x=>x.id==='GA1-'+id+'-'+ch+'-'+(i%3+1));if(!source)throw Error(id);
+   bindReviewed(id,ch,i,source,scenes[i],build(i,ch));
+  }
+ }
+ const stateNeg=[
+ ['tired','L-K08-021','не устал после дороги'],
+ ['busy','L-K08-015','не занят сейчас, свободен для разговора'],
+ ['hungry','L-K08-022','не голоден после еды'],
+ ['ill','L-M01-012','не болен по вымышленной карточке состояния'],
+ ['early','L-U06-019','не прибыл раньше назначенного времени'],
+ ['late','L-U06-020','не опоздал на встречу']];
+ const stateAsk=[
+ ['early','L-U06-019','раньше назначенного времени'],
+ ['late','L-U06-020','позже назначенного времени'],
+ ['first','L-C03-006','первый по порядку в очереди'],
+ ['last','L-Z01-004','последний по порядку в очереди'],
+ ['right','L-E03-013','прав в ответе на вопрос'],
+ ['next','L-Z01-005','следующий по очереди']];
+ const actorRu={I:'ты сам',He:'мужчина, о котором вы говорите',You:'собеседник'};
+ const negRu={
+ I:['Я не устал после дороги','Я не занят сейчас','Я не голоден после еды','Я не болен (по вымышленной карточке)','Я не пришёл раньше назначенного времени','Я не опоздал'],
+ He:['Он не устал после дороги','Он не занят сейчас','Он не голоден после еды','Он не болен (по вымышленной карточке)','Он не пришёл раньше назначенного времени','Он не опоздал'],
+ You:['Ты не устал после дороги','Ты не занят сейчас','Ты не голоден после еды','Ты не болен (по вымышленной карточке)','Ты не пришёл раньше назначенного времени','Ты не опоздал']};
+ for(const [suffix,sub] of [['am','I'],['is','He'],['are','You']]){
+  reviewed6('G10.'+suffix,scenes11,(i,ch)=>{
+   const [adj,key]=stateNeg[i],v=be[sub],full=sub+' '+v+' not '+adj,contracted=sub==='I'?"I'm not "+adj:sub+' '+(v==='is'?"isn't":"aren't")+' '+adj;
+   return {expected:full,accepted:[full,contracted,...(sub==='I'?[]:[short[sub]+' not '+adj])],prompt:'По карточке верен факт: «'+negRu[sub][i]+'». Передай именно отрицание с глаголом be. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[subjects[sub],sub==='I'?'I':sub.toLowerCase()],['L-A01-007',v],['L-A02-008','not'],[key,adj]],alternatives:[sub+' not '+adj],wrong:[sub+' '+v+' '+adj],fact:sub+'|negative|'+adj};
+  });
+  reviewed6('G11.'+suffix,scenes11,(i,ch)=>{
+   const [adj,key,ru]=stateAsk[i],v=be[sub],s=sub==='I'?'I':sub.toLowerCase(),full=v[0].toUpperCase()+v.slice(1)+' '+s+' '+adj;
+   return {expected:full,prompt:'Неизвестно, относится ли к участнику ('+actorRu[sub]+') признак: «'+ru+'». Задай прямой вопрос с глаголом be, чтобы узнать именно этот факт. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[subjects[sub],s],['L-A01-007',v],[key,adj]],alternatives:[s+' '+adj+'?'],wrong:[v+' '+(sub==='I'?'he':'I')+' '+adj],fact:sub+'|ask|'+adj};
+  });
+ }
+ reviewed6('G04.it',scenes11,(i,ch)=>{
+  const data=[['cold','L-Z01-001','today','L-K06-001','сегодня холодно'],['warm','L-Z02-004','now','L-K10-009','сейчас тепло'],['hot','L-U04-003','very','L-K11-005','очень жарко'],['warm','L-Z02-004','today','L-K06-001','сегодня тепло'],['cold','L-Z01-001','very','L-K11-005','очень холодно'],['hot','L-U04-003','now','L-K10-009','сейчас жарко']];
+  const [adj,key,adv,advKey,ru]=data[i],tail=adv==='very'?adv+' '+adj:adj+' '+adv,full='It is '+tail;
+  return {expected:full,accepted:[full,"It's "+tail,...(adv==='very'?[]:[adv+' it is '+adj,adv+" it's "+adj])],prompt:'На погодной карточке не о человеке, а о погоде сказано: «'+ru+'». Передай это полным английским утверждением. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A01-004','it'],['L-A01-007','is'],[key,adj],[advKey,adv]],alternatives:[tail],wrong:['It is '+(adv==='very'?'very ':'')+(adj==='hot'?'cold':'hot')+(adv==='very'?'':' '+adv)],fact:'weather|'+adj+'|'+adv};
+ });
+ const whatRows=[
+ ['your','L-P06-004','address','L-K01-002','адрес собеседника'],
+ ['your','L-P06-004','phone number','L-K01-003','номер телефона собеседника'],
+ ['your','L-P06-004','room number','L-H01-005','номер комнаты собеседника'],
+ ['the','L-A02-007','price','L-K06-018','цена выбранного товара'],
+ ['your','L-P06-004','job','L-K09-002','профессия собеседника'],
+ ['the','L-A02-007','number','L-T01-005','номер уже обсуждаемой заявки']];
+ reviewed6('G13.what',scenes11,(i,ch)=>{
+  const [det,dk,n,key,ru]=whatRows[i],full='What is '+det+' '+n;
+  return {expected:full,accepted:[full,"What's "+det+' '+n],prompt:'Тебе неизвестен '+ru+'. Спроси именно значение указанного поля, а не место или время. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A03-001','what'],['L-A01-007','is'],[dk,det],[key,n]],alternatives:[det+' '+n+'?'],wrong:['What is '+det+' '+(n==='address'?'name':'address')],fact:'ask_field|'+det+'|'+n};
+ });
+ const locNouns={
+ ...nouns2,
+ wallet:['L-P05-002','кошелька'],bag:['L-P04-002','сумки'],suitcase:['L-P05-001','чемодана'],
+ box:['L-Z02-001','коробки'],drawer:['L-K13-015','выдвижного ящика'],room:['L-K04-005','комнаты'],
+ table:['L-K04-008','стола'],chair:['L-K04-009','стула'],bed:['L-K04-010','кровати'],
+ notebook:['L-K04-003','блокнота'],book:['L-P04-005','книги'],shirt:['L-P05-004','рубашки'],
+ fridge:['L-K12-044','холодильника'],sofa:['L-K12-042','дивана'],shelf:['L-K13-014','полки']};
+ const placeScenes=[
+ [15,'CH15-E1','S-HOM-04','осмотр имущества в жилье'],
+ [15,'CH15-E1','S-HOM-05','сверка вещей перед выбором жилья'],
+ [15,'CH15-E1','S-HOM-06','новое уточнение расположения'],
+ [15,'CH15-E1','S-HOM-04','письменная карточка предметов'],
+ [15,'CH15-E1','S-HOM-06','сообщение об имуществе'],
+ [15,'CH15-E1','S-HOM-07','новое уточнение при ремонте']];
+ const locRows={
+ 'G15.in':['box','drawer','room','fridge','wallet','shelf'],
+ 'G15.on':['table','chair','bed','notebook','book','sofa'],
+ 'G15.under':['table','chair','bed','box','notebook','sofa']};
+ // A shelf is a surface, not a container; use suitcase instead of shelf for in.
+ locRows['G15.in'][5]='suitcase';
+ const locKeys={in:'L-A06-001',on:'L-A06-002',under:'L-A06-004'};
+ const locRu={in:'внутри',on:'на верхней поверхности',under:'под'};
+ for(const [id,words] of Object.entries(locRows)){
+  const pre=id.split('.')[1];
+  reviewed6(id,placeScenes,(i,ch)=>{
+   const word=words[i],[key,ru]=locNouns[word],full=pre+' my '+word;
+   return {expected:full,prompt:'Небольшой предмет находится '+locRu[pre]+' '+ru+', который принадлежит тебе. Назови место короткой фразой с предлогом и указанием своего предмета. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[locKeys[pre],pre],['L-P06-003','my'],[key,word]],alternatives:[],wrong:[(pre==='in'?'under':'in')+' my '+word],fact:'object_location|'+pre+'|my|'+word};
+  });
+ }
+ const atRows=[['airport','L-A04-001','аэропорта'],['station','L-K07-001','вокзала'],['hotel','L-K07-014','гостиницы'],['office','L-K09-003','офиса'],['school','L-U03-004','школы'],['bank','L-K07-011','банка']];
+ reviewed6('G15.at',scenes11,(i,ch)=>{
+  const [word,key,ru]=atRows[i],full='at the '+word;
+  return {expected:full,prompt:'На карте отмечена конкретная точка у '+ru+'. Укажи местонахождение в этой точке (не внутри конкретного предмета) короткой фразой. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A06-003','at'],['L-A02-007','the'],[key,word]],alternatives:[],wrong:['under the '+word],fact:'at_named_point|'+word};
+ });
+ const clauseRows=[['phone','in','drawer'],['passport','in','box'],['key','on','table'],['book','under','chair'],['wallet','in','suitcase'],['shirt','on','bed']];
+ reviewed6('G15.clause',placeScenes,(i,ch)=>{
+  const [obj,pre,container]=clauseRows[i],[ok,oru]=nouns2[obj],[ck,cru]=locNouns[container],full='My '+obj+' is '+pre+' my '+container;
+  return {expected:full,prompt:'На карточке твой предмет: '+oru+'. Он находится '+locRu[pre]+' '+cru+', который тоже принадлежит тебе. Сообщи полный факт о расположении вещи. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-P06-003','my'],[ok,obj],['L-A01-007','is'],[locKeys[pre],pre],[ck,container]],extraGrammar:pre==='in'?[]:['G15.'+pre],alternatives:['my '+obj+' '+pre+' my '+container],wrong:['my '+obj+' is '+(pre==='in'?'under':'in')+' my '+container],fact:obj+'|'+pre+'|'+container};
+ });
+ const partsOf=[
+ ['kitchen','L-K04-014','кухня','квартира'],['bathroom','L-K04-011','ванная комната','дом'],
+ ['wall','L-K12-039','стена','комната'],['floor','L-K04-015','этаж','гостиница'],
+ ['seat','L-A04-005','сиденье','машина'],['table','L-K04-008','стол','комната']];
+ reviewed6('G19.its',placeScenes,(i,ch)=>{
+  const [word,key,ru,owner]=partsOf[i],full='its '+word;
+  return {expected:full,prompt:'Речь о неодушевлённом объекте («'+owner+'»); на карточке выделена принадлежащая ему часть или предмет: '+ru+'. Назови эту часть с притяжательным определителем неодушевлённого владельца. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A06-008','its'],[key,word]],alternatives:[],wrong:['his '+word],fact:'nonhuman_owner|'+owner+'|'+word};
+ });
+ const ownedNames=['Iris','Hugo','Vera','Omar','Rita','Pavel'];
+ reviewed6('G20.s',scenes9,(i,ch)=>{
+  const word=['key','book','passport','wallet','suitcase','shirt'][i],[key,ru]=nouns2[word],name=ownedNames[i],full=name+"'s "+word;
+  return {expected:full,prompt:'На карточке владелец '+name+', его предмет: '+ru+'. Назови предмет вместе с именем владельца в притяжательной конструкции. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[key,word]],alternatives:['the '+word+' belongs to '+name],wrong:[(name==='Iris'?'Hugo':'Iris')+"'s "+word],fact:'named_owner|'+name+'|'+word};
+ });
+ const originCities=['Paris','London','Berlin','Rome','Dublin','Oslo'];
+ reviewed6('G03.origin',scenes9,(i,ch)=>{
+  const city=originCities[i],full="I'm from "+city;
+  return {expected:full,accepted:[full,'I am from '+city],prompt:'На карточке героя указан родной город '+city+'. Представься и сообщи, откуда ты родом (не где живёшь сейчас). '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-P06-001','I'],['L-A01-007','am'],['L-A03-008','from']],alternatives:[],wrong:["I'm from "+originCities[(i+1)%6]],fact:'origin|'+city};
+ });
+ reviewed6('G04.itref',scenes9,(i,ch)=>{
+  const word=['book','passport','wallet','suitcase','shirt','ticket'][i],[key,ru]=nouns2[word],full='It is my '+word;
+  return {expected:full,accepted:[full,"It's my "+word],prompt:'Собеседник показывает уже упомянутую вещь: '+ru+'. Она принадлежит тебе. Обозначь именно этот известный предмет через личное местоимение it и сообщи принадлежность. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A01-003','it'],['L-A01-007','is'],['L-P06-003','my'],[key,word]],alternatives:['this is my '+word,'that is my '+word],wrong:['it is your '+word],fact:'known_referent|my|'+word};
+ });
+ const shortRows=[
+ ['tired','L-K08-021','устали после дороги'],['busy','L-K08-015','заняты делами'],
+ ['hungry','L-K08-022','голодны после дороги'],['early','L-U06-019','пришли раньше назначенного времени'],
+ ['late','L-U06-020','опоздали на встречу'],['ill','L-M01-012','болеют по условной карточке']];
+ reviewed6('G05.short',scenes11,(i,ch)=>{
+  const sub=i%2?'They':'We',[adj,key,ru]=shortRows[i],full=short[sub]+' '+adj;
+  return {expected:full,prompt:'На карточке '+(sub==='We'?'ты и друг':'двое других людей')+': '+ru+'. Сообщи факт о всей группе, используя сокращение подлежащего со связкой. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[subjects[sub],sub.toLowerCase()],['L-A01-007','are'],[key,adj]],alternatives:[sub+' are '+adj],wrong:[short[sub==='We'?'They':'We']+' '+adj],fact:sub+'|'+adj};
+ });
+ const oneShort=[['He','tired','L-K08-021','мужчина устал после дороги'],['She','busy','L-K08-015','женщина занята делами'],['It','clean','L-H01-010','уже обсуждаемая комната чистая'],['He','early','L-U06-019','мужчина пришёл раньше времени'],['She','hungry','L-K08-022','женщина голодна после дороги'],['It','noisy','L-H01-012','уже обсуждаемая комната шумная']];
+ reviewed6('G04.short',scenes11,(i,ch)=>{
+  const [sub,adj,key,ru]=oneShort[i],form=sub==='It'?"It's":short[sub],sk=sub==='It'?'L-A01-003':subjects[sub];
+  return {expected:form+' '+adj,prompt:'На карточке верен факт: '+ru+'. Сообщи о человеке или уже известном объекте с сокращением подлежащего и связки is. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[[sk,sub.toLowerCase()],['L-A01-007','is'],[key,adj]],alternatives:[sub+' is '+adj],wrong:[form+' not '+adj],fact:sub+'|'+adj};
+ });
+ const whoRows=[['teacher','L-K01-007','преподаватель'],['driver','L-K09-004','водитель'],['friend','L-K01-004','друг'],['mother','L-K03-001','мать'],['brother','L-K03-005','брат'],['sister','L-K03-004','сестра']];
+ reviewed6('G13.who',scenes9,(i,ch)=>{
+  const [word,key,ru]=whoRows[i],full='Who is your '+word;
+  return {expected:full,accepted:[full,"Who's your "+word],prompt:'На карточке несколько людей. Спроси, кто из них '+ru+' твоего собеседника. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-A03-003','who'],['L-A01-007','is'],['L-P06-004','your'],[key,word]],alternatives:[],wrong:['Who is your '+whoRows[(i+1)%6][0]],fact:'ask_identity|your|'+word};
+ });
+ const preferenceRows={
+ 'G18.zero':[['water','L-K05-001','вода'],['milk','L-K05-004','молоко'],['bread','L-K05-006','хлеб'],['rice','L-K05-007','рис'],['fish','L-K05-011','рыба как пища'],['meat','L-K05-010','мясо']],
+ 'G18.zeroplural':[['oranges','L-R01-009','апельсины'],['eggs','L-K05-008','яйца'],['books','L-P04-005','книги'],['umbrellas','L-K04-001','зонты'],['keys','L-P04-004','ключи'],['maps','L-T01-004','карты города']]};
+ for(const [id,rows] of Object.entries(preferenceRows)){
+  reviewed6(id,scenes10,(i,ch)=>{
+   const [word,key,ru]=rows[i],full='I like '+word;
+   return {expected:full,prompt:'Ты рассказываешь об общем предпочтении, а не о конкретной порции или вещи: тебе нравится категория «'+ru+'». Сообщи это на английском. '+(ch==='S'?'Скажи.':'Напиши.'),lex:[['L-P06-001','I'],['L-K02-010','like'],[key,word]],extraGrammar:['G22.base'],alternatives:[],wrong:["I don't like "+word],fact:'general_preference|'+word};
+  });
+ }
+
  for(const [id,rows] of Object.entries(present)){
   for(let i=0;i<6;i++){
    const ch=i<3?'S':'W',j=i%3+1,source=later.targets[id]?.[i];if(!source)throw Error(id);
