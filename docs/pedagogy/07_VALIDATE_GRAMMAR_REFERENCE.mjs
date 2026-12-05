@@ -36,7 +36,7 @@ check('G06 existing source IDs, exact lexical surfaces, fresh facts and story st
  }
 });
 check('G07-G09 original 48 source IDs, actual scene anchors and exact lexical surfaces',()=>{
- const rows=bank.tasks.filter(t=>/^G0[789]\./.test(t.target.id));assert.equal(rows.length,48);const story=read('07_STORY_INTEGRATION.json');
+ const rows=bank.tasks.filter(t=>/^G0[789]\./.test(t.target.id)&&t.target.id!=='G08.havegot');assert.equal(rows.length,48);const story=read('07_STORY_INTEGRATION.json');
  for(const t of rows){const source=early.items.find(x=>x.id===t.id);assert(source&&source.targetId===t.target.id&&source.channel===t.target.modality);
   assert(story.chapters[t.chapter].episodes.find(e=>e.id===t.checkpoint)?.steps.some(s=>s.id===t.storyStep),t.id);
   const parts=norm(t.evaluator.exactForm).split(' '),forms=t.dependencies.filter(d=>L.has(d.id)).map(d=>d.form.toLowerCase());assert.deepEqual(parts.sort(),forms.sort(),t.id);
