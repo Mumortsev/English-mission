@@ -68,6 +68,7 @@ const priorityLexical=verify('07_VALIDATE_PRIORITY_LEXICAL_REFERENCE.mjs');
 const storyIntegration=verify('07_VALIDATE_STORY_INTEGRATION.mjs');
 const auxiliaryReference=verify('07_VALIDATE_AUXILIARY_REFERENCE.mjs');
 const irregularReference=verify('07_VALIDATE_IRREGULAR_FORM_REFERENCE.mjs');
+const copulaReference=verify('07_VALIDATE_COPULA_REFERENCE.mjs');
 const contextualVerbReference=verify('07_VALIDATE_CONTEXTUAL_VERB_REFERENCE.mjs');
 const crossCatalogAudit=verify('07_VALIDATE_CROSS_CATALOG_ACCEPTANCE.mjs');
 

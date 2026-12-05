@@ -67,7 +67,7 @@ export function makeGrammarReference(early,later,map,route,model,foundation=null
   const outputChannel=ch==='I-oral'?'S':ch==='I-text'?'W':ch;const deps=[],assessedLexicalMarkers=[];
   // The explicitly tested grammatical marker is an assessment target, not a prerequisite
   // requiring its own prior independent pass. Other lexical and grammar dependencies remain.
-  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when'};
+  const markers={'G02.my':'my','G02.your':'your','G06.this':'this','G06.that':'that','G07.a':'a','G07.an':'an','G17.these':'these','G17.those':'those','G18.the':'the','G19.his':'his','G19.her':'her','G19.our':'our','G19.their':'their','G13.which':'which','G13.when':'when','G52.was':'was','G52.were':'were'};
   const finite=['G03.am','G03.are','G04.he','G04.she','G05.we','G05.they'].includes(id);
   for(const [key,form] of info.lex){
    const surface=finite&&key==='L-A01-007'&&form==='be'?info.lexicalTarget?.form:markers[id]===form?form:null;
