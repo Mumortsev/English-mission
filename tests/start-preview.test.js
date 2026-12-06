@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {intro} from '../public/start-preview/story.mjs';
-import {newState,begin,advance,finish,mute,setSound,frameFor,canPlay,normalize,load,save,KEY} from '../public/start-preview/model.mjs';
+import {intro} from '../public/start-preview/v05/story.mjs';
+import {newState,begin,advance,finish,mute,setSound,frameFor,canPlay,normalize,load,save,KEY} from '../public/start-preview/v05/model.mjs';
 test('all 4 watched/skipped routes preserve profile and reach CH00',()=>{assert.equal(intro.reasons.length,1);assert.equal(intro.reasons[0].id,'travel_experience');for(const gender of ['male','female'])for(const r of intro.reasons)for(const skip of [true,false]){let s=begin(newState(),{gender,displayName:' Юлия '});assert.equal(frameFor(s).textRu,r.frames[0].textRu);if(skip)s=finish(s);else for(let i=0;i<4;i++)s=advance(s);assert.equal(s.progress,'chapter');assert.equal(s.profile.displayName,'Юлия');assert.equal(s.profile.reason,r.id);assert.equal(s.profile.gender,gender);}});
 test('reject invalid profiles',()=>{for(const p of [{gender:'male',displayName:' ',reason:'dream_job'},{gender:'x',displayName:'A',reason:'dream_job'},{gender:'female',displayName:''}])assert.throws(()=>begin(newState(),p));});
 test('sound is permitted only during cinematics',()=>{const s=newState();for(const k of ['music','effects','voice']){for(const screen of ['home','profile','settings','chapter'])assert.equal(canPlay(s.sound,k,screen),false);assert.equal(canPlay(s.sound,k,'cinematic'),true);assert.equal(canPlay(mute(s).sound,k,'cinematic'),false)}assert.equal(mute(s).sound.captions,true);});

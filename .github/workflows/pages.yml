@@ -78,3 +78,22 @@ jobs:
           curl -fsSL --max-time 25 "$base/interactive-001.js" -o /tmp/pilot.js
           grep -q 'first===r.total' /tmp/pilot.js
           echo "Published textbook and interactive pilot verified."
+      - name: Verify published start menu v0.5
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          base="${SITE%/}/start-preview"
+          for attempt in 1 2 3 4 5; do
+            if curl -fsSL --max-time 25 "$base/index.html" -o /tmp/start-preview.html && grep -q './v05/app.mjs' /tmp/start-preview.html; then
+              break
+            fi
+            sleep 3
+          done
+          grep -q './v05/app.mjs' /tmp/start-preview.html
+          curl -fsSL --max-time 25 "$base/v05/app.mjs" -o /tmp/start-app.mjs
+          grep -q 'v0.5' /tmp/start-app.mjs
+          if grep -q 'name="reason"' /tmp/start-app.mjs; then exit 1; fi
+          curl -fsSL --max-time 25 "$base/v05/story.mjs" -o /tmp/start-story.mjs
+          node --input-type=module -e 'import {intro} from "file:///tmp/start-story.mjs"; if (intro.reasons.length !== 1 || intro.reasons[0].id !== "travel_experience" || intro.fields.length !== 2) process.exit(1)'
+          echo "Published v0.5 menu: one tourist origin, no motive choice."
