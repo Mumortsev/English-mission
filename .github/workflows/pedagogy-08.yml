@@ -1,0 +1,16 @@
+name: Pedagogy 08 chapter scenario
+on:
+  push:
+    paths:
+      - 'docs/pedagogy/08_*'
+      - '.github/workflows/pedagogy-08.yml'
+  workflow_dispatch:
+jobs:
+  scenario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node docs/pedagogy/08_VALIDATE_CH00_SCENARIO.mjs
