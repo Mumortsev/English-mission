@@ -1,4 +1,4 @@
-// Stage 08 v0.5 structural authoring checks, not final acceptance.
+// Stage 08 v0.6 structural authoring checks, not final acceptance.
 import fs from 'node:fs';
 const read=n=>JSON.parse(fs.readFileSync(new URL(n,import.meta.url),'utf8'));
 function validateIntro(s){
@@ -22,6 +22,25 @@ function validateIntro(s){
  check("all_4_intro_routes",paths.length===4&&paths.every(x=>x.state==="decision"&&x.next==="CH00"&&x.credit==="none"));
  return checks;
 }
+function validateFlow(s){
+ const f=s.flowContracts,steps=s.episodes.flatMap(e=>e.steps), checks=[];
+ const check=(n,v)=>{if(!v)throw Error(n);checks.push(n)};
+ check("flow_scope",f.scope==="author_scenario_only"&&f.learningCredit==="none");
+ check("flow_coverage",JSON.stringify(f.branches.map(b=>b.step))===JSON.stringify(steps.map(t=>t.id)));
+ for(const [i,b] of f.branches.entries()){
+ const t=steps[i],ids=t.screens.map(x=>x.id),nodes=b.nodes.map(n=>n.id),allowed=new Set([...ids,...Object.keys(f.navigation),"COMMIT"]);
+ check("flow_nodes_"+t.id,JSON.stringify(ids)===JSON.stringify(nodes)&&ids.includes(b.enter)&&b.commit===t.source.result.key&&!!b.predicate&&!!b.draftPolicy);
+ check("flow_edges_"+t.id,b.nodes.every(n=>Object.values(n.events).every(e=>allowed.has(e))&&["wrong","help","unavailable"].every(k=>n.events[k]&&n.events[k]!=="COMMIT")&&Object.entries(n.events).every(([k,e])=>e!=="COMMIT"||k==="valid")));
+ let current=b.enter;const seen=new Set();while(current!=="COMMIT"){if(seen.has(current))throw Error("cycle "+t.id);seen.add(current);const n=b.nodes.find(n=>n.id===current);if(!n)throw Error("success edge "+t.id);current=n.events.valid??n.events.confirm;}
+ check("flow_reachable_"+t.id,seen.size===ids.length);
+ }
+ check("profiles",JSON.stringify(f.profiles.map(x=>x.id))===JSON.stringify(["zero","school_base","ready"])&&f.profiles.every(x=>x.credit==="none"&&x.route));
+ check("silent_no_credit",!!f.silent&&s.audioPolicy.assessment.includes("не подтверждать"));
+ check("ownership_no_object_cue",steps[4].screens.every(x=>!/(сумк|паспорт)/i.test(x.visible.instructionRu)));
+ check("cancel_no_ticket",f.branches[2].nodes.every(n=>n.events.cancel==="CANCEL_BOOKING")&&f.branches[2].draftPolicy.includes("не создавать ticket"));
+ return checks;
+}
+
 function validate(s,source,pkg,refs,diag){
 const checks=[];function check(n,v){if(!v)throw Error(n);checks.push(n)}
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);const set=a=>[...new Set(a)].sort();const steps=s.episodes.flatMap(e=>e.steps),orig=source.episodes.flatMap(e=>e.steps),screens=steps.flatMap(t=>t.screens);
@@ -49,10 +68,10 @@ check("reference_credit",s.assessment.anchors[1].credit==="06_reference_only");
 check("supported_routes",steps.every(t=>t.source.branches.supported==="commit_only_after_supported_action_or_npc_resolution_no_credit"&&t.source.branches.incorrect==="keep_previous_state_offer_specific_repair"));
 const state=new Set(["decision"]);for(const t of steps){check("state_"+t.id,t.source.requires.every(k=>state.has(k)));state.add(t.source.result.key);}
 check("symbolic_exit",s.exit.persist.every(k=>state.has(k))&&s.exit.requires.every(k=>state.has(k)));
-return checks.concat(validateIntro(s));
+return checks.concat(validateIntro(s),validateFlow(s));
 }
 const s=read('08_CH00_SCENARIO.json'), source=read('07_STORY_INTEGRATION.json').chapters.find(x=>x.id==='CH00'),pkg=read('07_LEARNING_CH00.json'),refs=read('07_REFERENCE_OUTCOME_BANK.json'),diag=read('07_DIAGNOSTIC_PHONOLOGY_CONTRACTS.json');
 const checks=validate(s,source,pkg,refs,diag);
-const mutations=[["wrong_order",s=>s.episodes[0].steps.reverse()],["missing_lexical",s=>s.episodes[0].learning.lexical.pop()],["premature_credit",s=>s.episodes[0].steps[0].screens[0].credit="W"],["audio_leak",s=>s.episodes[1].steps[0].screens[0].visible.answer="Phone. Passport."],["wrong_next",s=>s.exit.next="CH02"],["copy_as_writing",s=>s.episodes[0].steps[0].screens[0].mode="W"],["missing_ref",s=>s.assessment.anchors[1].referenceCases.pop()],["missing_reason",x=>x.prologue.intro.cinematic.reasons.pop()],["extra_reason",x=>x.prologue.intro.cinematic.reasons.push({...x.prologue.intro.cinematic.reasons[0],id:"other"})],["reason_choice",x=>x.prologue.intro.personalization.fields.push({id:"reason",required:true})],["wrong_transition",x=>x.prologue.intro.cinematic.commonEnding.next="CH01"],["intro_credit",x=>x.prologue.intro.credit="W"],["wrong_name_binding",x=>x.episodes[0].steps[0].screens[0].visible.card.name="Alex"],["no_skip",x=>x.prologue.intro.cinematic.controls=["pause","resume"]]];
+const mutations=[["wrong_order",s=>s.episodes[0].steps.reverse()],["missing_lexical",s=>s.episodes[0].learning.lexical.pop()],["premature_credit",s=>s.episodes[0].steps[0].screens[0].credit="W"],["audio_leak",s=>s.episodes[1].steps[0].screens[0].visible.answer="Phone. Passport."],["wrong_next",s=>s.exit.next="CH02"],["copy_as_writing",s=>s.episodes[0].steps[0].screens[0].mode="W"],["missing_ref",s=>s.assessment.anchors[1].referenceCases.pop()],["missing_reason",x=>x.prologue.intro.cinematic.reasons.pop()],["extra_reason",x=>x.prologue.intro.cinematic.reasons.push({...x.prologue.intro.cinematic.reasons[0],id:"other"})],["reason_choice",x=>x.prologue.intro.personalization.fields.push({id:"reason",required:true})],["wrong_transition",x=>x.prologue.intro.cinematic.commonEnding.next="CH01"],["intro_credit",x=>x.prologue.intro.credit="W"],["wrong_name_binding",x=>x.episodes[0].steps[0].screens[0].visible.card.name="Alex"],["no_skip",x=>x.prologue.intro.cinematic.controls=["pause","resume"]],["broken_edge",x=>x.flowContracts.branches[0].nodes[0].events.valid="MISSING"],["wrong_commit",x=>x.flowContracts.branches[0].nodes[0].events.wrong="COMMIT"],["missing_profile",x=>x.flowContracts.profiles.pop()],["object_cue",x=>x.episodes[1].steps[1].screens[0].visible.instructionRu="Чья сумка?"],["cancel_ticket",x=>x.flowContracts.branches[2].nodes[0].events.cancel="COMMIT"]];
 const rejected=[];for(const [id,mut] of mutations){const x=structuredClone(s);mut(x);try{validate(x,source,pkg,refs,diag);throw Error('mutation accepted: '+id)}catch(e){if(String(e).includes('mutation accepted'))throw e;rejected.push({id,rejectedBy:e.message})}}
 console.log(JSON.stringify({version:s.version,stageAccepted:false,scope:'authoring_structure_and_symbolic_state_only',checks,rejected},null,2));
