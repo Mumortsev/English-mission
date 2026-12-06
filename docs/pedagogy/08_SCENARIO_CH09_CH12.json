@@ -1,0 +1,5680 @@
+{
+  "version": "0.1",
+  "status": "author_detailed_scenario_draft_not_final_acceptance",
+  "source": "07_STORY_INTEGRATION.json + 08_CAMPAIGN_NARRATIVE.json + 04_PATH_CONTRACTS_01–04 + 05_ORAL_PATH_REVIEW.tsv + A09",
+  "scope": "CH09–CH12. Авторская первичная редакция всех исходных ситуаций этих глав.",
+  "policy": {
+    "turns": "R visible reading; H supported input; L audio initially hidden; S/W expected model hidden until help; A/C expected action/fields hidden as evaluator. All story turns no independent credit; C not writing.",
+    "support": "Unknown exact form/meaning/channel explained before request with support per 06. Unavailable audio or microphone => text/visual/support, no L/S/I-oral evidence. Correct or explicitly supported resolution commits existing result; wrong/technical failure does not. No real transactions.",
+    "storyFacts": "Westbridge; Анна, Марк, Даниэль. New trip CD27 on 5 June → 3 June, meeting 2 June, first flight AB17 preserved. Handbag and suitcase separate. Lost suitcase and phone reports open; use temporary device. No guarantee of recovery. Source 04/07 facts unchanged for rehearsal and independent checks.",
+    "pending": "Detailed review of exact English surface prerequisites, per-scene interaction state machine, all supported paths and final author acceptance; external experts/pilot later."
+  },
+  "chapters": [
+    {
+      "id": "CH09",
+      "title": "Новые знакомые и жильё",
+      "band": "A1",
+      "entryState": "pharmacySafe",
+      "exitState": "housingNotes",
+      "next": "CH10",
+      "openingRu": "Проходит несколько дней. Анна, соседка по временному жилью, встречает героя у подъезда; она знакомит с кварталом и управляющим.",
+      "endingRu": "В телефоне контакт Анны, в заметках сведения о временной квартире. Герой начинает отличать город проживания от города, куда просто приезжал туристом.",
+      "bridgeRu": "Впереди первый рабочий день; время и место пока нужно уточнить.",
+      "assessment": {
+        "paths": [
+          "A102"
+        ],
+        "outcomes": [
+          "A102"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A102",
+            "episode": "CH09-E1",
+            "context": "Встреча и представление знакомого с вещью",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
+      },
+      "learningPackage": "07_LEARNING_CH09.json",
+      "episodes": [
+        {
+          "id": "CH09-E1",
+          "role": "neighbor",
+          "location": "жилой квартал",
+          "entryState": "pharmacySafe",
+          "exitState": "sharedRoutine",
+          "carry": [
+            "pharmacySafe",
+            "cityRoute"
+          ],
+          "openingRu": "Анна встречает героя в квартале и знакомит с ещё одним жильцом.",
+          "endingRu": "Контакт, имя и несколько фактов о распорядке сохранены.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH09-E1",
+          "grammar": [
+            {
+              "id": "G47.short",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G47.short"
+            },
+            {
+              "id": "G48.contrast",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G48.contrast"
+            },
+            {
+              "id": "G03.origin",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G03.origin"
+            },
+            {
+              "id": "G05.short",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G05.short"
+            },
+            {
+              "id": "G04.short",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G04.short"
+            },
+            {
+              "id": "G11.yesis",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G11.yesis"
+            },
+            {
+              "id": "G11.yesare",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G11.yesare"
+            },
+            {
+              "id": "G12.nothey",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G12.nothey"
+            },
+            {
+              "id": "G13.who",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G13.who"
+            },
+            {
+              "id": "G28.when",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G28.when"
+            },
+            {
+              "id": "G28.how",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G28.how"
+            },
+            {
+              "id": "G30.q",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G30.q"
+            },
+            {
+              "id": "G30.answer",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G30.answer"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-K11-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K11-009"
+            },
+            {
+              "id": "L-K12-001",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-001"
+            },
+            {
+              "id": "L-K12-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-002"
+            },
+            {
+              "id": "L-K12-003",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-003"
+            },
+            {
+              "id": "L-K12-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-004"
+            },
+            {
+              "id": "L-K12-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-005"
+            },
+            {
+              "id": "L-K12-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-006"
+            },
+            {
+              "id": "L-K12-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-007"
+            },
+            {
+              "id": "L-K12-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-008"
+            },
+            {
+              "id": "L-K12-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-009"
+            },
+            {
+              "id": "L-K12-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-010"
+            },
+            {
+              "id": "L-K12-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-011"
+            },
+            {
+              "id": "L-K12-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-012"
+            },
+            {
+              "id": "L-K12-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-013"
+            },
+            {
+              "id": "L-K12-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-014"
+            },
+            {
+              "id": "L-K12-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-015"
+            },
+            {
+              "id": "L-K12-016",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-016"
+            },
+            {
+              "id": "L-K12-017",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-017"
+            },
+            {
+              "id": "L-K12-018",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-018"
+            },
+            {
+              "id": "L-K12-019",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-019"
+            },
+            {
+              "id": "L-K12-020",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-020"
+            },
+            {
+              "id": "L-K12-021",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-021"
+            },
+            {
+              "id": "L-K12-023",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-023"
+            },
+            {
+              "id": "L-K12-024",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-024"
+            },
+            {
+              "id": "L-K12-025",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-025"
+            },
+            {
+              "id": "L-K12-026",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-026"
+            },
+            {
+              "id": "L-K12-027",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-027"
+            },
+            {
+              "id": "L-K12-028",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-028"
+            },
+            {
+              "id": "L-K12-029",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-029"
+            },
+            {
+              "id": "L-K12-030",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-030"
+            },
+            {
+              "id": "L-K12-031",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-031"
+            },
+            {
+              "id": "L-K12-032",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-032"
+            },
+            {
+              "id": "L-K12-033",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-033"
+            },
+            {
+              "id": "L-K12-034",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-034"
+            },
+            {
+              "id": "L-K12-035",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-035"
+            },
+            {
+              "id": "L-K12-036",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-036"
+            },
+            {
+              "id": "L-K12-037",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-037"
+            },
+            {
+              "id": "L-K12-038",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-038"
+            },
+            {
+              "id": "L-K12-039",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-039"
+            },
+            {
+              "id": "L-K12-040",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-040"
+            },
+            {
+              "id": "L-K12-041",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-041"
+            },
+            {
+              "id": "L-K12-042",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-042"
+            },
+            {
+              "id": "L-K12-044",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-044"
+            },
+            {
+              "id": "L-K12-045",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-045"
+            },
+            {
+              "id": "L-K12-046",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-046"
+            },
+            {
+              "id": "L-K12-047",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-K12-047"
+            },
+            {
+              "id": "L-Z01-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-002"
+            },
+            {
+              "id": "L-Z01-003",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-003"
+            },
+            {
+              "id": "L-Z01-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-004"
+            },
+            {
+              "id": "L-Z01-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-005"
+            },
+            {
+              "id": "L-Z01-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-006"
+            },
+            {
+              "id": "L-Z01-010",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z01-010"
+            },
+            {
+              "id": "L-Z02-003",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z02-003"
+            },
+            {
+              "id": "L-Z02-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z02-005"
+            },
+            {
+              "id": "L-Z02-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z02-008"
+            },
+            {
+              "id": "L-U03-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-002"
+            },
+            {
+              "id": "L-U03-004",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-004"
+            },
+            {
+              "id": "L-U05-003",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-003"
+            },
+            {
+              "id": "L-U05-004",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-004"
+            },
+            {
+              "id": "L-U05-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-006"
+            },
+            {
+              "id": "L-U05-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-007"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-SOC-01",
+              "title": "Анна из соседней квартиры",
+              "settingRu": "После безопасного обращения в аптеку прошло несколько дней. Герой поселился во временном жилье; у подъезда соседка Анна здоровается.",
+              "goalRu": "Ответь на приветствие, назови имя, узнай имя собеседницы и попрощайся.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "Hello!",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Hi!",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "What's your name?",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 3,
+                  "mode": "S",
+                  "text": "My name is {{profile.ticketName}}. What's your name?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 4,
+                  "mode": "L",
+                  "text": "My name is Anna.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 5,
+                  "mode": "A",
+                  "text": "Anna",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 6,
+                  "mode": "S",
+                  "text": "Bye!",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В сюжетном блокноте появилось имя Анна. Позже она возвращается с предложением познакомить с кварталом.",
+              "wrongRu": "Если выбранное имя отличается от услышанного, Анна повторяет имя; контакт не записывается неверно.",
+              "assistedRu": "Дать модели приветствия и имени; после ответа показать карточку Anna. Без аудио — текстовый диалог.",
+              "authorNote": "Форма приветствия не определяет пол; имя героя берётся из профиля.",
+              "source": {
+                "requires": [
+                  "pharmacySafe",
+                  "cityRoute"
+                ],
+                "result": {
+                  "key": "neighborContact",
+                  "value": "Контакт с соседом установлен",
+                  "observedSlots": [
+                    "greeting",
+                    "name",
+                    "farewell"
+                  ]
+                },
+                "skillIds": [
+                  "C001",
+                  "C010"
+                ],
+                "criticalSlots": [
+                  "greeting",
+                  "name",
+                  "farewell"
+                ],
+                "referencePath": "S-SOC-01",
+                "rehearsalId": "07/SCENE/S-SOC-01",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-SOC-02",
+              "title": "Познакомьтесь",
+              "settingRu": "Позже у подъезда Анна стоит со своей сумкой; другой жилец спрашивает, кто это.",
+              "goalRu": "Представь Анну и укажи её вещь.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "She is Anna. Her bag.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "Anna; her bag",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Жилец понял, кто Анна и кому принадлежит сумка.",
+              "wrongRu": "При his или my показать владельца на сцене и попросить уточнить.",
+              "assistedRu": "Сопоставить она/she, её/her с изображением Анны и дать модель.",
+              "authorNote": "Сумка Анны отличается от сумки Саши; это новый сюжетный предмет.",
+              "source": {
+                "requires": [
+                  "neighborContact"
+                ],
+                "result": {
+                  "key": "introducedFriend",
+                  "value": "Знакомый представлен",
+                  "observedSlots": [
+                    "identity",
+                    "ownership"
+                  ]
+                },
+                "skillIds": [
+                  "C011"
+                ],
+                "criticalSlots": [
+                  "identity",
+                  "ownership"
+                ],
+                "referencePath": "S-SOC-02",
+                "rehearsalId": "07/SCENE/S-SOC-02",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-SOC-03",
+              "title": "Готова к прогулке?",
+              "settingRu": "Анна предлагает показать дом и квартал; стоит у выхода, но ответ о готовности ещё неизвестен.",
+              "goalRu": "Уточни, готова ли Анна, и отметь услышанный ответ.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "Are you ready?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Yes, I am.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "A",
+                  "text": "yes",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Готовность подтверждена; можно начать прогулку.",
+              "wrongRu": "При отрицательном ответе, противоречащем записи, предложить повтор и сверку.",
+              "assistedRu": "Показать модель вопроса и поддержанный ответ, затем подтверждённое действие.",
+              "authorNote": "Не требовать от игрока угадывать ответ по позе.",
+              "source": {
+                "requires": [
+                  "introducedFriend"
+                ],
+                "result": {
+                  "key": "neighborReady",
+                  "value": "Готовность уточнена",
+                  "observedSlots": [
+                    "state",
+                    "polarity"
+                  ]
+                },
+                "skillIds": [
+                  "C013"
+                ],
+                "criticalSlots": [
+                  "state",
+                  "polarity"
+                ],
+                "referencePath": "S-SOC-03",
+                "rehearsalId": "07/SCENE/S-SOC-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-SOC-04",
+              "title": "Где ты живёшь?",
+              "settingRu": "На прогулке Анна спрашивает о жизни героя. На карточке — Westbridge и уже согласованное место работы в офисе, первая смена ещё впереди.",
+              "goalRu": "Расскажи, где живёшь и где предстоит работать.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I live in Westbridge. I work at the office.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Анна знает город проживания и место работы героя; трудовая смена ещё не началась.",
+              "wrongRu": "Если перепутано место, вернуть к двум отдельным фактам карточки.",
+              "assistedRu": "Модель I live in… / I work at… с известными словами и игровым названием города.",
+              "authorNote": "York из референса заменён на Westbridge только в сюжете; согласованное место работы не означает пройденную смену.",
+              "source": {
+                "requires": [
+                  "neighborReady"
+                ],
+                "result": {
+                  "key": "lifeDetails",
+                  "value": "Собеседник получил сведения",
+                  "observedSlots": [
+                    "residence",
+                    "work"
+                  ]
+                },
+                "skillIds": [
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "residence",
+                  "work"
+                ],
+                "referencePath": "S-SOC-04",
+                "rehearsalId": "07/SCENE/S-SOC-04",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-SOC-05",
+              "title": "Обычно и сейчас",
+              "settingRu": "Анна и герой ждут у входа управляющего. На карточке: обычно герой ходит пешком, сейчас ждёт.",
+              "goalRu": "Ответь на два разных вопроса — о привычке и текущем действии.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "Do you usually walk?",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "I usually walk.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Are you waiting?",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 3,
+                  "mode": "S",
+                  "text": "I'm waiting now.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Анна поняла привычку и текущее действие; управляющий подходит.",
+              "wrongRu": "При смешении usually и now разделить две картинки и повторить вопрос.",
+              "assistedRu": "Показать календарную привычку и текущий момент, дать две поддержанные модели.",
+              "authorNote": "Два факта не взаимозаменяемы; не вводить дополнительную грамматику.",
+              "source": {
+                "requires": [
+                  "lifeDetails"
+                ],
+                "result": {
+                  "key": "sharedRoutine",
+                  "value": "Распорядок обсуждён",
+                  "observedSlots": [
+                    "habit",
+                    "current_action"
+                  ]
+                },
+                "skillIds": [
+                  "C039"
+                ],
+                "criticalSlots": [
+                  "habit",
+                  "current_action"
+                ],
+                "referencePath": "S-SOC-05",
+                "rehearsalId": "07/SCENE/S-SOC-05",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH09-E2",
+          "role": "housing_manager",
+          "location": "квартира",
+          "entryState": "sharedRoutine",
+          "exitState": "housingNotes",
+          "carry": [
+            "neighborContact"
+          ],
+          "openingRu": "Марк показывает временную квартиру; герой осматривает вещи.",
+          "endingRu": "Заметки о жилье и просьба заменить полотенце переданы управляющему.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH09-E2",
+          "grammar": [
+            {
+              "id": "G49.more",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G49.more"
+            },
+            {
+              "id": "G49.better",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G49.better"
+            },
+            {
+              "id": "G14.plural",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G14.plural"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-Z02-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z02-007"
+            },
+            {
+              "id": "L-Z02-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-Z02-010"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-HOM-01",
+              "title": "Стул рядом со столом",
+              "settingRu": "Марк показывает временную квартиру. На схеме стул находится рядом со столом.",
+              "goalRu": "Назови предмет и опиши его положение.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "This is a chair. The chair is next to the table.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "chair; next to table",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В заметки добавлен стул и его расположение.",
+              "wrongRu": "Если указано под столом или другой предмет, вернуть к схеме.",
+              "assistedRu": "Показать два предмета и модель next to; разрешить указать нужное место.",
+              "authorNote": "Предметы временного жилья, не будущая покупка CH15.",
+              "source": {
+                "requires": [
+                  "sharedRoutine",
+                  "neighborContact"
+                ],
+                "result": {
+                  "key": "flatInventory",
+                  "value": "Предметы квартиры осмотрены",
+                  "observedSlots": [
+                    "object",
+                    "location"
+                  ]
+                },
+                "skillIds": [
+                  "C015",
+                  "C012"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "location"
+                ],
+                "referencePath": "S-HOM-01",
+                "rehearsalId": "07/SCENE/S-HOM-01",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-HOM-02",
+              "title": "Есть ли всё необходимое",
+              "settingRu": "Марк открывает описание второй доступной комнаты; на изображении оборудование не показано полностью.",
+              "goalRu": "Уточни, есть ли стул, и зафиксируй ответ.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "Is there a chair?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "A",
+                  "text": "yes",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Наличие стула в рассматриваемой комнате подтверждено.",
+              "wrongRu": "Не отмечать наличие до ответа; при неверном Yes/No повторить.",
+              "assistedRu": "Показать модель вопроса, после попытки текст ответа.",
+              "authorNote": "Сцена уточнения, а не дублирование видимого стула предыдущей сцены.",
+              "source": {
+                "requires": [
+                  "flatInventory"
+                ],
+                "result": {
+                  "key": "flatAmenities",
+                  "value": "Наличие оборудования отмечено",
+                  "observedSlots": [
+                    "equipment",
+                    "availability"
+                  ]
+                },
+                "skillIds": [
+                  "C026"
+                ],
+                "criticalSlots": [
+                  "equipment",
+                  "availability"
+                ],
+                "referencePath": "S-HOM-02",
+                "rehearsalId": "07/SCENE/S-HOM-02",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-HOM-03",
+              "title": "Нужно другое полотенце",
+              "settingRu": "В комнате лежит полотенце с условной отметкой «грязное». Марк ждёт, что именно нужно заменить.",
+              "goalRu": "Сообщи проблему и попроси чистое/новое полотенце по карточке.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "The towel is dirty. Can I have a new towel?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Марк принял просьбу; в заметке стоит «замена согласована», не «всё жильё принято».",
+              "wrongRu": "Если названа другая проблема, показать карточку и уточнить предмет.",
+              "assistedRu": "Модель двух коротких реплик, изображение вещи; подтверждение управляющего.",
+              "authorNote": "Просьба о замене не является отдельным доказательством самостоятельного общения.",
+              "source": {
+                "requires": [
+                  "flatAmenities"
+                ],
+                "result": {
+                  "key": "housingNotes",
+                  "value": "Сведения о жилье и неудобстве сохранены",
+                  "observedSlots": [
+                    "problem",
+                    "request"
+                  ]
+                },
+                "skillIds": [
+                  "C027"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "request"
+                ],
+                "referencePath": "S-HOM-03",
+                "rehearsalId": "07/SCENE/S-HOM-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH10",
+      "title": "Первый рабочий день",
+      "band": "A1",
+      "entryState": "housingNotes",
+      "exitState": "firstWorkDay",
+      "next": "CH11",
+      "openingRu": "В небольшом офисе героя встречает Даниэль. Обычная смена начинается не с экзамена, а со знакомства и конкретного дела.",
+      "endingRu": "Смена завершена. Герой записывает время следующего рабочего дня и замечает, что может попросить помощи, не прекращая разговор.",
+      "bridgeRu": "В свободный день нужно самостоятельно спланировать короткую поездку.",
+      "assessment": {
+        "paths": [
+          "A106"
+        ],
+        "outcomes": [
+          "A106"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A106",
+            "episode": "CH10-E2",
+            "context": "Рабочая просьба с наблюдаемым действием",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
+      },
+      "learningPackage": "07_LEARNING_CH10.json",
+      "episodes": [
+        {
+          "id": "CH10-E1",
+          "role": "colleague",
+          "location": "рабочее место",
+          "entryState": "housingNotes",
+          "exitState": "workSchedule",
+          "carry": [
+            "housingNotes",
+            "sharedRoutine"
+          ],
+          "openingRu": "Даниэль встречает нового коллегу и объясняет начало смены.",
+          "endingRu": "Имя и время начала работы понятны; герой готов к первому поручению.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH10-E1",
+          "grammar": [
+            {
+              "id": "G42.quarterpast",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G42.quarterpast"
+            },
+            {
+              "id": "G45.tofrom",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G45.tofrom"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-U05-025",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-025"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-WRK-01",
+              "title": "Даниэль, новый коллега",
+              "settingRu": "Утром герой приходит в согласованный офис впервые. Даниэль встречает у входа.",
+              "goalRu": "Представься коллеге, сообщи место работы.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I am {{profile.ticketName}}. I work at the office.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Даниэль записал игровое имя и показал расписание.",
+              "wrongRu": "При пропуске имени или места повторить уточняющий вопрос, не назначать чужую смену.",
+              "assistedRu": "Имя на карточке и модель I am… / I work…; допускается подтверждённое представление.",
+              "authorNote": "Сюжетное место работы фиксировано; реальное трудоустройство не имитируется.",
+              "source": {
+                "requires": [
+                  "housingNotes",
+                  "sharedRoutine"
+                ],
+                "result": {
+                  "key": "colleagueContact",
+                  "value": "Контакт коллеги установлен",
+                  "observedSlots": [
+                    "identity",
+                    "work"
+                  ]
+                },
+                "skillIds": [
+                  "C010",
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "identity",
+                  "work"
+                ],
+                "referencePath": "S-WRK-01",
+                "rehearsalId": "07/SCENE/S-WRK-01",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-WRK-02",
+              "title": "Начало смены",
+              "settingRu": "На карточке смены время ещё не заполнено. Даниэль сообщает, когда начать.",
+              "goalRu": "Прослушай время и внеси его в расписание.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "At ten thirty.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "10:30",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Сохранено начало рабочей смены 10:30.",
+              "wrongRu": "При 10:13 повторить время; не сохранять ошибочное расписание.",
+              "assistedRu": "Дать часы и текст после попытки, без L-зачёта.",
+              "authorNote": "Только рабочая карточка, не время выезда из гостиницы.",
+              "source": {
+                "requires": [
+                  "colleagueContact"
+                ],
+                "result": {
+                  "key": "workSchedule",
+                  "value": "Расписание сохранено",
+                  "observedSlots": [
+                    "work_time"
+                  ]
+                },
+                "skillIds": [
+                  "C009",
+                  "C020"
+                ],
+                "criticalSlots": [
+                  "work_time"
+                ],
+                "referencePath": "S-WRK-02",
+                "rehearsalId": "07/SCENE/S-WRK-02",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH10-E2",
+          "role": "colleague",
+          "location": "рабочее место",
+          "entryState": "workSchedule",
+          "exitState": "firstWorkDay",
+          "carry": [
+            "workSchedule"
+          ],
+          "openingRu": "Небольшое рабочее поручение требует услышать инструкцию, потом попросить помощь.",
+          "endingRu": "Действие выполнено и текущая задача сообщена; смена закончена.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH10-E2",
+          "grammar": [
+            {
+              "id": "G33.you",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G33.you"
+            },
+            {
+              "id": "G16.y",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "W"
+              ],
+              "entry": "07/G/G16.y"
+            },
+            {
+              "id": "G16.men",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G16.men"
+            },
+            {
+              "id": "G16.women",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G16.women"
+            },
+            {
+              "id": "G18.zero",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G18.zero"
+            },
+            {
+              "id": "G18.zeroplural",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G18.zeroplural"
+            },
+            {
+              "id": "G18.places",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W",
+                "I-oral",
+                "I-text"
+              ],
+              "entry": "07/G/G18.places"
+            },
+            {
+              "id": "G38.someplural",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G38.someplural"
+            },
+            {
+              "id": "G38.anyplural",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G38.anyplural"
+            },
+            {
+              "id": "G38.anypluralneg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G38.anypluralneg"
+            },
+            {
+              "id": "G47.otherq",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G47.otherq"
+            },
+            {
+              "id": "G47.otherneg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G47.otherneg"
+            },
+            {
+              "id": "G71.and",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G71.and"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-U01-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-004"
+            },
+            {
+              "id": "L-U01-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-006"
+            },
+            {
+              "id": "L-U01-007",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-007"
+            },
+            {
+              "id": "L-U01-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-008"
+            },
+            {
+              "id": "L-U01-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-009"
+            },
+            {
+              "id": "L-U01-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-010"
+            },
+            {
+              "id": "L-U01-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-011"
+            },
+            {
+              "id": "L-U01-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-012"
+            },
+            {
+              "id": "L-U01-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-013"
+            },
+            {
+              "id": "L-U01-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-014"
+            },
+            {
+              "id": "L-U01-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-015"
+            },
+            {
+              "id": "L-U01-028",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-028"
+            },
+            {
+              "id": "L-U01-029",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U01-029"
+            },
+            {
+              "id": "L-U02-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-002"
+            },
+            {
+              "id": "L-U02-003",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-003"
+            },
+            {
+              "id": "L-U02-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-004"
+            },
+            {
+              "id": "L-U02-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-005"
+            },
+            {
+              "id": "L-U02-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-006"
+            },
+            {
+              "id": "L-U02-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-007"
+            },
+            {
+              "id": "L-U02-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-008"
+            },
+            {
+              "id": "L-U02-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-009"
+            },
+            {
+              "id": "L-U02-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-011"
+            },
+            {
+              "id": "L-U02-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-012"
+            },
+            {
+              "id": "L-U02-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-013"
+            },
+            {
+              "id": "L-U02-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-014"
+            },
+            {
+              "id": "L-U02-015",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-015"
+            },
+            {
+              "id": "L-U02-016",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-016"
+            },
+            {
+              "id": "L-U02-017",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-017"
+            },
+            {
+              "id": "L-U02-018",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-018"
+            },
+            {
+              "id": "L-U02-019",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-019"
+            },
+            {
+              "id": "L-U02-020",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U02-020"
+            },
+            {
+              "id": "L-U03-001",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-001"
+            },
+            {
+              "id": "L-U03-003",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-003"
+            },
+            {
+              "id": "L-U03-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-005"
+            },
+            {
+              "id": "L-U03-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-006"
+            },
+            {
+              "id": "L-U03-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-007"
+            },
+            {
+              "id": "L-U03-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-008"
+            },
+            {
+              "id": "L-U03-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-009"
+            },
+            {
+              "id": "L-U03-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-010"
+            },
+            {
+              "id": "L-U03-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-011"
+            },
+            {
+              "id": "L-U03-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-012"
+            },
+            {
+              "id": "L-U03-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-013"
+            },
+            {
+              "id": "L-U03-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-015"
+            },
+            {
+              "id": "L-U03-017",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-017"
+            },
+            {
+              "id": "L-U03-018",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-018"
+            },
+            {
+              "id": "L-U03-019",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-019"
+            },
+            {
+              "id": "L-U03-020",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-020"
+            },
+            {
+              "id": "L-U03-021",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-021"
+            },
+            {
+              "id": "L-U03-022",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-022"
+            },
+            {
+              "id": "L-U03-023",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-023"
+            },
+            {
+              "id": "L-U03-024",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-024"
+            },
+            {
+              "id": "L-U03-025",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-025"
+            },
+            {
+              "id": "L-U03-026",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-026"
+            },
+            {
+              "id": "L-U03-027",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-027"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-WRK-03",
+              "title": "Открой дверь",
+              "settingRu": "Перед первой задачей Даниэль указывает на рабочую зону; дверь закрыта.",
+              "goalRu": "Выполни услышанную просьбу.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "Open the door.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "open door",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Дверь открыта, проход доступен.",
+              "wrongRu": "При выборе окна/другого предмета вернуть к исходному состоянию.",
+              "assistedRu": "Показать нужную дверь и действие, текстовая помощь.",
+              "authorNote": "Учебная симуляция; не реальные рабочие инструкции.",
+              "source": {
+                "requires": [
+                  "workSchedule"
+                ],
+                "result": {
+                  "key": "workAction",
+                  "value": "Просьба выполнена",
+                  "observedSlots": [
+                    "action",
+                    "object"
+                  ]
+                },
+                "skillIds": [
+                  "C040"
+                ],
+                "criticalSlots": [
+                  "action",
+                  "object"
+                ],
+                "referencePath": "S-WRK-03",
+                "rehearsalId": "07/SCENE/S-WRK-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-WRK-04",
+              "title": "Не понял — спроси",
+              "settingRu": "На столе новый рабочий предмет; герой не уверен, что делать дальше, и обращается к Даниэлю.",
+              "goalRu": "Попроси помощи, переспроси непонятную инструкцию и выполни её.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "Can you help?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Wait here.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "S",
+                  "text": "Can you repeat that, please?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 3,
+                  "mode": "L",
+                  "text": "Wait here.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 4,
+                  "mode": "A",
+                  "text": "wait",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Герой остаётся в указанной зоне до возвращения коллеги; запрос помощи разрешён.",
+              "wrongRu": "При уходе из зоны вернуть к инструкции, без штрафа за техническую недоступность.",
+              "assistedRu": "Показать модель переспроса и визуальное место ожидания.",
+              "authorNote": "Переспрос — часть действия; не выдавать выученную формулу за подтверждённый новый навык.",
+              "source": {
+                "requires": [
+                  "workAction"
+                ],
+                "result": {
+                  "key": "workHelp",
+                  "value": "Помощь запрошена",
+                  "observedSlots": [
+                    "request",
+                    "clarification"
+                  ]
+                },
+                "skillIds": [
+                  "C016",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "clarification"
+                ],
+                "referencePath": "S-WRK-04",
+                "rehearsalId": "07/SCENE/S-WRK-04",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-WRK-05",
+              "title": "Сейчас я работаю",
+              "settingRu": "После пояснения Даниэль возвращается; герой выполняет простую условную рабочую задачу.",
+              "goalRu": "Сообщи, что делаешь сейчас.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I'm working now.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Текущая деятельность сообщена, первый рабочий день завершается.",
+              "wrongRu": "Если ответ о привычке вместо текущего действия, показать now и текущий кадр.",
+              "assistedRu": "Дать модель I'm working now; можно подтвердить смысл визуально.",
+              "authorNote": "Сюжет не оценивает профессиональную квалификацию.",
+              "source": {
+                "requires": [
+                  "workHelp"
+                ],
+                "result": {
+                  "key": "firstWorkDay",
+                  "value": "Рабочая задача завершена",
+                  "observedSlots": [
+                    "current_action"
+                  ]
+                },
+                "skillIds": [
+                  "C039"
+                ],
+                "criticalSlots": [
+                  "current_action"
+                ],
+                "referencePath": "S-WRK-05",
+                "rehearsalId": "07/SCENE/S-WRK-05",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH11",
+      "title": "Самостоятельный день",
+      "band": "A1",
+      "entryState": "firstWorkDay",
+      "exitState": "independentDay",
+      "next": "CH12",
+      "openingRu": "После первой смены герой открывает ежедневник. На экране новый билет, не билет из главы 0. Нужно согласовать несколько дел без постоянного сопровождения.",
+      "endingRu": "Дела отмечены в плане, трудные моменты разрешены. Герой оставляет запас времени на новую поездку.",
+      "bridgeRu": "Планы меняются: транспортный сервис присылает другие условия.",
+      "assessment": {
+        "paths": [
+          "A101",
+          "A103",
+          "A104",
+          "A107",
+          "A108",
+          "A109",
+          "A110"
+        ],
+        "outcomes": [
+          "A101",
+          "A103",
+          "A104",
+          "A107",
+          "A108",
+          "A109",
+          "A110"
+        ],
+        "gates": [
+          "M0-TIME"
+        ],
+        "phonology": [
+          "P-W-V",
+          "P-TH-UNVOICED",
+          "P-TH-VOICED",
+          "P-I-VOWELS",
+          "P-AE-E",
+          "P-FINAL-VOICING",
+          "P-CLUSTERS",
+          "P-PLURAL",
+          "P-WORD-STRESS",
+          "P-WEAK-FORMS",
+          "P-FACT-PROMINENCE",
+          "P-NEGATION",
+          "P-PHRASING"
+        ],
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A101",
+            "episode": "CH11-E4",
+            "context": "Вопрос о новом бытовом факте",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A103",
+            "episode": "CH11-E3",
+            "context": "Новые числа, время и стоимость в плане дня",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A104",
+            "episode": "CH11-E1",
+            "context": "Новый билет, указатель и меню",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A107",
+            "episode": "CH11-E4",
+            "context": "Непонятный запрос",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A108",
+            "episode": "CH11-E2",
+            "context": "Новая форма сервиса, не копия профиля",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A109",
+            "episode": "CH11-E3",
+            "context": "Записка о месте и времени",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "A110",
+            "episode": "CH11-E4",
+            "context": "Разборчивость знакомой формулы при общении",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
+      },
+      "learningPackage": "07_LEARNING_CH11.json",
+      "episodes": [
+        {
+          "id": "CH11-E1",
+          "role": "transport_staff",
+          "location": "телефон и транспортный сервис",
+          "entryState": "firstWorkDay",
+          "exitState": "newTripGate",
+          "carry": [
+            "ticket",
+            "firstWorkDay",
+            "cityRoute"
+          ],
+          "openingRu": "На экране бронь короткой новой поездки, даты и варианты цены.",
+          "endingRu": "Подготовлена новая поездка: реквизиты, цена и выход записаны отдельно от первого билета.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH11-E1",
+          "grammar": [
+            {
+              "id": "G71.or",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G71.or"
+            },
+            {
+              "id": "G13.which",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G13.which"
+            },
+            {
+              "id": "G42.ampm",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L"
+              ],
+              "entry": "07/G/G42.ampm"
+            },
+            {
+              "id": "G45.from",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G45.from"
+            },
+            {
+              "id": "G42.noon",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L"
+              ],
+              "entry": "07/G/G42.noon"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-U03-028",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-028"
+            },
+            {
+              "id": "L-U03-029",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-029"
+            },
+            {
+              "id": "L-U06-002",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-002"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-TKT-04",
+              "title": "Новый билет, новый день",
+              "settingRu": "В конце мая герой планирует короткую поездку из Westbridge. На экране новый рейс CD27, дата 5 июня, время 10:30.",
+              "goalRu": "Прочитай реквизиты нового билета и сохрани их отдельно от AB17.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "Flight number: CD27. Date: 5 June. Departure time: 10:30.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "CD27; 5 June; 10:30",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В карточке новой поездки сохранены рейс CD27, дата 5 June и 10:30; первый билет не изменён.",
+              "wrongRu": "Если выбраны реквизиты AB17 или другая дата, показать два разных документа и повторить сверку.",
+              "assistedRu": "Перевести подписи и дать визуальную опору даты и времени.",
+              "authorNote": "Новые сюжетные факты, A/B и независимые документы не меняются.",
+              "source": {
+                "requires": [
+                  "firstWorkDay",
+                  "ticket",
+                  "cityRoute"
+                ],
+                "result": {
+                  "key": "newTripDetails",
+                  "value": "Новые данные поездки прочитаны",
+                  "observedSlots": [
+                    "flight",
+                    "date",
+                    "time"
+                  ]
+                },
+                "skillIds": [
+                  "C008",
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "flight",
+                  "date",
+                  "time"
+                ],
+                "referencePath": "S-TKT-04",
+                "rehearsalId": "07/SCENE/S-TKT-04",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TKT-05",
+              "title": "Время и бюджет",
+              "settingRu": "Сервис показывает два предложения на нужную дату: 10:30 за 20 долларов и 8:45 за 40. Бюджет поездки 25.",
+              "goalRu": "Выбери подходящий вариант по времени и цене.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "10:30, twenty dollars. 8:45, forty dollars.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "10:30; 20 dollars",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Новая игровая бронь CD27 на 5 June, 10:30, за 20 долларов подтверждена.",
+              "wrongRu": "Если выбран ранний дорогой вариант, показать нарушенное условие, не оформлять билет.",
+              "assistedRu": "Сопоставить две строки с карточкой цели, затем подтверждение игрока.",
+              "authorNote": "Цена — условная; последующее изменение предложения в CH12 не переписывает историю.",
+              "source": {
+                "requires": [
+                  "newTripDetails"
+                ],
+                "result": {
+                  "key": "newTripBooking",
+                  "value": "Новая поездка выбрана",
+                  "observedSlots": [
+                    "time",
+                    "price",
+                    "currency"
+                  ]
+                },
+                "skillIds": [
+                  "C009",
+                  "C023"
+                ],
+                "criticalSlots": [
+                  "time",
+                  "price",
+                  "currency"
+                ],
+                "referencePath": "S-TKT-05",
+                "rehearsalId": "07/SCENE/S-TKT-05",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TKT-06",
+              "title": "Уточнить выход заранее",
+              "settingRu": "По учебной связи сотрудник транспортного сервиса сверяет новый рейс. Герой хочет узнать предварительный выход.",
+              "goalRu": "Покажи новый билет, спроси выход и отметь услышанный номер.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "Flight number: CD27.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Where is the gate?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Gate twelve.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 3,
+                  "mode": "A",
+                  "text": "CD27; 12",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Предварительный выход 12 записан в карточке CD27; это не посадка на рейс.",
+              "wrongRu": "Если записан старый AB17 или номер 18, повторить ответ, показать правильный документ.",
+              "assistedRu": "Модель вопроса и повтор; при выключенном звуке текстовое табло.",
+              "authorNote": "Предварительный факт, после изменения брони в CH12 перепроверяется; не обещать неизменность.",
+              "source": {
+                "requires": [
+                  "newTripBooking"
+                ],
+                "result": {
+                  "key": "newTripGate",
+                  "value": "Выход новой поездки уточнён",
+                  "observedSlots": [
+                    "gate",
+                    "flight"
+                  ]
+                },
+                "skillIds": [
+                  "C016",
+                  "C019"
+                ],
+                "criticalSlots": [
+                  "gate",
+                  "flight"
+                ],
+                "referencePath": "S-TKT-06",
+                "rehearsalId": "07/SCENE/S-TKT-06",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E2",
+          "role": "digital_service",
+          "location": "телефон",
+          "entryState": "newTripGate",
+          "exitState": "dayHelp",
+          "carry": [
+            "contact",
+            "newTripBooking"
+          ],
+          "openingRu": "Приходит уведомление о встрече; герой звонит в сервис за уточнением.",
+          "endingRu": "Дата и время сохранены; запрос помощи получил понятный ответ.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH11-E2",
+          "grammar": [],
+          "lexical": [],
+          "steps": [
+            {
+              "id": "S-DIG-03",
+              "title": "Уведомление о встрече",
+              "settingRu": "На телефоне новое сообщение о встрече с управляющим 2 июня в 10:30; эта встреча отдельно от поездки.",
+              "goalRu": "Прочитай и сохрани дату и время уведомления.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "2 June. 10:30.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "2 June; 10:30",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Встреча добавлена в ежедневник; дата билета 5 июня не изменена.",
+              "wrongRu": "При сохранении даты билета вместо встречи показать источник уведомления.",
+              "assistedRu": "Перевести дату/время и дать календарную визуальную опору.",
+              "authorNote": "Сюжетная дата адаптирована, исходные задания не переписываются.",
+              "source": {
+                "requires": [
+                  "newTripGate",
+                  "contact",
+                  "newTripBooking"
+                ],
+                "result": {
+                  "key": "dayNotice",
+                  "value": "Уведомление обработано",
+                  "observedSlots": [
+                    "date",
+                    "time"
+                  ]
+                },
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "date",
+                  "time"
+                ],
+                "referencePath": "S-DIG-03",
+                "rehearsalId": "07/SCENE/S-DIG-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-DIG-04",
+              "title": "Звонок в сервис",
+              "settingRu": "Герой хочет уточнить детали уведомления, связывается с вымышленным сервисом.",
+              "goalRu": "Попроси помощи, переспроси инструкцию, затем подожди.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "Can you help?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Wait, please.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "S",
+                  "text": "Can you repeat that, please?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 3,
+                  "mode": "L",
+                  "text": "Wait, please.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 4,
+                  "mode": "A",
+                  "text": "wait",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Запрос принят, оператор даёт понятное подтверждение; герой не разрывает связь из-за непонимания.",
+              "wrongRu": "При ошибочном действии вернуть к услышанной инструкции и предложить повтор.",
+              "assistedRu": "Текстовый режим, модель переспроса и ожидания.",
+              "authorNote": "Не реальный звонок, не требовать микрофон для сюжета.",
+              "source": {
+                "requires": [
+                  "dayNotice"
+                ],
+                "result": {
+                  "key": "dayHelp",
+                  "value": "Канал помощи доступен",
+                  "observedSlots": [
+                    "request",
+                    "clarification"
+                  ]
+                },
+                "skillIds": [
+                  "C016",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "clarification"
+                ],
+                "referencePath": "S-DIG-04",
+                "rehearsalId": "07/SCENE/S-DIG-04",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E3",
+          "role": "player",
+          "location": "телефон и ежедневник",
+          "entryState": "dayHelp",
+          "exitState": "dayPlan",
+          "carry": [
+            "dayNotice",
+            "workSchedule"
+          ],
+          "openingRu": "Герой планирует будильник, встречу, покупку и обычный распорядок.",
+          "endingRu": "Составлен план дня с временем и бюджетом.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH11-E3",
+          "grammar": [
+            {
+              "id": "G13.when",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G13.when"
+            },
+            {
+              "id": "G43.ondate",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G43.ondate"
+            }
+          ],
+          "lexical": [],
+          "steps": [
+            {
+              "id": "S-TIM-03",
+              "title": "Будильник",
+              "settingRu": "В ежедневнике событие; герой проверяет учебный будильник, который предлагает время 10:30 для отдельного напоминания.",
+              "goalRu": "Установи напоминание на услышанное время.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "It's ten thirty.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "10:30",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Виртуальный будильник/напоминание сохранено на 10:30; не реальный системный будильник.",
+              "wrongRu": "При 10:13 показать цифры после попытки, предложить повтор.",
+              "assistedRu": "Визуальные часы и текстовая опора; L остаётся непроверенным.",
+              "authorNote": "Это отдельная учебная карточка времени, не будильник на фактическую смену.",
+              "source": {
+                "requires": [
+                  "dayHelp",
+                  "dayNotice",
+                  "workSchedule"
+                ],
+                "result": {
+                  "key": "alarm",
+                  "value": "Будильник настроен",
+                  "observedSlots": [
+                    "time"
+                  ]
+                },
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "time"
+                ],
+                "referencePath": "S-TIM-03",
+                "rehearsalId": "07/SCENE/S-TIM-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TIM-04",
+              "title": "Когда встреча?",
+              "settingRu": "Герой ещё раз уточняет дату встречи у управляющего. На странице ежедневника пустая дата для сверки.",
+              "goalRu": "Спроси дату и запиши услышанное.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "When is the meeting?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "On the second of June.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "A",
+                  "text": "2 June",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Дата встречи подтверждена как 2 June, совпадает с уведомлением.",
+              "wrongRu": "Если записано 5 June, различить встречу и билет, повторить ответ.",
+              "assistedRu": "Модель вопроса и календарь, объяснение порядковой формы при необходимости.",
+              "authorNote": "Порядковая форма second — поддержанный вариант; исходный референс fifth of May неизменён.",
+              "source": {
+                "requires": [
+                  "alarm"
+                ],
+                "result": {
+                  "key": "eventDate",
+                  "value": "Дата сохранена",
+                  "observedSlots": [
+                    "date"
+                  ]
+                },
+                "skillIds": [
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "date"
+                ],
+                "referencePath": "S-TIM-04",
+                "rehearsalId": "07/SCENE/S-TIM-04",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TIM-05",
+              "title": "Уложиться в бюджет",
+              "settingRu": "По пути герой выбирает вещь для новой поездки. Карточка бюджета 25 долларов; пальто 20, куртка 30.",
+              "goalRu": "Выбери покупку, которая укладывается в бюджет.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "Coat: twenty dollars. Jacket: thirty dollars.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "25; 20; coat",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В плане выбран вариант пальто за 20 долларов; это выбор, а не второй чек CH07.",
+              "wrongRu": "Если выбрана куртка, показать превышение 5 долларов и вернуть к выбору.",
+              "assistedRu": "Сопоставить ценники и бюджет, показать 20 ≤ 25 после попытки.",
+              "authorNote": "Новая карточка планирования бюджета, не дублировать реальную покупку.",
+              "source": {
+                "requires": [
+                  "eventDate"
+                ],
+                "result": {
+                  "key": "dayBudget",
+                  "value": "Выбор в бюджете подтверждён",
+                  "observedSlots": [
+                    "budget",
+                    "price",
+                    "item"
+                  ]
+                },
+                "skillIds": [
+                  "C023",
+                  "C035"
+                ],
+                "criticalSlots": [
+                  "budget",
+                  "price",
+                  "item"
+                ],
+                "referencePath": "S-TIM-05",
+                "rehearsalId": "07/SCENE/S-TIM-05",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TIM-06",
+              "title": "Обычное утро",
+              "settingRu": "Анна спрашивает о привычном распорядке; по сюжетной карточке герой обычно встаёт в шесть.",
+              "goalRu": "Сообщи обычное время подъёма.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I usually get up at six.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В ежедневнике отмечена привычка подъёма в 6:00; отдельное напоминание 10:30 остаётся.",
+              "wrongRu": "Если указано now или 10:30, различить привычку и отдельный сигнал.",
+              "assistedRu": "Дать модели usually / at six; если полный G42.at не готов — узкая практика по A09.",
+              "authorNote": "Не изменять будущее расписание по факту привычки.",
+              "source": {
+                "requires": [
+                  "dayBudget"
+                ],
+                "result": {
+                  "key": "dayPlan",
+                  "value": "План дня сформирован",
+                  "observedSlots": [
+                    "habit",
+                    "time"
+                  ]
+                },
+                "skillIds": [
+                  "C039",
+                  "C009"
+                ],
+                "criticalSlots": [
+                  "habit",
+                  "time"
+                ],
+                "referencePath": "S-TIM-06",
+                "rehearsalId": "07/SCENE/S-TIM-06",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH11-E4",
+          "role": "service_staff",
+          "location": "городские сервисы",
+          "entryState": "dayPlan",
+          "exitState": "independentDay",
+          "carry": [
+            "dayPlan",
+            "dayHelp"
+          ],
+          "openingRu": "Сотрудник сервиса не всегда правильно понимает состояние героя.",
+          "endingRu": "Три бытовых недоразумения разрешены, герой продолжает день.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH11-E4",
+          "grammar": [
+            {
+              "id": "G36.massneg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G36.massneg"
+            },
+            {
+              "id": "G47.pluralq",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G47.pluralq"
+            },
+            {
+              "id": "G47.pluralneg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G47.pluralneg"
+            },
+            {
+              "id": "G08.havegot",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L"
+              ],
+              "entry": "07/G/G08.havegot"
+            },
+            {
+              "id": "G31.help",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W",
+                "I-oral",
+                "I-text"
+              ],
+              "entry": "07/G/G31.help"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-U03-030",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-030"
+            },
+            {
+              "id": "L-U03-031",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-031"
+            },
+            {
+              "id": "L-U03-032",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-032"
+            },
+            {
+              "id": "L-U03-033",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-033"
+            },
+            {
+              "id": "L-U03-056",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-056"
+            },
+            {
+              "id": "L-U04-001",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-001"
+            },
+            {
+              "id": "L-U04-002",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-002"
+            },
+            {
+              "id": "L-U04-003",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-003"
+            },
+            {
+              "id": "L-U04-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-004"
+            },
+            {
+              "id": "L-U04-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-005"
+            },
+            {
+              "id": "L-U04-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-006"
+            },
+            {
+              "id": "L-U04-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-007"
+            },
+            {
+              "id": "L-U04-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-008"
+            },
+            {
+              "id": "L-U04-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-009"
+            },
+            {
+              "id": "L-U04-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-010"
+            },
+            {
+              "id": "L-U04-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-011"
+            },
+            {
+              "id": "L-U04-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U04-012"
+            },
+            {
+              "id": "L-U05-002",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-002"
+            },
+            {
+              "id": "L-U05-024",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-024"
+            },
+            {
+              "id": "L-U05-031",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-031"
+            },
+            {
+              "id": "L-U05-032",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-032"
+            },
+            {
+              "id": "L-U05-033",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-033"
+            },
+            {
+              "id": "L-U06-004",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-004"
+            },
+            {
+              "id": "L-U06-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-005"
+            },
+            {
+              "id": "L-U06-006",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-006"
+            },
+            {
+              "id": "L-U06-008",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-008"
+            },
+            {
+              "id": "L-U06-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-009"
+            },
+            {
+              "id": "L-U06-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-010"
+            },
+            {
+              "id": "L-U06-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-011"
+            },
+            {
+              "id": "L-U06-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-012"
+            },
+            {
+              "id": "L-U06-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-014"
+            },
+            {
+              "id": "L-U06-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-015"
+            },
+            {
+              "id": "L-U06-016",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-016"
+            },
+            {
+              "id": "L-U06-018",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-018"
+            },
+            {
+              "id": "L-U06-019",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-019"
+            },
+            {
+              "id": "L-U06-020",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-020"
+            },
+            {
+              "id": "L-U06-022",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-022"
+            },
+            {
+              "id": "L-U06-023",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-023"
+            },
+            {
+              "id": "L-U06-024",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-024"
+            },
+            {
+              "id": "L-U06-025",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U06-025"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-IND-01",
+              "title": "Готов? Подожди здесь",
+              "settingRu": "В городском сервисе сотрудник спрашивает о готовности. Герой готов, но следующее указание нужно уточнить.",
+              "goalRu": "Ответь, переспроси неясную реплику и выполни её.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "Are you ready?",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Yes, I am.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Wait here.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 3,
+                  "mode": "S",
+                  "text": "Can you repeat that, please?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 4,
+                  "mode": "L",
+                  "text": "Wait here.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 5,
+                  "mode": "A",
+                  "text": "wait",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Сотрудник понял готовность; герой остаётся у стойки до подтверждения.",
+              "wrongRu": "Если герой уходит или отвечает No, уточнить карточку и повторить соответствующий факт.",
+              "assistedRu": "Поддержать два хода отдельно, текстовый обход.",
+              "authorNote": "Контекст новый, но это сюжетная репетиция; свежие A101/A107 отдельно.",
+              "source": {
+                "requires": [
+                  "dayPlan",
+                  "dayHelp"
+                ],
+                "result": {
+                  "key": "dayRepair",
+                  "value": "Вопрос уточнён",
+                  "observedSlots": [
+                    "polarity",
+                    "repair"
+                  ]
+                },
+                "skillIds": [
+                  "C002",
+                  "C017"
+                ],
+                "criticalSlots": [
+                  "polarity",
+                  "repair"
+                ],
+                "referencePath": "S-IND-01",
+                "rehearsalId": "07/SCENE/S-IND-01",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-IND-02",
+              "title": "Мне холодно",
+              "settingRu": "В зоне ожидания герою холодно по вымышленной карточке. Сотрудник находится рядом.",
+              "goalRu": "Попроси помощи и объясни причину.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "Can you help? I'm cold.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Сотрудник принимает просьбу и показывает доступное место ожидания.",
+              "wrongRu": "При пропуске причины сотрудник уточняет, что случилось.",
+              "assistedRu": "Дать две короткие модели просьбы и причины; без микрофона возможен текст/выбор.",
+              "authorNote": "Сюжетная бытовая проблема, не диагноз.",
+              "source": {
+                "requires": [
+                  "dayRepair"
+                ],
+                "result": {
+                  "key": "dayAssistance",
+                  "value": "Помощь получена",
+                  "observedSlots": [
+                    "request",
+                    "reason"
+                  ]
+                },
+                "skillIds": [
+                  "C016",
+                  "C027"
+                ],
+                "criticalSlots": [
+                  "request",
+                  "reason"
+                ],
+                "referencePath": "S-IND-02",
+                "rehearsalId": "07/SCENE/S-IND-02",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-IND-03",
+              "title": "Ещё не готов",
+              "settingRu": "После помощи сотрудник предполагает, что герой готов, но герой ещё сверяет документы.",
+              "goalRu": "Исправь ошибочное предположение.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "L",
+                  "text": "You are ready.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 1,
+                  "mode": "A",
+                  "text": "ready",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "S",
+                  "text": "No, I'm not.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Сотрудник ждёт завершения сверки; герой заканчивает день после подготовки.",
+              "wrongRu": "При Yes показать конфликт с карточкой «не готов», не продолжать автоматически.",
+              "assistedRu": "Модель отрицательного ответа и контраст двух состояний.",
+              "authorNote": "Состояние «готов» предыдущей сцены относится к другому действию; после помощи возникла новая сверка.",
+              "source": {
+                "requires": [
+                  "dayAssistance"
+                ],
+                "result": {
+                  "key": "independentDay",
+                  "value": "Самостоятельный день сюжетно завершён",
+                  "observedSlots": [
+                    "wrong_fact",
+                    "corrected_fact"
+                  ]
+                },
+                "skillIds": [
+                  "C020",
+                  "C013"
+                ],
+                "criticalSlots": [
+                  "wrong_fact",
+                  "corrected_fact"
+                ],
+                "referencePath": "S-IND-03",
+                "rehearsalId": "07/SCENE/S-IND-03",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH12",
+      "title": "Планы меняются",
+      "band": "A2",
+      "entryState": "independentDay",
+      "exitState": "travelChanged",
+      "next": "CH13",
+      "openingRu": "Перед выездом меняется предложение по билету. После исправления даты герой приезжает в транспортный узел, где приходится решать несколько проблем подряд.",
+      "endingRu": "Сотрудники приняли сообщения о потерянных вещах, условия гостиницы согласованы. Нахождение вещей не обещано; статусы остаются открытыми.",
+      "bridgeRu": "Даже если день идёт не по плану, герой может заняться городскими делами.",
+      "assessment": {
+        "paths": [
+          "A206",
+          "C042",
+          "C049",
+          "C047"
+        ],
+        "outcomes": [
+          "A206"
+        ],
+        "gates": [],
+        "phonology": [],
+        "mode": "existing_reference_contracts_only_not_story_barriers",
+        "anchors": [
+          {
+            "id": "A206",
+            "episode": "CH12-E1",
+            "context": "Изменённый маршрут поездки",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C042",
+            "episode": "CH12-E2",
+            "context": "Новый факт о случившемся с багажом",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C049",
+            "episode": "CH12-E4",
+            "context": "Проблема номера и её результат",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          },
+          {
+            "id": "C047",
+            "episode": "CH12-E2",
+            "context": "Уточнение принадлежности сумки и количества",
+            "mode": "existing_reference_observation",
+            "storyRequired": false,
+            "independentCredit": "only_on_06_A09_validated_evidence",
+            "freshness": "new_source_contract_fact_not_replay"
+          }
+        ]
+      },
+      "learningPackage": "07_LEARNING_CH12.json",
+      "episodes": [
+        {
+          "id": "CH12-E1",
+          "role": "transport_staff",
+          "location": "транспортный сервис",
+          "entryState": "independentDay",
+          "exitState": "correctedBooking",
+          "carry": [
+            "newTripBooking",
+            "independentDay"
+          ],
+          "openingRu": "Сервис прислал новое предложение и неверную дату новой поездки.",
+          "endingRu": "Согласован другой билет с исправленной датой; старый не перезаписывается.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH12-E1",
+          "grammar": [
+            {
+              "id": "G50.est",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G50.est"
+            },
+            {
+              "id": "G50.most",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G50.most"
+            },
+            {
+              "id": "G50.best",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G50.best"
+            },
+            {
+              "id": "G51.too",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G51.too"
+            },
+            {
+              "id": "G55.have",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G55.have"
+            },
+            {
+              "id": "G58.plan",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G58.plan"
+            },
+            {
+              "id": "G58.other",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G58.other"
+            },
+            {
+              "id": "G49.ier",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "W"
+              ],
+              "entry": "07/G/G49.ier"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-E02-009",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-009"
+            },
+            {
+              "id": "L-E02-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-012"
+            },
+            {
+              "id": "L-E03-012",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-012"
+            },
+            {
+              "id": "L-U03-041",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U03-041"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-TKT-07",
+              "title": "Новое предложение слишком дорогое",
+              "settingRu": "Перед короткой поездкой сервис сообщает изменение: первоначальная бронь недоступна на прежних условиях, предложен дорогой вариант. Исторический билет сохранён.",
+              "goalRu": "Сообщи, что вариант дорогой, и попроси дешевле.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "The ticket is too expensive.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Can I have a cheaper ticket?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Сервис предлагает допустимую более дешёвую замену; до подтверждения новой даты старый билет остаётся в истории.",
+              "wrongRu": "Если игрок принимает дорогой вариант, показать условие бюджета и дать вернуться к предложению.",
+              "assistedRu": "Показать два ценника, дать модель просьбы; никаких реальных покупок.",
+              "authorNote": "Изменение не аннулирует AB17; бюджетное предложение не гарантируется вне симуляции.",
+              "source": {
+                "requires": [
+                  "independentDay",
+                  "newTripBooking"
+                ],
+                "result": {
+                  "key": "changedTicket",
+                  "value": "Другой билет согласован",
+                  "observedSlots": [
+                    "reason",
+                    "alternative"
+                  ]
+                },
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "referencePath": "S-TKT-07",
+                "rehearsalId": "07/SCENE/S-TKT-07",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TKT-08",
+              "title": "Ошибочная дата",
+              "settingRu": "Герою подходит 3 июня; в новом предложении всё ещё стоит 5 июня. Сервис ждёт подтверждения.",
+              "goalRu": "Исправь дату и сверь повтор сотрудника.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "R",
+                  "text": "Date: 5 June.",
+                  "visibility": "visible_supported_input"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "The date is wrong. The third of June, please.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "The third of June.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 3,
+                  "mode": "A",
+                  "text": "3 June",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Новая бронь CD27 исправлена на 3 июня; первоначальная дата 5 июня сохранена в истории изменений. Перед выездом показывается обновлённое подтверждение.",
+              "wrongRu": "При подтверждении 5 июня поездка не начинается; дать вернуться к карточке.",
+              "assistedRu": "Показать две даты и модель уточнения; затем подтверждённая замена.",
+              "authorNote": "Сюжетное исходное число/месяц адаптированы; A/B остаются неизменными.",
+              "source": {
+                "requires": [
+                  "changedTicket"
+                ],
+                "result": {
+                  "key": "correctedBooking",
+                  "value": "Бронь исправлена",
+                  "observedSlots": [
+                    "original_fact",
+                    "corrected_fact"
+                  ]
+                },
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "original_fact",
+                  "corrected_fact"
+                ],
+                "referencePath": "S-TKT-08",
+                "rehearsalId": "07/SCENE/S-TKT-08",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E2",
+          "role": "transport_staff",
+          "location": "транспортный узел",
+          "entryState": "correctedBooking",
+          "exitState": "lostBagReport",
+          "carry": [
+            "correctedBooking",
+            "arrivalBag"
+          ],
+          "openingRu": "На ленте похожие ручные сумки; большой чемодан не появился.",
+          "endingRu": "Своя ручная сумка возвращена, обращение о пропавшем чемодане принято.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH12-E2",
+          "grammar": [
+            {
+              "id": "G52.was",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G52.was"
+            },
+            {
+              "id": "G52.were",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G52.were"
+            },
+            {
+              "id": "G53.neg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G53.neg"
+            },
+            {
+              "id": "G53.negplural",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G53.negplural"
+            },
+            {
+              "id": "G53.question",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G53.question"
+            },
+            {
+              "id": "G53.wasq",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G53.wasq"
+            },
+            {
+              "id": "G53.answer",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G53.answer"
+            },
+            {
+              "id": "G54.ed",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G54.ed"
+            },
+            {
+              "id": "G54.d",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "W"
+              ],
+              "entry": "07/G/G54.d"
+            },
+            {
+              "id": "G54.ied",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "W"
+              ],
+              "entry": "07/G/G54.ied"
+            },
+            {
+              "id": "G54.double",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "W"
+              ],
+              "entry": "07/G/G54.double"
+            },
+            {
+              "id": "G55.lose",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G55.lose"
+            },
+            {
+              "id": "G55.go",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G55.go"
+            },
+            {
+              "id": "G56.neg",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G56.neg"
+            },
+            {
+              "id": "G56.question",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G56.question"
+            },
+            {
+              "id": "G56.answer",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G56.answer"
+            },
+            {
+              "id": "G57.where",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G57.where"
+            },
+            {
+              "id": "G57.what",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G57.what"
+            },
+            {
+              "id": "G61.you",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G61.you"
+            },
+            {
+              "id": "G68.mine",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G68.mine"
+            },
+            {
+              "id": "G68.yours",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G68.yours"
+            },
+            {
+              "id": "G73.order",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G73.order"
+            },
+            {
+              "id": "G76.have",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G76.have"
+            },
+            {
+              "id": "G57.when",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G57.when"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-E01-001",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-001"
+            },
+            {
+              "id": "L-E02-002",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-002"
+            },
+            {
+              "id": "L-E04-001",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-001"
+            },
+            {
+              "id": "L-E04-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-002"
+            },
+            {
+              "id": "L-E04-003",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-003"
+            },
+            {
+              "id": "L-E04-004",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-004"
+            },
+            {
+              "id": "L-E04-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-005"
+            },
+            {
+              "id": "L-E04-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-006"
+            },
+            {
+              "id": "L-E04-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-007"
+            },
+            {
+              "id": "L-E04-008",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-008"
+            },
+            {
+              "id": "L-E04-009",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E04-009"
+            },
+            {
+              "id": "L-U05-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-013"
+            },
+            {
+              "id": "L-U05-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-014"
+            },
+            {
+              "id": "L-U05-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-015"
+            },
+            {
+              "id": "L-U05-016",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-U05-016"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-PKG-08",
+              "title": "Две похожие ручные сумки",
+              "settingRu": "После прибытия в другой транспортный узел похожие ручные сумки стоят рядом. Бирка героя отличает его сумку, красный большой чемодан на ленте пока не виден.",
+              "goalRu": "По карточкам владельцев уточни, какая сумка твоя.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "This bag is mine.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "A",
+                  "text": "own hand bag",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Ручная сумка возвращена герою, чужая остаётся владельцу.",
+              "wrongRu": "При выборе чужой бирки остановить передачу и сравнить метки.",
+              "assistedRu": "Показать бирку и модель mine; подтверждённое распределение.",
+              "authorNote": "Ручная сумка не красный чемодан; не отмечать чемодан найденным.",
+              "source": {
+                "requires": [
+                  "correctedBooking",
+                  "arrivalBag"
+                ],
+                "result": {
+                  "key": "bagMixResolved",
+                  "value": "Путаница сумок разрешена",
+                  "observedSlots": [
+                    "object",
+                    "owner"
+                  ]
+                },
+                "skillIds": [
+                  "C047"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "owner"
+                ],
+                "referencePath": "S-PKG-08",
+                "rehearsalId": "07/SCENE/S-PKG-08",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-AIR-08",
+              "title": "Чемодан не появился",
+              "settingRu": "Лента остановилась, красного чемодана нет. Сотрудник бюро багажа готов принять сообщение.",
+              "goalRu": "Сообщи о пропаже чемодана и попроси помощи.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I've lost my suitcase.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Could you help me?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Создан игровой отчёт о пропавшем чемодане со статусом «обращение принято», не «найден». Герой использует вещи из ручной сумки.",
+              "wrongRu": "Если игрок объявляет найденный чемодан, показать отсутствие на ленте и вернуться к сообщению.",
+              "assistedRu": "Модель описания и просьбы, карточка бирки, поддержанное обращение.",
+              "authorNote": "Статус потери сохраняется в дальнейших сценах до явного обновления; нет обещания возврата.",
+              "source": {
+                "requires": [
+                  "bagMixResolved"
+                ],
+                "result": {
+                  "key": "lostBagReport",
+                  "value": "Запрос о багаже зарегистрирован",
+                  "observedSlots": [
+                    "baggage",
+                    "event",
+                    "request"
+                  ]
+                },
+                "skillIds": [
+                  "C042",
+                  "C044",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "baggage",
+                  "event",
+                  "request"
+                ],
+                "referencePath": "S-AIR-08",
+                "rehearsalId": "07/SCENE/S-AIR-08",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E3",
+          "role": "driver",
+          "location": "такси",
+          "entryState": "lostBagReport",
+          "exitState": "lostItemReport",
+          "carry": [
+            "correctedBooking",
+            "lostBagReport"
+          ],
+          "openingRu": "Первое предложение такси слишком дорогое; после автобусного участка герой пользуется другим такси.",
+          "endingRu": "Согласован адрес банка, сообщение о телефоне в такси принято; найденным телефон не объявляется.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH12-E3",
+          "grammar": [],
+          "lexical": [],
+          "steps": [
+            {
+              "id": "S-TAX-06",
+              "title": "Не соглашаться на дорогой вариант",
+              "settingRu": "На стоянке предложенная поездка превышает бюджет. Рядом транспортный киоск с автобусным вариантом.",
+              "goalRu": "Вежливо откажись и попроси билет на автобус.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "It's too expensive.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Can I have a bus ticket?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Дорогая поездка отклонена, выбран автобусный участок; герой доезжает до пересадочной точки.",
+              "wrongRu": "При согласии с дорогим вариантом вернуть к условию бюджета; не списывать деньги.",
+              "assistedRu": "Показать ценники, модель отказа и альтернативы.",
+              "authorNote": "Просьба о билете обращена к киоску, не к водителю такси; источник S-TAX-06 сохранён.",
+              "source": {
+                "requires": [
+                  "lostBagReport",
+                  "correctedBooking"
+                ],
+                "result": {
+                  "key": "taxiRefusal",
+                  "value": "Неподходящий вариант отклонён",
+                  "observedSlots": [
+                    "reason",
+                    "alternative"
+                  ]
+                },
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "reason",
+                  "alternative"
+                ],
+                "referencePath": "S-TAX-06",
+                "rehearsalId": "07/SCENE/S-TAX-06",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TAX-07",
+              "title": "По дороге к банку",
+              "settingRu": "После автобуса герой берёт другое условное такси. Первоначальный план меняется: нужно остановиться у банка по пути в гостиницу.",
+              "goalRu": "Назови новую цель и подтверди, что водитель понял.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "To the bank, please.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "To the bank?",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "S",
+                  "text": "Yes.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "Второй водитель едет к банку; герой выходит там, гостиница неподалёку.",
+              "wrongRu": "Если подтверждён другой пункт, остановить движение и повторить адрес.",
+              "assistedRu": "Дать значок банка и две поддержанные реплики.",
+              "authorNote": "Новый автомобиль, не Бен из CH03; новый пункт не переписывает первый маршрут.",
+              "source": {
+                "requires": [
+                  "taxiRefusal"
+                ],
+                "result": {
+                  "key": "changedAddress",
+                  "value": "Новый адрес подтверждён",
+                  "observedSlots": [
+                    "new_destination",
+                    "agreement"
+                  ]
+                },
+                "skillIds": [
+                  "C043",
+                  "C050"
+                ],
+                "criticalSlots": [
+                  "new_destination",
+                  "agreement"
+                ],
+                "referencePath": "S-TAX-07",
+                "rehearsalId": "07/SCENE/S-TAX-07",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-TAX-08",
+              "title": "Телефон остался в такси",
+              "settingRu": "У банка герой обнаруживает, что телефон остался в машине. Сотрудник банка/стойки помощи предоставляет условный телефон для связи с сервисом такси.",
+              "goalRu": "Сообщи о телефоне и попроси позвонить.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I lost my phone in the taxi.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Could you call?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Сервис принял сообщение о телефоне; герой получает доступ к временному устройству для сюжетных сообщений. Телефон не считается найденным.",
+              "wrongRu": "Если просьба неясна, сотрудник уточняет предмет и поездку; не создавать факт возврата.",
+              "assistedRu": "Дать карточку телефона, маршрут и модель просьбы; допустима помощь сотрудника.",
+              "authorNote": "В следующих сценах используется временное устройство, пока оригинал имеет статус «обращение принято».",
+              "source": {
+                "requires": [
+                  "changedAddress"
+                ],
+                "result": {
+                  "key": "lostItemReport",
+                  "value": "Запрос о вещи передан",
+                  "observedSlots": [
+                    "object",
+                    "trip",
+                    "action"
+                  ]
+                },
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "object",
+                  "trip",
+                  "action"
+                ],
+                "referencePath": "S-TAX-08",
+                "rehearsalId": "07/SCENE/S-TAX-08",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        },
+        {
+          "id": "CH12-E4",
+          "role": "receptionist",
+          "location": "гостиница новой поездки",
+          "entryState": "lostItemReport",
+          "exitState": "travelChanged",
+          "carry": [
+            "changedAddress",
+            "roomAccess"
+          ],
+          "openingRu": "В гостинице второй поездки возникли проблемы с комнатой и ключом.",
+          "endingRu": "Новая комната и срок проживания согласованы; открытые обращения о вещах не исчезают.",
+          "learningRef": "07_LEARNING_PLACEMENT.json#CH12-E4",
+          "grammar": [
+            {
+              "id": "G51.enough",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G51.enough"
+            },
+            {
+              "id": "G55.buy",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G55.buy"
+            },
+            {
+              "id": "G65.want",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G65.want"
+            },
+            {
+              "id": "G70.few",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G70.few"
+            },
+            {
+              "id": "G70.little",
+              "activation": "prepare_for_chapter_reference",
+              "channels": [
+                "S",
+                "W"
+              ],
+              "entry": "07/G/G70.little"
+            }
+          ],
+          "lexical": [
+            {
+              "id": "L-E01-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-002"
+            },
+            {
+              "id": "L-E01-003",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-003"
+            },
+            {
+              "id": "L-E01-004",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-004"
+            },
+            {
+              "id": "L-E01-006",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-006"
+            },
+            {
+              "id": "L-E01-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-007"
+            },
+            {
+              "id": "L-E01-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-008"
+            },
+            {
+              "id": "L-E01-009",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-009"
+            },
+            {
+              "id": "L-E01-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-010"
+            },
+            {
+              "id": "L-E01-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-011"
+            },
+            {
+              "id": "L-E01-012",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-012"
+            },
+            {
+              "id": "L-E01-013",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-013"
+            },
+            {
+              "id": "L-E01-014",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-014"
+            },
+            {
+              "id": "L-E01-015",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-015"
+            },
+            {
+              "id": "L-E01-016",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-016"
+            },
+            {
+              "id": "L-E01-017",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-017"
+            },
+            {
+              "id": "L-E01-018",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-018"
+            },
+            {
+              "id": "L-E01-019",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E01-019"
+            },
+            {
+              "id": "L-E02-001",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-001"
+            },
+            {
+              "id": "L-E02-003",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-003"
+            },
+            {
+              "id": "L-E02-004",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-004"
+            },
+            {
+              "id": "L-E02-005",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-005"
+            },
+            {
+              "id": "L-E02-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-006"
+            },
+            {
+              "id": "L-E02-007",
+              "activation": "scene_language_on_demand",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-007"
+            },
+            {
+              "id": "L-E02-008",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-008"
+            },
+            {
+              "id": "L-E02-010",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E02-010"
+            },
+            {
+              "id": "L-E03-001",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-001"
+            },
+            {
+              "id": "L-E03-002",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-002"
+            },
+            {
+              "id": "L-E03-003",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-003"
+            },
+            {
+              "id": "L-E03-004",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-004"
+            },
+            {
+              "id": "L-E03-005",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-005"
+            },
+            {
+              "id": "L-E03-006",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-006"
+            },
+            {
+              "id": "L-E03-007",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-007"
+            },
+            {
+              "id": "L-E03-008",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-008"
+            },
+            {
+              "id": "L-E03-009",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-009"
+            },
+            {
+              "id": "L-E03-010",
+              "activation": "supported_preparation_for_later_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-010"
+            },
+            {
+              "id": "L-E03-011",
+              "activation": "supported_source_context_no_direct_reference",
+              "channels": [
+                "R",
+                "L",
+                "S",
+                "W"
+              ],
+              "entry": "07/L/L-E03-011"
+            }
+          ],
+          "steps": [
+            {
+              "id": "S-HOT-06",
+              "title": "В номере слишком холодно",
+              "settingRu": "В гостинице второй поездки герой получает комнату, но в учебной карточке слишком холодно. Это другая гостиница, не первая.",
+              "goalRu": "Объясни проблему и попроси другой номер.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "The room is too cold.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Can I have a new room?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Администратор согласовал смену комнаты и выдаёт новый игровой доступ после проверки.",
+              "wrongRu": "Если названа другая причина или принят прежний номер, показать карточку проблемы и дать уточнить.",
+              "assistedRu": "Модель причины и просьбы, поддержанное согласование.",
+              "authorNote": "Смена комнаты — не новая независимая бронь; условия первой гостиницы сохранены.",
+              "source": {
+                "requires": [
+                  "lostItemReport",
+                  "changedAddress",
+                  "roomAccess"
+                ],
+                "result": {
+                  "key": "roomChange",
+                  "value": "Запрос смены комнаты согласован",
+                  "observedSlots": [
+                    "problem",
+                    "alternative"
+                  ]
+                },
+                "skillIds": [
+                  "C041",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "alternative"
+                ],
+                "referencePath": "S-HOT-06",
+                "rehearsalId": "07/SCENE/S-HOT-06",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-HOT-07",
+              "title": "Где ключ?",
+              "settingRu": "После смены комнаты герой не может найти ключ-карту; на стойке прежний доступ отзывается.",
+              "goalRu": "Сообщи, что потерян ключ, и попроси новый.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I've lost my key.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "S",
+                  "text": "Can I have a new key?",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 2,
+                  "mode": "L",
+                  "text": "Yes.",
+                  "visibility": "audio_only_until_support"
+                }
+              ],
+              "successRu": "Выдана замена ключа после сверки игровой брони; прежняя карта недействительна.",
+              "wrongRu": "При просьбе о другом предмете уточнить, что отсутствует; доступ не выдаётся без подтверждения.",
+              "assistedRu": "Модель описания проблемы и просьбы; поддержанная сверка.",
+              "authorNote": "Карта потеряна, не сломана; конкретизация исходного obstacle без изменения критических слотов.",
+              "source": {
+                "requires": [
+                  "roomChange"
+                ],
+                "result": {
+                  "key": "keyProblem",
+                  "value": "Проблема ключа передана",
+                  "observedSlots": [
+                    "problem",
+                    "action"
+                  ]
+                },
+                "skillIds": [
+                  "C042",
+                  "C049"
+                ],
+                "criticalSlots": [
+                  "problem",
+                  "action"
+                ],
+                "referencePath": "S-HOT-07",
+                "rehearsalId": "07/SCENE/S-HOT-07",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            },
+            {
+              "id": "S-HOT-08",
+              "title": "Две ночи",
+              "settingRu": "Вторая поездка с 3 июня; герой уточняет, что остаётся на две ночи. Администратор подтверждает выезд в пятницу.",
+              "goalRu": "Согласуй две ночи и дату выезда.",
+              "turns": [
+                {
+                  "index": 0,
+                  "mode": "S",
+                  "text": "I want to stay two nights.",
+                  "visibility": "author_model_or_expected_hidden"
+                },
+                {
+                  "index": 1,
+                  "mode": "L",
+                  "text": "Check-out on Friday.",
+                  "visibility": "audio_only_until_support"
+                },
+                {
+                  "index": 2,
+                  "mode": "S",
+                  "text": "Yes. On Friday.",
+                  "visibility": "author_model_or_expected_hidden"
+                }
+              ],
+              "successRu": "В карточке второй гостиницы сохранены две ночи и Friday (5 июня в выбранной сюжетной хронологии); первая гостиница не изменена. После согласованного проживания герой возвращается в Westbridge.",
+              "wrongRu": "При противоречии срока и даты не подтверждать условия; сверить старое и новое.",
+              "assistedRu": "Дать календарь, модели двух реплик и подтверждение администратора.",
+              "authorNote": "Возвращение между главами — переход истории, не новая учебная миссия. Обращения о пропаже остаются открыты.",
+              "source": {
+                "requires": [
+                  "keyProblem"
+                ],
+                "result": {
+                  "key": "travelChanged",
+                  "value": "Изменённые условия поездки сохранены",
+                  "observedSlots": [
+                    "new_terms",
+                    "time",
+                    "agreement"
+                  ]
+                },
+                "skillIds": [
+                  "C041",
+                  "C043",
+                  "C044"
+                ],
+                "criticalSlots": [
+                  "new_terms",
+                  "time",
+                  "agreement"
+                ],
+                "referencePath": "S-HOT-08",
+                "rehearsalId": "07/SCENE/S-HOT-08",
+                "branchPolicy": {
+                  "correct": "commit_observed_world_result",
+                  "incorrect": "keep_previous_state_offer_specific_repair",
+                  "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+                  "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+                }
+              },
+              "credit": "none"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
