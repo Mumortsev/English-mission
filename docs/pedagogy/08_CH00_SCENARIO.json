@@ -1,0 +1,2055 @@
+{
+  "version": "0.1",
+  "status": "author_scenario_draft_in_progress",
+  "chapter": "CH00",
+  "title": "Билет в новую жизнь",
+  "band": "R",
+  "baseCommit": "43d3b67a3f51e4af706c8fc7409ca080307be5d9",
+  "fictionalWorld": {
+    "playerName": "Alex",
+    "destination": "Westbridge",
+    "date": "5 May",
+    "realTransactions": false,
+    "personalDataRequired": false
+  },
+  "roles": [
+    "player",
+    "transport_service",
+    "home_contact"
+  ],
+  "prologue": {
+    "visibleRu": [
+      "Иногда новая жизнь начинается с одного решения.",
+      "Сегодня герой покупает билет в один конец. Впереди незнакомый город и язык, который он когда-то учил.",
+      "Можно начать даже с нуля: на каждом этапе доступно объяснение."
+    ],
+    "action": "Открыть ноутбук",
+    "entryState": "decision",
+    "diagnosticIds": [
+      {
+        "id": "DG07-D01-1",
+        "axis": "D01"
+      },
+      {
+        "id": "DG07-D01-2",
+        "axis": "D01"
+      },
+      {
+        "id": "DG07-D01-3",
+        "axis": "D01"
+      },
+      {
+        "id": "DG07-D02-1",
+        "axis": "D02"
+      },
+      {
+        "id": "DG07-D02-2",
+        "axis": "D02"
+      },
+      {
+        "id": "DG07-D02-3",
+        "axis": "D02"
+      },
+      {
+        "id": "DG07-D03-1",
+        "axis": "D03"
+      },
+      {
+        "id": "DG07-D03-2",
+        "axis": "D03"
+      },
+      {
+        "id": "DG07-D03-3",
+        "axis": "D03"
+      },
+      {
+        "id": "DG07-D04-1",
+        "axis": "D04"
+      },
+      {
+        "id": "DG07-D04-2",
+        "axis": "D04"
+      },
+      {
+        "id": "DG07-D04-3",
+        "axis": "D04"
+      },
+      {
+        "id": "DG07-D05-1",
+        "axis": "D05"
+      },
+      {
+        "id": "DG07-D05-2",
+        "axis": "D05"
+      },
+      {
+        "id": "DG07-D05-3",
+        "axis": "D05"
+      },
+      {
+        "id": "DG07-D06-1",
+        "axis": "D06"
+      },
+      {
+        "id": "DG07-D06-2",
+        "axis": "D06"
+      },
+      {
+        "id": "DG07-D06-3",
+        "axis": "D06"
+      },
+      {
+        "id": "DG07-D07-1",
+        "axis": "D07"
+      },
+      {
+        "id": "DG07-D07-2",
+        "axis": "D07"
+      },
+      {
+        "id": "DG07-D07-3",
+        "axis": "D07"
+      },
+      {
+        "id": "DG07-D08-1",
+        "axis": "D08"
+      },
+      {
+        "id": "DG07-D08-2",
+        "axis": "D08"
+      },
+      {
+        "id": "DG07-D08-3",
+        "axis": "D08"
+      }
+    ],
+    "policy": "06 выбирает входные пробы в контексте подготовки, не обязательные 24 экрана. D08 только по условиям 06. Пропуск/недоступность не блокируют историю; baseline only."
+  },
+  "episodes": [
+    {
+      "id": "CH00-E1",
+      "entryState": "decision",
+      "exitState": "ticket",
+      "learning": {
+        "grammar": [
+          {
+            "id": "F01.hello",
+            "entry": "07/G/F01.hello",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R03",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "F02.yesno",
+            "entry": "07/G/F02.yesno",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "F02.please",
+            "entry": "07/G/F02.please",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "A217",
+                "chapter": 16,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "F02.repair",
+            "entry": "07/G/F02.repair",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "F03.labels",
+            "entry": "07/G/F03.labels",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-01",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "F04.type",
+            "entry": "07/G/F04.type",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "F05.digits",
+            "entry": "07/G/F05.digits",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-DIG-02",
+                "chapter": 1,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "C008",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R02",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "F05.teens",
+            "entry": "07/G/F05.teens",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "R02",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "F05.say",
+            "entry": "07/G/F05.say",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "F06.tens",
+            "entry": "07/G/F06.tens",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "C008",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "F07.alphabet",
+            "entry": "07/G/F07.alphabet",
+            "activation": "prepare_for_chapter_reference",
+            "channels": [
+              "R"
+            ],
+            "anchorRefs": [
+              {
+                "path": "R01",
+                "chapter": 0,
+                "episode": null,
+                "kind": "outcome"
+              },
+              {
+                "path": "R04",
+                "chapter": 0,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          }
+        ],
+        "lexical": [
+          {
+            "id": "L-P01-001",
+            "entry": "07/L/L-P01-001",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-01",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P01-002",
+            "entry": "07/L/L-P01-002",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-01",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P01-003",
+            "entry": "07/L/L-P01-003",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-01",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P01-004",
+            "entry": "07/L/L-P01-004",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-01",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P02-001",
+            "entry": "07/L/L-P02-001",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P02-002",
+            "entry": "07/L/L-P02-002",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-02",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P02-003",
+            "entry": "07/L/L-P02-003",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P02-004",
+            "entry": "07/L/L-P02-004",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-001",
+            "entry": "07/L/L-P03-001",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-002",
+            "entry": "07/L/L-P03-002",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-003",
+            "entry": "07/L/L-P03-003",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-004",
+            "entry": "07/L/L-P03-004",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-005",
+            "entry": "07/L/L-P03-005",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-006",
+            "entry": "07/L/L-P03-006",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-007",
+            "entry": "07/L/L-P03-007",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-008",
+            "entry": "07/L/L-P03-008",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-009",
+            "entry": "07/L/L-P03-009",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-010",
+            "entry": "07/L/L-P03-010",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P03-011",
+            "entry": "07/L/L-P03-011",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TKT-03",
+                "chapter": 0,
+                "episode": 1,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P03-012",
+            "entry": "07/L/L-P03-012",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P08-001",
+            "entry": "07/L/L-P08-001",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R03",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P08-002",
+            "entry": "07/L/L-P08-002",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R03",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P08-003",
+            "entry": "07/L/L-P08-003",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R03",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P08-004",
+            "entry": "07/L/L-P08-004",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P08-005",
+            "entry": "07/L/L-P08-005",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P08-006",
+            "entry": "07/L/L-P08-006",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P09-001",
+            "entry": "07/L/L-P09-001",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-AIR-05",
+                "chapter": 2,
+                "episode": 3,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-06",
+                "chapter": 2,
+                "episode": 4,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P09-002",
+            "entry": "07/L/L-P09-002",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P10-008",
+            "entry": "07/L/L-P10-008",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-DIG-02",
+                "chapter": 1,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "C002",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "C008",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R02",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P11-002",
+            "entry": "07/L/L-P11-002",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P11-003",
+            "entry": "07/L/L-P11-003",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "R02",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P11-008",
+            "entry": "07/L/L-P11-008",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-01",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "R02",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "L-P12-002",
+            "entry": "07/L/L-P12-002",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-TIM-02",
+                "chapter": 1,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "C008",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "S-TKT-01",
+          "title": "Первый шаг",
+          "setting": "Вечер, комната героя. На столе ноутбук, карточка поездки, рядом пустой чемодан.",
+          "narration": [
+            "Новая жизнь начинается с одного решения. Герой открывает сайт авиасервиса.",
+            "«Не нужно понимать каждое слово сразу. Сначала найдём нужные поля»."
+          ],
+          "screens": [
+            {
+              "id": "CH00-S01-A",
+              "type": "form",
+              "visible": {
+                "instructionRu": "Найди поля имени, города и даты. Перепиши данные с карточки.",
+                "card": {
+                  "name": "Alex",
+                  "city": "Westbridge",
+                  "date": "5 May"
+                },
+                "labels": [
+                  "Name",
+                  "City",
+                  "Date"
+                ],
+                "initialValues": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "mode": "C",
+              "support": "H4",
+              "credit": "none",
+              "action": "Ввести реквизиты в соответствующие поля; карточка остаётся открытой."
+            },
+            {
+              "id": "CH00-S01-B",
+              "type": "review",
+              "visible": {
+                "instructionRu": "Проверь, что данные стоят в своих полях.",
+                "labels": [
+                  "Name",
+                  "City",
+                  "Date"
+                ]
+              },
+              "mode": "A",
+              "support": "H4",
+              "credit": "none",
+              "action": "Сверить и исправить данные; только совпадение завершает шаг."
+            }
+          ],
+          "grammar": [
+            "F03.labels"
+          ],
+          "lexical": [
+            "L-P01-001",
+            "L-P01-002",
+            "L-P01-003",
+            "L-P01-004"
+          ],
+          "language": "Name — имя; City — город; Date — дата; Ticket — билет. Буквы и ввод с карточки при необходимости объяснить по F07.alphabet. Название вымышленного города и полная дата остаются видимой моделью, не самостоятельным заданием.",
+          "success": "Сохранить ticketFields: Alex / Westbridge / 5 May. Данные исключительно вымышленные.",
+          "wrong": "Подсветить только перепутанное поле, объяснить значение, оставить возможность исправить; не изменять сюжетное состояние.",
+          "assisted": "Перевести поля; карточка рядом. Если игроку нужен помощник, тот заполняет форму после явного согласия. Зачёта W нет.",
+          "unavailable": "Текстовый интерфейс, альтернативный ввод или подтверждённая помощь. Технический сбой не ошибка знания.",
+          "after": "«Данные на месте. Теперь нужно выбрать правильный билет».",
+          "source": {
+            "requires": [
+              "decision"
+            ],
+            "result": {
+              "key": "ticketFields",
+              "value": "Анкета заполнена",
+              "observedSlots": [
+                "name",
+                "city",
+                "date"
+              ]
+            },
+            "skillIds": [
+              "C003"
+            ],
+            "criticalSlots": [
+              "name",
+              "city",
+              "date"
+            ],
+            "referencePath": "S-TKT-01",
+            "sourceVariants": [
+              "A",
+              "B"
+            ],
+            "rehearsalId": "07/SCENE/S-TKT-01",
+            "branches": {
+              "correct": "commit_observed_world_result",
+              "incorrect": "keep_previous_state_offer_specific_repair",
+              "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+              "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+            }
+          }
+        },
+        {
+          "id": "S-TKT-02",
+          "title": "Только туда",
+          "setting": "Вторая часть анкеты, два визуально равноправных варианта.",
+          "narration": [
+            "Герой решил переехать, а не отправиться на каникулы. Обратная дата не назначена.",
+            "«Как называется билет только в один конец?»"
+          ],
+          "screens": [
+            {
+              "id": "CH00-S02-A",
+              "type": "choice",
+              "visible": {
+                "instructionRu": "Выбери билет только в один конец.",
+                "choices": [
+                  {
+                    "id": "one_way",
+                    "label": "One way"
+                  },
+                  {
+                    "id": "return",
+                    "label": "Return ticket"
+                  }
+                ]
+              },
+              "mode": "R/A",
+              "support": "adaptive",
+              "credit": "none",
+              "action": "Выбрать тип, подтвердить намерение. Выбор кнопки не речевая продукция."
+            }
+          ],
+          "grammar": [
+            "F04.type"
+          ],
+          "lexical": [
+            "L-P02-001",
+            "L-P02-002"
+          ],
+          "language": "Одна стрелка — one way, две — return ticket. Сначала F03.labels; затем объяснение, поддержанная практика и выбор без подсказки только по готовности 06.",
+          "success": "Сохранить tripType=one_way; обратный сегмент отсутствует.",
+          "wrong": "Return ticket показывает обратный участок; герой замечает несоответствие своему плану, возвращается к выбору. Не фиксировать ошибочный билет.",
+          "assisted": "Показать значение обоих вариантов, предложить подтвердить One way. Без зачёта.",
+          "unavailable": "Оба варианта доступны текстом/визуально; звук не обязателен.",
+          "after": "«Вот теперь похоже на мой план».",
+          "source": {
+            "requires": [
+              "ticketFields"
+            ],
+            "result": {
+              "key": "tripType",
+              "value": "Выбран билет в один конец",
+              "observedSlots": [
+                "trip_type"
+              ]
+            },
+            "skillIds": [
+              "C003",
+              "C004"
+            ],
+            "criticalSlots": [
+              "trip_type"
+            ],
+            "referencePath": "S-TKT-02",
+            "sourceVariants": [
+              "A",
+              "B"
+            ],
+            "rehearsalId": "07/SCENE/S-TKT-02",
+            "branches": {
+              "correct": "commit_observed_world_result",
+              "incorrect": "keep_previous_state_offer_specific_repair",
+              "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+              "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+            }
+          }
+        },
+        {
+          "id": "S-TKT-03",
+          "title": "Билет сохранён",
+          "setting": "Итоговая страница вымышленного авиасервиса. Реальных платежей нет.",
+          "narration": [
+            "Осталось сверить данные и тип билета.",
+            "Герой подтверждает учебную бронь. Теперь нужно отличить её от черновика."
+          ],
+          "screens": [
+            {
+              "id": "CH00-S03-A",
+              "type": "summary",
+              "visible": {
+                "instructionRu": "Сверь карточку поездки и тип билета, подтверди учебную бронь.",
+                "labels": [
+                  "Name",
+                  "City",
+                  "Date",
+                  "One way",
+                  "Confirm",
+                  "Back",
+                  "Cancel"
+                ],
+                "summarySource": "ticketFields+tripType"
+              },
+              "mode": "A",
+              "support": "H4",
+              "credit": "none",
+              "action": "Confirm — учебное подтверждение; Back — редактирование; Cancel — отмена попытки без билета."
+            },
+            {
+              "id": "CH00-S03-B",
+              "type": "confirmation",
+              "visible": {
+                "instructionRu": "Убедись, что бронь подтверждена и билет в один конец.",
+                "status": "Booking confirmed",
+                "tripLabel": "One way"
+              },
+              "mode": "R/A",
+              "support": "adaptive",
+              "credit": "none",
+              "action": "Сверить два факта и сохранить подтверждение. Экран доступен только после успешной учебной операции."
+            }
+          ],
+          "grammar": [],
+          "lexical": [
+            "L-P03-011"
+          ],
+          "language": "Booking confirmed — бронь подтверждена; вспомогательные интерфейсные надписи из пакета CH00 доступны с переводом. Не требовать самостоятельного понимания полной даты или цены.",
+          "success": "Сохранить ticket с реквизитами, one_way и bookingConfirmed=true. Это игровой объект.",
+          "wrong": "Если тип или статус не совпадает, возврат к сводке. Отмена/ошибка не создаёт билет.",
+          "assisted": "Пояснить статус и выбранный тип, затем игрок подтверждает сохранение или разрешает помощь.",
+          "unavailable": "Сообщить, что подтверждение пока не получено; повтор или подтверждённая помощь. Не создавать фиктивно успешную бронь.",
+          "after": "«Билет есть. Пора заняться чемоданом».",
+          "source": {
+            "requires": [
+              "tripType"
+            ],
+            "result": {
+              "key": "ticket",
+              "value": "Подтверждение сохранено",
+              "observedSlots": [
+                "booking_status",
+                "trip_type"
+              ]
+            },
+            "skillIds": [
+              "C003",
+              "C004"
+            ],
+            "criticalSlots": [
+              "booking_status",
+              "trip_type"
+            ],
+            "referencePath": "S-TKT-03",
+            "sourceVariants": [
+              "A",
+              "B"
+            ],
+            "rehearsalId": "07/SCENE/S-TKT-03",
+            "branches": {
+              "correct": "commit_observed_world_result",
+              "incorrect": "keep_previous_state_offer_specific_repair",
+              "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+              "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "CH00-E2",
+      "entryState": "ticket",
+      "exitState": "bagOwners",
+      "learning": {
+        "grammar": [
+          {
+            "id": "F01.bye",
+            "entry": "07/G/F01.bye",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "R03",
+                "chapter": 1,
+                "episode": null,
+                "kind": "outcome"
+              }
+            ]
+          },
+          {
+            "id": "F01.thanks",
+            "entry": "07/G/F01.thanks",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "S",
+              "W",
+              "I-oral",
+              "I-text"
+            ],
+            "anchorRefs": [
+              {
+                "path": "C001",
+                "chapter": 1,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "G02.my",
+            "entry": "07/G/G02.my",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "G02.your",
+            "entry": "07/G/G02.your",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          }
+        ],
+        "lexical": [
+          {
+            "id": "L-P04-001",
+            "entry": "07/L/L-P04-001",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-01",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P04-002",
+            "entry": "07/L/L-P04-002",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-01",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P04-003",
+            "entry": "07/L/L-P04-003",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-01",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P04-004",
+            "entry": "07/L/L-P04-004",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-01",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P04-005",
+            "entry": "07/L/L-P04-005",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P05-001",
+            "entry": "07/L/L-P05-001",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-06",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-07",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-07",
+                "chapter": 2,
+                "episode": 4,
+                "kind": "situation"
+              },
+              {
+                "path": "C020",
+                "chapter": 2,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P05-002",
+            "entry": "07/L/L-P05-002",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P05-003",
+            "entry": "07/L/L-P05-003",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P05-004",
+            "entry": "07/L/L-P05-004",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P05-005",
+            "entry": "07/L/L-P05-005",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P05-006",
+            "entry": "07/L/L-P05-006",
+            "activation": "supported_source_context_no_direct_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": []
+          },
+          {
+            "id": "L-P06-001",
+            "entry": "07/L/L-P06-001",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-03",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-04",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-06",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-02",
+                "chapter": 2,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-03",
+                "chapter": 2,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-04",
+                "chapter": 2,
+                "episode": 3,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-06",
+                "chapter": 2,
+                "episode": 4,
+                "kind": "situation"
+              },
+              {
+                "path": "C020",
+                "chapter": 2,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "C040",
+                "chapter": 2,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P06-002",
+            "entry": "07/L/L-P06-002",
+            "activation": "supported_preparation_for_later_reference",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-03",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-04",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-PKG-06",
+                "chapter": 2,
+                "episode": 1,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-02",
+                "chapter": 2,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-03",
+                "chapter": 2,
+                "episode": 2,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-04",
+                "chapter": 2,
+                "episode": 3,
+                "kind": "situation"
+              },
+              {
+                "path": "S-AIR-06",
+                "chapter": 2,
+                "episode": 4,
+                "kind": "situation"
+              },
+              {
+                "path": "C020",
+                "chapter": 2,
+                "episode": null,
+                "kind": "skill"
+              },
+              {
+                "path": "C040",
+                "chapter": 2,
+                "episode": null,
+                "kind": "skill"
+              }
+            ]
+          },
+          {
+            "id": "L-P06-003",
+            "entry": "07/L/L-P06-003",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          },
+          {
+            "id": "L-P06-004",
+            "entry": "07/L/L-P06-004",
+            "activation": "scene_language_on_demand",
+            "channels": [
+              "R",
+              "L",
+              "S",
+              "W"
+            ],
+            "anchorRefs": [
+              {
+                "path": "S-PKG-02",
+                "chapter": 0,
+                "episode": 2,
+                "kind": "situation"
+              }
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "S-PKG-01",
+          "title": "Что взять с собой",
+          "setting": "На столе телефон, паспорт, ключ и сумка. Чемодан открыт. Близкий человек помогает со сборами.",
+          "narration": [
+            "Герой отодвигает ноутбук.",
+            "«Начнём с самого необходимого». Собеседник называет предметы."
+          ],
+          "screens": [
+            {
+              "id": "CH00-S04-A",
+              "type": "audio_objects",
+              "visible": {
+                "instructionRu": "Прослушай названия и выбери соответствующие предметы.",
+                "objects": [
+                  {
+                    "id": "phone",
+                    "asset": "изображение телефона"
+                  },
+                  {
+                    "id": "passport",
+                    "asset": "изображение паспорта"
+                  },
+                  {
+                    "id": "key",
+                    "asset": "изображение ключа"
+                  },
+                  {
+                    "id": "bag",
+                    "asset": "изображение сумки"
+                  }
+                ],
+                "audioControl": "play"
+              },
+              "delivery": {
+                "audioScript": "Phone. Passport.",
+                "speakerRole": "home_contact",
+                "transcriptInitiallyHidden": true
+              },
+              "mode": "L/A",
+              "support": "adaptive",
+              "credit": "none",
+              "action": "Выбрать телефон и паспорт и перенести в область сборов. Названия объектов не выводить на экран до помощи."
+            }
+          ],
+          "grammar": [],
+          "lexical": [
+            "L-P04-001",
+            "L-P04-002",
+            "L-P04-003",
+            "L-P04-004"
+          ],
+          "language": "Ввести неизвестное название через изображение, аудио и модель. Затем поддержанная слуховая практика. Дополнительные вещи из исходного пакета — доступные карточки, не обязательный экзамен.",
+          "success": "Телефон и паспорт найдены и подготовлены к упаковке; bagStart=true.",
+          "wrong": "Лишний/пропущенный предмет не завершает шаг. Повторить объяснение и действие. Текст ответа переводит попытку в поддержанную ветку.",
+          "assisted": "Показать Phone / Passport с переводом или визуальную модель, затем игрок переносит предметы. Без зачёта L.",
+          "unavailable": "Без звука — визуальный поддержанный вариант; аудирование остаётся непроверенным.",
+          "after": "«Телефон и паспорт нашлись. Осталось разобраться, что моё, а что чужое».",
+          "source": {
+            "requires": [
+              "ticket"
+            ],
+            "result": {
+              "key": "bagStart",
+              "value": "Телефон и паспорт найдены",
+              "observedSlots": [
+                "object"
+              ]
+            },
+            "skillIds": [
+              "C005"
+            ],
+            "criticalSlots": [
+              "object"
+            ],
+            "referencePath": "S-PKG-01",
+            "sourceVariants": [
+              "A",
+              "B"
+            ],
+            "rehearsalId": "07/SCENE/S-PKG-01",
+            "branches": {
+              "correct": "commit_observed_world_result",
+              "incorrect": "keep_previous_state_offer_specific_repair",
+              "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+              "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+            }
+          }
+        },
+        {
+          "id": "S-PKG-02",
+          "title": "Моё или твоё?",
+          "setting": "На столе сумка помощника и паспорт героя. Ясно показаны говорящий и адресат.",
+          "narration": [
+            "Собеседник придерживает сумку и смотрит на героя.",
+            "Нужно понять, кому принадлежит вещь, а не просто узнать её название."
+          ],
+          "screens": [
+            {
+              "id": "CH00-S05-A",
+              "type": "ownership_audio",
+              "visible": {
+                "instructionRu": "Послушай и укажи, кому принадлежит сумка.",
+                "objects": [
+                  "bag",
+                  "passport"
+                ],
+                "ownerOptions": [
+                  "home_contact",
+                  "player"
+                ]
+              },
+              "delivery": {
+                "audioScript": "My bag.",
+                "speakerRole": "home_contact",
+                "transcriptInitiallyHidden": true
+              },
+              "mode": "L/A",
+              "support": "adaptive",
+              "credit": "none",
+              "action": "Выбрать сумку и говорящего как владельца, оставить сумку у помощника."
+            },
+            {
+              "id": "CH00-S05-B",
+              "type": "ownership_audio",
+              "visible": {
+                "instructionRu": "Послушай следующую реплику. Чей паспорт?",
+                "objects": [
+                  "bag",
+                  "passport"
+                ],
+                "ownerOptions": [
+                  "home_contact",
+                  "player"
+                ]
+              },
+              "delivery": {
+                "audioScript": "Your passport.",
+                "speakerRole": "home_contact",
+                "transcriptInitiallyHidden": true
+              },
+              "mode": "L/A",
+              "support": "adaptive",
+              "credit": "none",
+              "action": "Выбрать паспорт и игрока как адресата, положить паспорт в область сборов."
+            }
+          ],
+          "grammar": [
+            "G02.my",
+            "G02.your"
+          ],
+          "lexical": [
+            "L-P06-003",
+            "L-P06-004"
+          ],
+          "language": "My — принадлежит говорящему; your — адресату. Повтор bag, passport. Не требовать This is, I have, I need или артиклей до их изучения.",
+          "success": "Чужая сумка оставлена помощнику; свой паспорт подготовлен с телефоном. bagOwners=true. Билет сохранён, чемодан остаётся открытым.",
+          "wrong": "При перепутанном владельце показать, кто говорит и кому; вернуть предмет на исходное место; не изменять владельца.",
+          "assisted": "Перевести и показать связь говорящий → my, адресат → your. Подтверждённое действие без независимого зачёта.",
+          "unavailable": "Текст/визуальная модель вместо аудио, без зачёта L; доступна подтверждённая помощь.",
+          "after": "«Вот теперь точно ничего чужого». Чемодан остаётся открытым: впереди последние приготовления.",
+          "source": {
+            "requires": [
+              "bagStart"
+            ],
+            "result": {
+              "key": "bagOwners",
+              "value": "Принадлежность проверена, чужие вещи оставлены",
+              "observedSlots": [
+                "object",
+                "owner"
+              ]
+            },
+            "skillIds": [
+              "C005"
+            ],
+            "criticalSlots": [
+              "object",
+              "owner"
+            ],
+            "referencePath": "S-PKG-02",
+            "sourceVariants": [
+              "A",
+              "B"
+            ],
+            "rehearsalId": "07/SCENE/S-PKG-02",
+            "branches": {
+              "correct": "commit_observed_world_result",
+              "incorrect": "keep_previous_state_offer_specific_repair",
+              "supported": "commit_only_after_supported_action_or_npc_resolution_no_credit",
+              "unavailable": "offer_supported_text_visual_or_npc_resolution_no_channel_credit"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "assessment": {
+    "gate": "M0-TICKET",
+    "anchors": [
+      {
+        "id": "R01",
+        "after": [
+          "S-TKT-01"
+        ],
+        "credit": "baseline_only",
+        "storyRequired": false
+      },
+      {
+        "id": "R04",
+        "after": [
+          "S-TKT-01",
+          "S-TKT-02",
+          "S-TKT-03"
+        ],
+        "credit": "06_reference_only",
+        "storyRequired": false,
+        "referenceCases": [
+          {
+            "id": "R04-07-REF-01",
+            "contextKey": "R04-07-ticket_machine",
+            "factKey": "R04-07-Tara-one_way",
+            "phase": "independent"
+          },
+          {
+            "id": "R04-07-REF-02",
+            "contextKey": "R04-07-bus_portal",
+            "factKey": "R04-07-Omar-return",
+            "phase": "independent"
+          },
+          {
+            "id": "R04-07-REF-03",
+            "contextKey": "R04-07-rail_kiosk",
+            "factKey": "R04-07-Iris-return",
+            "phase": "independent"
+          }
+        ]
+      }
+    ],
+    "sourceLearning": "07_LEARNING_CH00.json",
+    "trainingRecipe": "07_LEARNING_INDEX.json",
+    "foundationAdapter": "07_CH00_REFERENCE_ADAPTER.mjs",
+    "policy": [
+      "Все сценарные экраны без самостоятельного зачёта. 06/07 отдельно выбирают готовые точные контракты по готовности формы, значения и канала.",
+      "Два свежих независимых наблюдения в разных контекстах с различными фактами, третье отложенное не раньше 24 часов; не засчитывать повтор старого факта. R04 — ограниченный ввод имени, не свободное письмо.",
+      "Варианты A/B — изолированная репетиция существующих путей с поправкой A09 для S-TKT-01 и уточнениями 05; обратный билет или key/bag не изменяют сюжетные факты героя.",
+      "Без аудио/микрофона/проверяемой речи — unverified; текст и помощь не создают зачёт другого канала. Скрыть evaluator/delivery от learner view.",
+      "63 существующие цели распределены по исходным эпизодам и активациям. Контекстное и подготовительное обучение не превращать в обязательные экраны."
+    ]
+  },
+  "exit": {
+    "requires": [
+      "ticket",
+      "bagOwners"
+    ],
+    "next": "CH01",
+    "visibleRu": [
+      "Билет сохранён. Телефон и паспорт подготовлены. Чужие вещи остались на месте.",
+      "До вылета нужно проверить контакты и числа поездки. Продолжим в главе «Последние приготовления»."
+    ],
+    "storyCompletionIsMastery": false,
+    "persist": [
+      "decision",
+      "ticketFields",
+      "tripType",
+      "ticket",
+      "bagStart",
+      "bagOwners"
+    ],
+    "reviewQueue": "existing 06 due schedule"
+  },
+  "resume": "Хранить сюжет отдельно от учебного профиля; возврат и повтор не дублируют бронь или зачёт; продолжать с первого незавершённого шага. Поддержка всегда доступна.",
+  "remaining": "Итоговая сценарная редактура, подробная проверка всех веток, Node CI, итоговая авторская приёмка. Производственные аудио/интерфейс/ASR и пилот не заявляются."
+}
