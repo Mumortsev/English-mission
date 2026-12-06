@@ -1,0 +1,209 @@
+{
+  "version": "0.1",
+  "sourceCommit": "410ad45e1109383303bcec9e19981ac6087053e2",
+  "checks": [
+    "18_chapters",
+    "45_episodes",
+    "128_situations",
+    "spine_exact",
+    "authored_spine",
+    "roles",
+    "exact_chapter_boundaries",
+    "exact_episode_boundaries",
+    "exact_grammar_placement",
+    "exact_lexical_placement",
+    "354_grammar_ids",
+    "997_lexical_ids",
+    "exact_sources",
+    "assessment_anchors",
+    "all_authored_scenes",
+    "story_no_credit",
+    "hidden_models",
+    "explicit_story_adaptations",
+    "a09_S-HOM-06",
+    "a09_S-WRK-07",
+    "a09_S-IND-06",
+    "ingredient_unknown_not_accepted",
+    "cancel_no_bill",
+    "final_safe",
+    "fixed_orders",
+    "travel_continuity",
+    "optional_b1",
+    "symbolic_route_correct",
+    "symbolic_route_supported",
+    "symbolic_route_unavailable_then_supported"
+  ],
+  "coverage": {
+    "chapters": 18,
+    "episodes": 45,
+    "situations": 128,
+    "grammarIds": 354,
+    "lexicalIds": 997,
+    "authoredTurnsCH01to17": 343,
+    "ch00Screens": 8,
+    "explicitAdaptedTurns": 14
+  },
+  "scenarioRuns": [
+    {
+      "strategy": "correct",
+      "transitions": 128,
+      "repairs": 0,
+      "scope": "symbolic story results only, not implemented gameplay"
+    },
+    {
+      "strategy": "supported",
+      "transitions": 128,
+      "repairs": 128,
+      "scope": "symbolic story results only, not implemented gameplay"
+    },
+    {
+      "strategy": "unavailable_then_supported",
+      "transitions": 128,
+      "repairs": 128,
+      "scope": "symbolic story results only, not implemented gameplay"
+    }
+  ],
+  "stageAccepted": false,
+  "scope": "structural_source_binding_and_symbolic_routes_not_semantic_or_runtime_acceptance",
+  "rejected": [
+    {
+      "id": "missing_chapter",
+      "rejectedBy": "18_chapters"
+    },
+    {
+      "id": "wrong_order",
+      "rejectedBy": "128_situations"
+    },
+    {
+      "id": "missing_grammar",
+      "rejectedBy": "exact_grammar_placement"
+    },
+    {
+      "id": "changed_slot",
+      "rejectedBy": "exact_sources"
+    },
+    {
+      "id": "premature_credit",
+      "rejectedBy": "story_no_credit"
+    },
+    {
+      "id": "visible_model",
+      "rejectedBy": "hidden_models"
+    },
+    {
+      "id": "unregistered_dialogue",
+      "rejectedBy": "explicit_story_adaptations"
+    },
+    {
+      "id": "wrong_b1",
+      "rejectedBy": "exact_chapter_boundaries"
+    },
+    {
+      "id": "no_optional_rule",
+      "rejectedBy": "a09_S-HOM-06"
+    },
+    {
+      "id": "unsafe_order",
+      "rejectedBy": "ingredient_unknown_not_accepted"
+    },
+    {
+      "id": "cancel_bill",
+      "rejectedBy": "cancel_no_bill"
+    },
+    {
+      "id": "wrong_spine_transition",
+      "rejectedBy": "spine_exact"
+    }
+  ],
+  "adaptation": [
+    {
+      "id": "S-AIR-02",
+      "mode": "S",
+      "text": "My name is {{profile.ticketName}}.",
+      "reason": "Имя из подтверждённой сюжетной карточки; та же формула My name is; source A/B unchanged."
+    },
+    {
+      "id": "S-TAX-01",
+      "mode": "S",
+      "text": "I need a taxi. To the hotel, please.",
+      "reason": "Гостиница — утверждённая цель эпизода 07, вместо station/airport в учебных A/B; hotel — имеющийся словарный ключ, при незнании поддержка."
+    },
+    {
+      "id": "S-HOT-01",
+      "mode": "S",
+      "text": "My name is {{profile.ticketName}}.",
+      "reason": "Имя из профиля для той же вымышленной брони."
+    },
+    {
+      "id": "S-SOC-01",
+      "mode": "S",
+      "text": "My name is {{profile.ticketName}}. What's your name?",
+      "reason": "Сохранена формула; имя из профиля."
+    },
+    {
+      "id": "S-SOC-04",
+      "mode": "S",
+      "text": "I live in Westbridge. I work at the office.",
+      "reason": "Имя вымышленного города вместо York; не оценивать произношение незнакомого собственного имени."
+    },
+    {
+      "id": "S-WRK-01",
+      "mode": "S",
+      "text": "I am {{profile.ticketName}}. I work at the office.",
+      "reason": "Сохранена формула, персонализировано имя."
+    },
+    {
+      "id": "S-TKT-04",
+      "mode": "R",
+      "text": "Flight number: CD27. Date: 5 June. Departure time: 10:30.",
+      "reason": "Новый документ CD27, июнь уже существует в source B; отличить от первого AB17."
+    },
+    {
+      "id": "S-TKT-06",
+      "mode": "R",
+      "text": "Flight number: CD27.",
+      "reason": "Код того же нового рейса, не прежний AB17."
+    },
+    {
+      "id": "S-DIG-03",
+      "mode": "R",
+      "text": "2 June. 10:30.",
+      "reason": "Встреча перед короткой поездкой; date card not new target."
+    },
+    {
+      "id": "S-TIM-04",
+      "mode": "L",
+      "text": "On the second of June.",
+      "reason": "Дата встречи из S-DIG-03; source B подтверждает модель of June, second — поддержанная порядковая форма, сверить точный учебный ключ при дальнейшей редактуре."
+    },
+    {
+      "id": "S-TKT-08",
+      "mode": "R",
+      "text": "Date: 5 June.",
+      "reason": "Совпадает с первоначальным новым билетом CD27; после исправления 3 June."
+    },
+    {
+      "id": "S-CAF-07",
+      "mode": "S",
+      "text": "Does it contain nuts?",
+      "reason": "Та же формула, что S-CAF-06 и A09 F05; обязательная новая проверка состава замены."
+    },
+    {
+      "id": "S-CAF-07",
+      "mode": "L",
+      "text": "No nuts.",
+      "reason": "Явное подтверждение замены по A09 F05; при неизвестности отказаться."
+    },
+    {
+      "id": "S-IND-08",
+      "mode": "L",
+      "text": "No nuts.",
+      "reason": "Явное подтверждение ограничения вместо неоднозначного No, по A09 F05."
+    }
+  ],
+  "limitations": [
+    "No final per-scene semantic acceptance: exact learned form/meaning/channel and actual learner-facing surfaces must still be reviewed.",
+    "Symbolic route replay is not a browser interaction, pedagogical pilot or independently accepted language evidence.",
+    "No production audio, visuals or runtime; stage 09 not started."
+  ]
+}

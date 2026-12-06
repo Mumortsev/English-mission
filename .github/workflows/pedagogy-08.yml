@@ -14,3 +14,4 @@ jobs:
         with:
           node-version: '22'
       - run: node docs/pedagogy/08_VALIDATE_CH00_SCENARIO.mjs
+      - run: node docs/pedagogy/08_VALIDATE_CAMPAIGN_SCENARIO.mjs
