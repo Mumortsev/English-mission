@@ -1,0 +1,1210 @@
+{
+  "version": "0.1",
+  "status": "author_narrative_spine_in_progress",
+  "source": "07_STORY_INTEGRATION.json",
+  "scope": "18 глав, 45 эпизодов, 128 исходных ситуаций. Непрерывная художественная линия; не полные сценарии ситуаций и не итоговая приёмка.",
+  "world": {
+    "city": "Westbridge",
+    "fictional": true,
+    "firstTrip": {
+      "date": "5 May",
+      "flight": "AB17",
+      "gateBefore": "12",
+      "gateAfter": "18",
+      "suitcase": "red",
+      "hotel": {
+        "address": "24 King Street",
+        "room": "12",
+        "floor": "first floor",
+        "checkout": "10:30"
+      }
+    },
+    "continuity": [
+      "Первый билет и последующая короткая поездка — разные игровые документы. Не перезаписывать первый билет.",
+      "Гостиница первой поездки уже забронирована до вылета, карточка показывается при необходимости; это не новая учебная ситуация.",
+      "В новой поездке ручная сумка и красный чемодан — разные предметы. Обращение о пропаже не означает находку. После отказа от дорогой поездки герой может продолжить автобусом и затем воспользоваться другим такси.",
+      "Уточнение пути и времени не утверждает самостоятельный навык; все сюжетные состояния отдельны от 06.",
+      "Постоянные персонажи используют те же роли 07. Названия и имена — авторские рабочие решения, визуальный облик не проектируется в 08.",
+      "CH16 завершает основной сюжет независимо от EXIT; CH17 — добровольное B1.",
+      "Русские реплики не содержат обязательного мужского согласования; в локализации использовать пол профиля или нейтральную фразу.",
+      "Музыка/декоративные эффекты только в заставках. Звуковая информация не единственный источник сюжетного факта."
+    ]
+  },
+  "characters": [
+    {
+      "role": "player",
+      "name": "Имя из профиля",
+      "description": "Главный герой; один и тот же человек от воспоминания до финала. Пол меняет облик и русское согласование, не учебную траекторию.",
+      "appearance": "CH00–CH17"
+    },
+    {
+      "role": "home_contact",
+      "name": "Саша",
+      "description": "Близкий друг из прежнего дома. Поддерживает до вылета, затем только остаётся на связи. Не решает задачи автоматически.",
+      "appearance": "CH00–CH02"
+    },
+    {
+      "role": "driver",
+      "name": "Бен",
+      "description": "Водитель первой поездки из аэропорта. Спокойно принимает уточнение адреса; разные водители в дальнейших сценах не получают автоматически имя Бен.",
+      "appearance": "CH03; в CH12 другой водитель"
+    },
+    {
+      "role": "receptionist",
+      "name": "Эмма",
+      "description": "Администратор первой гостиницы; помогает с бронью, номером и условиями. В новой гостинице другой сотрудник.",
+      "appearance": "CH04; CH12 отдельный сотрудник"
+    },
+    {
+      "role": "server",
+      "name": "Оливер",
+      "description": "Бариста знакомого кафе; возвращение возможно после первой встречи. Не угадывает пищевые ограничения.",
+      "appearance": "CH05, CH13 если то же кафе"
+    },
+    {
+      "role": "local_resident",
+      "name": "Прохожие",
+      "description": "Разные местные жители; не все знают маршрут. Роль функциональная, без обязательной личной связи.",
+      "appearance": "CH06"
+    },
+    {
+      "role": "shop_assistant",
+      "name": "Продавцы",
+      "description": "Сотрудники магазинов; не меняют условие карточки ради красивого диалога.",
+      "appearance": "CH07, CH13"
+    },
+    {
+      "role": "pharmacist",
+      "name": "Мэй",
+      "description": "Фармацевт учебной аптеки. Уточняет смысл вымышленных инструкций, не назначает лечение.",
+      "appearance": "CH08, CH14"
+    },
+    {
+      "role": "neighbor",
+      "name": "Анна",
+      "description": "Соседка, знакомство в CH09; дальше интересы, встречи и воспоминания. Не выдаёт готовые ответы без запроса.",
+      "appearance": "CH09, CH13, CH14, CH17"
+    },
+    {
+      "role": "housing_manager",
+      "name": "Марк",
+      "description": "Управляющий временным и последующим жильём, принимает запросы и согласует условия; не обещает выполненный ремонт до факта.",
+      "appearance": "CH09, CH15"
+    },
+    {
+      "role": "colleague",
+      "name": "Даниэль",
+      "description": "Коллега первого рабочего дня, объясняет действия и согласует время. Не оценивает английский вместо 06.",
+      "appearance": "CH10, CH15"
+    },
+    {
+      "role": "transport_service",
+      "name": "Авиасервис",
+      "description": "Вымышленный цифровой транспортный интерфейс, не реальная покупка.",
+      "appearance": "CH00, CH02"
+    },
+    {
+      "role": "transport_staff",
+      "name": "Сотрудники транспорта",
+      "description": "Разные сотрудники на регистрации, в самолёте и в зале багажа; роли и факты разграничены.",
+      "appearance": "CH02, CH11, CH12"
+    },
+    {
+      "role": "digital_service",
+      "name": "Городской сервис",
+      "description": "Вымышленные формы, сообщения и записи. Не отправляет реальные данные.",
+      "appearance": "CH01, CH11, CH16"
+    },
+    {
+      "role": "service_staff",
+      "name": "Сотрудники сервисов",
+      "description": "Разные собеседники в общих ситуациях; конкретные роли привязываются к соответствующей сцене.",
+      "appearance": "CH11, CH16, CH17"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "CH00",
+      "title": "Билет в новую жизнь",
+      "band": "R",
+      "optional": false,
+      "entryState": "decision",
+      "exitState": "bagOwners",
+      "next": "CH01",
+      "optionalNext": null,
+      "time": "До переезда",
+      "openingRu": "Фотографии первой поездки лежат рядом с ноутбуком. Друг Саша помогает собраться; герой сам делает первый маленький шаг.",
+      "endingRu": "Сохранён билет, личные вещи отделены от чужих. Саша: «Не обязательно знать всё сразу. Главное — понимать следующий шаг».",
+      "bridgeRu": "Пока чемодан открыт, нужно сверить контакт и цифры поездки.",
+      "episodes": [
+        {
+          "id": "CH00-E1",
+          "role": "transport_service",
+          "location": "вымышленный авиасайт",
+          "entryState": "decision",
+          "exitState": "ticket",
+          "carry": [
+            "decision"
+          ],
+          "openingRu": "На экране авиасервис. Саша ждёт рядом, не вмешиваясь без просьбы.",
+          "endingRu": "Подтверждённый игровой билет сохраняется в телефоне; герой откладывает ноутбук.",
+          "situationIds": [
+            "S-TKT-01",
+            "S-TKT-02",
+            "S-TKT-03"
+          ]
+        },
+        {
+          "id": "CH00-E2",
+          "role": "home_contact",
+          "location": "дом до переезда",
+          "entryState": "ticket",
+          "exitState": "bagOwners",
+          "carry": [
+            "ticket"
+          ],
+          "openingRu": "На столе две сумки и разбросанные вещи. Саша проверяет принадлежность.",
+          "endingRu": "Свой паспорт и телефон подготовлены, чужая сумка остаётся у друга.",
+          "situationIds": [
+            "S-PKG-01",
+            "S-PKG-02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH01",
+      "title": "Последние приготовления",
+      "band": "R",
+      "optional": false,
+      "entryState": "bagOwners",
+      "exitState": "numbersChecked",
+      "next": "CH02",
+      "optionalNext": null,
+      "time": "Вечер перед вылетом",
+      "openingRu": "На столе подтверждённый билет, на телефоне — карточка учебного профиля. Саша остаётся рядом, но больше не берёт телефон из рук героя.",
+      "endingRu": "Саша: «Теперь номер не перепутаешь. Увидимся на связи». Герой ставит карточку рядом с билетом.",
+      "bridgeRu": "Утром остаётся закрыть чемодан и добраться до аэропорта.",
+      "episodes": [
+        {
+          "id": "CH01-E1",
+          "role": "digital_service",
+          "location": "телефон героя",
+          "entryState": "bagOwners",
+          "exitState": "contact",
+          "carry": [
+            "ticket",
+            "bagStart"
+          ],
+          "openingRu": "Саша показывает учебную карточку контакта на телефоне: «Проверь, чтобы можно было связаться».",
+          "endingRu": "Профиль сохранён; герой различил входящий код и код, который нужно сообщить.",
+          "situationIds": [
+            "S-DIG-01",
+            "S-DIG-02"
+          ]
+        },
+        {
+          "id": "CH01-E2",
+          "role": "home_contact",
+          "location": "дом, экран подготовки",
+          "entryState": "contact",
+          "exitState": "numbersChecked",
+          "carry": [
+            "profile",
+            "ticket"
+          ],
+          "openingRu": "Саша достаёт карточки с цифрами: «Завтра в аэропорту будут номера и время».",
+          "endingRu": "Числа сверены, карточки лежат рядом с билетом; вечер окончен.",
+          "situationIds": [
+            "S-TIM-01",
+            "S-TIM-02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH02",
+      "title": "День вылета",
+      "band": "A1",
+      "optional": false,
+      "entryState": "numbersChecked",
+      "exitState": "arrivalBag",
+      "next": "CH03",
+      "optionalNext": null,
+      "time": "5 мая, дорога в Westbridge",
+      "openingRu": "Утро. Будильник уже прозвенел; Саша пришёл помочь с последними вещами. Впереди аэропорт, где слова уже будут не на учебной карточке.",
+      "endingRu": "Красный чемодан появляется на ленте. В стекле зала прибытия виден знакомый по фотографиям город.",
+      "bridgeRu": "На телефоне сохранена карточка гостиницы. Нужно добраться до её входа.",
+      "episodes": [
+        {
+          "id": "CH02-E1",
+          "role": "home_contact",
+          "location": "дом",
+          "entryState": "numbersChecked",
+          "exitState": "bagPacked",
+          "carry": [
+            "bagStart",
+            "bagOwners",
+            "numbersChecked"
+          ],
+          "openingRu": "Утро, чемодан всё ещё открыт. Саша помогает с проверкой вещей перед выходом.",
+          "endingRu": "Сборы завершены, чемодан закрыт; герои прощаются у двери.",
+          "situationIds": [
+            "S-PKG-03",
+            "S-PKG-04",
+            "S-PKG-05",
+            "S-PKG-06",
+            "S-PKG-07"
+          ]
+        },
+        {
+          "id": "CH02-E2",
+          "role": "transport_staff",
+          "location": "аэропорт вылета",
+          "entryState": "bagPacked",
+          "exitState": "seat",
+          "carry": [
+            "ticket",
+            "bagPacked",
+            "profile"
+          ],
+          "openingRu": "Аэропорт: табло, три направления и стойка регистрации.",
+          "endingRu": "Посадочный талон и подтверждённое место сохранены; впереди зал вылета.",
+          "situationIds": [
+            "S-AIR-01",
+            "S-AIR-02",
+            "S-AIR-03"
+          ]
+        },
+        {
+          "id": "CH02-E3",
+          "role": "transport_service",
+          "location": "зал вылета",
+          "entryState": "seat",
+          "exitState": "gateFinal",
+          "carry": [
+            "boardingPass",
+            "numbersChecked"
+          ],
+          "openingRu": "На талоне выход 12; герой идёт к нему, пока не приходит обновление.",
+          "endingRu": "Выход 18 подтверждён, герой следует новому указателю вместо старого.",
+          "situationIds": [
+            "S-AIR-04",
+            "S-AIR-05"
+          ]
+        },
+        {
+          "id": "CH02-E4",
+          "role": "transport_staff",
+          "location": "самолёт и зал багажа",
+          "entryState": "gateFinal",
+          "exitState": "arrivalBag",
+          "carry": [
+            "gateFinal",
+            "bagPacked"
+          ],
+          "openingRu": "В самолёте герой впервые просит воду у экипажа; после посадки ищет багаж.",
+          "endingRu": "Красный чемодан получен по бирке; можно выйти из аэропорта.",
+          "situationIds": [
+            "S-AIR-06",
+            "S-AIR-07"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH03",
+      "title": "Первые улицы",
+      "band": "A1",
+      "optional": false,
+      "entryState": "arrivalBag",
+      "exitState": "hotelArrival",
+      "next": "CH04",
+      "optionalNext": null,
+      "time": "День прибытия",
+      "openingRu": "Выход из аэропорта. Впервые нужно разговаривать с водителем без привычного переводчика; на карте отмечена гостиница.",
+      "endingRu": "Такси останавливается у гостиницы на King Street. Герой сверяет адрес и забирает чемодан.",
+      "bridgeRu": "За стеклянными дверями ресепшен. Теперь нужно получить ключ.",
+      "episodes": [
+        {
+          "id": "CH03-E1",
+          "role": "driver",
+          "location": "стоянка аэропорта",
+          "entryState": "arrivalBag",
+          "exitState": "taxiAddress",
+          "carry": [
+            "arrivalBag"
+          ],
+          "openingRu": "На стоянке водитель Бен ждёт пункт назначения, рядом карточка гостиницы.",
+          "endingRu": "Адрес передан водителю; движение начинается только после сверки.",
+          "situationIds": [
+            "S-TAX-01",
+            "S-TAX-02"
+          ]
+        },
+        {
+          "id": "CH03-E2",
+          "role": "driver",
+          "location": "такси",
+          "entryState": "taxiAddress",
+          "exitState": "hotelArrival",
+          "carry": [
+            "taxiAddress"
+          ],
+          "openingRu": "Бен повторяет номер дома с ошибкой. Герой замечает расхождение.",
+          "endingRu": "Исправленный адрес, цена и оплата подтверждены; герой у дверей гостиницы.",
+          "situationIds": [
+            "S-TAX-03",
+            "S-TAX-04",
+            "S-TAX-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH04",
+      "title": "Первая ночь",
+      "band": "A1",
+      "optional": false,
+      "entryState": "hotelArrival",
+      "exitState": "checkoutTime",
+      "next": "CH05",
+      "optionalNext": null,
+      "time": "Вечер прибытия",
+      "openingRu": "В холле гостиницы администратор Эмма замечает уставшего путешественника. Подготовленная карточка брони теперь пригодится.",
+      "endingRu": "Ключ и время выезда записаны. В комнате тихо, чемодан у стены. Герой думает о том, что сегодня удалось сделать.",
+      "bridgeRu": "Утром хочется впервые заказать завтрак своими словами.",
+      "episodes": [
+        {
+          "id": "CH04-E1",
+          "role": "receptionist",
+          "location": "вестибюль гостиницы",
+          "entryState": "hotelArrival",
+          "exitState": "roomLocated",
+          "carry": [
+            "hotelArrival"
+          ],
+          "openingRu": "Эмма на ресепшене ищет бронь по имени.",
+          "endingRu": "Номер и этаж найдены, герой открывает дверь комнаты.",
+          "situationIds": [
+            "S-HOT-01",
+            "S-HOT-02"
+          ]
+        },
+        {
+          "id": "CH04-E2",
+          "role": "receptionist",
+          "location": "номер и ресепшен",
+          "entryState": "roomLocated",
+          "exitState": "checkoutTime",
+          "carry": [
+            "roomAccess",
+            "roomLocated"
+          ],
+          "openingRu": "В комнате нет полотенца, а условия выезда нужно проверить.",
+          "endingRu": "Записаны удобства и время выезда; запрос полотенца подтверждён.",
+          "situationIds": [
+            "S-HOT-03",
+            "S-HOT-04",
+            "S-HOT-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH05",
+      "title": "Первый завтрак",
+      "band": "A1",
+      "optional": false,
+      "entryState": "checkoutTime",
+      "exitState": "breakfastPaid",
+      "next": "CH06",
+      "optionalNext": null,
+      "time": "Следующее утро",
+      "openingRu": "Кафе у гостиницы пахнет свежим хлебом. Бариста Оливер здоровается. Герой выбирает не случайную картинку, а то, что действительно хочет.",
+      "endingRu": "После оплаты герой складывает чек рядом с карточкой маршрута. Впервые заказ не пришлось показывать переводчику (если использовалась помощь: «Сегодня получилось разобраться с заказом»).",
+      "bridgeRu": "На улице нужна карта и понятный маршрут обратно к гостинице.",
+      "episodes": [
+        {
+          "id": "CH05-E1",
+          "role": "server",
+          "location": "кафе",
+          "entryState": "checkoutTime",
+          "exitState": "foodOrder",
+          "carry": [
+            "roomLocated"
+          ],
+          "openingRu": "Оливер принимает заказ; меню содержит напитки и блюда.",
+          "endingRu": "В заказе записаны чай и два бутерброда.",
+          "situationIds": [
+            "S-CAF-01",
+            "S-CAF-02"
+          ]
+        },
+        {
+          "id": "CH05-E2",
+          "role": "server",
+          "location": "кафе",
+          "entryState": "foodOrder",
+          "exitState": "breakfastPaid",
+          "carry": [
+            "drinkOrder",
+            "foodOrder"
+          ],
+          "openingRu": "Герой уточняет наличие воды, выбирает формат и получает счёт.",
+          "endingRu": "Фактический заказ закрыт с правильным итогом, сохранён чек.",
+          "situationIds": [
+            "S-CAF-03",
+            "S-CAF-04",
+            "S-CAF-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH06",
+      "title": "Карта города",
+      "band": "A1",
+      "optional": false,
+      "entryState": "breakfastPaid",
+      "exitState": "cityRoute",
+      "next": "CH07",
+      "optionalNext": null,
+      "time": "Городской день",
+      "openingRu": "После завтрака герой отходит от знакомой улицы. Карта есть, но нужно спросить дорогу. Прохожая помогает, а затем сам герой помогает другому человеку.",
+      "endingRu": "На карте сохранены ориентиры, остановка и подходящее время автобуса. Дороги уже не выглядят одинаковыми.",
+      "bridgeRu": "По этому маршруту можно отправиться в магазин за необходимыми вещами.",
+      "episodes": [
+        {
+          "id": "CH06-E1",
+          "role": "local_resident",
+          "location": "улица и карта",
+          "entryState": "breakfastPaid",
+          "exitState": "landmarkArrival",
+          "carry": [
+            "breakfastPaid",
+            "roomLocated"
+          ],
+          "openingRu": "Герой ушёл от гостиницы; на карте видны вокзал и банк.",
+          "endingRu": "Найден правильный вход, маршрут связан с ориентирами.",
+          "situationIds": [
+            "S-CTY-01",
+            "S-CTY-02",
+            "S-CTY-03"
+          ]
+        },
+        {
+          "id": "CH06-E2",
+          "role": "local_resident",
+          "location": "улица, остановка",
+          "entryState": "landmarkArrival",
+          "exitState": "cityRoute",
+          "carry": [
+            "landmarkArrival"
+          ],
+          "openingRu": "Прохожий просит подсказать путь; затем герой планирует свой автобус.",
+          "endingRu": "Герой передал направление и записал рейс автобуса и время.",
+          "situationIds": [
+            "S-CTY-04",
+            "S-CTY-05",
+            "S-CTY-06"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH07",
+      "title": "Необходимые покупки",
+      "band": "A1",
+      "optional": false,
+      "entryState": "cityRoute",
+      "exitState": "purchases",
+      "next": "CH08",
+      "optionalNext": null,
+      "time": "Покупки",
+      "openingRu": "В магазине прохладно, на витрине пальто. Продавец предлагает варианты; герой должен проверить размер, цвет и цену.",
+      "endingRu": "Покупка совершена виртуально, нужное пальто и чек сохранены. Герой не обязан брать вещь только потому, что продавец её предложил.",
+      "bridgeRu": "На карте рядом видна аптека; впереди учебное обращение за помощью.",
+      "episodes": [
+        {
+          "id": "CH07-E1",
+          "role": "shop_assistant",
+          "location": "магазин",
+          "entryState": "cityRoute",
+          "exitState": "shopVariant",
+          "carry": [
+            "cityRoute"
+          ],
+          "openingRu": "Продавец показывает два размера и две цветовые модели пальто.",
+          "endingRu": "Отложена красная вещь нужного размера и известна цена.",
+          "situationIds": [
+            "S-SHP-01",
+            "S-SHP-02"
+          ]
+        },
+        {
+          "id": "CH07-E2",
+          "role": "shop_assistant",
+          "location": "примерочная и касса",
+          "entryState": "shopVariant",
+          "exitState": "purchases",
+          "carry": [
+            "shopVariant",
+            "shopSize"
+          ],
+          "openingRu": "Перед оплатой герой просит примерить, затем сверяет сумму.",
+          "endingRu": "Виртуальная покупка подтверждена; чек относится к выбранному пальто.",
+          "situationIds": [
+            "S-SHP-03",
+            "S-SHP-04"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH08",
+      "title": "Аптека рядом",
+      "band": "A1",
+      "optional": false,
+      "entryState": "purchases",
+      "exitState": "pharmacySafe",
+      "next": "CH09",
+      "optionalNext": null,
+      "time": "Аптека и возвращение",
+      "openingRu": "На учебной карточке вымышленное недомогание. Фармацевт Мэй готова выслушать героя. Задача — объясниться, не выбирать лечение.",
+      "endingRu": "Герой выяснил, к кому обращаться за разъяснением; при сомнении не использует условную упаковку. Состояние решено безопасным обращением, а не медицинским действием.",
+      "bridgeRu": "Теперь можно перейти к знакомству с жильём и людьми.",
+      "episodes": [
+        {
+          "id": "CH08-E1",
+          "role": "pharmacist",
+          "location": "учебная аптека",
+          "entryState": "purchases",
+          "exitState": "pharmacyRequest",
+          "carry": [
+            "cityRoute",
+            "purchases"
+          ],
+          "openingRu": "Мэй выслушивает вымышленный симптом с карточки.",
+          "endingRu": "Запрос помощи и уточнённый симптом зафиксированы без назначения.",
+          "situationIds": [
+            "S-MED-01",
+            "S-MED-02"
+          ]
+        },
+        {
+          "id": "CH08-E2",
+          "role": "pharmacist",
+          "location": "учебная аптека",
+          "entryState": "pharmacyRequest",
+          "exitState": "pharmacySafe",
+          "carry": [
+            "pharmacyRequest"
+          ],
+          "openingRu": "На учебной упаковке нейтральная надпись; герой уточняет её смысл и цену.",
+          "endingRu": "Герой понимает, что следует спросить специалиста, а не применять средство.",
+          "situationIds": [
+            "S-MED-03",
+            "S-MED-04",
+            "S-MED-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH09",
+      "title": "Новые знакомые и жильё",
+      "band": "A1",
+      "optional": false,
+      "entryState": "pharmacySafe",
+      "exitState": "housingNotes",
+      "next": "CH10",
+      "optionalNext": null,
+      "time": "Новый квартал",
+      "openingRu": "Проходит несколько дней. Анна, соседка по временному жилью, встречает героя у подъезда; она знакомит с кварталом и управляющим.",
+      "endingRu": "В телефоне контакт Анны, в заметках сведения о временной квартире. Герой начинает отличать город проживания от города, куда просто приезжал туристом.",
+      "bridgeRu": "Впереди первый рабочий день; время и место пока нужно уточнить.",
+      "episodes": [
+        {
+          "id": "CH09-E1",
+          "role": "neighbor",
+          "location": "жилой квартал",
+          "entryState": "pharmacySafe",
+          "exitState": "sharedRoutine",
+          "carry": [
+            "pharmacySafe",
+            "cityRoute"
+          ],
+          "openingRu": "Анна встречает героя в квартале и знакомит с ещё одним жильцом.",
+          "endingRu": "Контакт, имя и несколько фактов о распорядке сохранены.",
+          "situationIds": [
+            "S-SOC-01",
+            "S-SOC-02",
+            "S-SOC-03",
+            "S-SOC-04",
+            "S-SOC-05"
+          ]
+        },
+        {
+          "id": "CH09-E2",
+          "role": "housing_manager",
+          "location": "квартира",
+          "entryState": "sharedRoutine",
+          "exitState": "housingNotes",
+          "carry": [
+            "neighborContact"
+          ],
+          "openingRu": "Марк показывает временную квартиру; герой осматривает вещи.",
+          "endingRu": "Заметки о жилье и просьба заменить полотенце переданы управляющему.",
+          "situationIds": [
+            "S-HOM-01",
+            "S-HOM-02",
+            "S-HOM-03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH10",
+      "title": "Первый рабочий день",
+      "band": "A1",
+      "optional": false,
+      "entryState": "housingNotes",
+      "exitState": "firstWorkDay",
+      "next": "CH11",
+      "optionalNext": null,
+      "time": "Первый рабочий день",
+      "openingRu": "В небольшом офисе героя встречает Даниэль. Обычная смена начинается не с экзамена, а со знакомства и конкретного дела.",
+      "endingRu": "Смена завершена. Герой записывает время следующего рабочего дня и замечает, что может попросить помощи, не прекращая разговор.",
+      "bridgeRu": "В свободный день нужно самостоятельно спланировать короткую поездку.",
+      "episodes": [
+        {
+          "id": "CH10-E1",
+          "role": "colleague",
+          "location": "рабочее место",
+          "entryState": "housingNotes",
+          "exitState": "workSchedule",
+          "carry": [
+            "housingNotes",
+            "sharedRoutine"
+          ],
+          "openingRu": "Даниэль встречает нового коллегу и объясняет начало смены.",
+          "endingRu": "Имя и время начала работы понятны; герой готов к первому поручению.",
+          "situationIds": [
+            "S-WRK-01",
+            "S-WRK-02"
+          ]
+        },
+        {
+          "id": "CH10-E2",
+          "role": "colleague",
+          "location": "рабочее место",
+          "entryState": "workSchedule",
+          "exitState": "firstWorkDay",
+          "carry": [
+            "workSchedule"
+          ],
+          "openingRu": "Небольшое рабочее поручение требует услышать инструкцию, потом попросить помощь.",
+          "endingRu": "Действие выполнено и текущая задача сообщена; смена закончена.",
+          "situationIds": [
+            "S-WRK-03",
+            "S-WRK-04",
+            "S-WRK-05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH11",
+      "title": "Самостоятельный день",
+      "band": "A1",
+      "optional": false,
+      "entryState": "firstWorkDay",
+      "exitState": "independentDay",
+      "next": "CH12",
+      "optionalNext": null,
+      "time": "Свободный день",
+      "openingRu": "После первой смены герой открывает ежедневник. На экране новый билет, не билет из главы 0. Нужно согласовать несколько дел без постоянного сопровождения.",
+      "endingRu": "Дела отмечены в плане, трудные моменты разрешены. Герой оставляет запас времени на новую поездку.",
+      "bridgeRu": "Планы меняются: транспортный сервис присылает другие условия.",
+      "episodes": [
+        {
+          "id": "CH11-E1",
+          "role": "transport_staff",
+          "location": "телефон и транспортный сервис",
+          "entryState": "firstWorkDay",
+          "exitState": "newTripGate",
+          "carry": [
+            "ticket",
+            "firstWorkDay",
+            "cityRoute"
+          ],
+          "openingRu": "На экране бронь короткой новой поездки, даты и варианты цены.",
+          "endingRu": "Подготовлена новая поездка: реквизиты, цена и выход записаны отдельно от первого билета.",
+          "situationIds": [
+            "S-TKT-04",
+            "S-TKT-05",
+            "S-TKT-06"
+          ]
+        },
+        {
+          "id": "CH11-E2",
+          "role": "digital_service",
+          "location": "телефон",
+          "entryState": "newTripGate",
+          "exitState": "dayHelp",
+          "carry": [
+            "contact",
+            "newTripBooking"
+          ],
+          "openingRu": "Приходит уведомление о встрече; герой звонит в сервис за уточнением.",
+          "endingRu": "Дата и время сохранены; запрос помощи получил понятный ответ.",
+          "situationIds": [
+            "S-DIG-03",
+            "S-DIG-04"
+          ]
+        },
+        {
+          "id": "CH11-E3",
+          "role": "player",
+          "location": "телефон и ежедневник",
+          "entryState": "dayHelp",
+          "exitState": "dayPlan",
+          "carry": [
+            "dayNotice",
+            "workSchedule"
+          ],
+          "openingRu": "Герой планирует будильник, встречу, покупку и обычный распорядок.",
+          "endingRu": "Составлен план дня с временем и бюджетом.",
+          "situationIds": [
+            "S-TIM-03",
+            "S-TIM-04",
+            "S-TIM-05",
+            "S-TIM-06"
+          ]
+        },
+        {
+          "id": "CH11-E4",
+          "role": "service_staff",
+          "location": "городские сервисы",
+          "entryState": "dayPlan",
+          "exitState": "independentDay",
+          "carry": [
+            "dayPlan",
+            "dayHelp"
+          ],
+          "openingRu": "Сотрудник сервиса не всегда правильно понимает состояние героя.",
+          "endingRu": "Три бытовых недоразумения разрешены, герой продолжает день.",
+          "situationIds": [
+            "S-IND-01",
+            "S-IND-02",
+            "S-IND-03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH12",
+      "title": "Планы меняются",
+      "band": "A2",
+      "optional": false,
+      "entryState": "independentDay",
+      "exitState": "travelChanged",
+      "next": "CH13",
+      "optionalNext": null,
+      "time": "Новая поездка",
+      "openingRu": "Перед выездом меняется предложение по билету. После исправления даты герой приезжает в транспортный узел, где приходится решать несколько проблем подряд.",
+      "endingRu": "Сотрудники приняли сообщения о потерянных вещах, условия гостиницы согласованы. Нахождение вещей не обещано; статусы остаются открытыми.",
+      "bridgeRu": "Даже если день идёт не по плану, герой может заняться городскими делами.",
+      "episodes": [
+        {
+          "id": "CH12-E1",
+          "role": "transport_staff",
+          "location": "транспортный сервис",
+          "entryState": "independentDay",
+          "exitState": "correctedBooking",
+          "carry": [
+            "newTripBooking",
+            "independentDay"
+          ],
+          "openingRu": "Сервис прислал новое предложение и неверную дату новой поездки.",
+          "endingRu": "Согласован другой билет с исправленной датой; старый не перезаписывается.",
+          "situationIds": [
+            "S-TKT-07",
+            "S-TKT-08"
+          ]
+        },
+        {
+          "id": "CH12-E2",
+          "role": "transport_staff",
+          "location": "транспортный узел",
+          "entryState": "correctedBooking",
+          "exitState": "lostBagReport",
+          "carry": [
+            "correctedBooking",
+            "arrivalBag"
+          ],
+          "openingRu": "На ленте похожие ручные сумки; большой чемодан не появился.",
+          "endingRu": "Своя ручная сумка возвращена, обращение о пропавшем чемодане принято.",
+          "situationIds": [
+            "S-PKG-08",
+            "S-AIR-08"
+          ]
+        },
+        {
+          "id": "CH12-E3",
+          "role": "driver",
+          "location": "такси",
+          "entryState": "lostBagReport",
+          "exitState": "lostItemReport",
+          "carry": [
+            "correctedBooking",
+            "lostBagReport"
+          ],
+          "openingRu": "Первое предложение такси слишком дорогое; после автобусного участка герой пользуется другим такси.",
+          "endingRu": "Согласован адрес банка, сообщение о телефоне в такси принято; найденным телефон не объявляется.",
+          "situationIds": [
+            "S-TAX-06",
+            "S-TAX-07",
+            "S-TAX-08"
+          ]
+        },
+        {
+          "id": "CH12-E4",
+          "role": "receptionist",
+          "location": "гостиница новой поездки",
+          "entryState": "lostItemReport",
+          "exitState": "travelChanged",
+          "carry": [
+            "changedAddress",
+            "roomAccess"
+          ],
+          "openingRu": "В гостинице второй поездки возникли проблемы с комнатой и ключом.",
+          "endingRu": "Новая комната и срок проживания согласованы; открытые обращения о вещах не исчезают.",
+          "situationIds": [
+            "S-HOT-06",
+            "S-HOT-07",
+            "S-HOT-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH13",
+      "title": "Город без подсказок",
+      "band": "A2",
+      "optional": false,
+      "entryState": "travelChanged",
+      "exitState": "cityErrands",
+      "next": "CH14",
+      "optionalNext": null,
+      "time": "День неожиданных препятствий",
+      "openingRu": "Герой встречается с Анной позже, а сначала заходит в кафе. В вымышленной карточке указано ограничение на состав еды. Позже дорога и покупки тоже требуют уточнений.",
+      "endingRu": "Заказ безопасно завершён или отменён, маршрут обновлён, покупка исправлена или оформлена просьба об исправлении. Встреча согласована.",
+      "bridgeRu": "Перед встречей нужно уточнить учебную информацию о самочувствии.",
+      "episodes": [
+        {
+          "id": "CH13-E1",
+          "role": "server",
+          "location": "кафе",
+          "entryState": "travelChanged",
+          "exitState": "foodResolution",
+          "carry": [
+            "travelChanged",
+            "breakfastPaid"
+          ],
+          "openingRu": "Перед заказом в кафе нужно уточнить вымышленное пищевое ограничение.",
+          "endingRu": "Заказ и чек соответствуют реально согласованным позициям либо заказ отменён без счёта.",
+          "situationIds": [
+            "S-CAF-06",
+            "S-CAF-07",
+            "S-CAF-08"
+          ]
+        },
+        {
+          "id": "CH13-E2",
+          "role": "neighbor",
+          "location": "городская карта",
+          "entryState": "foodResolution",
+          "exitState": "meetingPlace",
+          "carry": [
+            "cityRoute",
+            "foodResolution"
+          ],
+          "openingRu": "Часть маршрута закрыта; Анна ждёт уточнения места встречи.",
+          "endingRu": "Новый путь и место у банка подтверждены.",
+          "situationIds": [
+            "S-CTY-07",
+            "S-CTY-08"
+          ]
+        },
+        {
+          "id": "CH13-E3",
+          "role": "shop_assistant",
+          "location": "магазин",
+          "entryState": "meetingPlace",
+          "exitState": "cityErrands",
+          "carry": [
+            "purchases",
+            "detour"
+          ],
+          "openingRu": "В магазине герой последовательно проверяет товары, список и неподходящую покупку.",
+          "endingRu": "Покупки и запросы на исправление отражены в чеке/заметках, без гарантии возврата денег.",
+          "situationIds": [
+            "S-SHP-05",
+            "S-SHP-06",
+            "S-SHP-07",
+            "S-SHP-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH14",
+      "title": "Люди и забота о себе",
+      "band": "A2",
+      "optional": false,
+      "entryState": "cityErrands",
+      "exitState": "meetingConfirmed",
+      "next": "CH15",
+      "optionalNext": null,
+      "time": "Встреча и забота о себе",
+      "openingRu": "Мэй снова помогает с безопасным разъяснением учебной маркировки. Затем герой связывается с Анной: теперь разговор касается не только адреса и времени, но и интересов.",
+      "endingRu": "Анна подтверждает новое время встречи. Герой не обязан решать медицинские вопросы самостоятельно — обращаться за уточнением тоже навык.",
+      "bridgeRu": "Появляется возможность согласовать долгосрочное жильё и работу.",
+      "episodes": [
+        {
+          "id": "CH14-E1",
+          "role": "pharmacist",
+          "location": "учебная аптека",
+          "entryState": "cityErrands",
+          "exitState": "careClarified",
+          "carry": [
+            "pharmacySafe",
+            "cityErrands"
+          ],
+          "openingRu": "Мэй разъясняет правила учебного сервиса и вымышленную карточку самочувствия.",
+          "endingRu": "Обращение принято безопасно; никаких медицинских действий не предписано.",
+          "situationIds": [
+            "S-MED-06",
+            "S-MED-07",
+            "S-MED-08"
+          ]
+        },
+        {
+          "id": "CH14-E2",
+          "role": "neighbor",
+          "location": "жилой квартал и телефон",
+          "entryState": "careClarified",
+          "exitState": "meetingConfirmed",
+          "carry": [
+            "neighborContact",
+            "meetingPlace",
+            "careClarified"
+          ],
+          "openingRu": "Анна и герой обсуждают увлечения и договариваются о встрече.",
+          "endingRu": "Согласовано новое время; старое заменено после подтверждения.",
+          "situationIds": [
+            "S-SOC-06",
+            "S-SOC-07",
+            "S-SOC-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH15",
+      "title": "Свой дом и работа",
+      "band": "A2",
+      "optional": false,
+      "entryState": "meetingConfirmed",
+      "exitState": "workAgreement",
+      "next": "CH16",
+      "optionalNext": null,
+      "time": "Дом и рабочие договорённости",
+      "openingRu": "В квартире обсуждаются условия, мебель и дверь, которую нужно починить. Управляющий Марк сверяет договорённости; затем герой встречает Даниэля на работе.",
+      "endingRu": "В ежедневнике время ремонта и смены, в сообщениях — подтверждённые условия. Герой не подписывает непонятное только ради продвижения.",
+      "bridgeRu": "Теперь можно организовать собственный день, а не только выполнять чужие просьбы.",
+      "episodes": [
+        {
+          "id": "CH15-E1",
+          "role": "housing_manager",
+          "location": "жильё",
+          "entryState": "meetingConfirmed",
+          "exitState": "homeAgreement",
+          "carry": [
+            "housingNotes",
+            "meetingConfirmed"
+          ],
+          "openingRu": "Марк предлагает предметы, квартиры и вымышленные условия; герой сообщает о двери.",
+          "endingRu": "Согласованы подходящие условия и визит по ремонту; ремонта ещё не было.",
+          "situationIds": [
+            "S-HOM-04",
+            "S-HOM-05",
+            "S-HOM-06",
+            "S-HOM-07",
+            "S-HOM-08"
+          ]
+        },
+        {
+          "id": "CH15-E2",
+          "role": "colleague",
+          "location": "рабочее место",
+          "entryState": "homeAgreement",
+          "exitState": "workAgreement",
+          "carry": [
+            "workSchedule",
+            "homeAgreement"
+          ],
+          "openingRu": "Даниэль обсуждает смену и правило ожидания, затем принимает объяснение задержки.",
+          "endingRu": "Герой сохранил подтверждённую рабочую договорённость.",
+          "situationIds": [
+            "S-WRK-06",
+            "S-WRK-07",
+            "S-WRK-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH16",
+      "title": "Моя новая жизнь",
+      "band": "A2",
+      "optional": false,
+      "entryState": "workAgreement",
+      "exitState": "mainStoryComplete",
+      "next": null,
+      "optionalNext": "CH17",
+      "time": "Обычный день, который когда-то был невозможен",
+      "openingRu": "Утром герой смотрит на ту же фотографию города, что в заставке. Теперь предстоит самостоятельно связать сообщения, планы и несколько городских дел.",
+      "endingRu": "Вечером герой открывает старые фотографии. «Тогда даже спросить дорогу было сложно. Сейчас я знаю, как начать разговор, переспросить и найти решение». Если требовалась поддержка: «Я уже знаю, к чему стремиться, и могу продолжать практику».",
+      "bridgeRu": "Основной сюжет завершён. Пять итоговых EXIT отображаются по реальным подтверждениям отдельно; можно повторять незачтённые навыки или добровольно открыть B1.",
+      "episodes": [
+        {
+          "id": "CH16-E1",
+          "role": "digital_service",
+          "location": "телефон и городские сервисы",
+          "entryState": "workAgreement",
+          "exitState": "serviceChanged",
+          "carry": [
+            "homeAgreement",
+            "workAgreement"
+          ],
+          "openingRu": "Герой сам ведёт переписку и решает вопросы с записью и заказом.",
+          "endingRu": "Запись изменена только после подтверждения; проблема заказа передана сервису.",
+          "situationIds": [
+            "S-DIG-05",
+            "S-DIG-06",
+            "S-DIG-07",
+            "S-DIG-08"
+          ]
+        },
+        {
+          "id": "CH16-E2",
+          "role": "player",
+          "location": "ежедневник и карта",
+          "entryState": "serviceChanged",
+          "exitState": "finalPlanChanged",
+          "carry": [
+            "serviceChanged",
+            "shiftAgreement"
+          ],
+          "openingRu": "План дня меняется из-за дождя; герой выбирает доступный вариант.",
+          "endingRu": "Обновлённый план отражает новую договорённость, а не старый распорядок.",
+          "situationIds": [
+            "S-TIM-07",
+            "S-TIM-08"
+          ]
+        },
+        {
+          "id": "CH16-E3",
+          "role": "service_staff",
+          "location": "городские сервисы",
+          "entryState": "finalPlanChanged",
+          "exitState": "mainStoryComplete",
+          "carry": [
+            "finalPlanChanged",
+            "cityErrands",
+            "careClarified"
+          ],
+          "openingRu": "Дела идут через телефон, карту и городские сервисы; каждый факт требует уточнения.",
+          "endingRu": "Завершён сюжетный день и показан финал. Отдельные EXIT доступны по готовности и не блокируют историю.",
+          "situationIds": [
+            "S-IND-04",
+            "S-IND-05",
+            "S-IND-06",
+            "S-IND-07",
+            "S-IND-08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH17",
+      "title": "Следующая глава жизни",
+      "band": "B1",
+      "optional": true,
+      "entryState": "mainStoryComplete",
+      "exitState": "extensionComplete",
+      "next": null,
+      "optionalNext": null,
+      "time": "Спустя два месяца, дополнительная глава",
+      "openingRu": "Анна встречает героя в привычном квартале. Теперь они обсуждают не только сегодняшние дела, но и опыт, перемены и возможное будущее.",
+      "endingRu": "Перед коротким отъездом герой заканчивает собирать вещи, сохраняя решение жить в Westbridge. Возвращается к старой фотографии: это больше не чужой город.",
+      "bridgeRu": "Дополнение закончено; основной результат и учебный профиль не меняются. Можно продолжать интервальное повторение.",
+      "episodes": [
+        {
+          "id": "CH17-E1",
+          "role": "neighbor",
+          "location": "жилой квартал",
+          "entryState": "mainStoryComplete",
+          "exitState": "habitsCompared",
+          "carry": [
+            "mainStoryComplete"
+          ],
+          "openingRu": "Анна спрашивает, как изменилась жизнь за два месяца.",
+          "endingRu": "Опыт и новые договорённости обсуждены, привычки сопоставлены.",
+          "situationIds": [
+            "S-EXT-01",
+            "S-EXT-02",
+            "S-EXT-03"
+          ]
+        },
+        {
+          "id": "CH17-E2",
+          "role": "service_staff",
+          "location": "городской сервис и телефон",
+          "entryState": "habitsCompared",
+          "exitState": "serviceStatus",
+          "carry": [
+            "extendedAgreement"
+          ],
+          "openingRu": "Герой обсуждает возможный путь, передаёт слова Анны и статус услуги.",
+          "endingRu": "Сообщение передано с правильным источником, состояние услуги уточнено.",
+          "situationIds": [
+            "S-EXT-04",
+            "S-EXT-05",
+            "S-EXT-06"
+          ]
+        },
+        {
+          "id": "CH17-E3",
+          "role": "neighbor",
+          "location": "город и привычное окружение",
+          "entryState": "serviceStatus",
+          "exitState": "extensionComplete",
+          "carry": [
+            "serviceStatus",
+            "habitsCompared"
+          ],
+          "openingRu": "Накануне короткого отъезда герой обсуждает погоду и решение остаться в городе.",
+          "endingRu": "Дополнительная история завершается осознанным выбором, а не новым обязательным переездом.",
+          "situationIds": [
+            "S-EXT-07",
+            "S-EXT-08"
+          ]
+        }
+      ]
+    }
+  ]
+}
