@@ -222,7 +222,7 @@
           "next": "CH00",
           "initialStoryState": "decision",
           "credit": "none",
-          "displayTitleRu": "Предисловие. Билет в новую жизнь"
+          "displayTitleRu": "Пролог. Билет в новую жизнь"
         },
         "audioPolicyRef": "audioPolicy",
         "soundIsDecorative": true,
@@ -2460,9 +2460,9 @@
     "learningCredit": "none"
   },
   "presentation": {
-    "kind": "preface",
+    "kind": "prologue",
     "numbered": false,
-    "labelRu": "Предисловие",
-    "displayTitleRu": "Предисловие. Билет в новую жизнь"
+    "labelRu": "Пролог",
+    "displayTitleRu": "Пролог. Билет в новую жизнь"
   }
 }
