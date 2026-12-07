@@ -1,0 +1,80 @@
+{
+  "checks": [
+    "4_episodes",
+    "12_situations_sources",
+    "41_grammar",
+    "98_lexical",
+    "dependencies",
+    "rehearsal_exact",
+    "english_turns_unchanged",
+    "no_story_credit",
+    "assessment_and_gates",
+    "narrative_synced",
+    "CH00_CH01_CH02_CH03",
+    "05_staged_cards",
+    "05_self_initiated_repair",
+    "fact_identity",
+    "world_guards",
+    "screen_contracts",
+    "commit_contracts",
+    "all_states_exit",
+    "all_screen_events",
+    "24_symbolic_routes"
+  ],
+  "screens": 24,
+  "screenEvents": 144,
+  "reviews": 12,
+  "reachableStates": 61,
+  "transitionInstances": 360,
+  "routes": 24,
+  "localAccepted": true,
+  "stageAccepted": false,
+  "negative": [
+    {
+      "name": "missing_grammar",
+      "rejectedBy": "41_grammar"
+    },
+    {
+      "name": "premature_credit",
+      "rejectedBy": "no_story_credit"
+    },
+    {
+      "name": "wrong_gate",
+      "rejectedBy": "fact_identity"
+    },
+    {
+      "name": "wrong_bag",
+      "rejectedBy": "fact_identity"
+    },
+    {
+      "name": "early_exit",
+      "rejectedBy": "commit_contracts"
+    },
+    {
+      "name": "wrong_commit",
+      "rejectedBy": "commit_contracts"
+    },
+    {
+      "name": "unavailable_commits",
+      "rejectedBy": "screen_contracts"
+    },
+    {
+      "name": "wrong_review_return",
+      "rejectedBy": "early or duplicate commit"
+    },
+    {
+      "name": "changed_turn",
+      "rejectedBy": "english_turns_unchanged"
+    },
+    {
+      "name": "changed_gates",
+      "rejectedBy": "assessment_and_gates"
+    },
+    {
+      "name": "show_second_card_early",
+      "rejectedBy": "05_staged_cards"
+    }
+  ],
+  "baseCommit": "876fb38f3593d162ce04b20a849cdee39ad0c375",
+  "scope": "document comparison and symbolic state model, not actual audio, UI or learner test"
+}
