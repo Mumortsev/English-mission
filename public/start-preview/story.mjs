@@ -60,6 +60,7 @@ export const intro = {
     "sound": "Общая музыкальная тема, затем затихание.",
     "textRu": "Первый шаг — купить билет в один конец. Можно начать даже с нуля: на каждом этапе доступно объяснение.",
     "chapterTitle": "Билет в новую жизнь",
+    "sectionLabel": "Предисловие",
     "next": "CH00",
     "initialStoryState": "decision",
     "credit": "none"

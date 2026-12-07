@@ -221,7 +221,8 @@
           "chapterTitle": "Билет в новую жизнь",
           "next": "CH00",
           "initialStoryState": "decision",
-          "credit": "none"
+          "credit": "none",
+          "displayTitleRu": "Предисловие. Билет в новую жизнь"
         },
         "audioPolicyRef": "audioPolicy",
         "soundIsDecorative": true,
@@ -2457,5 +2458,11 @@
     ],
     "silent": "Аудиосцены получают видимую текстовую/визуальную альтернативу с явным обозначением поддержки. Ни один сюжетный результат не подтверждает L/S/I-oral; микрофон не нужен для сюжетного пути.",
     "learningCredit": "none"
+  },
+  "presentation": {
+    "kind": "preface",
+    "numbered": false,
+    "labelRu": "Предисловие",
+    "displayTitleRu": "Предисловие. Билет в новую жизнь"
   }
 }
