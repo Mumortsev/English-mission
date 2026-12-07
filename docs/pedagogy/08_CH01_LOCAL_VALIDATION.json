@@ -1,0 +1,64 @@
+{
+  "checks": [
+    "2_episode_boundaries",
+    "4_source_situations",
+    "9_grammar_exact",
+    "36_lexical_exact",
+    "5_assessment_anchors_and_phonology",
+    "reference_and_dependencies",
+    "unchanged_turns_and_delivery_ids",
+    "visible_hidden_no_credit",
+    "narrative_synced",
+    "chapter_boundaries",
+    "6_screens_exact",
+    "4_commits_exact",
+    "support_and_exit_guard",
+    "3_profiles_and_channels",
+    "all_states_can_exit",
+    "all_screen_events_covered",
+    "24_profile_audio_mic_routes"
+  ],
+  "screenEvents": 36,
+  "reviewBranches": 4,
+  "reachableStates": 17,
+  "transitionInstances": 96,
+  "routes": 24,
+  "localAccepted": true,
+  "stageAccepted": false,
+  "negative": [
+    {
+      "name": "missing_grammar",
+      "rejectedBy": "9_grammar_exact"
+    },
+    {
+      "name": "premature_credit",
+      "rejectedBy": "visible_hidden_no_credit"
+    },
+    {
+      "name": "wrong_contact",
+      "rejectedBy": "4_commits_exact"
+    },
+    {
+      "name": "wrong_advance",
+      "rejectedBy": "early exit"
+    },
+    {
+      "name": "wrong_exit",
+      "rejectedBy": "support_and_exit_guard"
+    },
+    {
+      "name": "unavailable_commits",
+      "rejectedBy": "support_and_exit_guard"
+    },
+    {
+      "name": "changed_slot",
+      "rejectedBy": "4_source_situations"
+    },
+    {
+      "name": "wrong_review_return",
+      "rejectedBy": "early exit"
+    }
+  ],
+  "baseCommit": "1bc799b7a4303bad87ab7b3d50e55e4fc9082a6d",
+  "scope": "symbolic scenario acceptance; not runtime, audio or learner testing"
+}
