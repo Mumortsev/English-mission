@@ -2464,5 +2464,10 @@
     "numbered": false,
     "labelRu": "Пролог",
     "displayTitleRu": "Пролог. Билет в новую жизнь"
+  },
+  "learningDelivery": {
+    "contract": "08_CH00_CH02_LEARNING_DELIVERY.json",
+    "chapter": "CH00",
+    "rule": "Use before/after slots and existing activity IDs; do not change story transitions or independent credit."
   }
 }

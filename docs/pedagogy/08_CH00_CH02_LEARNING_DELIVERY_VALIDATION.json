@@ -1,0 +1,79 @@
+{
+  "checks": [
+    "42_slots_21_situations",
+    "65_grammar",
+    "182_lexical",
+    "8_original_episodes",
+    "grammar_dependencies_before_intro",
+    "lexical_model_keys_before_grammar",
+    "130_grammar_activities",
+    "850_lexical_base_activities",
+    "266_form_activities",
+    "exact_forms_and_no_automatic",
+    "3_numeric_transfer_holds",
+    "30_existing_reference_rehearsals",
+    "scene_reference_intro_before_action",
+    "separate_rehearsals_after_dependencies",
+    "2_phonology_activities",
+    "3_original_gates",
+    "no_added_or_lost_activity_ids",
+    "all_training_only",
+    "specific_boundary_exceptions",
+    "12_symbolic_delivery_routes"
+  ],
+  "grammar": 65,
+  "lexical": 182,
+  "slots": 42,
+  "grammarActivities": 130,
+  "lexicalBaseActivities": 850,
+  "formActivities": 266,
+  "formHeadword": 182,
+  "formSpecificAnchors": 5,
+  "formConditional": 79,
+  "referenceRehearsals": 30,
+  "phonologyActivities": 2,
+  "activityIds": 1278,
+  "routes": 12,
+  "localIntegrationCoverage": true,
+  "stageAccepted": false,
+  "negative": [
+    {
+      "name": "missing_target",
+      "rejectedBy": "65_grammar"
+    },
+    {
+      "name": "duplicate_lexical",
+      "rejectedBy": "182_lexical"
+    },
+    {
+      "name": "wrong_episode",
+      "rejectedBy": "42_slots_21_situations"
+    },
+    {
+      "name": "early_numeric_practice",
+      "rejectedBy": "3_numeric_transfer_holds"
+    },
+    {
+      "name": "automatic_form",
+      "rejectedBy": "exact_forms_and_no_automatic"
+    },
+    {
+      "name": "premature_form",
+      "rejectedBy": "exact_forms_and_no_automatic"
+    },
+    {
+      "name": "independent_story_credit",
+      "rejectedBy": "30_existing_reference_rehearsals"
+    },
+    {
+      "name": "unapproved_new_activity",
+      "rejectedBy": "850_lexical_base_activities"
+    },
+    {
+      "name": "early_C040",
+      "rejectedBy": "separate_rehearsals_after_dependencies"
+    }
+  ],
+  "baseCommit": "2ca049b5afb4ebac74270f172cbfeb65bbcca130",
+  "scope": "Author scenario scheduling and source identity, not executable game, learning effectiveness, or real learner mastery."
+}

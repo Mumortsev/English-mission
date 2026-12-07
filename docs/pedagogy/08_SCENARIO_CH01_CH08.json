@@ -1061,6 +1061,11 @@
           "next": "CH02",
           "storyCompletionIsMastery": false
         }
+      },
+      "learningDelivery": {
+        "contract": "08_CH00_CH02_LEARNING_DELIVERY.json",
+        "chapter": "CH01",
+        "rule": "Use before/after slots and existing activity IDs; do not change story transitions or independent credit."
       }
     },
     {
@@ -4115,6 +4120,11 @@
           "next": "CH03",
           "storyCompletionIsMastery": false
         }
+      },
+      "learningDelivery": {
+        "contract": "08_CH00_CH02_LEARNING_DELIVERY.json",
+        "chapter": "CH02",
+        "rule": "Use before/after slots and existing activity IDs; do not change story transitions or independent credit."
       }
     },
     {
