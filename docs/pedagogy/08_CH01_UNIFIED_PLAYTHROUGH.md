@@ -35604,3 +35604,928 @@ R02 — поддержанный результат, не отдельный н�
   }
 }
 ```
+
+## Дополнительная словоформа I am — точный источник, отложено до CH02
+
+Единственная дополнительная словоформа среди 36 лексических целей CH01. Не отдельная обязательная цель CH01. В CH01 допускается смысловая альтернатива с правильным именем, без подтверждения целевого сокращения. Самостоятельная проверка полной формы — только по нижней границе и точным зависимостям существующего банка 07_EQUIVALENT_DEPENDENCY_REFERENCE; ниже 12 исходных контрактов для R/L/S/W (по два свежих и одному отложенному). Не переносить в обязательное прохождение CH01, не начислять зачёт автоматически. Исходная условная активность `07/L/L-U05-001/form/I%20am` остаётся в очереди; ранний listed_variant в карте не отменяет более строгую границу CH02 из 07_VARIANT_SCOPE_REVIEW и скомпилированных контрактов.
+
+### LX07-FORM-L-U05-001-I am-R-1
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-R-1",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "R",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-1:I am",
+  "factKey": "RLEX-L-U05-001-1:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-1",
+  "sourceFactId": "RLEX-L-U05-001-1",
+  "sourceCue": "Герой по имени Leo знакомится с соседом",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Меня зовут Alex",
+        "id": "option-1"
+      },
+      {
+        "item": "Меня зовут Mia",
+        "id": "option-2"
+      },
+      {
+        "item": "Его зовут Alex",
+        "id": "option-3"
+      },
+      {
+        "item": "Её зовут Alex",
+        "id": "option-4"
+      }
+    ],
+    "reading": "I am Alex"
+  },
+  "evaluator": {
+    "expected": "I am Alex",
+    "accepted": [
+      "I am Alex"
+    ],
+    "meaningAlternatives": [
+      "I'm Alex"
+    ],
+    "wrong": [
+      "I am Mia"
+    ],
+    "choiceId": "option-1",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-R-1:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-R-2
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-R-2",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "R",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-2:I am",
+  "factKey": "RLEX-L-U05-001-2:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-2",
+  "sourceFactId": "RLEX-L-U05-001-2",
+  "sourceCue": "Герой по имени Nina представляется в клубе",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Меня зовут Ben",
+        "id": "option-1"
+      },
+      {
+        "item": "Его зовут Mia",
+        "id": "option-2"
+      },
+      {
+        "item": "Её зовут Mia",
+        "id": "option-3"
+      },
+      {
+        "item": "Меня зовут Mia",
+        "id": "option-4"
+      }
+    ],
+    "reading": "I am Mia"
+  },
+  "evaluator": {
+    "expected": "I am Mia",
+    "accepted": [
+      "I am Mia"
+    ],
+    "meaningAlternatives": [
+      "I'm Mia"
+    ],
+    "wrong": [
+      "I am Ben"
+    ],
+    "choiceId": "option-4",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-R-2:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-R-3
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-R-3",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "R",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "review",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-3:I am",
+  "factKey": "RLEX-L-U05-001-3:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-3",
+  "sourceFactId": "RLEX-L-U05-001-3",
+  "sourceCue": "Герой по имени Milo представляется на встрече",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Его зовут Ben",
+        "id": "option-1"
+      },
+      {
+        "item": "Её зовут Ben",
+        "id": "option-2"
+      },
+      {
+        "item": "Меня зовут Ben",
+        "id": "option-3"
+      },
+      {
+        "item": "Меня зовут Alex",
+        "id": "option-4"
+      }
+    ],
+    "reading": "I am Ben"
+  },
+  "evaluator": {
+    "expected": "I am Ben",
+    "accepted": [
+      "I am Ben"
+    ],
+    "meaningAlternatives": [
+      "I'm Ben"
+    ],
+    "wrong": [
+      "I am Alex"
+    ],
+    "choiceId": "option-3",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-R-3:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-L-1
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-L-1",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "L",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-1:I am",
+  "factKey": "RLEX-L-U05-001-1:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-1",
+  "sourceFactId": "RLEX-L-U05-001-1",
+  "sourceCue": "Герой по имени Leo знакомится с соседом",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Меня зовут Mia",
+        "id": "option-1"
+      },
+      {
+        "item": "Его зовут Alex",
+        "id": "option-2"
+      },
+      {
+        "item": "Её зовут Alex",
+        "id": "option-3"
+      },
+      {
+        "item": "Меня зовут Alex",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "I am Alex",
+    "accepted": [
+      "I am Alex"
+    ],
+    "meaningAlternatives": [
+      "I'm Alex"
+    ],
+    "wrong": [
+      "I am Mia"
+    ],
+    "choiceId": "option-4",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "I am Alex",
+    "stimulusId": "LX07-FORM-L-U05-001-I am-L-1:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-L-2
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-L-2",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "L",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-2:I am",
+  "factKey": "RLEX-L-U05-001-2:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-2",
+  "sourceFactId": "RLEX-L-U05-001-2",
+  "sourceCue": "Герой по имени Nina представляется в клубе",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Его зовут Mia",
+        "id": "option-1"
+      },
+      {
+        "item": "Её зовут Mia",
+        "id": "option-2"
+      },
+      {
+        "item": "Меня зовут Mia",
+        "id": "option-3"
+      },
+      {
+        "item": "Меня зовут Ben",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "I am Mia",
+    "accepted": [
+      "I am Mia"
+    ],
+    "meaningAlternatives": [
+      "I'm Mia"
+    ],
+    "wrong": [
+      "I am Ben"
+    ],
+    "choiceId": "option-3",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "I am Mia",
+    "stimulusId": "LX07-FORM-L-U05-001-I am-L-2:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-L-3
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-L-3",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "L",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "review",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-3:I am",
+  "factKey": "RLEX-L-U05-001-3:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-3",
+  "sourceFactId": "RLEX-L-U05-001-3",
+  "sourceCue": "Герой по имени Milo представляется на встрече",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Новое знакомство.",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "Её зовут Ben",
+        "id": "option-1"
+      },
+      {
+        "item": "Меня зовут Ben",
+        "id": "option-2"
+      },
+      {
+        "item": "Меня зовут Alex",
+        "id": "option-3"
+      },
+      {
+        "item": "Его зовут Ben",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "I am Ben",
+    "accepted": [
+      "I am Ben"
+    ],
+    "meaningAlternatives": [
+      "I'm Ben"
+    ],
+    "wrong": [
+      "I am Alex"
+    ],
+    "choiceId": "option-2",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "I am Ben",
+    "stimulusId": "LX07-FORM-L-U05-001-I am-L-3:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-S-1
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-S-1",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "S",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "S"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "S",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-1:I am",
+  "factKey": "RLEX-L-U05-001-1:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-1",
+  "sourceFactId": "RLEX-L-U05-001-1",
+  "sourceCue": "Герой по имени Leo знакомится с соседом",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Alex"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Alex",
+    "accepted": [
+      "I am Alex"
+    ],
+    "meaningAlternatives": [
+      "I'm Alex"
+    ],
+    "wrong": [
+      "I am Mia"
+    ],
+    "choiceId": "option-1",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-S-1:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-S-2
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-S-2",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "S",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "S"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "S",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-2:I am",
+  "factKey": "RLEX-L-U05-001-2:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-2",
+  "sourceFactId": "RLEX-L-U05-001-2",
+  "sourceCue": "Герой по имени Nina представляется в клубе",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Mia"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Mia",
+    "accepted": [
+      "I am Mia"
+    ],
+    "meaningAlternatives": [
+      "I'm Mia"
+    ],
+    "wrong": [
+      "I am Ben"
+    ],
+    "choiceId": "option-4",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-S-2:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-S-3
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-S-3",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "S",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "review",
+  "channels": [
+    "S"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "S",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-3:I am",
+  "factKey": "RLEX-L-U05-001-3:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-3",
+  "sourceFactId": "RLEX-L-U05-001-3",
+  "sourceCue": "Герой по имени Milo представляется на встрече",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Ben"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Ben",
+    "accepted": [
+      "I am Ben"
+    ],
+    "meaningAlternatives": [
+      "I'm Ben"
+    ],
+    "wrong": [
+      "I am Alex"
+    ],
+    "choiceId": "option-3",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-S-3:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-W-1
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-W-1",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "W",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "W"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "W",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-1:I am",
+  "factKey": "RLEX-L-U05-001-1:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-1",
+  "sourceFactId": "RLEX-L-U05-001-1",
+  "sourceCue": "Герой по имени Leo знакомится с соседом",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Alex"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Alex",
+    "accepted": [
+      "I am Alex"
+    ],
+    "meaningAlternatives": [
+      "I'm Alex"
+    ],
+    "wrong": [
+      "I am Mia"
+    ],
+    "choiceId": "option-1",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "authored_text",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-W-1:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-W-2
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-W-2",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "W",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "independent",
+  "channels": [
+    "W"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "W",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-2:I am",
+  "factKey": "RLEX-L-U05-001-2:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-2",
+  "sourceFactId": "RLEX-L-U05-001-2",
+  "sourceCue": "Герой по имени Nina представляется в клубе",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Mia"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Mia",
+    "accepted": [
+      "I am Mia"
+    ],
+    "meaningAlternatives": [
+      "I'm Mia"
+    ],
+    "wrong": [
+      "I am Ben"
+    ],
+    "choiceId": "option-4",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "authored_text",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-W-2:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
+
+### LX07-FORM-L-U05-001-I am-W-3
+
+```json
+{
+  "id": "LX07-FORM-L-U05-001-I am-W-3",
+  "target": {
+    "id": "L-U05-001",
+    "modality": "W",
+    "form": "I am"
+  },
+  "band": "A1",
+  "scope": "core",
+  "chapter": 2,
+  "phase": "review",
+  "channels": [
+    "W"
+  ],
+  "dependencies": [
+    {
+      "id": "G03.am",
+      "modality": "W",
+      "prerequisites": {
+        "G01.subject": {
+          "id": "G01.subject",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-R-3:I am",
+  "factKey": "RLEX-L-U05-001-3:I am",
+  "sourceContextId": "CTX-LX07-L-U05-001-R-3",
+  "sourceFactId": "RLEX-L-U05-001-3",
+  "sourceCue": "Герой по имени Milo представляется на встрече",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "G03.am",
+  "formRole": "full_contraction_equivalent",
+  "visible": {
+    "scene": "Сообщение об обслуживании",
+    "role": "Передай факт без английского образца.",
+    "prompt": "Представься, используя полную форму.",
+    "card": {
+      "item": "Меня зовут Ben"
+    }
+  },
+  "evaluator": {
+    "expected": "I am Ben",
+    "accepted": [
+      "I am Ben"
+    ],
+    "meaningAlternatives": [
+      "I'm Ben"
+    ],
+    "wrong": [
+      "I am Alex"
+    ],
+    "choiceId": "option-3",
+    "form": "I am",
+    "meaning": "полная связка первого лица"
+  },
+  "delivery": {
+    "mode": "authored_text",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-U05-001-I am-W-3:stimulus"
+  },
+  "checkpoint": "CH02-E4"
+}
+```
