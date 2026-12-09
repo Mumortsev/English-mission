@@ -789,3 +789,33134 @@
 ## Повторная сверка 09.12.2026
 
 Сверены исходные документы 07, расписание 08 и единая постановка. 9/9 грамматических целей, 36/36 лексических целей, 8/8 слотов, 238/238 уникальных ID активностей, отсутствующих или дополнительных ID — 0. Проверены зависимости введения грамматики и словарных моделей в порядке слотов относительно CH00; конфликтов — 0. Входные состояния CH01 присутствуют в сохранении CH00. Навигационная приёмка выше — ранее зафиксированный результат, не новый запуск Node/CI. Все учебные стимулы и ответы сохранены из единой постановки; точные reference-контракты 06/07 остаются нормативными. Не подтверждает освоение учащимися, работу приложения или закрытие этапа 08.
+
+## Самостоятельные задания: точный авторский банк 07 для целей CH01
+
+09.12.2026. Скомпилировано из исходных makeChapter00Bank и makeGrammarReference, без добавления задач. 456 кейсов, 152 групп по цели/форме/каналу. Это каталог адаптивного выбора 06, не обязательная линейная серия. Показывать только visible, звук передавать из delivery в доверенный проигрыватель, не выводить английский транскрипт в L; evaluator скрыт. При неизвестной цели сначала обучение. При альтернативной формулировке отделять смысл от точной формы; при техническом сбое не выставлять ошибку знания. Отложенная проба не раньше исходного интервала 06. Если глава допуска позже CH01, оставить в очереди до её наступления. Не засчитывать сюжетные 702/308/7/14 как независимые наблюдения. Приоритет имеют исходные контракты 06/07.
+
+### LX07-L-P09-003-R-1
+
+Цель: L-P09-003; канал R; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Извинение за ошибку"
+    },
+    {
+      "id": "opt2",
+      "label": "Просьба повторить"
+    },
+    {
+      "id": "opt3",
+      "label": "Приветствие"
+    }
+  ],
+  "englishStimulus": "Sorry."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-R-1:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-R-1",
+  "factKey": "RLEX-L-P09-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-R-2
+
+Цель: L-P09-003; канал R; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостинице",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Извинение за ошибку"
+    },
+    {
+      "id": "opt1",
+      "label": "Просьба повторить"
+    },
+    {
+      "id": "opt2",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt3",
+      "label": "Благодарность"
+    }
+  ],
+  "englishStimulus": "Sorry."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-R-2:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-R-2",
+  "factKey": "RLEX-L-P09-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-R-3
+
+Цель: L-P09-003; канал R; форма sorry; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Просьба повторить"
+    },
+    {
+      "id": "opt1",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt2",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Извинение за ошибку"
+    }
+  ],
+  "englishStimulus": "Sorry."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-R-3:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-R-3",
+  "factKey": "RLEX-L-P09-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-L-1
+
+Цель: L-P09-003; канал L; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Извинение за ошибку"
+    },
+    {
+      "id": "opt1",
+      "label": "Просьба повторить"
+    },
+    {
+      "id": "opt2",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt3",
+      "label": "Благодарность"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "Sorry.",
+  "stimulusId": "LX07-L-P09-003-L-1:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-L-1",
+  "factKey": "RLEX-L-P09-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-L-2
+
+Цель: L-P09-003; канал L; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостинице",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Просьба повторить"
+    },
+    {
+      "id": "opt1",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt2",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Извинение за ошибку"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "Sorry.",
+  "stimulusId": "LX07-L-P09-003-L-2:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-L-2",
+  "factKey": "RLEX-L-P09-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-L-3
+
+Цель: L-P09-003; канал L; форма sorry; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt1",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Извинение за ошибку"
+    },
+    {
+      "id": "opt3",
+      "label": "Просьба повторить"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "Sorry.",
+  "stimulusId": "LX07-L-P09-003-L-3:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-L-3",
+  "factKey": "RLEX-L-P09-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-S-1
+
+Цель: L-P09-003; канал S; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Случайно наступил на ногу: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-S-1:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-S-1",
+  "factKey": "RLEX-L-P09-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-S-2
+
+Цель: L-P09-003; канал S; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостинице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Перепутал чужую сумку: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-S-2:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-S-2",
+  "factKey": "RLEX-L-P09-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-S-3
+
+Цель: L-P09-003; канал S; форма sorry; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "По ошибке перебил собеседника: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-S-3:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-S-3",
+  "factKey": "RLEX-L-P09-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-W-1
+
+Цель: L-P09-003; канал W; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Случайно наступил на ногу: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-W-1:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-W-1",
+  "factKey": "RLEX-L-P09-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-W-2
+
+Цель: L-P09-003; канал W; форма sorry; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостинице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Перепутал чужую сумку: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-W-2:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-W-2",
+  "factKey": "RLEX-L-P09-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-003-W-3
+
+Цель: L-P09-003; канал W; форма sorry; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "По ошибке перебил собеседника: извинись."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-003-W-3:stimulus",
+  "prosody": "falling",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Извинение за ошибку",
+  "exactForm": "Sorry.",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "Sorry."
+  ],
+  "alternatives": [
+    "I'm sorry",
+    "I am sorry"
+  ],
+  "scope": "lexical_identity_not_sentence_competence",
+  "speechAct": "apology",
+  "prosody": "falling"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-003-W-3",
+  "factKey": "RLEX-L-P09-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-R-1
+
+Цель: L-P09-004; канал R; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в приёмной",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Прощание в конце встречи"
+    },
+    {
+      "id": "opt1",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt2",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Извинение"
+    }
+  ],
+  "englishStimulus": "goodbye"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-R-1",
+  "factKey": "RLEX-L-P09-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-R-2
+
+Цель: L-P09-004; канал R; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в офисе",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt1",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Извинение"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание в конце встречи"
+    }
+  ],
+  "englishStimulus": "goodbye"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-R-2",
+  "factKey": "RLEX-L-P09-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-R-3
+
+Цель: L-P09-004; канал R; форма goodbye; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на стойке",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Извинение"
+    },
+    {
+      "id": "opt2",
+      "label": "Прощание в конце встречи"
+    },
+    {
+      "id": "opt3",
+      "label": "Приветствие"
+    }
+  ],
+  "englishStimulus": "goodbye"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-R-3",
+  "factKey": "RLEX-L-P09-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-L-1
+
+Цель: L-P09-004; канал L; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в приёмной",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt1",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Извинение"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание в конце встречи"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "goodbye",
+  "stimulusId": "LX07-L-P09-004-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-L-1",
+  "factKey": "RLEX-L-P09-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-L-2
+
+Цель: L-P09-004; канал L; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в офисе",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Извинение"
+    },
+    {
+      "id": "opt2",
+      "label": "Прощание в конце встречи"
+    },
+    {
+      "id": "opt3",
+      "label": "Приветствие"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "goodbye",
+  "stimulusId": "LX07-L-P09-004-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-L-2",
+  "factKey": "RLEX-L-P09-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-L-3
+
+Цель: L-P09-004; канал L; форма goodbye; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на стойке",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Извинение"
+    },
+    {
+      "id": "opt1",
+      "label": "Прощание в конце встречи"
+    },
+    {
+      "id": "opt2",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt3",
+      "label": "Благодарность"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "goodbye",
+  "stimulusId": "LX07-L-P09-004-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-L-3",
+  "factKey": "RLEX-L-P09-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-S-1
+
+Цель: L-P09-004; канал S; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в приёмной",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Заверши встречу в приёмной прощанием."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-S-1",
+  "factKey": "RLEX-L-P09-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-S-2
+
+Цель: L-P09-004; канал S; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в офисе",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Попрощайся с сотрудником после встречи."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-S-2",
+  "factKey": "RLEX-L-P09-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-S-3
+
+Цель: L-P09-004; канал S; форма goodbye; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на стойке",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Попрощайся с администратором после оформления."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-S-3",
+  "factKey": "RLEX-L-P09-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-W-1
+
+Цель: L-P09-004; канал W; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в приёмной",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Заверши встречу в приёмной прощанием."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-W-1",
+  "factKey": "RLEX-L-P09-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-W-2
+
+Цель: L-P09-004; канал W; форма goodbye; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в офисе",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Попрощайся с сотрудником после встречи."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-W-2",
+  "factKey": "RLEX-L-P09-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-004-W-3
+
+Цель: L-P09-004; канал W; форма goodbye; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на стойке",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Попрощайся с администратором после оформления."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-004-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Прощание в конце встречи",
+  "exactForm": "goodbye",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "goodbye"
+  ],
+  "alternatives": [
+    "bye",
+    "see you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-004-W-3",
+  "factKey": "RLEX-L-P09-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-R-1
+
+Цель: L-P09-005; канал R; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt2",
+      "label": "Согласие"
+    },
+    {
+      "id": "opt3",
+      "label": "Вежливое привлечение внимания"
+    }
+  ],
+  "englishStimulus": "excuse me"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-R-1",
+  "factKey": "RLEX-L-P09-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-R-2
+
+Цель: L-P09-005; канал R; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у стойки",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt1",
+      "label": "Согласие"
+    },
+    {
+      "id": "opt2",
+      "label": "Вежливое привлечение внимания"
+    },
+    {
+      "id": "opt3",
+      "label": "Благодарность"
+    }
+  ],
+  "englishStimulus": "excuse me"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-R-2",
+  "factKey": "RLEX-L-P09-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-R-3
+
+Цель: L-P09-005; канал R; форма excuse me; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Согласие"
+    },
+    {
+      "id": "opt1",
+      "label": "Вежливое привлечение внимания"
+    },
+    {
+      "id": "opt2",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание"
+    }
+  ],
+  "englishStimulus": "excuse me"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-R-3",
+  "factKey": "RLEX-L-P09-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-L-1
+
+Цель: L-P09-005; канал L; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt1",
+      "label": "Согласие"
+    },
+    {
+      "id": "opt2",
+      "label": "Вежливое привлечение внимания"
+    },
+    {
+      "id": "opt3",
+      "label": "Благодарность"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "excuse me",
+  "stimulusId": "LX07-L-P09-005-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-L-1",
+  "factKey": "RLEX-L-P09-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-L-2
+
+Цель: L-P09-005; канал L; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у стойки",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Согласие"
+    },
+    {
+      "id": "opt1",
+      "label": "Вежливое привлечение внимания"
+    },
+    {
+      "id": "opt2",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "excuse me",
+  "stimulusId": "LX07-L-P09-005-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-L-2",
+  "factKey": "RLEX-L-P09-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-L-3
+
+Цель: L-P09-005; канал L; форма excuse me; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Вежливое привлечение внимания"
+    },
+    {
+      "id": "opt1",
+      "label": "Благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt3",
+      "label": "Согласие"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "excuse me",
+  "stimulusId": "LX07-L-P09-005-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-L-3",
+  "factKey": "RLEX-L-P09-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-S-1
+
+Цель: L-P09-005; канал S; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Привлеки внимание прохожего перед вопросом."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-S-1",
+  "factKey": "RLEX-L-P09-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-S-2
+
+Цель: L-P09-005; канал S; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у стойки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Вежливо обратись к занятому сотруднику."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-S-2",
+  "factKey": "RLEX-L-P09-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-S-3
+
+Цель: L-P09-005; канал S; форма excuse me; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Вежливо прерви разговор перед вопросом."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-S-3",
+  "factKey": "RLEX-L-P09-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-W-1
+
+Цель: L-P09-005; канал W; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Привлеки внимание прохожего перед вопросом."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-W-1",
+  "factKey": "RLEX-L-P09-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-W-2
+
+Цель: L-P09-005; канал W; форма excuse me; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у стойки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Вежливо обратись к занятому сотруднику."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-W-2",
+  "factKey": "RLEX-L-P09-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-005-W-3
+
+Цель: L-P09-005; канал W; форма excuse me; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в разговоре",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Вежливо прерви разговор перед вопросом."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-005-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Вежливое привлечение внимания",
+  "exactForm": "excuse me",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "excuse me"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-005-W-3",
+  "factKey": "RLEX-L-P09-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-R-1
+
+Цель: L-P09-006; канал R; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у остановки",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt1",
+      "label": "Переспрос"
+    },
+    {
+      "id": "opt2",
+      "label": "Неформальная благодарность"
+    },
+    {
+      "id": "opt3",
+      "label": "Приветствие"
+    }
+  ],
+  "englishStimulus": "thanks"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-R-1",
+  "factKey": "RLEX-L-P09-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-R-2
+
+Цель: L-P09-006; канал R; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостях",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Переспрос"
+    },
+    {
+      "id": "opt1",
+      "label": "Неформальная благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание"
+    }
+  ],
+  "englishStimulus": "thanks"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-R-2",
+  "factKey": "RLEX-L-P09-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-R-3
+
+Цель: L-P09-006; канал R; форма thanks; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Неформальная благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt2",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt3",
+      "label": "Переспрос"
+    }
+  ],
+  "englishStimulus": "thanks"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-R-3",
+  "factKey": "RLEX-L-P09-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-L-1
+
+Цель: L-P09-006; канал L; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у остановки",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Переспрос"
+    },
+    {
+      "id": "opt1",
+      "label": "Неформальная благодарность"
+    },
+    {
+      "id": "opt2",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt3",
+      "label": "Прощание"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thanks",
+  "stimulusId": "LX07-L-P09-006-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-L-1",
+  "factKey": "RLEX-L-P09-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-L-2
+
+Цель: L-P09-006; канал L; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостях",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Неформальная благодарность"
+    },
+    {
+      "id": "opt1",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt2",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt3",
+      "label": "Переспрос"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thanks",
+  "stimulusId": "LX07-L-P09-006-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-L-2",
+  "factKey": "RLEX-L-P09-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-L-3
+
+Цель: L-P09-006; канал L; форма thanks; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Приветствие"
+    },
+    {
+      "id": "opt1",
+      "label": "Прощание"
+    },
+    {
+      "id": "opt2",
+      "label": "Переспрос"
+    },
+    {
+      "id": "opt3",
+      "label": "Неформальная благодарность"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thanks",
+  "stimulusId": "LX07-L-P09-006-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-L-3",
+  "factKey": "RLEX-L-P09-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-S-1
+
+Цель: L-P09-006; канал S; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у остановки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Друг одолжил зарядку: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-S-1",
+  "factKey": "RLEX-L-P09-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-S-2
+
+Цель: L-P09-006; канал S; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостях",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Сосед принёс забытый шарф: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-S-2",
+  "factKey": "RLEX-L-P09-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-S-3
+
+Цель: L-P09-006; канал S; форма thanks; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Приятель подсказал номер автобуса: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-S-3",
+  "factKey": "RLEX-L-P09-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-W-1
+
+Цель: L-P09-006; канал W; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика у остановки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Друг одолжил зарядку: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-W-1",
+  "factKey": "RLEX-L-P09-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-W-2
+
+Цель: L-P09-006; канал W; форма thanks; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика в гостях",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Сосед принёс забытый шарф: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-W-2",
+  "factKey": "RLEX-L-P09-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P09-006-W-3
+
+Цель: L-P09-006; канал W; форма thanks; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Реплика на улице",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Приятель подсказал номер автобуса: неформально поблагодари."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P09-006-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Неформальная благодарность",
+  "exactForm": "thanks",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thanks"
+  ],
+  "alternatives": [
+    "thank you"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P09-006-W-3",
+  "factKey": "RLEX-L-P09-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-R-1
+
+Цель: L-P10-001; канал R; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "0"
+    }
+  ],
+  "englishStimulus": "zero"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-R-1",
+  "factKey": "RLEX-L-P10-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-R-2
+
+Цель: L-P10-001; канал R; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ],
+  "englishStimulus": "zero"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-R-2",
+  "factKey": "RLEX-L-P10-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-R-3
+
+Цель: L-P10-001; канал R; форма zero; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "7"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ],
+  "englishStimulus": "zero"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-R-3",
+  "factKey": "RLEX-L-P10-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-L-1
+
+Цель: L-P10-001; канал L; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "1"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "zero",
+  "stimulusId": "LX07-L-P10-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-L-1",
+  "factKey": "RLEX-L-P10-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-L-2
+
+Цель: L-P10-001; канал L; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "zero",
+  "stimulusId": "LX07-L-P10-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-L-2",
+  "factKey": "RLEX-L-P10-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-L-3
+
+Цель: L-P10-001; канал L; форма zero; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "0"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "6"
+    },
+    {
+      "id": "opt3",
+      "label": "7"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "zero",
+  "stimulusId": "LX07-L-P10-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-L-3",
+  "factKey": "RLEX-L-P10-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-S-1
+
+Цель: L-P10-001; канал S; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-S-1",
+  "factKey": "RLEX-L-P10-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-S-2
+
+Цель: L-P10-001; канал S; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-S-2",
+  "factKey": "RLEX-L-P10-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-S-3
+
+Цель: L-P10-001; канал S; форма zero; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-S-3",
+  "factKey": "RLEX-L-P10-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-W-1
+
+Цель: L-P10-001; канал W; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-W-1",
+  "factKey": "RLEX-L-P10-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-W-2
+
+Цель: L-P10-001; канал W; форма zero; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-W-2",
+  "factKey": "RLEX-L-P10-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-001-W-3
+
+Цель: L-P10-001; канал W; форма zero; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 0"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-001-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "0",
+  "exactForm": "zero",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "zero"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-001-W-3",
+  "factKey": "RLEX-L-P10-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-R-1
+
+Цель: L-P10-002; канал R; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "1"
+    },
+    {
+      "id": "opt3",
+      "label": "0"
+    }
+  ],
+  "englishStimulus": "one"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-R-1",
+  "factKey": "RLEX-L-P10-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-R-2
+
+Цель: L-P10-002; канал R; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ],
+  "englishStimulus": "one"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-R-2",
+  "factKey": "RLEX-L-P10-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-R-3
+
+Цель: L-P10-002; канал R; форма one; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "6"
+    },
+    {
+      "id": "opt3",
+      "label": "7"
+    }
+  ],
+  "englishStimulus": "one"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-R-3",
+  "factKey": "RLEX-L-P10-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-L-1
+
+Цель: L-P10-002; канал L; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "one",
+  "stimulusId": "LX07-L-P10-002-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-L-1",
+  "factKey": "RLEX-L-P10-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-L-2
+
+Цель: L-P10-002; канал L; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "one",
+  "stimulusId": "LX07-L-P10-002-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-L-2",
+  "factKey": "RLEX-L-P10-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-L-3
+
+Цель: L-P10-002; канал L; форма one; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "6"
+    },
+    {
+      "id": "opt2",
+      "label": "7"
+    },
+    {
+      "id": "opt3",
+      "label": "1"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "one",
+  "stimulusId": "LX07-L-P10-002-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-L-3",
+  "factKey": "RLEX-L-P10-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-S-1
+
+Цель: L-P10-002; канал S; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-S-1",
+  "factKey": "RLEX-L-P10-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-S-2
+
+Цель: L-P10-002; канал S; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-S-2",
+  "factKey": "RLEX-L-P10-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-S-3
+
+Цель: L-P10-002; канал S; форма one; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-S-3",
+  "factKey": "RLEX-L-P10-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-W-1
+
+Цель: L-P10-002; канал W; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-W-1",
+  "factKey": "RLEX-L-P10-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-W-2
+
+Цель: L-P10-002; канал W; форма one; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-W-2",
+  "factKey": "RLEX-L-P10-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-002-W-3
+
+Цель: L-P10-002; канал W; форма one; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 1"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-002-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "1",
+  "exactForm": "one",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "one"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-002-W-3",
+  "factKey": "RLEX-L-P10-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-R-1
+
+Цель: L-P10-003; канал R; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "1"
+    }
+  ],
+  "englishStimulus": "two"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-R-1",
+  "factKey": "RLEX-L-P10-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-R-2
+
+Цель: L-P10-003; канал R; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ],
+  "englishStimulus": "two"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-R-2",
+  "factKey": "RLEX-L-P10-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-R-3
+
+Цель: L-P10-003; канал R; форма two; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "6"
+    },
+    {
+      "id": "opt2",
+      "label": "7"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ],
+  "englishStimulus": "two"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-R-3",
+  "factKey": "RLEX-L-P10-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-L-1
+
+Цель: L-P10-003; канал L; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "1"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "two",
+  "stimulusId": "LX07-L-P10-003-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-L-1",
+  "factKey": "RLEX-L-P10-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-L-2
+
+Цель: L-P10-003; канал L; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "two",
+  "stimulusId": "LX07-L-P10-003-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-L-2",
+  "factKey": "RLEX-L-P10-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-L-3
+
+Цель: L-P10-003; канал L; форма two; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "7"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "two",
+  "stimulusId": "LX07-L-P10-003-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-L-3",
+  "factKey": "RLEX-L-P10-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-S-1
+
+Цель: L-P10-003; канал S; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-S-1",
+  "factKey": "RLEX-L-P10-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-S-2
+
+Цель: L-P10-003; канал S; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-S-2",
+  "factKey": "RLEX-L-P10-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-S-3
+
+Цель: L-P10-003; канал S; форма two; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-S-3",
+  "factKey": "RLEX-L-P10-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-W-1
+
+Цель: L-P10-003; канал W; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-W-1",
+  "factKey": "RLEX-L-P10-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-W-2
+
+Цель: L-P10-003; канал W; форма two; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-W-2",
+  "factKey": "RLEX-L-P10-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-003-W-3
+
+Цель: L-P10-003; канал W; форма two; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 2"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-003-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2",
+  "exactForm": "two",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-003-W-3",
+  "factKey": "RLEX-L-P10-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-R-1
+
+Цель: L-P10-004; канал R; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "1"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ],
+  "englishStimulus": "three"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-R-1",
+  "factKey": "RLEX-L-P10-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-R-2
+
+Цель: L-P10-004; канал R; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ],
+  "englishStimulus": "three"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-R-2",
+  "factKey": "RLEX-L-P10-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-R-3
+
+Цель: L-P10-004; канал R; форма three; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "7"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ],
+  "englishStimulus": "three"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-R-3",
+  "factKey": "RLEX-L-P10-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-L-1
+
+Цель: L-P10-004; канал L; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "0"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "three",
+  "stimulusId": "LX07-L-P10-004-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-L-1",
+  "factKey": "RLEX-L-P10-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-L-2
+
+Цель: L-P10-004; канал L; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "three",
+  "stimulusId": "LX07-L-P10-004-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-L-2",
+  "factKey": "RLEX-L-P10-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-L-3
+
+Цель: L-P10-004; канал L; форма three; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "7"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "three",
+  "stimulusId": "LX07-L-P10-004-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-L-3",
+  "factKey": "RLEX-L-P10-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-S-1
+
+Цель: L-P10-004; канал S; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-S-1",
+  "factKey": "RLEX-L-P10-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-S-2
+
+Цель: L-P10-004; канал S; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-S-2",
+  "factKey": "RLEX-L-P10-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-S-3
+
+Цель: L-P10-004; канал S; форма three; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-S-3",
+  "factKey": "RLEX-L-P10-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-W-1
+
+Цель: L-P10-004; канал W; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-W-1",
+  "factKey": "RLEX-L-P10-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-W-2
+
+Цель: L-P10-004; канал W; форма three; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-W-2",
+  "factKey": "RLEX-L-P10-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-004-W-3
+
+Цель: L-P10-004; канал W; форма three; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 3"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-004-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3",
+  "exactForm": "three",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-004-W-3",
+  "factKey": "RLEX-L-P10-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-R-1
+
+Цель: L-P10-005; канал R; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "0"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ],
+  "englishStimulus": "four"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-R-1",
+  "factKey": "RLEX-L-P10-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-R-2
+
+Цель: L-P10-005; канал R; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ],
+  "englishStimulus": "four"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-R-2",
+  "factKey": "RLEX-L-P10-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-R-3
+
+Цель: L-P10-005; канал R; форма four; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "7"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ],
+  "englishStimulus": "four"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-R-3",
+  "factKey": "RLEX-L-P10-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-L-1
+
+Цель: L-P10-005; канал L; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "0"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "four",
+  "stimulusId": "LX07-L-P10-005-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-L-1",
+  "factKey": "RLEX-L-P10-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-L-2
+
+Цель: L-P10-005; канал L; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "four",
+  "stimulusId": "LX07-L-P10-005-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-L-2",
+  "factKey": "RLEX-L-P10-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-L-3
+
+Цель: L-P10-005; канал L; форма four; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "6"
+    },
+    {
+      "id": "opt3",
+      "label": "7"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "four",
+  "stimulusId": "LX07-L-P10-005-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-L-3",
+  "factKey": "RLEX-L-P10-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-S-1
+
+Цель: L-P10-005; канал S; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-S-1",
+  "factKey": "RLEX-L-P10-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-S-2
+
+Цель: L-P10-005; канал S; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-S-2",
+  "factKey": "RLEX-L-P10-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-S-3
+
+Цель: L-P10-005; канал S; форма four; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-S-3",
+  "factKey": "RLEX-L-P10-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-W-1
+
+Цель: L-P10-005; канал W; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-W-1",
+  "factKey": "RLEX-L-P10-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-W-2
+
+Цель: L-P10-005; канал W; форма four; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-W-2",
+  "factKey": "RLEX-L-P10-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-005-W-3
+
+Цель: L-P10-005; канал W; форма four; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 4"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-005-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4",
+  "exactForm": "four",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-005-W-3",
+  "factKey": "RLEX-L-P10-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-R-1
+
+Цель: L-P10-006; канал R; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "0"
+    }
+  ],
+  "englishStimulus": "five"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-R-1",
+  "factKey": "RLEX-L-P10-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-R-2
+
+Цель: L-P10-006; канал R; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ],
+  "englishStimulus": "five"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-R-2",
+  "factKey": "RLEX-L-P10-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-R-3
+
+Цель: L-P10-006; канал R; форма five; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "6"
+    },
+    {
+      "id": "opt3",
+      "label": "7"
+    }
+  ],
+  "englishStimulus": "five"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-R-3",
+  "factKey": "RLEX-L-P10-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-L-1
+
+Цель: L-P10-006; канал L; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "1"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "five",
+  "stimulusId": "LX07-L-P10-006-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-L-1",
+  "factKey": "RLEX-L-P10-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-L-2
+
+Цель: L-P10-006; канал L; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "five",
+  "stimulusId": "LX07-L-P10-006-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-L-2",
+  "factKey": "RLEX-L-P10-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-L-3
+
+Цель: L-P10-006; канал L; форма five; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "6"
+    },
+    {
+      "id": "opt2",
+      "label": "7"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "five",
+  "stimulusId": "LX07-L-P10-006-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-L-3",
+  "factKey": "RLEX-L-P10-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-S-1
+
+Цель: L-P10-006; канал S; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-S-1",
+  "factKey": "RLEX-L-P10-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-S-2
+
+Цель: L-P10-006; канал S; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-S-2",
+  "factKey": "RLEX-L-P10-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-S-3
+
+Цель: L-P10-006; канал S; форма five; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-S-3",
+  "factKey": "RLEX-L-P10-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-W-1
+
+Цель: L-P10-006; канал W; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-W-1",
+  "factKey": "RLEX-L-P10-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-W-2
+
+Цель: L-P10-006; канал W; форма five; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-W-2",
+  "factKey": "RLEX-L-P10-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-006-W-3
+
+Цель: L-P10-006; канал W; форма five; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 5"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-006-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "5",
+  "exactForm": "five",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "five"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-006-W-3",
+  "factKey": "RLEX-L-P10-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-R-1
+
+Цель: L-P10-007; канал R; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "6"
+    },
+    {
+      "id": "opt2",
+      "label": "0"
+    },
+    {
+      "id": "opt3",
+      "label": "1"
+    }
+  ],
+  "englishStimulus": "six"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-R-1",
+  "factKey": "RLEX-L-P10-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-R-2
+
+Цель: L-P10-007; канал R; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "3"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ],
+  "englishStimulus": "six"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-R-2",
+  "factKey": "RLEX-L-P10-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-R-3
+
+Цель: L-P10-007; канал R; форма six; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "5"
+    },
+    {
+      "id": "opt2",
+      "label": "7"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ],
+  "englishStimulus": "six"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-R-3",
+  "factKey": "RLEX-L-P10-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-L-1
+
+Цель: L-P10-007; канал L; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "1"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "six",
+  "stimulusId": "LX07-L-P10-007-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-L-1",
+  "factKey": "RLEX-L-P10-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-L-2
+
+Цель: L-P10-007; канал L; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "six",
+  "stimulusId": "LX07-L-P10-007-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-L-2",
+  "factKey": "RLEX-L-P10-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-L-3
+
+Цель: L-P10-007; канал L; форма six; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "7"
+    },
+    {
+      "id": "opt2",
+      "label": "6"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "six",
+  "stimulusId": "LX07-L-P10-007-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-L-3",
+  "factKey": "RLEX-L-P10-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-S-1
+
+Цель: L-P10-007; канал S; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-S-1",
+  "factKey": "RLEX-L-P10-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-S-2
+
+Цель: L-P10-007; канал S; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-S-2",
+  "factKey": "RLEX-L-P10-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-S-3
+
+Цель: L-P10-007; канал S; форма six; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-S-3",
+  "factKey": "RLEX-L-P10-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-W-1
+
+Цель: L-P10-007; канал W; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-W-1",
+  "factKey": "RLEX-L-P10-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-W-2
+
+Цель: L-P10-007; канал W; форма six; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-W-2",
+  "factKey": "RLEX-L-P10-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-007-W-3
+
+Цель: L-P10-007; канал W; форма six; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 6"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-007-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "6",
+  "exactForm": "six",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "six"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-007-W-3",
+  "factKey": "RLEX-L-P10-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-R-1
+
+Цель: L-P10-009; канал R; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "0"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "8"
+    }
+  ],
+  "englishStimulus": "eight"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-R-1",
+  "factKey": "RLEX-L-P10-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-R-2
+
+Цель: L-P10-009; канал R; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "8"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ],
+  "englishStimulus": "eight"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-R-2",
+  "factKey": "RLEX-L-P10-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-R-3
+
+Цель: L-P10-009; канал R; форма eight; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "8"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ],
+  "englishStimulus": "eight"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-R-3",
+  "factKey": "RLEX-L-P10-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-L-1
+
+Цель: L-P10-009; канал L; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "1"
+    },
+    {
+      "id": "opt1",
+      "label": "2"
+    },
+    {
+      "id": "opt2",
+      "label": "8"
+    },
+    {
+      "id": "opt3",
+      "label": "0"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eight",
+  "stimulusId": "LX07-L-P10-009-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-L-1",
+  "factKey": "RLEX-L-P10-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-L-2
+
+Цель: L-P10-009; канал L; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4"
+    },
+    {
+      "id": "opt1",
+      "label": "8"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "3"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eight",
+  "stimulusId": "LX07-L-P10-009-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-L-2",
+  "factKey": "RLEX-L-P10-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-L-3
+
+Цель: L-P10-009; канал L; форма eight; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "8"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "5"
+    },
+    {
+      "id": "opt3",
+      "label": "6"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eight",
+  "stimulusId": "LX07-L-P10-009-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-L-3",
+  "factKey": "RLEX-L-P10-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-S-1
+
+Цель: L-P10-009; канал S; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-S-1",
+  "factKey": "RLEX-L-P10-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-S-2
+
+Цель: L-P10-009; канал S; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-S-2",
+  "factKey": "RLEX-L-P10-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-S-3
+
+Цель: L-P10-009; канал S; форма eight; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-S-3",
+  "factKey": "RLEX-L-P10-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-W-1
+
+Цель: L-P10-009; канал W; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-W-1",
+  "factKey": "RLEX-L-P10-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-W-2
+
+Цель: L-P10-009; канал W; форма eight; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-W-2",
+  "factKey": "RLEX-L-P10-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-009-W-3
+
+Цель: L-P10-009; канал W; форма eight; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 8"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-009-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "8",
+  "exactForm": "eight",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eight"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-009-W-3",
+  "factKey": "RLEX-L-P10-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-R-1
+
+Цель: L-P10-010; канал R; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "9"
+    },
+    {
+      "id": "opt1",
+      "label": "0"
+    },
+    {
+      "id": "opt2",
+      "label": "1"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ],
+  "englishStimulus": "nine"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-R-1",
+  "factKey": "RLEX-L-P10-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-R-2
+
+Цель: L-P10-010; канал R; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2"
+    },
+    {
+      "id": "opt1",
+      "label": "3"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "9"
+    }
+  ],
+  "englishStimulus": "nine"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-R-2",
+  "factKey": "RLEX-L-P10-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-R-3
+
+Цель: L-P10-010; канал R; форма nine; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "5"
+    },
+    {
+      "id": "opt1",
+      "label": "6"
+    },
+    {
+      "id": "opt2",
+      "label": "9"
+    },
+    {
+      "id": "opt3",
+      "label": "4"
+    }
+  ],
+  "englishStimulus": "nine"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-R-3",
+  "factKey": "RLEX-L-P10-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-L-1
+
+Цель: L-P10-010; канал L; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "0"
+    },
+    {
+      "id": "opt1",
+      "label": "1"
+    },
+    {
+      "id": "opt2",
+      "label": "2"
+    },
+    {
+      "id": "opt3",
+      "label": "9"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nine",
+  "stimulusId": "LX07-L-P10-010-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-L-1",
+  "factKey": "RLEX-L-P10-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-L-2
+
+Цель: L-P10-010; канал L; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3"
+    },
+    {
+      "id": "opt1",
+      "label": "4"
+    },
+    {
+      "id": "opt2",
+      "label": "9"
+    },
+    {
+      "id": "opt3",
+      "label": "2"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nine",
+  "stimulusId": "LX07-L-P10-010-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-L-2",
+  "factKey": "RLEX-L-P10-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-L-3
+
+Цель: L-P10-010; канал L; форма nine; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "6"
+    },
+    {
+      "id": "opt1",
+      "label": "9"
+    },
+    {
+      "id": "opt2",
+      "label": "4"
+    },
+    {
+      "id": "opt3",
+      "label": "5"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nine",
+  "stimulusId": "LX07-L-P10-010-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-L-3",
+  "factKey": "RLEX-L-P10-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-S-1
+
+Цель: L-P10-010; канал S; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-S-1",
+  "factKey": "RLEX-L-P10-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-S-2
+
+Цель: L-P10-010; канал S; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-S-2",
+  "factKey": "RLEX-L-P10-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-S-3
+
+Цель: L-P10-010; канал S; форма nine; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-S-3",
+  "factKey": "RLEX-L-P10-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-W-1
+
+Цель: L-P10-010; канал W; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-W-1",
+  "factKey": "RLEX-L-P10-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-W-2
+
+Цель: L-P10-010; канал W; форма nine; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-W-2",
+  "factKey": "RLEX-L-P10-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-010-W-3
+
+Цель: L-P10-010; канал W; форма nine; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 9"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-010-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "9",
+  "exactForm": "nine",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nine"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-010-W-3",
+  "factKey": "RLEX-L-P10-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-R-1
+
+Цель: L-P10-011; канал R; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "11"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "10"
+    }
+  ],
+  "englishStimulus": "ten"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-R-1",
+  "factKey": "RLEX-L-P10-011-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-R-2
+
+Цель: L-P10-011; канал R; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "10"
+    },
+    {
+      "id": "opt3",
+      "label": "13"
+    }
+  ],
+  "englishStimulus": "ten"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-R-2",
+  "factKey": "RLEX-L-P10-011-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-R-3
+
+Цель: L-P10-011; канал R; форма ten; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ],
+  "englishStimulus": "ten"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-R-3",
+  "factKey": "RLEX-L-P10-011-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-L-1
+
+Цель: L-P10-011; канал L; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "13"
+    },
+    {
+      "id": "opt2",
+      "label": "10"
+    },
+    {
+      "id": "opt3",
+      "label": "11"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ten",
+  "stimulusId": "LX07-L-P10-011-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-L-1",
+  "factKey": "RLEX-L-P10-011-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-L-2
+
+Цель: L-P10-011; канал L; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "15"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ten",
+  "stimulusId": "LX07-L-P10-011-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-L-2",
+  "factKey": "RLEX-L-P10-011-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-L-3
+
+Цель: L-P10-011; канал L; форма ten; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "16"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ten",
+  "stimulusId": "LX07-L-P10-011-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-L-3",
+  "factKey": "RLEX-L-P10-011-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-S-1
+
+Цель: L-P10-011; канал S; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-S-1",
+  "factKey": "RLEX-L-P10-011-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-S-2
+
+Цель: L-P10-011; канал S; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-S-2",
+  "factKey": "RLEX-L-P10-011-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-S-3
+
+Цель: L-P10-011; канал S; форма ten; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-S-3",
+  "factKey": "RLEX-L-P10-011-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-W-1
+
+Цель: L-P10-011; канал W; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-W-1",
+  "factKey": "RLEX-L-P10-011-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-W-2
+
+Цель: L-P10-011; канал W; форма ten; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-W-2",
+  "factKey": "RLEX-L-P10-011-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P10-011-W-3
+
+Цель: L-P10-011; канал W; форма ten; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 10"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P10-011-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "10",
+  "exactForm": "ten",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ten"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P10-011-W-3",
+  "factKey": "RLEX-L-P10-011-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-R-1
+
+Цель: L-P11-001; канал R; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "11"
+    }
+  ],
+  "englishStimulus": "eleven"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-R-1",
+  "factKey": "RLEX-L-P11-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-R-2
+
+Цель: L-P11-001; канал R; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "11"
+    },
+    {
+      "id": "opt3",
+      "label": "13"
+    }
+  ],
+  "englishStimulus": "eleven"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-R-2",
+  "factKey": "RLEX-L-P11-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-R-3
+
+Цель: L-P11-001; канал R; форма eleven; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ],
+  "englishStimulus": "eleven"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-R-3",
+  "factKey": "RLEX-L-P11-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-L-1
+
+Цель: L-P11-001; канал L; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "13"
+    },
+    {
+      "id": "opt2",
+      "label": "11"
+    },
+    {
+      "id": "opt3",
+      "label": "10"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eleven",
+  "stimulusId": "LX07-L-P11-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-L-1",
+  "factKey": "RLEX-L-P11-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-L-2
+
+Цель: L-P11-001; канал L; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "15"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eleven",
+  "stimulusId": "LX07-L-P11-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-L-2",
+  "factKey": "RLEX-L-P11-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-L-3
+
+Цель: L-P11-001; канал L; форма eleven; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "11"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "16"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eleven",
+  "stimulusId": "LX07-L-P11-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-L-3",
+  "factKey": "RLEX-L-P11-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-S-1
+
+Цель: L-P11-001; канал S; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-S-1",
+  "factKey": "RLEX-L-P11-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-S-2
+
+Цель: L-P11-001; канал S; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-S-2",
+  "factKey": "RLEX-L-P11-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-S-3
+
+Цель: L-P11-001; канал S; форма eleven; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-S-3",
+  "factKey": "RLEX-L-P11-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-W-1
+
+Цель: L-P11-001; канал W; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-W-1",
+  "factKey": "RLEX-L-P11-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-W-2
+
+Цель: L-P11-001; канал W; форма eleven; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-W-2",
+  "factKey": "RLEX-L-P11-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-001-W-3
+
+Цель: L-P11-001; канал W; форма eleven; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 11"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-001-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "11",
+  "exactForm": "eleven",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eleven"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-001-W-3",
+  "factKey": "RLEX-L-P11-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-R-1
+
+Цель: L-P11-004; канал R; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "11"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ],
+  "englishStimulus": "fourteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-R-1",
+  "factKey": "RLEX-L-P11-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-R-2
+
+Цель: L-P11-004; канал R; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "13"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ],
+  "englishStimulus": "fourteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-R-2",
+  "factKey": "RLEX-L-P11-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-R-3
+
+Цель: L-P11-004; канал R; форма fourteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "16"
+    },
+    {
+      "id": "opt1",
+      "label": "17"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "15"
+    }
+  ],
+  "englishStimulus": "fourteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-R-3",
+  "factKey": "RLEX-L-P11-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-L-1
+
+Цель: L-P11-004; канал L; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fourteen",
+  "stimulusId": "LX07-L-P11-004-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-L-1",
+  "factKey": "RLEX-L-P11-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-L-2
+
+Цель: L-P11-004; канал L; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "13"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fourteen",
+  "stimulusId": "LX07-L-P11-004-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-L-2",
+  "factKey": "RLEX-L-P11-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-L-3
+
+Цель: L-P11-004; канал L; форма fourteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fourteen",
+  "stimulusId": "LX07-L-P11-004-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-L-3",
+  "factKey": "RLEX-L-P11-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-S-1
+
+Цель: L-P11-004; канал S; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-S-1",
+  "factKey": "RLEX-L-P11-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-S-2
+
+Цель: L-P11-004; канал S; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-S-2",
+  "factKey": "RLEX-L-P11-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-S-3
+
+Цель: L-P11-004; канал S; форма fourteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-S-3",
+  "factKey": "RLEX-L-P11-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-W-1
+
+Цель: L-P11-004; канал W; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-W-1",
+  "factKey": "RLEX-L-P11-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-W-2
+
+Цель: L-P11-004; канал W; форма fourteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-W-2",
+  "factKey": "RLEX-L-P11-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-004-W-3
+
+Цель: L-P11-004; канал W; форма fourteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 14"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-004-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "14",
+  "exactForm": "fourteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fourteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-004-W-3",
+  "factKey": "RLEX-L-P11-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-R-1
+
+Цель: L-P11-005; канал R; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "15"
+    }
+  ],
+  "englishStimulus": "fifteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-R-1",
+  "factKey": "RLEX-L-P11-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-R-2
+
+Цель: L-P11-005; канал R; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "13"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ],
+  "englishStimulus": "fifteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-R-2",
+  "factKey": "RLEX-L-P11-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-R-3
+
+Цель: L-P11-005; канал R; форма fifteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ],
+  "englishStimulus": "fifteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-R-3",
+  "factKey": "RLEX-L-P11-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-L-1
+
+Цель: L-P11-005; канал L; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "11"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "10"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifteen",
+  "stimulusId": "LX07-L-P11-005-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-L-1",
+  "factKey": "RLEX-L-P11-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-L-2
+
+Цель: L-P11-005; канал L; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "13"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifteen",
+  "stimulusId": "LX07-L-P11-005-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-L-2",
+  "factKey": "RLEX-L-P11-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-L-3
+
+Цель: L-P11-005; канал L; форма fifteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "15"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "16"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifteen",
+  "stimulusId": "LX07-L-P11-005-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-L-3",
+  "factKey": "RLEX-L-P11-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-S-1
+
+Цель: L-P11-005; канал S; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-S-1",
+  "factKey": "RLEX-L-P11-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-S-2
+
+Цель: L-P11-005; канал S; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-S-2",
+  "factKey": "RLEX-L-P11-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-S-3
+
+Цель: L-P11-005; канал S; форма fifteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-S-3",
+  "factKey": "RLEX-L-P11-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-W-1
+
+Цель: L-P11-005; канал W; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-W-1",
+  "factKey": "RLEX-L-P11-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-W-2
+
+Цель: L-P11-005; канал W; форма fifteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-W-2",
+  "factKey": "RLEX-L-P11-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-005-W-3
+
+Цель: L-P11-005; канал W; форма fifteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 15"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-005-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "15",
+  "exactForm": "fifteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-005-W-3",
+  "factKey": "RLEX-L-P11-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-R-1
+
+Цель: L-P11-006; канал R; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "11"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "16"
+    },
+    {
+      "id": "opt3",
+      "label": "10"
+    }
+  ],
+  "englishStimulus": "sixteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-R-1",
+  "factKey": "RLEX-L-P11-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-R-2
+
+Цель: L-P11-006; канал R; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "16"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "13"
+    }
+  ],
+  "englishStimulus": "sixteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-R-2",
+  "factKey": "RLEX-L-P11-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-R-3
+
+Цель: L-P11-006; канал R; форма sixteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "16"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ],
+  "englishStimulus": "sixteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-R-3",
+  "factKey": "RLEX-L-P11-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-L-1
+
+Цель: L-P11-006; канал L; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "16"
+    },
+    {
+      "id": "opt2",
+      "label": "10"
+    },
+    {
+      "id": "opt3",
+      "label": "11"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixteen",
+  "stimulusId": "LX07-L-P11-006-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-L-1",
+  "factKey": "RLEX-L-P11-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-L-2
+
+Цель: L-P11-006; канал L; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "16"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixteen",
+  "stimulusId": "LX07-L-P11-006-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-L-2",
+  "factKey": "RLEX-L-P11-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-L-3
+
+Цель: L-P11-006; канал L; форма sixteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "17"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixteen",
+  "stimulusId": "LX07-L-P11-006-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-L-3",
+  "factKey": "RLEX-L-P11-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-S-1
+
+Цель: L-P11-006; канал S; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-S-1",
+  "factKey": "RLEX-L-P11-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-S-2
+
+Цель: L-P11-006; канал S; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-S-2",
+  "factKey": "RLEX-L-P11-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-S-3
+
+Цель: L-P11-006; канал S; форма sixteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-S-3",
+  "factKey": "RLEX-L-P11-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-W-1
+
+Цель: L-P11-006; канал W; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-W-1",
+  "factKey": "RLEX-L-P11-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-W-2
+
+Цель: L-P11-006; канал W; форма sixteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-W-2",
+  "factKey": "RLEX-L-P11-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-006-W-3
+
+Цель: L-P11-006; канал W; форма sixteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 16"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-006-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "16",
+  "exactForm": "sixteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-006-W-3",
+  "factKey": "RLEX-L-P11-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-R-1
+
+Цель: L-P11-007; канал R; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "17"
+    },
+    {
+      "id": "opt2",
+      "label": "10"
+    },
+    {
+      "id": "opt3",
+      "label": "11"
+    }
+  ],
+  "englishStimulus": "seventeen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-R-1",
+  "factKey": "RLEX-L-P11-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-R-2
+
+Цель: L-P11-007; канал R; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "13"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ],
+  "englishStimulus": "seventeen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-R-2",
+  "factKey": "RLEX-L-P11-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-R-3
+
+Цель: L-P11-007; канал R; форма seventeen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "15"
+    },
+    {
+      "id": "opt2",
+      "label": "16"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ],
+  "englishStimulus": "seventeen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-R-3",
+  "factKey": "RLEX-L-P11-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-L-1
+
+Цель: L-P11-007; канал L; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "17"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "11"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventeen",
+  "stimulusId": "LX07-L-P11-007-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-L-1",
+  "factKey": "RLEX-L-P11-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-L-2
+
+Цель: L-P11-007; канал L; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "13"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "17"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventeen",
+  "stimulusId": "LX07-L-P11-007-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-L-2",
+  "factKey": "RLEX-L-P11-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-L-3
+
+Цель: L-P11-007; канал L; форма seventeen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "15"
+    },
+    {
+      "id": "opt1",
+      "label": "16"
+    },
+    {
+      "id": "opt2",
+      "label": "17"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventeen",
+  "stimulusId": "LX07-L-P11-007-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-L-3",
+  "factKey": "RLEX-L-P11-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-S-1
+
+Цель: L-P11-007; канал S; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-S-1",
+  "factKey": "RLEX-L-P11-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-S-2
+
+Цель: L-P11-007; канал S; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-S-2",
+  "factKey": "RLEX-L-P11-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-S-3
+
+Цель: L-P11-007; канал S; форма seventeen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-S-3",
+  "factKey": "RLEX-L-P11-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-W-1
+
+Цель: L-P11-007; канал W; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-W-1",
+  "factKey": "RLEX-L-P11-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-W-2
+
+Цель: L-P11-007; канал W; форма seventeen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-W-2",
+  "factKey": "RLEX-L-P11-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-007-W-3
+
+Цель: L-P11-007; канал W; форма seventeen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 17"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-007-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "17",
+  "exactForm": "seventeen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventeen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-007-W-3",
+  "factKey": "RLEX-L-P11-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-R-1
+
+Цель: L-P11-009; канал R; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "19"
+    }
+  ],
+  "englishStimulus": "nineteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-R-1",
+  "factKey": "RLEX-L-P11-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-R-2
+
+Цель: L-P11-009; канал R; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "13"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "19"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ],
+  "englishStimulus": "nineteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-R-2",
+  "factKey": "RLEX-L-P11-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-R-3
+
+Цель: L-P11-009; канал R; форма nineteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "16"
+    },
+    {
+      "id": "opt1",
+      "label": "19"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "15"
+    }
+  ],
+  "englishStimulus": "nineteen"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-R-3",
+  "factKey": "RLEX-L-P11-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-L-1
+
+Цель: L-P11-009; канал L; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "11"
+    },
+    {
+      "id": "opt1",
+      "label": "12"
+    },
+    {
+      "id": "opt2",
+      "label": "19"
+    },
+    {
+      "id": "opt3",
+      "label": "10"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nineteen",
+  "stimulusId": "LX07-L-P11-009-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-L-1",
+  "factKey": "RLEX-L-P11-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-L-2
+
+Цель: L-P11-009; канал L; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "14"
+    },
+    {
+      "id": "opt1",
+      "label": "19"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "13"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nineteen",
+  "stimulusId": "LX07-L-P11-009-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-L-2",
+  "factKey": "RLEX-L-P11-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-L-3
+
+Цель: L-P11-009; канал L; форма nineteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "19"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "15"
+    },
+    {
+      "id": "opt3",
+      "label": "16"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "nineteen",
+  "stimulusId": "LX07-L-P11-009-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-L-3",
+  "factKey": "RLEX-L-P11-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-S-1
+
+Цель: L-P11-009; канал S; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-S-1",
+  "factKey": "RLEX-L-P11-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-S-2
+
+Цель: L-P11-009; канал S; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-S-2",
+  "factKey": "RLEX-L-P11-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-S-3
+
+Цель: L-P11-009; канал S; форма nineteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-S-3",
+  "factKey": "RLEX-L-P11-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-W-1
+
+Цель: L-P11-009; канал W; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-W-1",
+  "factKey": "RLEX-L-P11-009-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-W-2
+
+Цель: L-P11-009; канал W; форма nineteen; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-W-2",
+  "factKey": "RLEX-L-P11-009-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-009-W-3
+
+Цель: L-P11-009; канал W; форма nineteen; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 19"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-009-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "19",
+  "exactForm": "nineteen",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "nineteen"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-009-W-3",
+  "factKey": "RLEX-L-P11-009-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-R-1
+
+Цель: L-P11-010; канал R; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "11"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ],
+  "englishStimulus": "twenty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-R-1",
+  "factKey": "RLEX-L-P11-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-R-2
+
+Цель: L-P11-010; канал R; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "12"
+    },
+    {
+      "id": "opt1",
+      "label": "13"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ],
+  "englishStimulus": "twenty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-R-2",
+  "factKey": "RLEX-L-P11-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-R-3
+
+Цель: L-P11-010; канал R; форма twenty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "15"
+    },
+    {
+      "id": "opt1",
+      "label": "16"
+    },
+    {
+      "id": "opt2",
+      "label": "20"
+    },
+    {
+      "id": "opt3",
+      "label": "14"
+    }
+  ],
+  "englishStimulus": "twenty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-R-3",
+  "factKey": "RLEX-L-P11-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-L-1
+
+Цель: L-P11-010; канал L; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "10"
+    },
+    {
+      "id": "opt1",
+      "label": "11"
+    },
+    {
+      "id": "opt2",
+      "label": "12"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "twenty",
+  "stimulusId": "LX07-L-P11-010-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-L-1",
+  "factKey": "RLEX-L-P11-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-L-2
+
+Цель: L-P11-010; канал L; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "13"
+    },
+    {
+      "id": "opt1",
+      "label": "14"
+    },
+    {
+      "id": "opt2",
+      "label": "20"
+    },
+    {
+      "id": "opt3",
+      "label": "12"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "twenty",
+  "stimulusId": "LX07-L-P11-010-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-L-2",
+  "factKey": "RLEX-L-P11-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-L-3
+
+Цель: L-P11-010; канал L; форма twenty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "16"
+    },
+    {
+      "id": "opt1",
+      "label": "20"
+    },
+    {
+      "id": "opt2",
+      "label": "14"
+    },
+    {
+      "id": "opt3",
+      "label": "15"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "twenty",
+  "stimulusId": "LX07-L-P11-010-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-L-3",
+  "factKey": "RLEX-L-P11-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-S-1
+
+Цель: L-P11-010; канал S; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-S-1",
+  "factKey": "RLEX-L-P11-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-S-2
+
+Цель: L-P11-010; канал S; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-S-2",
+  "factKey": "RLEX-L-P11-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-S-3
+
+Цель: L-P11-010; канал S; форма twenty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-S-3",
+  "factKey": "RLEX-L-P11-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-W-1
+
+Цель: L-P11-010; канал W; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-W-1",
+  "factKey": "RLEX-L-P11-010-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-W-2
+
+Цель: L-P11-010; канал W; форма twenty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-W-2",
+  "factKey": "RLEX-L-P11-010-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P11-010-W-3
+
+Цель: L-P11-010; канал W; форма twenty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 20"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P11-010-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "20",
+  "exactForm": "twenty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "twenty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P11-010-W-3",
+  "factKey": "RLEX-L-P11-010-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-R-1
+
+Цель: L-P12-001; канал R; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "50"
+    },
+    {
+      "id": "opt3",
+      "label": "30"
+    }
+  ],
+  "englishStimulus": "thirty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-R-1",
+  "factKey": "RLEX-L-P12-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-R-2
+
+Цель: L-P12-001; канал R; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "50"
+    }
+  ],
+  "englishStimulus": "thirty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-R-2",
+  "factKey": "RLEX-L-P12-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-R-3
+
+Цель: L-P12-001; канал R; форма thirty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "30"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "80"
+    }
+  ],
+  "englishStimulus": "thirty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-R-3",
+  "factKey": "RLEX-L-P12-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-L-1
+
+Цель: L-P12-001; канал L; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "50"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thirty",
+  "stimulusId": "LX07-L-P12-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-L-1",
+  "factKey": "RLEX-L-P12-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-L-2
+
+Цель: L-P12-001; канал L; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "70"
+    },
+    {
+      "id": "opt1",
+      "label": "30"
+    },
+    {
+      "id": "opt2",
+      "label": "50"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thirty",
+  "stimulusId": "LX07-L-P12-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-L-2",
+  "factKey": "RLEX-L-P12-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-L-3
+
+Цель: L-P12-001; канал L; форма thirty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "30"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "80"
+    },
+    {
+      "id": "opt3",
+      "label": "90"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "thirty",
+  "stimulusId": "LX07-L-P12-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-L-3",
+  "factKey": "RLEX-L-P12-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-S-1
+
+Цель: L-P12-001; канал S; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-S-1",
+  "factKey": "RLEX-L-P12-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-S-2
+
+Цель: L-P12-001; канал S; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-S-2",
+  "factKey": "RLEX-L-P12-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-S-3
+
+Цель: L-P12-001; канал S; форма thirty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-S-3",
+  "factKey": "RLEX-L-P12-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-W-1
+
+Цель: L-P12-001; канал W; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-W-1",
+  "factKey": "RLEX-L-P12-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-W-2
+
+Цель: L-P12-001; канал W; форма thirty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-W-2",
+  "factKey": "RLEX-L-P12-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-001-W-3
+
+Цель: L-P12-001; канал W; форма thirty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 30"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-001-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "30",
+  "exactForm": "thirty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "thirty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-001-W-3",
+  "factKey": "RLEX-L-P12-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-R-1
+
+Цель: L-P12-003; канал R; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "50"
+    },
+    {
+      "id": "opt2",
+      "label": "20"
+    },
+    {
+      "id": "opt3",
+      "label": "30"
+    }
+  ],
+  "englishStimulus": "fifty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-R-1",
+  "factKey": "RLEX-L-P12-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-R-2
+
+Цель: L-P12-003; канал R; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "50"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "60"
+    },
+    {
+      "id": "opt3",
+      "label": "70"
+    }
+  ],
+  "englishStimulus": "fifty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-R-2",
+  "factKey": "RLEX-L-P12-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-R-3
+
+Цель: L-P12-003; канал R; форма fifty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "70"
+    },
+    {
+      "id": "opt1",
+      "label": "80"
+    },
+    {
+      "id": "opt2",
+      "label": "90"
+    },
+    {
+      "id": "opt3",
+      "label": "50"
+    }
+  ],
+  "englishStimulus": "fifty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-R-3",
+  "factKey": "RLEX-L-P12-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-L-1
+
+Цель: L-P12-003; канал L; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "50"
+    },
+    {
+      "id": "opt1",
+      "label": "20"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "40"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifty",
+  "stimulusId": "LX07-L-P12-003-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-L-1",
+  "factKey": "RLEX-L-P12-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-L-2
+
+Цель: L-P12-003; канал L; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "60"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "50"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifty",
+  "stimulusId": "LX07-L-P12-003-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-L-2",
+  "factKey": "RLEX-L-P12-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-L-3
+
+Цель: L-P12-003; канал L; форма fifty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "80"
+    },
+    {
+      "id": "opt1",
+      "label": "90"
+    },
+    {
+      "id": "opt2",
+      "label": "50"
+    },
+    {
+      "id": "opt3",
+      "label": "70"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "fifty",
+  "stimulusId": "LX07-L-P12-003-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-L-3",
+  "factKey": "RLEX-L-P12-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-S-1
+
+Цель: L-P12-003; канал S; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-S-1",
+  "factKey": "RLEX-L-P12-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-S-2
+
+Цель: L-P12-003; канал S; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-S-2",
+  "factKey": "RLEX-L-P12-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-S-3
+
+Цель: L-P12-003; канал S; форма fifty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-S-3",
+  "factKey": "RLEX-L-P12-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-W-1
+
+Цель: L-P12-003; канал W; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-W-1",
+  "factKey": "RLEX-L-P12-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-W-2
+
+Цель: L-P12-003; канал W; форма fifty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-W-2",
+  "factKey": "RLEX-L-P12-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-003-W-3
+
+Цель: L-P12-003; канал W; форма fifty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 50"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-003-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "50",
+  "exactForm": "fifty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "fifty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-003-W-3",
+  "factKey": "RLEX-L-P12-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-R-1
+
+Цель: L-P12-004; канал R; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "20"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "40"
+    }
+  ],
+  "englishStimulus": "sixty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-R-1",
+  "factKey": "RLEX-L-P12-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-R-2
+
+Цель: L-P12-004; канал R; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "50"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ],
+  "englishStimulus": "sixty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-R-2",
+  "factKey": "RLEX-L-P12-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-R-3
+
+Цель: L-P12-004; канал R; форма sixty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "80"
+    },
+    {
+      "id": "opt1",
+      "label": "90"
+    },
+    {
+      "id": "opt2",
+      "label": "60"
+    },
+    {
+      "id": "opt3",
+      "label": "70"
+    }
+  ],
+  "englishStimulus": "sixty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-R-3",
+  "factKey": "RLEX-L-P12-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-L-1
+
+Цель: L-P12-004; канал L; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "30"
+    },
+    {
+      "id": "opt2",
+      "label": "40"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixty",
+  "stimulusId": "LX07-L-P12-004-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-L-1",
+  "factKey": "RLEX-L-P12-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-L-2
+
+Цель: L-P12-004; канал L; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "50"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "60"
+    },
+    {
+      "id": "opt3",
+      "label": "40"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixty",
+  "stimulusId": "LX07-L-P12-004-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-L-2",
+  "factKey": "RLEX-L-P12-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-L-3
+
+Цель: L-P12-004; канал L; форма sixty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "60"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "80"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "sixty",
+  "stimulusId": "LX07-L-P12-004-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-L-3",
+  "factKey": "RLEX-L-P12-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-S-1
+
+Цель: L-P12-004; канал S; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-S-1",
+  "factKey": "RLEX-L-P12-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-S-2
+
+Цель: L-P12-004; канал S; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-S-2",
+  "factKey": "RLEX-L-P12-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-S-3
+
+Цель: L-P12-004; канал S; форма sixty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-S-3",
+  "factKey": "RLEX-L-P12-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-W-1
+
+Цель: L-P12-004; канал W; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-W-1",
+  "factKey": "RLEX-L-P12-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-W-2
+
+Цель: L-P12-004; канал W; форма sixty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-W-2",
+  "factKey": "RLEX-L-P12-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-004-W-3
+
+Цель: L-P12-004; канал W; форма sixty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 60"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-004-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "60",
+  "exactForm": "sixty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "sixty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-004-W-3",
+  "factKey": "RLEX-L-P12-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-R-1
+
+Цель: L-P12-005; канал R; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "30"
+    },
+    {
+      "id": "opt2",
+      "label": "40"
+    },
+    {
+      "id": "opt3",
+      "label": "70"
+    }
+  ],
+  "englishStimulus": "seventy"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-R-1",
+  "factKey": "RLEX-L-P12-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-R-2
+
+Цель: L-P12-005; канал R; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "50"
+    },
+    {
+      "id": "opt1",
+      "label": "60"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "40"
+    }
+  ],
+  "englishStimulus": "seventy"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-R-2",
+  "factKey": "RLEX-L-P12-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-R-3
+
+Цель: L-P12-005; канал R; форма seventy; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "60"
+    },
+    {
+      "id": "opt3",
+      "label": "80"
+    }
+  ],
+  "englishStimulus": "seventy"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-R-3",
+  "factKey": "RLEX-L-P12-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-L-1
+
+Цель: L-P12-005; канал L; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "30"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventy",
+  "stimulusId": "LX07-L-P12-005-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-L-1",
+  "factKey": "RLEX-L-P12-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-L-2
+
+Цель: L-P12-005; канал L; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "40"
+    },
+    {
+      "id": "opt3",
+      "label": "50"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventy",
+  "stimulusId": "LX07-L-P12-005-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-L-2",
+  "factKey": "RLEX-L-P12-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-L-3
+
+Цель: L-P12-005; канал L; форма seventy; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "70"
+    },
+    {
+      "id": "opt1",
+      "label": "60"
+    },
+    {
+      "id": "opt2",
+      "label": "80"
+    },
+    {
+      "id": "opt3",
+      "label": "90"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "seventy",
+  "stimulusId": "LX07-L-P12-005-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-L-3",
+  "factKey": "RLEX-L-P12-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-S-1
+
+Цель: L-P12-005; канал S; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-S-1",
+  "factKey": "RLEX-L-P12-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-S-2
+
+Цель: L-P12-005; канал S; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-S-2",
+  "factKey": "RLEX-L-P12-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-S-3
+
+Цель: L-P12-005; канал S; форма seventy; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-S-3",
+  "factKey": "RLEX-L-P12-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-W-1
+
+Цель: L-P12-005; канал W; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-W-1",
+  "factKey": "RLEX-L-P12-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-W-2
+
+Цель: L-P12-005; канал W; форма seventy; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-W-2",
+  "factKey": "RLEX-L-P12-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-005-W-3
+
+Цель: L-P12-005; канал W; форма seventy; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 70"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-005-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "70",
+  "exactForm": "seventy",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "seventy"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-005-W-3",
+  "factKey": "RLEX-L-P12-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-R-1
+
+Цель: L-P12-006; канал R; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "30"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "80"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ],
+  "englishStimulus": "eighty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-R-1",
+  "factKey": "RLEX-L-P12-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-R-2
+
+Цель: L-P12-006; канал R; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "80"
+    },
+    {
+      "id": "opt2",
+      "label": "40"
+    },
+    {
+      "id": "opt3",
+      "label": "50"
+    }
+  ],
+  "englishStimulus": "eighty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-R-2",
+  "factKey": "RLEX-L-P12-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-R-3
+
+Цель: L-P12-006; канал R; форма eighty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "80"
+    },
+    {
+      "id": "opt1",
+      "label": "60"
+    },
+    {
+      "id": "opt2",
+      "label": "70"
+    },
+    {
+      "id": "opt3",
+      "label": "90"
+    }
+  ],
+  "englishStimulus": "eighty"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-R-3",
+  "factKey": "RLEX-L-P12-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-L-1
+
+Цель: L-P12-006; канал L; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "80"
+    },
+    {
+      "id": "opt2",
+      "label": "20"
+    },
+    {
+      "id": "opt3",
+      "label": "30"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eighty",
+  "stimulusId": "LX07-L-P12-006-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-L-1",
+  "factKey": "RLEX-L-P12-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-L-2
+
+Цель: L-P12-006; канал L; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "80"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "50"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eighty",
+  "stimulusId": "LX07-L-P12-006-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-L-2",
+  "factKey": "RLEX-L-P12-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-L-3
+
+Цель: L-P12-006; канал L; форма eighty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "90"
+    },
+    {
+      "id": "opt3",
+      "label": "80"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "eighty",
+  "stimulusId": "LX07-L-P12-006-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-L-3",
+  "factKey": "RLEX-L-P12-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-S-1
+
+Цель: L-P12-006; канал S; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-S-1",
+  "factKey": "RLEX-L-P12-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-S-2
+
+Цель: L-P12-006; канал S; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-S-2",
+  "factKey": "RLEX-L-P12-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-S-3
+
+Цель: L-P12-006; канал S; форма eighty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-S-3",
+  "factKey": "RLEX-L-P12-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-W-1
+
+Цель: L-P12-006; канал W; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-W-1",
+  "factKey": "RLEX-L-P12-006-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-W-2
+
+Цель: L-P12-006; канал W; форма eighty; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-W-2",
+  "factKey": "RLEX-L-P12-006-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-006-W-3
+
+Цель: L-P12-006; канал W; форма eighty; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 80"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-006-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "80",
+  "exactForm": "eighty",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "eighty"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-006-W-3",
+  "factKey": "RLEX-L-P12-006-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-R-1
+
+Цель: L-P12-007; канал R; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "90"
+    },
+    {
+      "id": "opt2",
+      "label": "20"
+    },
+    {
+      "id": "opt3",
+      "label": "30"
+    }
+  ],
+  "englishStimulus": "ninety"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-R-1",
+  "factKey": "RLEX-L-P12-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-R-2
+
+Цель: L-P12-007; канал R; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "50"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ],
+  "englishStimulus": "ninety"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-R-2",
+  "factKey": "RLEX-L-P12-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-R-3
+
+Цель: L-P12-007; канал R; форма ninety; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "60"
+    },
+    {
+      "id": "opt1",
+      "label": "70"
+    },
+    {
+      "id": "opt2",
+      "label": "80"
+    },
+    {
+      "id": "opt3",
+      "label": "90"
+    }
+  ],
+  "englishStimulus": "ninety"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-R-3",
+  "factKey": "RLEX-L-P12-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-L-1
+
+Цель: L-P12-007; канал L; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "20"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "40"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ninety",
+  "stimulusId": "LX07-L-P12-007-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-L-1",
+  "factKey": "RLEX-L-P12-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-L-2
+
+Цель: L-P12-007; канал L; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "40"
+    },
+    {
+      "id": "opt1",
+      "label": "50"
+    },
+    {
+      "id": "opt2",
+      "label": "60"
+    },
+    {
+      "id": "opt3",
+      "label": "90"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ninety",
+  "stimulusId": "LX07-L-P12-007-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-L-2",
+  "factKey": "RLEX-L-P12-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-L-3
+
+Цель: L-P12-007; канал L; форма ninety; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "70"
+    },
+    {
+      "id": "opt1",
+      "label": "80"
+    },
+    {
+      "id": "opt2",
+      "label": "90"
+    },
+    {
+      "id": "opt3",
+      "label": "60"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "ninety",
+  "stimulusId": "LX07-L-P12-007-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-L-3",
+  "factKey": "RLEX-L-P12-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-S-1
+
+Цель: L-P12-007; канал S; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-S-1",
+  "factKey": "RLEX-L-P12-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-S-2
+
+Цель: L-P12-007; канал S; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-S-2",
+  "factKey": "RLEX-L-P12-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-S-3
+
+Цель: L-P12-007; канал S; форма ninety; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-S-3",
+  "factKey": "RLEX-L-P12-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-W-1
+
+Цель: L-P12-007; канал W; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер ячейки хранения",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер ячейки хранения: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-W-1",
+  "factKey": "RLEX-L-P12-007-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-W-2
+
+Цель: L-P12-007; канал W; форма ninety; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Номер талона очереди",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Номер талона очереди: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-W-2",
+  "factKey": "RLEX-L-P12-007-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P12-007-W-3
+
+Цель: L-P12-007; канал W; форма ninety; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 90"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P12-007-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "90",
+  "exactForm": "ninety",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "ninety"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P12-007-W-3",
+  "factKey": "RLEX-L-P12-007-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-R-1
+
+Цель: L-P13-001; канал R; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "2000"
+    },
+    {
+      "id": "opt2",
+      "label": "300"
+    },
+    {
+      "id": "opt3",
+      "label": "200"
+    }
+  ],
+  "englishStimulus": "two hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "200",
+  "exactForm": "two hundred",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "two hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "R",
+      "form": "two"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-R-1",
+  "factKey": "RLEX-L-P13-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-R-2
+
+Цель: L-P13-001; канал R; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3000"
+    },
+    {
+      "id": "opt1",
+      "label": "400"
+    },
+    {
+      "id": "opt2",
+      "label": "300"
+    },
+    {
+      "id": "opt3",
+      "label": "30"
+    }
+  ],
+  "englishStimulus": "three hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "300",
+  "exactForm": "three hundred",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "three hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "R",
+      "form": "three"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-R-2",
+  "factKey": "RLEX-L-P13-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-R-3
+
+Цель: L-P13-001; канал R; форма hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "500"
+    },
+    {
+      "id": "opt1",
+      "label": "400"
+    },
+    {
+      "id": "opt2",
+      "label": "40"
+    },
+    {
+      "id": "opt3",
+      "label": "4000"
+    }
+  ],
+  "englishStimulus": "four hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "400",
+  "exactForm": "four hundred",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "four hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "R",
+      "form": "four"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-R-3",
+  "factKey": "RLEX-L-P13-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-L-1
+
+Цель: L-P13-001; канал L; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2000"
+    },
+    {
+      "id": "opt1",
+      "label": "300"
+    },
+    {
+      "id": "opt2",
+      "label": "200"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "two hundred",
+  "stimulusId": "LX07-L-P13-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "200",
+  "exactForm": "two hundred",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "two hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "L",
+      "form": "two"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-L-1",
+  "factKey": "RLEX-L-P13-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-L-2
+
+Цель: L-P13-001; канал L; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "400"
+    },
+    {
+      "id": "opt1",
+      "label": "300"
+    },
+    {
+      "id": "opt2",
+      "label": "30"
+    },
+    {
+      "id": "opt3",
+      "label": "3000"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "three hundred",
+  "stimulusId": "LX07-L-P13-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "300",
+  "exactForm": "three hundred",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "three hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "L",
+      "form": "three"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-L-2",
+  "factKey": "RLEX-L-P13-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-L-3
+
+Цель: L-P13-001; канал L; форма hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "400"
+    },
+    {
+      "id": "opt1",
+      "label": "40"
+    },
+    {
+      "id": "opt2",
+      "label": "4000"
+    },
+    {
+      "id": "opt3",
+      "label": "500"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "four hundred",
+  "stimulusId": "LX07-L-P13-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "400",
+  "exactForm": "four hundred",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "four hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "L",
+      "form": "four"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-L-3",
+  "factKey": "RLEX-L-P13-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-S-1
+
+Цель: L-P13-001; канал S; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 200"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "200",
+  "exactForm": "two hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "S",
+      "form": "two"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-S-1",
+  "factKey": "RLEX-L-P13-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-S-2
+
+Цель: L-P13-001; канал S; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 300"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "300",
+  "exactForm": "three hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "S",
+      "form": "three"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-S-2",
+  "factKey": "RLEX-L-P13-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-S-3
+
+Цель: L-P13-001; канал S; форма hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 400"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "400",
+  "exactForm": "four hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "S",
+      "form": "four"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-S-3",
+  "factKey": "RLEX-L-P13-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-W-1
+
+Цель: L-P13-001; канал W; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 200"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "200",
+  "exactForm": "two hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "W",
+      "form": "two"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-W-1",
+  "factKey": "RLEX-L-P13-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-W-2
+
+Цель: L-P13-001; канал W; форма hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 300"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "300",
+  "exactForm": "three hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "W",
+      "form": "three"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-W-2",
+  "factKey": "RLEX-L-P13-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-001-W-3
+
+Цель: L-P13-001; канал W; форма hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 400"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-001-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "400",
+  "exactForm": "four hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four hundred"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "W",
+      "form": "four"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-001-W-3",
+  "factKey": "RLEX-L-P13-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-R-1
+
+Цель: L-P13-002; канал R; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20000"
+    },
+    {
+      "id": "opt1",
+      "label": "2100"
+    },
+    {
+      "id": "opt2",
+      "label": "2000"
+    },
+    {
+      "id": "opt3",
+      "label": "200"
+    }
+  ],
+  "englishStimulus": "two thousand"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2000",
+  "exactForm": "two thousand",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "two thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "R",
+      "form": "two"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-R-1",
+  "factKey": "RLEX-L-P13-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-R-2
+
+Цель: L-P13-002; канал R; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3100"
+    },
+    {
+      "id": "opt1",
+      "label": "3000"
+    },
+    {
+      "id": "opt2",
+      "label": "300"
+    },
+    {
+      "id": "opt3",
+      "label": "30000"
+    }
+  ],
+  "englishStimulus": "three thousand"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3000",
+  "exactForm": "three thousand",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "three thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "R",
+      "form": "three"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-R-2",
+  "factKey": "RLEX-L-P13-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-R-3
+
+Цель: L-P13-002; канал R; форма thousand; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "4000"
+    },
+    {
+      "id": "opt1",
+      "label": "400"
+    },
+    {
+      "id": "opt2",
+      "label": "40000"
+    },
+    {
+      "id": "opt3",
+      "label": "4100"
+    }
+  ],
+  "englishStimulus": "four thousand"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4000",
+  "exactForm": "four thousand",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "four thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "R",
+      "form": "four"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-R-3",
+  "factKey": "RLEX-L-P13-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-L-1
+
+Цель: L-P13-002; канал L; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "2100"
+    },
+    {
+      "id": "opt1",
+      "label": "2000"
+    },
+    {
+      "id": "opt2",
+      "label": "200"
+    },
+    {
+      "id": "opt3",
+      "label": "20000"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "two thousand",
+  "stimulusId": "LX07-L-P13-002-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2000",
+  "exactForm": "two thousand",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "two thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "L",
+      "form": "two"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-L-1",
+  "factKey": "RLEX-L-P13-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-L-2
+
+Цель: L-P13-002; канал L; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "3000"
+    },
+    {
+      "id": "opt1",
+      "label": "300"
+    },
+    {
+      "id": "opt2",
+      "label": "30000"
+    },
+    {
+      "id": "opt3",
+      "label": "3100"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "three thousand",
+  "stimulusId": "LX07-L-P13-002-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3000",
+  "exactForm": "three thousand",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "three thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "L",
+      "form": "three"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-L-2",
+  "factKey": "RLEX-L-P13-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-L-3
+
+Цель: L-P13-002; канал L; форма thousand; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "400"
+    },
+    {
+      "id": "opt1",
+      "label": "40000"
+    },
+    {
+      "id": "opt2",
+      "label": "4100"
+    },
+    {
+      "id": "opt3",
+      "label": "4000"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "four thousand",
+  "stimulusId": "LX07-L-P13-002-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4000",
+  "exactForm": "four thousand",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "four thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "L",
+      "form": "four"
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-L-3",
+  "factKey": "RLEX-L-P13-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-S-1
+
+Цель: L-P13-002; канал S; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 2000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2000",
+  "exactForm": "two thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "S",
+      "form": "two"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "S",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-S-1",
+  "factKey": "RLEX-L-P13-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-S-2
+
+Цель: L-P13-002; канал S; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 3000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3000",
+  "exactForm": "three thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "S",
+      "form": "three"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "S",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-S-2",
+  "factKey": "RLEX-L-P13-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-S-3
+
+Цель: L-P13-002; канал S; форма thousand; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 4000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4000",
+  "exactForm": "four thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "S",
+      "form": "four"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "S",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-S-3",
+  "factKey": "RLEX-L-P13-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-W-1
+
+Цель: L-P13-002; канал W; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка цены заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 2000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "2000",
+  "exactForm": "two thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "two thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "modality": "W",
+      "form": "two"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "W",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "W",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-W-1",
+  "factKey": "RLEX-L-P13-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-W-2
+
+Цель: L-P13-002; канал W; форма thousand; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка количества предметов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 3000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "3000",
+  "exactForm": "three thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "three thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "modality": "W",
+      "form": "three"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "W",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "W",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-W-2",
+  "factKey": "RLEX-L-P13-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P13-002-W-3
+
+Цель: L-P13-002; канал W; форма thousand; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Сверка номера записи",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Назови число: 4000"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P13-002-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "4000",
+  "exactForm": "four thousand",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "four thousand"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "modality": "W",
+      "form": "four"
+    },
+    {
+      "id": "F07.thousand",
+      "modality": "W",
+      "prerequisites": {
+        "F06.hundred": {
+          "id": "F06.hundred",
+          "modality": "W",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-P13-002-W-3",
+  "factKey": "RLEX-L-P13-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-R-1
+
+Цель: L-P14-001; канал R; форма flight number; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt1",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер места"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ],
+  "englishStimulus": "flight number"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-R-1",
+  "factKey": "RLEX-L-P14-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-R-2
+
+Цель: L-P14-001; канал R; форма flight number; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Электронный билет",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер места"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Время посадки"
+    }
+  ],
+  "englishStimulus": "flight number"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-R-2",
+  "factKey": "RLEX-L-P14-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-R-3
+
+Цель: L-P14-001; канал R; форма flight number; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Уведомление перевозчика",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер места"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt3",
+      "label": "Время отправления"
+    }
+  ],
+  "englishStimulus": "flight number"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-R-3",
+  "factKey": "RLEX-L-P14-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-L-1
+
+Цель: L-P14-001; канал L; форма flight number; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер места"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Время посадки"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "flight number",
+  "stimulusId": "LX07-L-P14-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-L-1",
+  "factKey": "RLEX-L-P14-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-L-2
+
+Цель: L-P14-001; канал L; форма flight number; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Электронный билет",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер места"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt3",
+      "label": "Время отправления"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "flight number",
+  "stimulusId": "LX07-L-P14-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-L-2",
+  "factKey": "RLEX-L-P14-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-001-L-3
+
+Цель: L-P14-001; канал L; форма flight number; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Уведомление перевозчика",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt2",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер места"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "flight number",
+  "stimulusId": "LX07-L-P14-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Номер рейса",
+  "exactForm": "flight number",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "flight number"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-001-L-3",
+  "factKey": "RLEX-L-P14-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-R-1
+
+Цель: L-P14-002; канал R; форма boarding time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt2",
+      "label": "Время начала посадки"
+    },
+    {
+      "id": "opt3",
+      "label": "Время отправления"
+    }
+  ],
+  "englishStimulus": "boarding time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-002-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-R-1",
+  "factKey": "RLEX-L-P14-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-R-2
+
+Цель: L-P14-002; канал R; форма boarding time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Электронный билет",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt1",
+      "label": "Время начала посадки"
+    },
+    {
+      "id": "opt2",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt3",
+      "label": "Время прибытия"
+    }
+  ],
+  "englishStimulus": "boarding time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-002-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-R-2",
+  "factKey": "RLEX-L-P14-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-R-3
+
+Цель: L-P14-002; канал R; форма boarding time; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Уведомление перевозчика",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время начала посадки"
+    },
+    {
+      "id": "opt1",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt2",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер выхода"
+    }
+  ],
+  "englishStimulus": "boarding time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-002-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-R-3",
+  "factKey": "RLEX-L-P14-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-L-1
+
+Цель: L-P14-002; канал L; форма boarding time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt1",
+      "label": "Время начала посадки"
+    },
+    {
+      "id": "opt2",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt3",
+      "label": "Время прибытия"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "boarding time",
+  "stimulusId": "LX07-L-P14-002-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-L-1",
+  "factKey": "RLEX-L-P14-002-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-L-2
+
+Цель: L-P14-002; канал L; форма boarding time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Электронный билет",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время начала посадки"
+    },
+    {
+      "id": "opt1",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt2",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер выхода"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "boarding time",
+  "stimulusId": "LX07-L-P14-002-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-L-2",
+  "factKey": "RLEX-L-P14-002-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-002-L-3
+
+Цель: L-P14-002; канал L; форма boarding time; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Уведомление перевозчика",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt1",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt3",
+      "label": "Время начала посадки"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "boarding time",
+  "stimulusId": "LX07-L-P14-002-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время начала посадки",
+  "exactForm": "boarding time",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "boarding time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-002-L-3",
+  "factKey": "RLEX-L-P14-002-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-R-1
+
+Цель: L-P14-003; канал R; форма departure time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt2",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt3",
+      "label": "Время прибытия"
+    }
+  ],
+  "englishStimulus": "departure time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-003-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-R-1",
+  "factKey": "RLEX-L-P14-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-R-2
+
+Цель: L-P14-003; канал R; форма departure time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание поезда",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt1",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt2",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ],
+  "englishStimulus": "departure time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-003-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-R-2",
+  "factKey": "RLEX-L-P14-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-R-3
+
+Цель: L-P14-003; канал R; форма departure time; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание автобуса",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt1",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Время отправления"
+    }
+  ],
+  "englishStimulus": "departure time"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-003-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-R-3",
+  "factKey": "RLEX-L-P14-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-L-1
+
+Цель: L-P14-003; канал L; форма departure time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло аэропорта",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt1",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt2",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "departure time",
+  "stimulusId": "LX07-L-P14-003-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-L-1",
+  "factKey": "RLEX-L-P14-003-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-L-2
+
+Цель: L-P14-003; канал L; форма departure time; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание поезда",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время посадки"
+    },
+    {
+      "id": "opt1",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Время отправления"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "departure time",
+  "stimulusId": "LX07-L-P14-003-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-L-2",
+  "factKey": "RLEX-L-P14-003-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-003-L-3
+
+Цель: L-P14-003; канал L; форма departure time; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание автобуса",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время прибытия"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Время отправления"
+    },
+    {
+      "id": "opt3",
+      "label": "Время посадки"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "departure time",
+  "stimulusId": "LX07-L-P14-003-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время отправления",
+  "exactForm": "departure time",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "departure time"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-003-L-3",
+  "factKey": "RLEX-L-P14-003-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-R-1
+
+Цель: L-P14-004; канал R; форма AM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло рейсов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt1",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер выхода"
+    }
+  ],
+  "englishStimulus": "AM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-004-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-R-1",
+  "factKey": "RLEX-L-P14-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-R-2
+
+Цель: L-P14-004; канал R; форма AM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание встреч",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt3",
+      "label": "Время до полудня"
+    }
+  ],
+  "englishStimulus": "AM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-004-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-R-2",
+  "factKey": "RLEX-L-P14-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-R-3
+
+Цель: L-P14-004; канал R; форма AM; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Будильник",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt2",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Время после полудня"
+    }
+  ],
+  "englishStimulus": "AM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-004-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-R-3",
+  "factKey": "RLEX-L-P14-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-L-1
+
+Цель: L-P14-004; канал L; форма AM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло рейсов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt3",
+      "label": "Время до полудня"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "AM",
+  "stimulusId": "LX07-L-P14-004-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-L-1",
+  "factKey": "RLEX-L-P14-004-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-L-2
+
+Цель: L-P14-004; канал L; форма AM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание встреч",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt2",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Время после полудня"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "AM",
+  "stimulusId": "LX07-L-P14-004-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-L-2",
+  "factKey": "RLEX-L-P14-004-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-004-L-3
+
+Цель: L-P14-004; канал L; форма AM; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Будильник",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt1",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt2",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "AM",
+  "stimulusId": "LX07-L-P14-004-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время до полудня",
+  "exactForm": "AM",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "AM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-004-L-3",
+  "factKey": "RLEX-L-P14-004-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-R-1
+
+Цель: L-P14-005; канал R; форма PM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло рейсов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt3",
+      "label": "Время после полудня"
+    }
+  ],
+  "englishStimulus": "PM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-005-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-R-1",
+  "factKey": "RLEX-L-P14-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-R-2
+
+Цель: L-P14-005; канал R; форма PM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание встреч",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt2",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Время до полудня"
+    }
+  ],
+  "englishStimulus": "PM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-005-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-R-2",
+  "factKey": "RLEX-L-P14-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-R-3
+
+Цель: L-P14-005; канал R; форма PM; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Будильник",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt1",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt2",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ],
+  "englishStimulus": "PM"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-P14-005-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-R-3",
+  "factKey": "RLEX-L-P14-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-L-1
+
+Цель: L-P14-005; канал L; форма PM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Табло рейсов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt1",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt2",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Время до полудня"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "PM",
+  "stimulusId": "LX07-L-P14-005-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-L-1",
+  "factKey": "RLEX-L-P14-005-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-L-2
+
+Цель: L-P14-005; канал L; форма PM; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Расписание встреч",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Номер выхода"
+    },
+    {
+      "id": "opt1",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt2",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер рейса"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "PM",
+  "stimulusId": "LX07-L-P14-005-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-L-2",
+  "factKey": "RLEX-L-P14-005-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-P14-005-L-3
+
+Цель: L-P14-005; канал L; форма PM; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Будильник",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Время после полудня"
+    },
+    {
+      "id": "opt1",
+      "label": "Время до полудня"
+    },
+    {
+      "id": "opt2",
+      "label": "Номер рейса"
+    },
+    {
+      "id": "opt3",
+      "label": "Номер выхода"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "PM",
+  "stimulusId": "LX07-L-P14-005-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Время после полудня",
+  "exactForm": "PM",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "PM"
+  ],
+  "alternatives": [],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P14-005-L-3",
+  "factKey": "RLEX-L-P14-005-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-R-1
+
+Цель: L-U05-001; канал R; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство у стойки",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Меня зовут Бен"
+    },
+    {
+      "id": "opt1",
+      "label": "Его зовут Алекс"
+    },
+    {
+      "id": "opt2",
+      "label": "Её зовут Миа"
+    },
+    {
+      "id": "opt3",
+      "label": "Меня зовут Алекс"
+    }
+  ],
+  "englishStimulus": "I'm Alex"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Алекс",
+  "exactForm": "I'm Alex",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "I'm Alex"
+  ],
+  "alternatives": [
+    "I am Alex"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-1",
+  "factKey": "RLEX-L-U05-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-R-2
+
+Цель: L-U05-001; канал R; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство с соседом",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Её зовут Миа"
+    },
+    {
+      "id": "opt1",
+      "label": "Его зовут Бен"
+    },
+    {
+      "id": "opt2",
+      "label": "Меня зовут Миа"
+    },
+    {
+      "id": "opt3",
+      "label": "Меня зовут Алекс"
+    }
+  ],
+  "englishStimulus": "I'm Mia"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Миа",
+  "exactForm": "I'm Mia",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "I'm Mia"
+  ],
+  "alternatives": [
+    "I am Mia"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-2",
+  "factKey": "RLEX-L-U05-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-R-3
+
+Цель: L-U05-001; канал R; форма I'm; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство в клубе",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Её зовут Миа"
+    },
+    {
+      "id": "opt1",
+      "label": "Меня зовут Бен"
+    },
+    {
+      "id": "opt2",
+      "label": "Меня зовут Алекс"
+    },
+    {
+      "id": "opt3",
+      "label": "Его зовут Бен"
+    }
+  ],
+  "englishStimulus": "I'm Ben"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Бен",
+  "exactForm": "I'm Ben",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "I'm Ben"
+  ],
+  "alternatives": [
+    "I am Ben"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-R-3",
+  "factKey": "RLEX-L-U05-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-L-1
+
+Цель: L-U05-001; канал L; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство у стойки",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Его зовут Алекс"
+    },
+    {
+      "id": "opt1",
+      "label": "Её зовут Миа"
+    },
+    {
+      "id": "opt2",
+      "label": "Меня зовут Алекс"
+    },
+    {
+      "id": "opt3",
+      "label": "Меня зовут Бен"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "I'm Alex",
+  "stimulusId": "LX07-L-U05-001-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Алекс",
+  "exactForm": "I'm Alex",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "I'm Alex"
+  ],
+  "alternatives": [
+    "I am Alex"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-L-1",
+  "factKey": "RLEX-L-U05-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-L-2
+
+Цель: L-U05-001; канал L; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство с соседом",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Его зовут Бен"
+    },
+    {
+      "id": "opt1",
+      "label": "Меня зовут Миа"
+    },
+    {
+      "id": "opt2",
+      "label": "Меня зовут Алекс"
+    },
+    {
+      "id": "opt3",
+      "label": "Её зовут Миа"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "I'm Mia",
+  "stimulusId": "LX07-L-U05-001-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Миа",
+  "exactForm": "I'm Mia",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "I'm Mia"
+  ],
+  "alternatives": [
+    "I am Mia"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-L-2",
+  "factKey": "RLEX-L-U05-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-L-3
+
+Цель: L-U05-001; канал L; форма I'm; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство в клубе",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "Меня зовут Бен"
+    },
+    {
+      "id": "opt1",
+      "label": "Меня зовут Алекс"
+    },
+    {
+      "id": "opt2",
+      "label": "Его зовут Бен"
+    },
+    {
+      "id": "opt3",
+      "label": "Её зовут Миа"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "I'm Ben",
+  "stimulusId": "LX07-L-U05-001-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Бен",
+  "exactForm": "I'm Ben",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "I'm Ben"
+  ],
+  "alternatives": [
+    "I am Ben"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U05-001-L-3",
+  "factKey": "RLEX-L-U05-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-S-1
+
+Цель: L-U05-001; канал S; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство у стойки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Alex. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Алекс",
+  "exactForm": "I'm Alex",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Alex"
+  ],
+  "alternatives": [
+    "I am Alex"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "S",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-S-1",
+  "factKey": "RLEX-L-U05-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-S-2
+
+Цель: L-U05-001; канал S; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство с соседом",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Mia. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Миа",
+  "exactForm": "I'm Mia",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Mia"
+  ],
+  "alternatives": [
+    "I am Mia"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "S",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-S-2",
+  "factKey": "RLEX-L-U05-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-S-3
+
+Цель: L-U05-001; канал S; форма I'm; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство в клубе",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Ben. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Бен",
+  "exactForm": "I'm Ben",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Ben"
+  ],
+  "alternatives": [
+    "I am Ben"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "S",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-S-3",
+  "factKey": "RLEX-L-U05-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-W-1
+
+Цель: L-U05-001; канал W; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство у стойки",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Alex. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Алекс",
+  "exactForm": "I'm Alex",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Alex"
+  ],
+  "alternatives": [
+    "I am Alex"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "W",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-W-1",
+  "factKey": "RLEX-L-U05-001-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-W-2
+
+Цель: L-U05-001; канал W; форма I'm; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство с соседом",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Mia. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Миа",
+  "exactForm": "I'm Mia",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Mia"
+  ],
+  "alternatives": [
+    "I am Mia"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "W",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-W-2",
+  "factKey": "RLEX-L-U05-001-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U05-001-W-3
+
+Цель: L-U05-001; канал W; форма I'm; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Знакомство в клубе",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Представься от лица героя. Имя: Ben. Используй сокращённую форму."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U05-001-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "Меня зовут Бен",
+  "exactForm": "I'm Ben",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "I'm Ben"
+  ],
+  "alternatives": [
+    "I am Ben"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F01.intro",
+      "modality": "W",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U05-001-W-3",
+  "factKey": "RLEX-L-U05-001-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-R-1
+
+Цель: L-U06-027; канал R; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Стоимость заказа",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "200"
+    },
+    {
+      "id": "opt1",
+      "label": "100"
+    },
+    {
+      "id": "opt2",
+      "label": "10"
+    },
+    {
+      "id": "opt3",
+      "label": "1000"
+    }
+  ],
+  "englishStimulus": "a hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-R-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt1",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-R-1",
+  "factKey": "RLEX-L-U06-027-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-R-2
+
+Цель: L-U06-027; канал R; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "100"
+    },
+    {
+      "id": "opt1",
+      "label": "90"
+    },
+    {
+      "id": "opt2",
+      "label": "110"
+    },
+    {
+      "id": "opt3",
+      "label": "1000"
+    }
+  ],
+  "englishStimulus": "a hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-R-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-R-2",
+  "factKey": "RLEX-L-U06-027-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-R-3
+
+Цель: L-U06-027; канал R; форма a hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество мест",
+  "prompt": "Прочитай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "20"
+    },
+    {
+      "id": "opt1",
+      "label": "200"
+    },
+    {
+      "id": "opt2",
+      "label": "1000"
+    },
+    {
+      "id": "opt3",
+      "label": "100"
+    }
+  ],
+  "englishStimulus": "a hundred"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-R-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-R-3",
+  "factKey": "RLEX-L-U06-027-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-L-1
+
+Цель: L-U06-027; канал L; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Стоимость заказа",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "100"
+    },
+    {
+      "id": "opt1",
+      "label": "10"
+    },
+    {
+      "id": "opt2",
+      "label": "1000"
+    },
+    {
+      "id": "opt3",
+      "label": "200"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "a hundred",
+  "stimulusId": "LX07-L-U06-027-L-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt0",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-L-1",
+  "factKey": "RLEX-L-U06-027-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-L-2
+
+Цель: L-U06-027; канал L; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "90"
+    },
+    {
+      "id": "opt1",
+      "label": "110"
+    },
+    {
+      "id": "opt2",
+      "label": "1000"
+    },
+    {
+      "id": "opt3",
+      "label": "100"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "a hundred",
+  "stimulusId": "LX07-L-U06-027-L-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt3",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-L-2",
+  "factKey": "RLEX-L-U06-027-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-L-3
+
+Цель: L-U06-027; канал L; форма a hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество мест",
+  "prompt": "Прослушай английский элемент и выбери его значение.",
+  "choices": [
+    {
+      "id": "opt0",
+      "label": "200"
+    },
+    {
+      "id": "opt1",
+      "label": "1000"
+    },
+    {
+      "id": "opt2",
+      "label": "100"
+    },
+    {
+      "id": "opt3",
+      "label": "20"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "a hundred",
+  "stimulusId": "LX07-L-U06-027-L-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": "opt2",
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-U06-027-L-3",
+  "factKey": "RLEX-L-U06-027-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-S-1
+
+Цель: L-U06-027; канал S; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Стоимость заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Стоимость заказа: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-S-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-S-1",
+  "factKey": "RLEX-L-U06-027-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-S-2
+
+Цель: L-U06-027; канал S; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-S-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-S-2",
+  "factKey": "RLEX-L-U06-027-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-S-3
+
+Цель: L-U06-027; канал S; форма a hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество мест",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество мест: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-S-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": true,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-S-3",
+  "factKey": "RLEX-L-U06-027-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-W-1
+
+Цель: L-U06-027; канал W; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Стоимость заказа",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Стоимость заказа: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-W-1:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-W-1",
+  "factKey": "RLEX-L-U06-027-1",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-W-2
+
+Цель: L-U06-027; канал W; форма a hundred; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество жетонов",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество жетонов: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-W-2:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-W-2",
+  "factKey": "RLEX-L-U06-027-2",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### LX07-L-U06-027-W-3
+
+Цель: L-U06-027; канал W; форма a hundred; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "setting": "Количество мест",
+  "prompt": "Передай факт или реплику самостоятельно по карточке.",
+  "referent": "Количество мест: 100. Используй изученную краткую числовую формулу."
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text",
+  "audioScript": null,
+  "stimulusId": "LX07-L-U06-027-W-3:stimulus",
+  "requireActualObservation": true,
+  "requireCalibratedSpeech": false,
+  "noCopy": true,
+  "noImitation": true,
+  "hideEvaluator": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "meaning": "100",
+  "exactForm": "a hundred",
+  "choiceId": null,
+  "acceptedTypedForms": [
+    "a hundred"
+  ],
+  "alternatives": [
+    "one hundred"
+  ],
+  "scope": "lexical_identity_not_sentence_competence"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "CTX-LX07-L-U06-027-W-3",
+  "factKey": "RLEX-L-U06-027-3",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": null
+}
+```
+
+### G07-F06.compound-S-1
+
+Цель: F06.compound; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Цена на карточке / самостоятельный ответ / 1",
+  "card": {
+    "digits": "24",
+    "referent": "Цена на карточке"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "twenty-four",
+  "accepted": [
+    "twenty-four",
+    "twenty four"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Цена на карточке|24",
+  "generatedFact": {
+    "value": "24",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P11-010",
+      "form": "twenty",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "S"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:S:Цена на карточке / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F06.compound:numeric|Цена на карточке|24",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.compound-S-2
+
+Цель: F06.compound; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Номер шкафчика / самостоятельный ответ / 2",
+  "card": {
+    "digits": "38",
+    "referent": "Номер шкафчика"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "thirty-eight",
+  "accepted": [
+    "thirty-eight",
+    "thirty eight"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер шкафчика|38",
+  "generatedFact": {
+    "value": "38",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P12-001",
+      "form": "thirty",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-009",
+      "form": "eight",
+      "modality": "S"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:S:Номер шкафчика / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F06.compound:numeric|Номер шкафчика|38",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.compound-S-3
+
+Цель: F06.compound; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Код столика / самостоятельный ответ / 3",
+  "card": {
+    "digits": "56",
+    "referent": "Код столика"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "fifty-six",
+  "accepted": [
+    "fifty-six",
+    "fifty six"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код столика|56",
+  "generatedFact": {
+    "value": "56",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P12-003",
+      "form": "fifty",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "S"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:S:Код столика / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F06.compound:numeric|Код столика|56",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.compound-W-1
+
+Цель: F06.compound; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Запись в анкете / самостоятельный ответ / 1",
+  "card": {
+    "digits": "27",
+    "referent": "Запись в анкете"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "twenty-seven",
+  "accepted": [
+    "twenty-seven"
+  ],
+  "meaningAlternatives": [
+    "twenty seven"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Запись в анкете|27",
+  "generatedFact": {
+    "value": "27",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P11-010",
+      "form": "twenty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-008",
+      "form": "seven",
+      "modality": "W"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:W:Запись в анкете / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F06.compound:numeric|Запись в анкете|27",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.compound-W-2
+
+Цель: F06.compound; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Номер заказа / самостоятельный ответ / 2",
+  "card": {
+    "digits": "43",
+    "referent": "Номер заказа"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "forty-three",
+  "accepted": [
+    "forty-three"
+  ],
+  "meaningAlternatives": [
+    "forty three"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер заказа|43",
+  "generatedFact": {
+    "value": "43",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P12-002",
+      "form": "forty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-004",
+      "form": "three",
+      "modality": "W"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:W:Номер заказа / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F06.compound:numeric|Номер заказа|43",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.compound-W-3
+
+Цель: F06.compound; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Учетная карточка / самостоятельный ответ / 3",
+  "card": {
+    "digits": "69",
+    "referent": "Учетная карточка"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "sixty-nine",
+  "accepted": [
+    "sixty-nine"
+  ],
+  "meaningAlternatives": [
+    "sixty nine"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Учетная карточка|69",
+  "generatedFact": {
+    "value": "69",
+    "rule": "F06.compound"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P12-004",
+      "form": "sixty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-010",
+      "form": "nine",
+      "modality": "W"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.compound:W:Учетная карточка / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F06.compound:numeric|Учетная карточка|69",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-S-1
+
+Цель: F06.hundred; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Касса: на ценнике ровно 100 / самостоятельный ответ / 1",
+  "card": {
+    "digits": "100",
+    "referent": "Касса: на ценнике ровно 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Касса: на ценнике ровно 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:S:Касса: на ценнике ровно 100 / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F06.hundred:numeric|Касса: на ценнике ровно 100|100",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-S-2
+
+Цель: F06.hundred; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Склад: на табло ровно 100 / самостоятельный ответ / 2",
+  "card": {
+    "digits": "100",
+    "referent": "Склад: на табло ровно 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Склад: на табло ровно 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:S:Склад: на табло ровно 100 / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F06.hundred:numeric|Склад: на табло ровно 100|100",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-S-3
+
+Цель: F06.hundred; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Гардероб: код 100 / самостоятельный ответ / 3",
+  "card": {
+    "digits": "100",
+    "referent": "Гардероб: код 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Гардероб: код 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:S:Гардероб: код 100 / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F06.hundred:numeric|Гардероб: код 100|100",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-W-1
+
+Цель: F06.hundred; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Квитанция: сумма 100 / самостоятельный ответ / 1",
+  "card": {
+    "digits": "100",
+    "referent": "Квитанция: сумма 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Квитанция: сумма 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:W:Квитанция: сумма 100 / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F06.hundred:numeric|Квитанция: сумма 100|100",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-W-2
+
+Цель: F06.hundred; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Учетная карточка: количество 100 / самостоятельный ответ / 2",
+  "card": {
+    "digits": "100",
+    "referent": "Учетная карточка: количество 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Учетная карточка: количество 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:W:Учетная карточка: количество 100 / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F06.hundred:numeric|Учетная карточка: количество 100|100",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F06.hundred-W-3
+
+Цель: F06.hundred; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Пропуск: номер 100 / самостоятельный ответ / 3",
+  "card": {
+    "digits": "100",
+    "referent": "Пропуск: номер 100"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "sourceForm": "hundred",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "one hundred",
+  "accepted": [
+    "one hundred",
+    "a hundred"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "two hundred",
+    "one thousand"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Пропуск: номер 100|100",
+  "fixedFormula": true,
+  "generatedFact": {
+    "value": "100",
+    "rule": "F06.hundred"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F06.hundred:W:Пропуск: номер 100 / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F06.hundred:numeric|Пропуск: номер 100|100",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-S-1
+
+Цель: F07.hundreds; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Номер пропуска / самостоятельный ответ / 1",
+  "card": {
+    "digits": "312",
+    "referent": "Номер пропуска"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "three hundred twelve",
+  "accepted": [
+    "three hundred twelve",
+    "three hundred and twelve"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер пропуска|312",
+  "generatedFact": {
+    "value": "312",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "form": "three",
+      "modality": "S"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "S"
+    },
+    {
+      "id": "L-P11-002",
+      "form": "twelve",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "S",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:S:Номер пропуска / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.hundreds:numeric|Номер пропуска|312",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-S-2
+
+Цель: F07.hundreds; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Стоимость в карточке / самостоятельный ответ / 2",
+  "card": {
+    "digits": "426",
+    "referent": "Стоимость в карточке"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "four hundred twenty-six",
+  "accepted": [
+    "four hundred twenty-six",
+    "four hundred twenty six",
+    "four hundred and twenty-six",
+    "four hundred and twenty six"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Стоимость в карточке|426",
+  "generatedFact": {
+    "value": "426",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "S"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "S"
+    },
+    {
+      "id": "L-P11-010",
+      "form": "twenty",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "S",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:S:Стоимость в карточке / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.hundreds:numeric|Стоимость в карточке|426",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-S-3
+
+Цель: F07.hundreds; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Номер заказа / самостоятельный ответ / 3",
+  "card": {
+    "digits": "581",
+    "referent": "Номер заказа"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "five hundred eighty-one",
+  "accepted": [
+    "five hundred eighty-one",
+    "five hundred eighty one",
+    "five hundred and eighty-one",
+    "five hundred and eighty one"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер заказа|581",
+  "generatedFact": {
+    "value": "581",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-006",
+      "form": "five",
+      "modality": "S"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "S"
+    },
+    {
+      "id": "L-P12-006",
+      "form": "eighty",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "S",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:S:Номер заказа / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.hundreds:numeric|Номер заказа|581",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-W-1
+
+Цель: F07.hundreds; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Сумма / самостоятельный ответ / 1",
+  "card": {
+    "digits": "234",
+    "referent": "Сумма"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "two hundred thirty-four",
+  "accepted": [
+    "two hundred thirty-four",
+    "two hundred and thirty-four"
+  ],
+  "meaningAlternatives": [
+    "two hundred thirty four",
+    "two hundred and thirty four"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Сумма|234",
+  "generatedFact": {
+    "value": "234",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "form": "two",
+      "modality": "W"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "W"
+    },
+    {
+      "id": "L-P12-001",
+      "form": "thirty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "W",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:W:Сумма / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.hundreds:numeric|Сумма|234",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-W-2
+
+Цель: F07.hundreds; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Номер квитанции / самостоятельный ответ / 2",
+  "card": {
+    "digits": "647",
+    "referent": "Номер квитанции"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "six hundred forty-seven",
+  "accepted": [
+    "six hundred forty-seven",
+    "six hundred and forty-seven"
+  ],
+  "meaningAlternatives": [
+    "six hundred forty seven",
+    "six hundred and forty seven"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер квитанции|647",
+  "generatedFact": {
+    "value": "647",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "W"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "W"
+    },
+    {
+      "id": "L-P12-002",
+      "form": "forty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-008",
+      "form": "seven",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "W",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:W:Номер квитанции / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.hundreds:numeric|Номер квитанции|647",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.hundreds-W-3
+
+Цель: F07.hundreds; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Номер билета / самостоятельный ответ / 3",
+  "card": {
+    "digits": "853",
+    "referent": "Номер билета"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "eight hundred fifty-three",
+  "accepted": [
+    "eight hundred fifty-three",
+    "eight hundred and fifty-three"
+  ],
+  "meaningAlternatives": [
+    "eight hundred fifty three",
+    "eight hundred and fifty three"
+  ],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер билета|853",
+  "generatedFact": {
+    "value": "853",
+    "rule": "F07.hundreds"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-009",
+      "form": "eight",
+      "modality": "W"
+    },
+    {
+      "id": "L-P13-001",
+      "form": "hundred",
+      "modality": "W"
+    },
+    {
+      "id": "L-P12-003",
+      "form": "fifty",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-004",
+      "form": "three",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    },
+    {
+      "id": "F06.compound",
+      "modality": "W",
+      "prerequisites": {
+        "F06.tens": {
+          "id": "F06.tens",
+          "modality": "R",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R",
+              "prerequisites": {}
+            }
+          }
+        },
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.hundreds:W:Номер билета / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.hundreds:numeric|Номер билета|853",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-S-1
+
+Цель: F07.thousand; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Количество мест / самостоятельный ответ / 1",
+  "card": {
+    "digits": "7000",
+    "referent": "Количество мест"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "seven thousand",
+  "accepted": [
+    "seven thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Количество мест|7000",
+  "generatedFact": {
+    "value": "7000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-008",
+      "form": "seven",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:S:Количество мест / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.thousand:numeric|Количество мест|7000",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-S-2
+
+Цель: F07.thousand; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Сумма / самостоятельный ответ / 2",
+  "card": {
+    "digits": "5000",
+    "referent": "Сумма"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "five thousand",
+  "accepted": [
+    "five thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Сумма|5000",
+  "generatedFact": {
+    "value": "5000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-006",
+      "form": "five",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:S:Сумма / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.thousand:numeric|Сумма|5000",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-S-3
+
+Цель: F07.thousand; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Назови число на цифровой карточке голосом.",
+  "scene": "Номер карточки / самостоятельный ответ / 3",
+  "card": {
+    "digits": "8000",
+    "referent": "Номер карточки"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "eight thousand",
+  "accepted": [
+    "eight thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Номер карточки|8000",
+  "generatedFact": {
+    "value": "8000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-009",
+      "form": "eight",
+      "modality": "S"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "S",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:S:Номер карточки / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.thousand:numeric|Номер карточки|8000",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-W-1
+
+Цель: F07.thousand; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Запись количества / самостоятельный ответ / 1",
+  "card": {
+    "digits": "4000",
+    "referent": "Запись количества"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "four thousand",
+  "accepted": [
+    "four thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Запись количества|4000",
+  "generatedFact": {
+    "value": "4000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:W:Запись количества / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.thousand:numeric|Запись количества|4000",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-W-2
+
+Цель: F07.thousand; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Учетная запись / самостоятельный ответ / 2",
+  "card": {
+    "digits": "6000",
+    "referent": "Учетная запись"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "six thousand",
+  "accepted": [
+    "six thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Учетная запись|6000",
+  "generatedFact": {
+    "value": "6000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:W:Учетная запись / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.thousand:numeric|Учетная запись|6000",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.thousand-W-3
+
+Цель: F07.thousand; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши число английскими словами, без образца.",
+  "scene": "Квитанция / самостоятельный ответ / 3",
+  "card": {
+    "digits": "9000",
+    "referent": "Квитанция"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-P13-002",
+      "form": "thousand",
+      "sourceForm": "thousand",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "nine thousand",
+  "accepted": [
+    "nine thousand"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "one hundred"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Квитанция|9000",
+  "generatedFact": {
+    "value": "9000",
+    "rule": "F07.thousand"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-010",
+      "form": "nine",
+      "modality": "W"
+    },
+    {
+      "id": "F06.hundred",
+      "modality": "W",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.thousand:W:Квитанция / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.thousand:numeric|Квитанция|9000",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-S-1
+
+Цель: F07.phone; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй код по одной цифре.",
+  "scene": "Код двери / самостоятельный ответ / 1",
+  "card": {
+    "digits": "481",
+    "referent": "Код двери"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "four eight one",
+  "accepted": [
+    "four eight one"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "five eight one"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код двери|481",
+  "generatedFact": {
+    "value": "481",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-009",
+      "form": "eight",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:S:Код двери / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.phone:numeric|Код двери|481",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-S-2
+
+Цель: F07.phone; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй код по одной цифре.",
+  "scene": "Код ячейки / самостоятельный ответ / 2",
+  "card": {
+    "digits": "905",
+    "referent": "Код ячейки"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "nine zero five",
+  "accepted": [
+    "nine zero five",
+    "nine oh five"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "zero zero five"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код ячейки|905",
+  "generatedFact": {
+    "value": "905",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-010",
+      "form": "nine",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-001",
+      "form": "zero",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-006",
+      "form": "five",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:S:Код ячейки / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.phone:numeric|Код ячейки|905",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-S-3
+
+Цель: F07.phone; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй код по одной цифре.",
+  "scene": "Код стойки / самостоятельный ответ / 3",
+  "card": {
+    "digits": "362",
+    "referent": "Код стойки"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "three six two",
+  "accepted": [
+    "three six two"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "four six two"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код стойки|362",
+  "generatedFact": {
+    "value": "362",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-004",
+      "form": "three",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "S"
+    },
+    {
+      "id": "L-P10-003",
+      "form": "two",
+      "modality": "S"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:S:Код стойки / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.phone:numeric|Код стойки|362",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-W-1
+
+Цель: F07.phone; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши код словами по одной цифре.",
+  "scene": "Код заказа / самостоятельный ответ / 1",
+  "card": {
+    "digits": "246",
+    "referent": "Код заказа"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "two four six",
+  "accepted": [
+    "two four six"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "three four six"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код заказа|246",
+  "generatedFact": {
+    "value": "246",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-003",
+      "form": "two",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-005",
+      "form": "four",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-007",
+      "form": "six",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:W:Код заказа / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.phone:numeric|Код заказа|246",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-W-2
+
+Цель: F07.phone; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши код словами по одной цифре.",
+  "scene": "Код пропуска / самостоятельный ответ / 2",
+  "card": {
+    "digits": "817",
+    "referent": "Код пропуска"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "eight one seven",
+  "accepted": [
+    "eight one seven"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "nine one seven"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код пропуска|817",
+  "generatedFact": {
+    "value": "817",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-009",
+      "form": "eight",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-002",
+      "form": "one",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-008",
+      "form": "seven",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:W:Код пропуска / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.phone:numeric|Код пропуска|817",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.phone-W-3
+
+Цель: F07.phone; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Запиши код словами по одной цифре.",
+  "scene": "Код выдачи / самостоятельный ответ / 3",
+  "card": {
+    "digits": "530",
+    "referent": "Код выдачи"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "five three zero",
+  "accepted": [
+    "five three zero"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "six three zero"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "numeric|Код выдачи|530",
+  "generatedFact": {
+    "value": "530",
+    "rule": "F07.phone"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P10-006",
+      "form": "five",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-004",
+      "form": "three",
+      "modality": "W"
+    },
+    {
+      "id": "L-P10-001",
+      "form": "zero",
+      "modality": "W"
+    },
+    {
+      "id": "F05.digits",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.phone:W:Код выдачи / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.phone:numeric|Код выдачи|530",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letter-names-L-1
+
+Цель: F07.letter-names; канал L; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Прослушай название буквы и выбери букву.",
+  "scene": "Номер секции / наблюдение / 1",
+  "choices": [
+    {
+      "id": "G07-F07.letter-names-L-1:option:0",
+      "label": "B"
+    },
+    {
+      "id": "G07-F07.letter-names-L-1:option:1",
+      "label": "D"
+    },
+    {
+      "id": "G07-F07.letter-names-L-1:option:2",
+      "label": "T"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "D",
+  "stimulusId": "G07-F07.letter-names-L-1:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-F07.letter-names-L-1:option:1",
+  "accepted": [
+    "G07-F07.letter-names-L-1:option:1"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-F07.letter-names-L-1:option:0",
+    "G07-F07.letter-names-L-1:option:2"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "recognize|Номер секции|D|D",
+  "generatedFact": {
+    "source": "D",
+    "correct": "D"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-F07.letter-names-L-1:option:1"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.alphabet",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.letter-names:L:Номер секции / наблюдение / 1",
+  "factKey": "G07-fact:F07.letter-names:recognize|Номер секции|D|D",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letter-names-L-2
+
+Цель: F07.letter-names; канал L; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Прослушай название буквы и выбери букву.",
+  "scene": "Номер ряда / наблюдение / 2",
+  "choices": [
+    {
+      "id": "G07-F07.letter-names-L-2:option:0",
+      "label": "G"
+    },
+    {
+      "id": "G07-F07.letter-names-L-2:option:1",
+      "label": "J"
+    },
+    {
+      "id": "G07-F07.letter-names-L-2:option:2",
+      "label": "K"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "G",
+  "stimulusId": "G07-F07.letter-names-L-2:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-F07.letter-names-L-2:option:0",
+  "accepted": [
+    "G07-F07.letter-names-L-2:option:0"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-F07.letter-names-L-2:option:1",
+    "G07-F07.letter-names-L-2:option:2"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "recognize|Номер ряда|G|G",
+  "generatedFact": {
+    "source": "G",
+    "correct": "G"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-F07.letter-names-L-2:option:0"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.alphabet",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.letter-names:L:Номер ряда / наблюдение / 2",
+  "factKey": "G07-fact:F07.letter-names:recognize|Номер ряда|G|G",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letter-names-L-3
+
+Цель: F07.letter-names; канал L; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Прослушай название буквы и выбери букву.",
+  "scene": "Код выдачи / наблюдение / 3",
+  "choices": [
+    {
+      "id": "G07-F07.letter-names-L-3:option:0",
+      "label": "N"
+    },
+    {
+      "id": "G07-F07.letter-names-L-3:option:1",
+      "label": "M"
+    },
+    {
+      "id": "G07-F07.letter-names-L-3:option:2",
+      "label": "L"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "M",
+  "stimulusId": "G07-F07.letter-names-L-3:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-F07.letter-names-L-3:option:1",
+  "accepted": [
+    "G07-F07.letter-names-L-3:option:1"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-F07.letter-names-L-3:option:0",
+    "G07-F07.letter-names-L-3:option:2"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "recognize|Код выдачи|M|M",
+  "generatedFact": {
+    "source": "M",
+    "correct": "M"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-F07.letter-names-L-3:option:1"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.alphabet",
+      "modality": "R",
+      "prerequisites": {}
+    }
+  ],
+  "contextKey": "G07-context:F07.letter-names:L:Код выдачи / наблюдение / 3",
+  "factKey": "G07-fact:F07.letter-names:recognize|Код выдачи|M|M",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letters-S-1
+
+Цель: F07.letters; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй имя по буквам, не прочитывая его целиком.",
+  "scene": "Пропуск / самостоятельный ответ / 1",
+  "card": {
+    "name": "KAI",
+    "referent": "Пропуск"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "K-A-I",
+  "accepted": [
+    "K-A-I",
+    "K A I"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "I-A-K"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "spelling|KAI",
+  "generatedFact": {
+    "name": "KAI",
+    "rule": "ordered_letter_names"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.letter-names",
+      "modality": "L",
+      "prerequisites": {
+        "F07.alphabet": {
+          "id": "F07.alphabet",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.letters:S:Пропуск / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F07.letters:spelling|KAI",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letters-S-2
+
+Цель: F07.letters; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй имя по буквам.",
+  "scene": "Список группы / самостоятельный ответ / 2",
+  "card": {
+    "name": "LEO",
+    "referent": "Список группы"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "L-E-O",
+  "accepted": [
+    "L-E-O",
+    "L E O"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "O-E-L"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "spelling|LEO",
+  "generatedFact": {
+    "name": "LEO",
+    "rule": "ordered_letter_names"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.letter-names",
+      "modality": "L",
+      "prerequisites": {
+        "F07.alphabet": {
+          "id": "F07.alphabet",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.letters:S:Список группы / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F07.letters:spelling|LEO",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F07.letters-S-3
+
+Цель: F07.letters; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "Продиктуй имя по буквам.",
+  "scene": "Квитанция / самостоятельный ответ / 3",
+  "card": {
+    "name": "MIA",
+    "referent": "Квитанция"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "M-I-A",
+  "accepted": [
+    "M-I-A",
+    "M I A"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "A-I-M"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "spelling|MIA",
+  "generatedFact": {
+    "name": "MIA",
+    "rule": "ordered_letter_names"
+  },
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "F07.letter-names",
+      "modality": "L",
+      "prerequisites": {
+        "F07.alphabet": {
+          "id": "F07.alphabet",
+          "modality": "R",
+          "prerequisites": {}
+        }
+      }
+    }
+  ],
+  "contextKey": "G07-context:F07.letters:S:Квитанция / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F07.letters:spelling|MIA",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-R-1
+
+Цель: G01.subject; канал R; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Ирина говорит с Лев. Выбери, кого обозначает прочитанное местоимение.",
+  "scene": "Два персонажа / наблюдение / 1",
+  "card": {
+    "speaker": "Ирина",
+    "listener": "Лев"
+  },
+  "stimulus": "I",
+  "choices": [
+    {
+      "id": "G07-G01.subject-R-1:option:0",
+      "label": "Ирина"
+    },
+    {
+      "id": "G07-G01.subject-R-1:option:1",
+      "label": "Лев"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "stimulusId": "G07-G01.subject-R-1:question",
+  "requireReading": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-R-1:option:0",
+  "accepted": [
+    "G07-G01.subject-R-1:option:0"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-R-1:option:1"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|I|Ирина|Лев",
+  "generatedFact": {
+    "source": "I",
+    "correct": "speaker"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-R-1:option:0"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "R"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:R:Два персонажа / наблюдение / 1",
+  "factKey": "G07-fact:G01.subject:pronoun|I|Ирина|Лев",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-R-2
+
+Цель: G01.subject; канал R; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Лев говорит с Марта. Выбери, кого обозначает прочитанное местоимение.",
+  "scene": "Карточка собеседника / наблюдение / 2",
+  "card": {
+    "speaker": "Лев",
+    "listener": "Марта"
+  },
+  "stimulus": "you",
+  "choices": [
+    {
+      "id": "G07-G01.subject-R-2:option:0",
+      "label": "Лев"
+    },
+    {
+      "id": "G07-G01.subject-R-2:option:1",
+      "label": "Марта"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "stimulusId": "G07-G01.subject-R-2:question",
+  "requireReading": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-R-2:option:1",
+  "accepted": [
+    "G07-G01.subject-R-2:option:1"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-R-2:option:0"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|you|Лев|Марта",
+  "generatedFact": {
+    "source": "you",
+    "correct": "listener"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-R-2:option:1"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "R"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:R:Карточка собеседника / наблюдение / 2",
+  "factKey": "G07-fact:G01.subject:pronoun|you|Лев|Марта",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-R-3
+
+Цель: G01.subject; канал R; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Марта говорит с Олег. Выбери, кого обозначает прочитанное местоимение.",
+  "scene": "Указатель роли / наблюдение / 3",
+  "card": {
+    "speaker": "Марта",
+    "listener": "Олег"
+  },
+  "stimulus": "I",
+  "choices": [
+    {
+      "id": "G07-G01.subject-R-3:option:0",
+      "label": "Марта"
+    },
+    {
+      "id": "G07-G01.subject-R-3:option:1",
+      "label": "Олег"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "reading_observation",
+  "stimulusId": "G07-G01.subject-R-3:question",
+  "requireReading": true
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-R-3:option:0",
+  "accepted": [
+    "G07-G01.subject-R-3:option:0"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-R-3:option:1"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|I|Марта|Олег",
+  "generatedFact": {
+    "source": "I",
+    "correct": "speaker"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-R-3:option:0"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "R"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:R:Указатель роли / наблюдение / 3",
+  "factKey": "G07-fact:G01.subject:pronoun|I|Марта|Олег",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-L-1
+
+Цель: G01.subject; канал L; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Олег говорит с Вера. Выбери, кого обозначает услышанное местоимение.",
+  "scene": "Разговор в комнате / наблюдение / 1",
+  "card": {
+    "speaker": "Олег",
+    "listener": "Вера"
+  },
+  "choices": [
+    {
+      "id": "G07-G01.subject-L-1:option:0",
+      "label": "Олег"
+    },
+    {
+      "id": "G07-G01.subject-L-1:option:1",
+      "label": "Вера"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "you",
+  "stimulusId": "G07-G01.subject-L-1:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-L-1:option:1",
+  "accepted": [
+    "G07-G01.subject-L-1:option:1"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-L-1:option:0"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|you|Олег|Вера",
+  "generatedFact": {
+    "source": "you",
+    "correct": "listener"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-L-1:option:1"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "L"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:L:Разговор в комнате / наблюдение / 1",
+  "factKey": "G07-fact:G01.subject:pronoun|you|Олег|Вера",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-L-2
+
+Цель: G01.subject; канал L; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Вера говорит с Роман. Выбери, кого обозначает услышанное местоимение.",
+  "scene": "Обращение у стойки / наблюдение / 2",
+  "card": {
+    "speaker": "Вера",
+    "listener": "Роман"
+  },
+  "choices": [
+    {
+      "id": "G07-G01.subject-L-2:option:0",
+      "label": "Вера"
+    },
+    {
+      "id": "G07-G01.subject-L-2:option:1",
+      "label": "Роман"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "I",
+  "stimulusId": "G07-G01.subject-L-2:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-L-2:option:0",
+  "accepted": [
+    "G07-G01.subject-L-2:option:0"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-L-2:option:1"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|I|Вера|Роман",
+  "generatedFact": {
+    "source": "I",
+    "correct": "speaker"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-L-2:option:0"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "L"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:L:Обращение у стойки / наблюдение / 2",
+  "factKey": "G07-fact:G01.subject:pronoun|I|Вера|Роман",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-G01.subject-L-3
+
+Цель: G01.subject; канал L; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "На карточке Роман говорит с Ирина. Выбери, кого обозначает услышанное местоимение.",
+  "scene": "Новая встреча / наблюдение / 3",
+  "card": {
+    "speaker": "Роман",
+    "listener": "Ирина"
+  },
+  "choices": [
+    {
+      "id": "G07-G01.subject-L-3:option:0",
+      "label": "Роман"
+    },
+    {
+      "id": "G07-G01.subject-L-3:option:1",
+      "label": "Ирина"
+    }
+  ]
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "audio_observation",
+  "audioScript": "you",
+  "stimulusId": "G07-G01.subject-L-3:audio"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [],
+  "exactForm": "G07-G01.subject-L-3:option:1",
+  "accepted": [
+    "G07-G01.subject-L-3:option:1"
+  ],
+  "meaningAlternatives": [],
+  "wrong": [
+    "G07-G01.subject-L-3:option:0"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "pronoun|you|Роман|Ирина",
+  "generatedFact": {
+    "source": "you",
+    "correct": "listener"
+  },
+  "sourceReview": "foundation_original_contract",
+  "recognition": true,
+  "choiceId": "G07-G01.subject-L-3:option:1"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-002",
+      "form": "you",
+      "modality": "L"
+    }
+  ],
+  "contextKey": "G07-context:G01.subject:L:Новая встреча / наблюдение / 3",
+  "factKey": "G07-fact:G01.subject:pronoun|you|Роман|Ирина",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-S-1
+
+Цель: F01.intro; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Ivy. Представься голосом.",
+  "scene": "Встреча в клубе / самостоятельный ответ / 1",
+  "card": {
+    "name": "Ivy"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Ivy",
+  "accepted": [
+    "I'm Ivy"
+  ],
+  "meaningAlternatives": [
+    "My name is Ivy",
+    "I am Ivy"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Ivy",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:S:Встреча в клубе / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F01.intro:introduce|Ivy",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-S-2
+
+Цель: F01.intro; канал S; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Noah. Представься голосом.",
+  "scene": "Знакомство / самостоятельный ответ / 2",
+  "card": {
+    "name": "Noah"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Noah",
+  "accepted": [
+    "I'm Noah"
+  ],
+  "meaningAlternatives": [
+    "My name is Noah",
+    "I am Noah"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Noah",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:S:Знакомство / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F01.intro:introduce|Noah",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-S-3
+
+Цель: F01.intro; канал S; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Luca. Представься голосом.",
+  "scene": "Приемная / самостоятельный ответ / 3",
+  "card": {
+    "name": "Luca"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Luca",
+  "accepted": [
+    "I'm Luca"
+  ],
+  "meaningAlternatives": [
+    "My name is Luca",
+    "I am Luca"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Luca",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:S:Приемная / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F01.intro:introduce|Luca",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-W-1
+
+Цель: F01.intro; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Milo. Представься письменно.",
+  "scene": "Карточка героя / самостоятельный ответ / 1",
+  "card": {
+    "name": "Milo"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Milo",
+  "accepted": [
+    "I'm Milo"
+  ],
+  "meaningAlternatives": [
+    "My name is Milo",
+    "I am Milo"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Milo",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:W:Карточка героя / самостоятельный ответ / 1",
+  "factKey": "G07-fact:F01.intro:introduce|Milo",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-W-2
+
+Цель: F01.intro; канал W; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Nora. Представься письменно.",
+  "scene": "Краткая записка / самостоятельный ответ / 2",
+  "card": {
+    "name": "Nora"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Nora",
+  "accepted": [
+    "I'm Nora"
+  ],
+  "meaningAlternatives": [
+    "My name is Nora",
+    "I am Nora"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Nora",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:W:Краткая записка / самостоятельный ответ / 2",
+  "factKey": "G07-fact:F01.intro:introduce|Nora",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-W-3
+
+Цель: F01.intro; канал W; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Eva. Представься письменно.",
+  "scene": "Анкета знакомства / самостоятельный ответ / 3",
+  "card": {
+    "name": "Eva"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "authored_text"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Eva",
+  "accepted": [
+    "I'm Eva"
+  ],
+  "meaningAlternatives": [
+    "My name is Eva",
+    "I am Eva"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Eva",
+  "sourceReview": "foundation_original_contract"
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:W:Анкета знакомства / самостоятельный ответ / 3",
+  "factKey": "G07-fact:F01.intro:introduce|Eva",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-oral-1
+
+Цель: F01.intro; канал I-oral; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Liam. Представься голосом.",
+  "scene": "Сосед / реальный обмен / 1",
+  "card": {
+    "name": "Liam"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": "Hello!",
+  "stimulusId": "G07-F01.intro-I-oral-1:audio",
+  "responseTo": "G07-F01.intro-I-oral-1:question",
+  "consequenceId": "G07-F01.intro-I-oral-1:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Liam",
+  "accepted": [
+    "I'm Liam"
+  ],
+  "meaningAlternatives": [
+    "My name is Liam",
+    "I am Liam"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Liam",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Liam"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-oral:Сосед / реальный обмен / 1",
+  "factKey": "G07-fact:F01.intro:introduce|Liam",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-oral-2
+
+Цель: F01.intro; канал I-oral; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Ella. Представься голосом.",
+  "scene": "Новая группа / реальный обмен / 2",
+  "card": {
+    "name": "Ella"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": "Hello!",
+  "stimulusId": "G07-F01.intro-I-oral-2:audio",
+  "responseTo": "G07-F01.intro-I-oral-2:question",
+  "consequenceId": "G07-F01.intro-I-oral-2:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Ella",
+  "accepted": [
+    "I'm Ella"
+  ],
+  "meaningAlternatives": [
+    "My name is Ella",
+    "I am Ella"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Ella",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Ella"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-oral:Новая группа / реальный обмен / 2",
+  "factKey": "G07-fact:F01.intro:introduce|Ella",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-oral-3
+
+Цель: F01.intro; канал I-oral; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Ava. Представься голосом.",
+  "scene": "Вход в клуб / реальный обмен / 3",
+  "card": {
+    "name": "Ava"
+  }
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "recorded_speech",
+  "audioScript": "Hello!",
+  "stimulusId": "G07-F01.intro-I-oral-3:audio",
+  "responseTo": "G07-F01.intro-I-oral-3:question",
+  "consequenceId": "G07-F01.intro-I-oral-3:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "S"
+    }
+  ],
+  "exactForm": "I'm Ava",
+  "accepted": [
+    "I'm Ava"
+  ],
+  "meaningAlternatives": [
+    "My name is Ava",
+    "I am Ava"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Ava",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Ava"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "L"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "S"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-oral:Вход в клуб / реальный обмен / 3",
+  "factKey": "G07-fact:F01.intro:introduce|Ava",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-text-1
+
+Цель: F01.intro; канал I-text; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Theo. Представься письменно.",
+  "scene": "Чат группы / реальный обмен / 1",
+  "card": {
+    "name": "Theo"
+  },
+  "stimulus": "Hello!"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "text_exchange",
+  "stimulusId": "G07-F01.intro-I-text-1:question",
+  "requireReading": true,
+  "responseTo": "G07-F01.intro-I-text-1:question",
+  "consequenceId": "G07-F01.intro-I-text-1:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Theo",
+  "accepted": [
+    "I'm Theo"
+  ],
+  "meaningAlternatives": [
+    "My name is Theo",
+    "I am Theo"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Theo",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Theo"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-text:Чат группы / реальный обмен / 1",
+  "factKey": "G07-fact:F01.intro:introduce|Theo",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-text-2
+
+Цель: F01.intro; канал I-text; форма грамматика; не ранее CH01; самостоятельная проба.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Maya. Представься письменно.",
+  "scene": "Чат соседей / реальный обмен / 2",
+  "card": {
+    "name": "Maya"
+  },
+  "stimulus": "Hello!"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "text_exchange",
+  "stimulusId": "G07-F01.intro-I-text-2:question",
+  "requireReading": true,
+  "responseTo": "G07-F01.intro-I-text-2:question",
+  "consequenceId": "G07-F01.intro-I-text-2:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Maya",
+  "accepted": [
+    "I'm Maya"
+  ],
+  "meaningAlternatives": [
+    "My name is Maya",
+    "I am Maya"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Maya",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Maya"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-text:Чат соседей / реальный обмен / 2",
+  "factKey": "G07-fact:F01.intro:introduce|Maya",
+  "minimumHoursAfterIndependent": 0,
+  "introducedDecoys": [],
+  "phase": "independent",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+### G07-F01.intro-I-text-3
+
+Цель: F01.intro; канал I-text; форма грамматика; не ранее CH01; отложенная проверка.
+
+**Игрок видит только:**
+
+```json
+{
+  "role": "В карточке твоего персонажа имя Owen. Представься письменно.",
+  "scene": "Чат встречи / реальный обмен / 3",
+  "card": {
+    "name": "Owen"
+  },
+  "stimulus": "Hello!"
+}
+```
+
+**Служебное предъявление (не показывать игроку):**
+
+```json
+{
+  "mode": "text_exchange",
+  "stimulusId": "G07-F01.intro-I-text-3:question",
+  "requireReading": true,
+  "responseTo": "G07-F01.intro-I-text-3:question",
+  "consequenceId": "G07-F01.intro-I-text-3:commit"
+}
+```
+
+**Ответы и оценивание (только после попытки/в служебном контуре):**
+
+```json
+{
+  "assessedLexicalMarkers": [
+    {
+      "id": "L-U05-001",
+      "form": "I'm",
+      "sourceForm": "I'm",
+      "modality": "W"
+    }
+  ],
+  "exactForm": "I'm Owen",
+  "accepted": [
+    "I'm Owen"
+  ],
+  "meaningAlternatives": [
+    "My name is Owen",
+    "I am Owen"
+  ],
+  "wrong": [
+    "I'm Alex"
+  ],
+  "lexicalTarget": null,
+  "semanticFact": "introduce|Owen",
+  "sourceReview": "foundation_original_contract",
+  "exchange": {
+    "question": "Hello!",
+    "committedFact": "introduce|Owen"
+  }
+}
+```
+
+**Допуск:**
+
+```json
+{
+  "dependencies": [
+    {
+      "id": "L-P08-001",
+      "form": "hello",
+      "modality": "R"
+    },
+    {
+      "id": "L-P06-001",
+      "form": "I",
+      "modality": "W"
+    }
+  ],
+  "contextKey": "G07-context:F01.intro:I-text:Чат встречи / реальный обмен / 3",
+  "factKey": "G07-fact:F01.intro:introduce|Owen",
+  "minimumHoursAfterIndependent": 24,
+  "introducedDecoys": [],
+  "phase": "review",
+  "chapter": 1,
+  "checkpoint": "CH01-E2"
+}
+```
+
+## Фонетика P-TEEN-TENS: три существующие самостоятельные пробы
+
+Не засчитывать повтор за диктором; проверка понятности слепым к модели калиброванным слушателем. Без проверяемого звука/микрофона — только поддержанная практика, без доказательства. Исходные контракты ниже (служебные данные скрыты).
+
+```json
+{
+  "id": "P07-P-TEEN-TENS-1",
+  "targetId": "P-TEEN-TENS",
+  "band": "R",
+  "contextId": "P07-P-TEEN-TENS-queue",
+  "factId": "P07-P-TEEN-TENS-fact-1",
+  "sample": "independent_candidate",
+  "minimumHoursAfterIndependent": 0,
+  "notBeforeChapter": 1,
+  "visible": {
+    "prompt": "На талоне номер 13. Продиктуй число."
+  },
+  "evaluatorOnly": {
+    "model": "thirteen",
+    "meaning": "13",
+    "focus": "-teen, отличить от 30",
+    "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+  },
+  "readiness": {
+    "lexical": [
+      {
+        "key": "L-P11-003",
+        "form": "thirteen",
+        "chapter": 0
+      }
+    ],
+    "grammar": [
+      {
+        "id": "F05.teens",
+        "chapter": 0
+      }
+    ],
+    "requiresCalibratedSpeech": true
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "hideModel": true,
+    "blindListener": true,
+    "noImitation": true
+  },
+  "approved": false,
+  "independentCredit": false,
+  "referenceReview": {
+    "scope": "author_design_only",
+    "reviewed": true,
+    "checkpoint": "CH01-E2",
+    "expectedBlindDecoded": {
+      "number": 13
+    },
+    "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+    "noAutomaticLanguageCredit": true
+  },
+  "phase": "independent",
+  "chapter": 1,
+  "channels": [
+    "P"
+  ],
+  "dependencies": [
+    {
+      "id": "L-P11-003",
+      "modality": "S",
+      "form": "thirteen"
+    },
+    {
+      "id": "F05.teens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R"
+        }
+      }
+    }
+  ],
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "fresh": true,
+  "contextKey": "P07-P-TEEN-TENS-queue",
+  "factKey": "P07-P-TEEN-TENS-fact-1"
+}
+```
+
+```json
+{
+  "id": "P07-P-TEEN-TENS-2",
+  "targetId": "P-TEEN-TENS",
+  "band": "R",
+  "contextId": "P07-P-TEEN-TENS-platform",
+  "factId": "P07-P-TEEN-TENS-fact-2",
+  "sample": "independent_candidate",
+  "minimumHoursAfterIndependent": 0,
+  "notBeforeChapter": 1,
+  "visible": {
+    "prompt": "На табличке номер 40. Продиктуй число."
+  },
+  "evaluatorOnly": {
+    "model": "forty",
+    "meaning": "40",
+    "focus": "-ty, отличить от 14",
+    "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+  },
+  "readiness": {
+    "lexical": [
+      {
+        "key": "L-P12-002",
+        "form": "forty",
+        "chapter": 0
+      }
+    ],
+    "grammar": [
+      {
+        "id": "F06.tens",
+        "chapter": 0
+      }
+    ],
+    "requiresCalibratedSpeech": true
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "hideModel": true,
+    "blindListener": true,
+    "noImitation": true
+  },
+  "approved": false,
+  "independentCredit": false,
+  "referenceReview": {
+    "scope": "author_design_only",
+    "reviewed": true,
+    "checkpoint": "CH01-E2",
+    "expectedBlindDecoded": {
+      "number": 40
+    },
+    "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+    "noAutomaticLanguageCredit": true
+  },
+  "phase": "independent",
+  "chapter": 1,
+  "channels": [
+    "P"
+  ],
+  "dependencies": [
+    {
+      "id": "L-P12-002",
+      "modality": "S",
+      "form": "forty"
+    },
+    {
+      "id": "F06.tens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R"
+        }
+      }
+    }
+  ],
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "fresh": true,
+  "contextKey": "P07-P-TEEN-TENS-platform",
+  "factKey": "P07-P-TEEN-TENS-fact-2"
+}
+```
+
+```json
+{
+  "id": "P07-P-TEEN-TENS-3",
+  "targetId": "P-TEEN-TENS",
+  "band": "R",
+  "contextId": "P07-P-TEEN-TENS-locker",
+  "factId": "P07-P-TEEN-TENS-fact-3",
+  "sample": "delayed_candidate",
+  "minimumHoursAfterIndependent": 24,
+  "notBeforeChapter": 1,
+  "visible": {
+    "prompt": "На ячейке номер 15. Продиктуй число."
+  },
+  "evaluatorOnly": {
+    "model": "fifteen",
+    "meaning": "15",
+    "focus": "-teen, отличить от 50",
+    "requirement": "Смысл и различимость отдельно; если эквивалент не содержит целевой звук/форму, отмечать not_targeted, а не ошибку; понятный акцент допустим."
+  },
+  "readiness": {
+    "lexical": [
+      {
+        "key": "L-P11-005",
+        "form": "fifteen",
+        "chapter": 1
+      }
+    ],
+    "grammar": [
+      {
+        "id": "F05.teens",
+        "chapter": 0
+      }
+    ],
+    "requiresCalibratedSpeech": true
+  },
+  "delivery": {
+    "mode": "recorded_speech",
+    "hideModel": true,
+    "blindListener": true,
+    "noImitation": true
+  },
+  "approved": false,
+  "independentCredit": false,
+  "referenceReview": {
+    "scope": "author_design_only",
+    "reviewed": true,
+    "checkpoint": "CH01-E2",
+    "expectedBlindDecoded": {
+      "number": 15
+    },
+    "targetFeaturePolicy": "Separate from intelligibility; intelligible accent and variants do not fail; meaningful alternative lacking feature is not_targeted; do not count as target evidence.",
+    "noAutomaticLanguageCredit": true
+  },
+  "phase": "review",
+  "chapter": 1,
+  "channels": [
+    "P"
+  ],
+  "dependencies": [
+    {
+      "id": "L-P11-005",
+      "modality": "S",
+      "form": "fifteen"
+    },
+    {
+      "id": "F05.teens",
+      "modality": "R",
+      "prerequisites": {
+        "F05.digits": {
+          "id": "F05.digits",
+          "modality": "R"
+        }
+      }
+    }
+  ],
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "fresh": true,
+  "contextKey": "P07-P-TEEN-TENS-locker",
+  "factKey": "P07-P-TEEN-TENS-fact-3"
+}
+```
