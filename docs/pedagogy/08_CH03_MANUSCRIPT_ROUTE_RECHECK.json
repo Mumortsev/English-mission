@@ -66,16 +66,39 @@
       "rejectedBy": "chapter_boundaries"
     }
   ],
-  "method": "Actual saved validator functions executed in JS on current GitHub inputs; JSON deep clone equivalent for these inputs; not Node CI",
+  "method": "Current saved scenario validator rerun with actual repository JSON and manuscript in JS; JSON deep clone equivalent. Additional handoff and presentation checks. No Node CI or runtime claim.",
   "inputBlobs": {
     "08_VALIDATE_CH03_SCENARIO.mjs": "5e1fb17b8867fa9724b2de6016ab2aba1a99f6d5",
-    "08_SCENARIO_CH01_CH08.json": "fcd0819a9cb0f58a029caf8ad416e69c3c7ac2b5",
+    "08_SCENARIO_CH01_CH08.json": "7556860a020a667f79a754867cbfb34ca638a751",
     "07_STORY_INTEGRATION.json": "a8c099e8e3c099c7cab9530a83d6de0d8200e0a7",
-    "08_CAMPAIGN_NARRATIVE.json": "f89d0fcf30b9d4613144bc32ab37d1afaff53cce",
+    "08_CAMPAIGN_NARRATIVE.json": "8e291377425b4549969671b3e739e30ee2b239c0",
     "07_LEARNING_CH03.json": "2f6bf0eac1f88a72c12bb7b7b8ed015d3b5e2c39",
     "04_PATH_CONTRACTS_01.json": "72295d122b707fc1e6384adc861c29bd2b4fc91f",
     "08_CH03_REFERENCE_REVIEW.json": "a15deaaf2ef61429dcb2b4e246ade981cabaa4bf",
-    "08_CH03_FULL_PLAYTHROUGH.md": "05b4db15b8842efde48a0355a6d09d675fdfca23",
-    "08_CH03_LOCAL_FLOW.json": "0e8642ae723d11d408b0845423a2342c142884ca"
-  }
+    "08_CH03_FULL_PLAYTHROUGH.md": "9848113509b6c7af4359ed8b5c77330b18f1b4ea",
+    "08_CH03_LOCAL_FLOW.json": "0e8642ae723d11d408b0845423a2342c142884ca",
+    "07_LEARNING_CH00.json": "7f5c2b43b153b70a0267633404a63242fbc4ca1b",
+    "07_LEARNING_CH01.json": "feaf23292f5118036391be151b51fa68b8a14de5",
+    "07_LEARNING_CH02.json": "e27038a571851ef77b3381ca0e38b70b89113c4b",
+    "07_LEARNING_PLACEMENT.json": "ed4438ae2f80029f8e9870a1ce4211df11a26360"
+  },
+  "continuityChecks": {
+    "source_07_unchanged_id_coverage": true,
+    "previous_and_next_chapter_state": true,
+    "first_trip_continuity": true,
+    "hotel_handoff_no_premature_key": true,
+    "real_city_simulated_prop": true,
+    "address_repair_before_fare": true,
+    "story_learner_prompts": true,
+    "ten_original_slots": true,
+    "all_grammar_practice_overrides": true,
+    "no_independent_story_credit": true
+  },
+  "cumulative": {
+    "chapters": 4,
+    "grammar": 81,
+    "lexical": 253,
+    "activity": 1796
+  },
+  "localScenarioAccepted": true
 }
