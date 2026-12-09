@@ -6,7 +6,7 @@
   "policy": {
     "turns": "R visible reading; H supported input; L audio initially hidden; S/W expected model hidden until help; A/C expected action/fields hidden as evaluator. All story turns no independent credit; C not writing.",
     "support": "Unknown exact form/meaning/channel explained before request with support per 06. Unavailable audio or microphone => text/visual/support, no L/S/I-oral evidence. Correct or explicitly supported resolution commits existing result; wrong/technical failure does not. No real transactions.",
-    "storyFacts": "Westbridge; Анна, Марк, Даниэль. New trip CD27 on 5 June → 3 June, meeting 2 June, first flight AB17 preserved. Handbag and suitcase separate. Lost suitcase and phone reports open; use temporary device. No guarantee of recovery. Source 04/07 facts unchanged for rehearsal and independent checks.",
+    "storyFacts": "London; Анна, Марк, Даниэль. New trip CD27 on 5 June → 3 June, meeting 2 June, first flight AB17 preserved. Handbag and suitcase separate. Lost suitcase and phone reports open; use temporary device. No guarantee of recovery. Source 04/07 facts unchanged for rehearsal and independent checks.",
     "pending": "Detailed review of exact English surface prerequisites, per-scene interaction state machine, all supported paths and final author acceptance; external experts/pilot later."
   },
   "chapters": [
@@ -1052,20 +1052,20 @@
             {
               "id": "S-SOC-04",
               "title": "Где ты живёшь?",
-              "settingRu": "На прогулке Анна спрашивает о жизни героя. На карточке — Westbridge и уже согласованное место работы в офисе, первая смена ещё впереди.",
+              "settingRu": "На прогулке Анна спрашивает о жизни героя. На карточке — London и уже согласованное место работы в офисе, первая смена ещё впереди.",
               "goalRu": "Расскажи, где живёшь и где предстоит работать.",
               "turns": [
                 {
                   "index": 0,
                   "mode": "S",
-                  "text": "I live in Westbridge. I work at the office.",
+                  "text": "I live in London. I work at the office.",
                   "visibility": "author_model_or_expected_hidden"
                 }
               ],
               "successRu": "Анна знает город проживания и место работы героя; трудовая смена ещё не началась.",
               "wrongRu": "Если перепутано место, вернуть к двум отдельным фактам карточки.",
               "assistedRu": "Модель I live in… / I work at… с известными словами и игровым названием города.",
-              "authorNote": "York из референса заменён на Westbridge только в сюжете; согласованное место работы не означает пройденную смену.",
+              "authorNote": "York из референса заменён на London только в сюжете; согласованное место работы не означает пройденную смену.",
               "source": {
                 "requires": [
                   "neighborReady"
@@ -2703,7 +2703,7 @@
             {
               "id": "S-TKT-04",
               "title": "Новый билет, новый день",
-              "settingRu": "В конце мая герой планирует короткую поездку из Westbridge. На экране новый рейс CD27, дата 5 июня, время 10:30.",
+              "settingRu": "В конце мая герой планирует короткую поездку из Лондона. На экране новый рейс CD27, дата 5 июня, время 10:30.",
               "goalRu": "Прочитай реквизиты нового билета и сохрани их отдельно от AB17.",
               "turns": [
                 {
@@ -5634,7 +5634,7 @@
                   "visibility": "author_model_or_expected_hidden"
                 }
               ],
-              "successRu": "В карточке второй гостиницы сохранены две ночи и Friday (5 июня в выбранной сюжетной хронологии); первая гостиница не изменена. После согласованного проживания герой возвращается в Westbridge.",
+              "successRu": "В карточке второй гостиницы сохранены две ночи и Friday (5 июня в выбранной сюжетной хронологии); первая гостиница не изменена. После согласованного проживания герой возвращается в Лондон.",
               "wrongRu": "При противоречии срока и даты не подтверждать условия; сверить старое и новое.",
               "assistedRu": "Дать календарь, модели двух реплик и подтверждение администратора.",
               "authorNote": "Возвращение между главами — переход истории, не новая учебная миссия. Обращения о пропаже остаются открыты.",
