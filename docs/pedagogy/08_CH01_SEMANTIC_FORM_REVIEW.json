@@ -1,0 +1,700 @@
+{
+  "date": "2026-12-09",
+  "scope": "CH01 authored alternatives and additional listed form; no new tasks",
+  "sourceBlob": "cd9027de49fcd3b4fdc4f6c5deeb83204208a5ee",
+  "baseCases": 456,
+  "alternativeCases": 78,
+  "alternativeOccurrences": 117,
+  "review": [
+    {
+      "id": "LX07-L-P09-003-R-1",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-R-2",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-R-3",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-L-1",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-L-2",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-L-3",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-S-1",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-S-2",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-S-3",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-W-1",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-W-2",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-003-W-3",
+      "expected": "Sorry.",
+      "alternatives": [
+        "I'm sorry",
+        "I am sorry"
+      ],
+      "reason": "Извинение; не просьба повторить; учитывать просодию/речевой акт."
+    },
+    {
+      "id": "LX07-L-P09-004-R-1",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-R-2",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-R-3",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-L-1",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-L-2",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-L-3",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-S-1",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-S-2",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-S-3",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-W-1",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-W-2",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-004-W-3",
+      "expected": "goodbye",
+      "alternatives": [
+        "bye",
+        "see you"
+      ],
+      "reason": "Прощание, другой регистр/формула."
+    },
+    {
+      "id": "LX07-L-P09-006-R-1",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-R-2",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-R-3",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-L-1",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-L-2",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-L-3",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-S-1",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-S-2",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-S-3",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-W-1",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-W-2",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-P09-006-W-3",
+      "expected": "thanks",
+      "alternatives": [
+        "thank you"
+      ],
+      "reason": "Благодарность, другая формула."
+    },
+    {
+      "id": "LX07-L-U05-001-R-1",
+      "expected": "I'm Alex",
+      "alternatives": [
+        "I am Alex"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-R-2",
+      "expected": "I'm Mia",
+      "alternatives": [
+        "I am Mia"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-R-3",
+      "expected": "I'm Ben",
+      "alternatives": [
+        "I am Ben"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-L-1",
+      "expected": "I'm Alex",
+      "alternatives": [
+        "I am Alex"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-L-2",
+      "expected": "I'm Mia",
+      "alternatives": [
+        "I am Mia"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-L-3",
+      "expected": "I'm Ben",
+      "alternatives": [
+        "I am Ben"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-S-1",
+      "expected": "I'm Alex",
+      "alternatives": [
+        "I am Alex"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-S-2",
+      "expected": "I'm Mia",
+      "alternatives": [
+        "I am Mia"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-S-3",
+      "expected": "I'm Ben",
+      "alternatives": [
+        "I am Ben"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-W-1",
+      "expected": "I'm Alex",
+      "alternatives": [
+        "I am Alex"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-W-2",
+      "expected": "I'm Mia",
+      "alternatives": [
+        "I am Mia"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U05-001-W-3",
+      "expected": "I'm Ben",
+      "alternatives": [
+        "I am Ben"
+      ],
+      "reason": "То же имя; полная форма не подтверждает сокращение."
+    },
+    {
+      "id": "LX07-L-U06-027-R-1",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-R-2",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-R-3",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-L-1",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-L-2",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-L-3",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-S-1",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-S-2",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-S-3",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-W-1",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-W-2",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "LX07-L-U06-027-W-3",
+      "expected": "a hundred",
+      "alternatives": [
+        "one hundred"
+      ],
+      "reason": "100; не подтверждает a hundred."
+    },
+    {
+      "id": "G07-F06.compound-W-1",
+      "expected": "twenty-seven",
+      "alternatives": [
+        "twenty seven"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F06.compound-W-2",
+      "expected": "forty-three",
+      "alternatives": [
+        "forty three"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F06.compound-W-3",
+      "expected": "sixty-nine",
+      "alternatives": [
+        "sixty nine"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F07.hundreds-W-1",
+      "expected": "two hundred thirty-four",
+      "alternatives": [
+        "two hundred thirty four",
+        "two hundred and thirty four"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F07.hundreds-W-2",
+      "expected": "six hundred forty-seven",
+      "alternatives": [
+        "six hundred forty seven",
+        "six hundred and forty seven"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F07.hundreds-W-3",
+      "expected": "eight hundred fifty-three",
+      "alternatives": [
+        "eight hundred fifty three",
+        "eight hundred and fifty three"
+      ],
+      "reason": "То же число; в письменном ответе пропущен нормативный дефис, смысл верен."
+    },
+    {
+      "id": "G07-F01.intro-S-1",
+      "expected": "I'm Ivy",
+      "alternatives": [
+        "My name is Ivy",
+        "I am Ivy"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-S-2",
+      "expected": "I'm Noah",
+      "alternatives": [
+        "My name is Noah",
+        "I am Noah"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-S-3",
+      "expected": "I'm Luca",
+      "alternatives": [
+        "My name is Luca",
+        "I am Luca"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-W-1",
+      "expected": "I'm Milo",
+      "alternatives": [
+        "My name is Milo",
+        "I am Milo"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-W-2",
+      "expected": "I'm Nora",
+      "alternatives": [
+        "My name is Nora",
+        "I am Nora"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-W-3",
+      "expected": "I'm Eva",
+      "alternatives": [
+        "My name is Eva",
+        "I am Eva"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-oral-1",
+      "expected": "I'm Liam",
+      "alternatives": [
+        "My name is Liam",
+        "I am Liam"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-oral-2",
+      "expected": "I'm Ella",
+      "alternatives": [
+        "My name is Ella",
+        "I am Ella"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-oral-3",
+      "expected": "I'm Ava",
+      "alternatives": [
+        "My name is Ava",
+        "I am Ava"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-text-1",
+      "expected": "I'm Theo",
+      "alternatives": [
+        "My name is Theo",
+        "I am Theo"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-text-2",
+      "expected": "I'm Maya",
+      "alternatives": [
+        "My name is Maya",
+        "I am Maya"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    },
+    {
+      "id": "G07-F01.intro-I-text-3",
+      "expected": "I'm Owen",
+      "alternatives": [
+        "My name is Owen",
+        "I am Owen"
+      ],
+      "reason": "То же имя; другая формула знакомства."
+    }
+  ],
+  "additionalForm": {
+    "key": "L-U05-001",
+    "form": "I am",
+    "chapter": 2,
+    "cases": [
+      "LX07-FORM-L-U05-001-I am-R-1",
+      "LX07-FORM-L-U05-001-I am-R-2",
+      "LX07-FORM-L-U05-001-I am-R-3",
+      "LX07-FORM-L-U05-001-I am-L-1",
+      "LX07-FORM-L-U05-001-I am-L-2",
+      "LX07-FORM-L-U05-001-I am-L-3",
+      "LX07-FORM-L-U05-001-I am-S-1",
+      "LX07-FORM-L-U05-001-I am-S-2",
+      "LX07-FORM-L-U05-001-I am-S-3",
+      "LX07-FORM-L-U05-001-I am-W-1",
+      "LX07-FORM-L-U05-001-I am-W-2",
+      "LX07-FORM-L-U05-001-I am-W-3"
+    ],
+    "variantAlternatives": 12,
+    "conditionalActivity": "07/L/L-U05-001/form/I%20am"
+  },
+  "findings": [
+    "В исходных G01.subject русские имена после «с» стоят в именительном падеже; постановочная подсказка должна использовать отдельные подписи «Говорит» и «Слушает», не изменяя факты и оценку.",
+    "В исходной карточке deferred I am sourceCue может содержать другое имя (исторический источник); не выводить sourceCue игроку, использовать только visible.",
+    "Правильные альтернативные ответы не выдавать за смысловую ошибку; отсутствие дефиса в письменном числительном — орфографическая, не смысловая ошибка."
+  ],
+  "limitations": "Авторская проверка перечисленных альтернатив, не внешний аудит или тест приложения."
+}
