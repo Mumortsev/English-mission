@@ -75,5 +75,5 @@
       "rejectedBy": "05_staged_cards"
     }
   ],
-  "scope": "Re-execution of original symbolic CH02 validator against current inputs; not manuscript semantic or production acceptance"
+  "scope": "Re-execution of original symbolic CH02 validator against current inputs after London JSON synchronization; not production acceptance"
 }
