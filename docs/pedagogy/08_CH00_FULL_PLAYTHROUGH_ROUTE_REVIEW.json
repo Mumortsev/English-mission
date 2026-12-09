@@ -1,0 +1,879 @@
+{
+  "version": "2026-12-09",
+  "scope": "local author manuscript, symbolic scenario paths; no application execution",
+  "sourceBlob": "5f43e6e9a4c760d41a6bed8b1e1f1ff928de8ecc",
+  "slotChecks": [
+    {
+      "slot": "S-TKT-01:before",
+      "count": 48
+    },
+    {
+      "slot": "S-TKT-01:after",
+      "count": 38
+    },
+    {
+      "slot": "S-TKT-02:before",
+      "count": 26
+    },
+    {
+      "slot": "S-TKT-02:after",
+      "count": 9
+    },
+    {
+      "slot": "S-TKT-03:before",
+      "count": 16
+    },
+    {
+      "slot": "S-TKT-03:after",
+      "count": 51
+    },
+    {
+      "slot": "S-PKG-01:before",
+      "count": 24
+    },
+    {
+      "slot": "S-PKG-01:after",
+      "count": 43
+    },
+    {
+      "slot": "S-PKG-02:before",
+      "count": 28
+    },
+    {
+      "slot": "S-PKG-02:after",
+      "count": 5
+    }
+  ],
+  "screenCount": 8,
+  "edgeCount": 42,
+  "profiles": [
+    "zero",
+    "school_base",
+    "ready"
+  ],
+  "routeTests": [
+    {
+      "profile": "zero",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "zero",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "school_base",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": true,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": true,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": false,
+      "mic": true,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "skip",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    },
+    {
+      "profile": "ready",
+      "audio": false,
+      "mic": false,
+      "diagnostic": "take",
+      "steps": [
+        "CH00-S01-A",
+        "CH00-S01-B",
+        "CH00-S02-A",
+        "CH00-S03-A",
+        "CH00-S03-B",
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "assisted": [
+        "CH00-S04-A",
+        "CH00-S05-A",
+        "CH00-S05-B"
+      ],
+      "exit": "CH01",
+      "storyCredit": 0,
+      "pass": true
+    }
+  ],
+  "recoveryTests": [
+    {
+      "screen": "CH00-S01-A",
+      "event": "wrong",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S01-A",
+      "event": "help",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S01-A",
+      "event": "unavailable",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S01-B",
+      "event": "wrong",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S01-B",
+      "event": "help",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S01-B",
+      "event": "unavailable",
+      "destination": "CH00-S01-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S02-A",
+      "event": "wrong",
+      "destination": "CH00-S02-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S02-A",
+      "event": "help",
+      "destination": "CH00-S02-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S02-A",
+      "event": "unavailable",
+      "destination": "CH00-S02-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-A",
+      "event": "wrong",
+      "destination": "CH00-S03-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-A",
+      "event": "help",
+      "destination": "CH00-S03-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-A",
+      "event": "unavailable",
+      "destination": "CH00-S03-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-B",
+      "event": "wrong",
+      "destination": "CH00-S03-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-B",
+      "event": "help",
+      "destination": "CH00-S03-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S03-B",
+      "event": "unavailable",
+      "destination": "CH00-S03-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S04-A",
+      "event": "wrong",
+      "destination": "CH00-S04-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S04-A",
+      "event": "help",
+      "destination": "CH00-S04-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S04-A",
+      "event": "unavailable",
+      "destination": "CH00-S04-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-A",
+      "event": "wrong",
+      "destination": "CH00-S05-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-A",
+      "event": "help",
+      "destination": "CH00-S05-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-A",
+      "event": "unavailable",
+      "destination": "CH00-S05-A",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-B",
+      "event": "wrong",
+      "destination": "CH00-S05-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-B",
+      "event": "help",
+      "destination": "CH00-S05-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    },
+    {
+      "screen": "CH00-S05-B",
+      "event": "unavailable",
+      "destination": "CH00-S05-B",
+      "recoverable": true,
+      "commitsOnFailure": false
+    }
+  ],
+  "backCancelTests": [
+    {
+      "screen": "CH00-S01-A",
+      "event": "back",
+      "destination": "decision",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S01-B",
+      "event": "back",
+      "destination": "CH00-S01-A",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S02-A",
+      "event": "back",
+      "destination": "REVIEW_TICKET_FIELDS",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S03-A",
+      "event": "back",
+      "destination": "REVIEW_TICKET_FIELDS",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S03-A",
+      "event": "cancel",
+      "destination": "CANCEL_BOOKING",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S03-B",
+      "event": "back",
+      "destination": "CH00-S03-A",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S03-B",
+      "event": "cancel",
+      "destination": "CANCEL_BOOKING",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S04-A",
+      "event": "back",
+      "destination": "REVIEW_TICKET",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S05-A",
+      "event": "back",
+      "destination": "REVIEW_BAG",
+      "noCommit": true
+    },
+    {
+      "screen": "CH00-S05-B",
+      "event": "back",
+      "destination": "CH00-S05-A",
+      "noCommit": true
+    }
+  ],
+  "policies": {
+    "cancelWithoutTicket": true,
+    "ownershipReconfirm": true,
+    "readOnlyReview": true,
+    "resumeAfterCommit": true,
+    "noStoryCredit": true
+  }
+}
