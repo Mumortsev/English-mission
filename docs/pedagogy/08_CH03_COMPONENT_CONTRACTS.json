@@ -1,0 +1,2633 @@
+{
+  "scope": "CH03 lexical identities or existing readiness at CH03; component skills from CH03 or existing checkpoint CH03; no early release",
+  "tasks": [
+    {
+      "id": "C07-C021-request-V2-1",
+      "skillId": "C021",
+      "componentSlot": "request",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "request",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "modality": "S",
+          "form": "I"
+        },
+        {
+          "id": "L-P07-001",
+          "modality": "S",
+          "form": "need"
+        },
+        {
+          "id": "L-A02-005",
+          "modality": "S",
+          "form": "a"
+        },
+        {
+          "id": "L-K07-004",
+          "modality": "S",
+          "form": "taxi"
+        },
+        {
+          "id": "G09.need",
+          "modality": "S",
+          "prerequisites": {
+            "G01.subject": {
+              "id": "G01.subject",
+              "modality": "R"
+            },
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C021|request|У вокзала нужен транспорт с водителем Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"request\",\"transport\":\"taxi\"},\"reading\":null,\"role\":\"у вокзала нужен транспорт с водителем ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У вокзала нужен транспорт с водителем Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "request",
+          "transport": "taxi"
+        },
+        "options": null,
+        "model": "I need a taxi.",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C021-request-V2-2",
+      "skillId": "C021",
+      "componentSlot": "request",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "request",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A08-003",
+          "modality": "S",
+          "form": "can"
+        },
+        {
+          "id": "L-P06-001",
+          "modality": "S",
+          "form": "I"
+        },
+        {
+          "id": "L-P07-002",
+          "modality": "S",
+          "form": "have"
+        },
+        {
+          "id": "L-A02-005",
+          "modality": "S",
+          "form": "a"
+        },
+        {
+          "id": "L-K07-004",
+          "modality": "S",
+          "form": "taxi"
+        },
+        {
+          "id": "G31.have",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C021|request|У гостиницы нужен транспорт с водителем Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"request\",\"transport\":\"taxi\"},\"reading\":null,\"role\":\"у гостиницы нужен транспорт с водителем ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У гостиницы нужен транспорт с водителем Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "request",
+          "transport": "taxi"
+        },
+        "options": null,
+        "model": "Can I have a taxi?",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C021-request-V2-3",
+      "skillId": "C021",
+      "componentSlot": "request",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "request",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-P06-001",
+          "modality": "S",
+          "form": "I"
+        },
+        {
+          "id": "L-P07-001",
+          "modality": "S",
+          "form": "need"
+        },
+        {
+          "id": "L-A02-005",
+          "modality": "S",
+          "form": "a"
+        },
+        {
+          "id": "L-K07-004",
+          "modality": "S",
+          "form": "taxi"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G09.need",
+          "modality": "S",
+          "prerequisites": {
+            "G01.subject": {
+              "id": "G01.subject",
+              "modality": "R"
+            },
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "F02.please",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C021|request|У аэропорта нужно такси Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"request\",\"transport\":\"taxi\"},\"reading\":null,\"role\":\"у аэропорта нужно такси ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У аэропорта нужно такси Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "request",
+          "transport": "taxi"
+        },
+        "options": null,
+        "model": "I need a taxi, please.",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C021-destination-V2-1",
+      "skillId": "C021",
+      "componentSlot": "destination",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "destination",
+      "chapter": 6,
+      "sourceChapter": 3,
+      "checkpoint": "CH06-E2",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-002",
+          "modality": "L",
+          "form": "where"
+        },
+        {
+          "id": "L-U06-001",
+          "modality": "L",
+          "form": "to"
+        },
+        {
+          "id": "L-U06-001",
+          "modality": "S",
+          "form": "to"
+        },
+        {
+          "id": "L-A02-007",
+          "modality": "S",
+          "form": "the"
+        },
+        {
+          "id": "L-K07-014",
+          "modality": "S",
+          "form": "hotel"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G31.destination",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C021|destination|Нужно попасть к гостинице Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"where to?\",\"expected\":{\"destination\":\"hotel\"},\"reading\":null,\"role\":\"нужно попасть к гостинице ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Нужно попасть к гостинице Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "destination": "hotel"
+        },
+        "options": null,
+        "model": "To the hotel, please.",
+        "audio": "Where to?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C021-destination-V2-2",
+      "skillId": "C021",
+      "componentSlot": "destination",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "destination",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-002",
+          "modality": "L",
+          "form": "where"
+        },
+        {
+          "id": "L-U06-001",
+          "modality": "L",
+          "form": "to"
+        },
+        {
+          "id": "L-U06-001",
+          "modality": "S",
+          "form": "to"
+        },
+        {
+          "id": "L-A02-007",
+          "modality": "S",
+          "form": "the"
+        },
+        {
+          "id": "L-K07-001",
+          "modality": "S",
+          "form": "station"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G31.destination",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C021|destination|Нужно попасть к вокзалу Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"where to?\",\"expected\":{\"destination\":\"station\"},\"reading\":null,\"role\":\"нужно попасть к вокзалу ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Нужно попасть к вокзалу Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "destination": "station"
+        },
+        "options": null,
+        "model": "To the station, please.",
+        "audio": "Where to?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C021-destination-V2-3",
+      "skillId": "C021",
+      "componentSlot": "destination",
+      "pathId": "S-TAX-01",
+      "sourceSlot": "destination",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-002",
+          "modality": "L",
+          "form": "where"
+        },
+        {
+          "id": "L-U06-001",
+          "modality": "L",
+          "form": "to"
+        },
+        {
+          "id": "L-T01-014",
+          "modality": "S",
+          "form": "To the airport, please"
+        },
+        {
+          "id": "G31.destination",
+          "modality": "S"
+        },
+        {
+          "id": "G18.the",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C021|destination|Нужно попасть в аэропорт Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"where to?\",\"expected\":{\"destination\":\"airport\"},\"reading\":null,\"role\":\"нужно попасть в аэропорт ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Нужно попасть в аэропорт Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "destination": "airport"
+        },
+        "options": null,
+        "model": "To the airport, please.",
+        "audio": "Where to?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-price-V2-1",
+      "skillId": "C023",
+      "componentSlot": "price",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "price",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P12-001",
+          "modality": "L",
+          "form": "thirty"
+        },
+        {
+          "id": "L-P10-004",
+          "modality": "L",
+          "form": "three"
+        },
+        {
+          "id": "L-T01-007",
+          "modality": "L",
+          "form": "dollars"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|price|Выбери стоимость из 13, 30, 33",
+      "factKey": "{\"audio\":\"thirty-three dollars.\",\"expected\":{\"price\":33},\"reading\":null,\"role\":\"выбери стоимость из 13, 30, 33\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Выбери стоимость из 13, 30, 33",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "13"
+          },
+          {
+            "id": "c1",
+            "label": "30"
+          },
+          {
+            "id": "c2",
+            "label": "33"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "price": 33
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "13",
+            "value": 13
+          },
+          {
+            "id": "c1",
+            "label": "30",
+            "value": 30
+          },
+          {
+            "id": "c2",
+            "label": "33",
+            "value": 33
+          }
+        ],
+        "model": null,
+        "audio": "Thirty-three dollars.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-price-V2-2",
+      "skillId": "C023",
+      "componentSlot": "price",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "price",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P12-002",
+          "modality": "L",
+          "form": "forty"
+        },
+        {
+          "id": "L-T01-007",
+          "modality": "L",
+          "form": "dollars"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.tens",
+          "modality": "L",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "L"
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|price|Выбери стоимость из 14, 40, 44",
+      "factKey": "{\"audio\":\"forty dollars.\",\"expected\":{\"price\":40},\"reading\":null,\"role\":\"выбери стоимость из 14, 40, 44\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Выбери стоимость из 14, 40, 44",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "14"
+          },
+          {
+            "id": "c1",
+            "label": "40"
+          },
+          {
+            "id": "c2",
+            "label": "44"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "price": 40
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "14",
+            "value": 14
+          },
+          {
+            "id": "c1",
+            "label": "40",
+            "value": 40
+          },
+          {
+            "id": "c2",
+            "label": "44",
+            "value": 44
+          }
+        ],
+        "model": null,
+        "audio": "Forty dollars.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-price-V2-3",
+      "skillId": "C023",
+      "componentSlot": "price",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "price",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P11-005",
+          "modality": "L",
+          "form": "fifteen"
+        },
+        {
+          "id": "L-T01-007",
+          "modality": "L",
+          "form": "dollars"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F05.teens",
+          "modality": "L",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "L"
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|price|Выбери стоимость из 15, 50, 55",
+      "factKey": "{\"audio\":\"fifteen dollars.\",\"expected\":{\"price\":15},\"reading\":null,\"role\":\"выбери стоимость из 15, 50, 55\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Выбери стоимость из 15, 50, 55",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "15"
+          },
+          {
+            "id": "c1",
+            "label": "50"
+          },
+          {
+            "id": "c2",
+            "label": "55"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "price": 15
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "15",
+            "value": 15
+          },
+          {
+            "id": "c1",
+            "label": "50",
+            "value": 50
+          },
+          {
+            "id": "c2",
+            "label": "55",
+            "value": 55
+          }
+        ],
+        "model": null,
+        "audio": "Fifteen dollars.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-currency-V2-1",
+      "skillId": "C023",
+      "componentSlot": "currency",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "currency",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P11-010",
+          "modality": "L",
+          "form": "twenty"
+        },
+        {
+          "id": "L-T01-006",
+          "modality": "L",
+          "form": "pounds"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|currency|Стоимость такси: укажи валюту цены.",
+      "factKey": "{\"audio\":\"twenty pounds.\",\"expected\":{\"currency\":\"gbp\"},\"reading\":null,\"role\":\"стоимость такси: укажи валюту цены.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Стоимость такси: укажи валюту цены.",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "Доллары"
+          },
+          {
+            "id": "c1",
+            "label": "Евро"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "currency": "GBP"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "Доллары",
+            "value": "USD"
+          },
+          {
+            "id": "c1",
+            "label": "Евро",
+            "value": "EUR"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты",
+            "value": "GBP"
+          }
+        ],
+        "model": null,
+        "audio": "Twenty pounds.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-currency-V2-2",
+      "skillId": "C023",
+      "componentSlot": "currency",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "currency",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P11-002",
+          "modality": "L",
+          "form": "twelve"
+        },
+        {
+          "id": "L-T01-008",
+          "modality": "L",
+          "form": "euros"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|currency|Оплата парома: укажи валюту цены.",
+      "factKey": "{\"audio\":\"twelve euros.\",\"expected\":{\"currency\":\"eur\"},\"reading\":null,\"role\":\"оплата парома: укажи валюту цены.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Оплата парома: укажи валюту цены.",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "Доллары"
+          },
+          {
+            "id": "c1",
+            "label": "Евро"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "currency": "EUR"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "Доллары",
+            "value": "USD"
+          },
+          {
+            "id": "c1",
+            "label": "Евро",
+            "value": "EUR"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты",
+            "value": "GBP"
+          }
+        ],
+        "model": null,
+        "audio": "Twelve euros.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C023-currency-V2-3",
+      "skillId": "C023",
+      "componentSlot": "currency",
+      "pathId": "S-TAX-04",
+      "sourceSlot": "currency",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P10-010",
+          "modality": "L",
+          "form": "nine"
+        },
+        {
+          "id": "L-T01-007",
+          "modality": "L",
+          "form": "dollars"
+        },
+        {
+          "id": "G41.currency",
+          "modality": "S",
+          "prerequisites": {
+            "F06.compound": {
+              "id": "F06.compound",
+              "modality": "S",
+              "prerequisites": {
+                "F06.tens": {
+                  "id": "F06.tens",
+                  "modality": "R",
+                  "prerequisites": {
+                    "F05.digits": {
+                      "id": "F05.digits",
+                      "modality": "R"
+                    }
+                  }
+                },
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "contextKey": "C023|currency|Оплата трансфера: укажи валюту цены.",
+      "factKey": "{\"audio\":\"nine dollars.\",\"expected\":{\"currency\":\"usd\"},\"reading\":null,\"role\":\"оплата трансфера: укажи валюту цены.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Оплата трансфера: укажи валюту цены.",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "Доллары"
+          },
+          {
+            "id": "c1",
+            "label": "Евро"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "currency": "USD"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "Доллары",
+            "value": "USD"
+          },
+          {
+            "id": "c1",
+            "label": "Евро",
+            "value": "EUR"
+          },
+          {
+            "id": "c2",
+            "label": "Фунты",
+            "value": "GBP"
+          }
+        ],
+        "model": null,
+        "audio": "Nine dollars.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-stop-V2-1",
+      "skillId": "C024",
+      "componentSlot": "stop",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "stop",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-T01-015",
+          "modality": "S",
+          "form": "Stop here, please"
+        },
+        {
+          "id": "G34.positive",
+          "modality": "S"
+        },
+        {
+          "id": "F02.please",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|stop|Такси у нужного входа Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"stop_here\"},\"reading\":null,\"role\":\"такси у нужного входа ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Такси у нужного входа Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "stop_here"
+        },
+        "options": null,
+        "model": "Stop here, please.",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-stop-V2-2",
+      "skillId": "C024",
+      "componentSlot": "stop",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "stop",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-T01-015",
+          "modality": "S",
+          "form": "Stop here, please"
+        },
+        {
+          "id": "G34.positive",
+          "modality": "S"
+        },
+        {
+          "id": "F02.please",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|stop|Такси у ворот парка Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"stop_here\"},\"reading\":null,\"role\":\"такси у ворот парка ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Такси у ворот парка Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "stop_here"
+        },
+        "options": null,
+        "model": "Stop here, please.",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-stop-V2-3",
+      "skillId": "C024",
+      "componentSlot": "stop",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "stop",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-T01-015",
+          "modality": "S",
+          "form": "Stop here, please"
+        },
+        {
+          "id": "G34.positive",
+          "modality": "S"
+        },
+        {
+          "id": "F02.please",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|stop|Такси у нужного дома Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"stop_here\"},\"reading\":null,\"role\":\"такси у нужного дома ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Такси у нужного дома Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "stop_here"
+        },
+        "options": null,
+        "model": "Stop here, please.",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-payment-V2-1",
+      "skillId": "C024",
+      "componentSlot": "payment",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "payment",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-K08-008",
+          "modality": "L",
+          "form": "card"
+        },
+        {
+          "id": "L-K10-005",
+          "modality": "L",
+          "form": "or"
+        },
+        {
+          "id": "L-K08-007",
+          "modality": "L",
+          "form": "cash"
+        },
+        {
+          "id": "L-T01-017",
+          "modality": "S",
+          "form": "in cash"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G31.pay",
+          "modality": "S"
+        },
+        {
+          "id": "G71.or",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|payment|У вокзала хочешь оплатить наличными. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"card or cash?\",\"expected\":{\"method\":\"cash\"},\"reading\":null,\"role\":\"у вокзала хочешь оплатить наличными. ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У вокзала хочешь оплатить наличными. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "method": "cash"
+        },
+        "options": null,
+        "model": "In cash, please.",
+        "audio": "Card or cash?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-payment-V2-2",
+      "skillId": "C024",
+      "componentSlot": "payment",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "payment",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-K08-008",
+          "modality": "L",
+          "form": "card"
+        },
+        {
+          "id": "L-K10-005",
+          "modality": "L",
+          "form": "or"
+        },
+        {
+          "id": "L-K08-007",
+          "modality": "L",
+          "form": "cash"
+        },
+        {
+          "id": "L-T01-016",
+          "modality": "S",
+          "form": "by card"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G31.pay",
+          "modality": "S"
+        },
+        {
+          "id": "G71.or",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|payment|У гостиницы хочешь оплатить картой. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"card or cash?\",\"expected\":{\"method\":\"card\"},\"reading\":null,\"role\":\"у гостиницы хочешь оплатить картой. ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У гостиницы хочешь оплатить картой. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "method": "card"
+        },
+        "options": null,
+        "model": "By card, please.",
+        "audio": "Card or cash?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C024-payment-V2-3",
+      "skillId": "C024",
+      "componentSlot": "payment",
+      "pathId": "S-TAX-05",
+      "sourceSlot": "payment",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-K08-007",
+          "modality": "L",
+          "form": "cash"
+        },
+        {
+          "id": "L-K10-005",
+          "modality": "L",
+          "form": "or"
+        },
+        {
+          "id": "L-K08-008",
+          "modality": "L",
+          "form": "card"
+        },
+        {
+          "id": "L-T01-017",
+          "modality": "S",
+          "form": "in cash"
+        },
+        {
+          "id": "G31.pay",
+          "modality": "S"
+        },
+        {
+          "id": "G71.or",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C024|payment|У аэропорта хочешь оплатить наличными. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"cash or card?\",\"expected\":{\"method\":\"cash\"},\"reading\":null,\"role\":\"у аэропорта хочешь оплатить наличными. ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У аэропорта хочешь оплатить наличными. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "method": "cash"
+        },
+        "options": null,
+        "model": "In cash.",
+        "audio": "Cash or card?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C015-object-V2-1",
+      "skillId": "C015",
+      "componentSlot": "object",
+      "pathId": "S-PKG-06",
+      "sourceSlot": "object",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P06-004",
+          "modality": "L",
+          "form": "your"
+        },
+        {
+          "id": "L-P04-003",
+          "modality": "L",
+          "form": "passport"
+        },
+        {
+          "id": "L-A01-007",
+          "modality": "L",
+          "form": "is"
+        },
+        {
+          "id": "L-A06-001",
+          "modality": "L",
+          "form": "in"
+        },
+        {
+          "id": "L-A02-007",
+          "modality": "L",
+          "form": "the"
+        },
+        {
+          "id": "L-P04-002",
+          "modality": "L",
+          "form": "bag"
+        },
+        {
+          "id": "G15.clause",
+          "modality": "S",
+          "prerequisites": {
+            "G02.my": {
+              "id": "G02.my",
+              "modality": "S"
+            },
+            "G15.in": {
+              "id": "G15.in",
+              "modality": "S",
+              "prerequisites": {
+                "G02.my": {
+                  "id": "G02.my",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G02.your",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C015|object|Сцена: ключ, паспорт, билет",
+      "factKey": "{\"audio\":\"your passport is in the bag.\",\"expected\":{\"item\":\"passport\"},\"reading\":null,\"role\":\"сцена: ключ, паспорт, билет\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Сцена: ключ, паспорт, билет",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "Ключ"
+          },
+          {
+            "id": "c1",
+            "label": "Паспорт"
+          },
+          {
+            "id": "c2",
+            "label": "Билет"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "item": "passport"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "Ключ",
+            "value": "key"
+          },
+          {
+            "id": "c1",
+            "label": "Паспорт",
+            "value": "passport"
+          },
+          {
+            "id": "c2",
+            "label": "Билет",
+            "value": "ticket"
+          }
+        ],
+        "model": null,
+        "audio": "Your passport is in the bag.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C015-object-V2-3",
+      "skillId": "C015",
+      "componentSlot": "object",
+      "pathId": "S-PKG-06",
+      "sourceSlot": "object",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P06-004",
+          "modality": "L",
+          "form": "your"
+        },
+        {
+          "id": "L-P01-003",
+          "modality": "L",
+          "form": "ticket"
+        },
+        {
+          "id": "L-A01-007",
+          "modality": "L",
+          "form": "is"
+        },
+        {
+          "id": "L-A06-001",
+          "modality": "L",
+          "form": "in"
+        },
+        {
+          "id": "L-A02-007",
+          "modality": "L",
+          "form": "the"
+        },
+        {
+          "id": "L-P04-002",
+          "modality": "L",
+          "form": "bag"
+        },
+        {
+          "id": "G15.clause",
+          "modality": "S",
+          "prerequisites": {
+            "G02.my": {
+              "id": "G02.my",
+              "modality": "S"
+            },
+            "G15.in": {
+              "id": "G15.in",
+              "modality": "S",
+              "prerequisites": {
+                "G02.my": {
+                  "id": "G02.my",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G02.your",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C015|object|Сцена: ключ, книга, билет",
+      "factKey": "{\"audio\":\"your ticket is in the bag.\",\"expected\":{\"item\":\"ticket\"},\"reading\":null,\"role\":\"сцена: ключ, книга, билет\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Сцена: ключ, книга, билет",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "Ключ"
+          },
+          {
+            "id": "c1",
+            "label": "Книга"
+          },
+          {
+            "id": "c2",
+            "label": "Билет"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "item": "ticket"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "Ключ",
+            "value": "key"
+          },
+          {
+            "id": "c1",
+            "label": "Книга",
+            "value": "book"
+          },
+          {
+            "id": "c2",
+            "label": "Билет",
+            "value": "ticket"
+          }
+        ],
+        "model": null,
+        "audio": "Your ticket is in the bag.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C015-location-V2-2",
+      "skillId": "C015",
+      "componentSlot": "location",
+      "pathId": "S-PKG-06",
+      "sourceSlot": "location",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L"
+      ],
+      "modality": "L",
+      "dependencies": [
+        {
+          "id": "L-P06-004",
+          "modality": "L",
+          "form": "your"
+        },
+        {
+          "id": "L-P01-003",
+          "modality": "L",
+          "form": "ticket"
+        },
+        {
+          "id": "L-A01-007",
+          "modality": "L",
+          "form": "is"
+        },
+        {
+          "id": "L-A06-001",
+          "modality": "L",
+          "form": "in"
+        },
+        {
+          "id": "L-A02-007",
+          "modality": "L",
+          "form": "the"
+        },
+        {
+          "id": "L-P04-002",
+          "modality": "L",
+          "form": "bag"
+        },
+        {
+          "id": "G15.clause",
+          "modality": "S",
+          "prerequisites": {
+            "G02.my": {
+              "id": "G02.my",
+              "modality": "S"
+            },
+            "G15.in": {
+              "id": "G15.in",
+              "modality": "S",
+              "prerequisites": {
+                "G02.my": {
+                  "id": "G02.my",
+                  "modality": "S"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G02.your",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C015|location|Выбери место билета на рисунке",
+      "factKey": "{\"audio\":\"your ticket is in the bag.\",\"expected\":{\"location\":\"in the bag\"},\"reading\":null,\"role\":\"выбери место билета на рисунке\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Выбери место билета на рисунке",
+        "reading": null,
+        "choices": [
+          {
+            "id": "c0",
+            "label": "На столе"
+          },
+          {
+            "id": "c1",
+            "label": "В сумке"
+          },
+          {
+            "id": "c2",
+            "label": "Под стулом"
+          }
+        ]
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "location": "in the bag"
+        },
+        "options": [
+          {
+            "id": "c0",
+            "label": "На столе",
+            "value": "on the table"
+          },
+          {
+            "id": "c1",
+            "label": "В сумке",
+            "value": "in the bag"
+          },
+          {
+            "id": "c2",
+            "label": "Под стулом",
+            "value": "under the chair"
+          }
+        ],
+        "model": null,
+        "audio": "Your ticket is in the bag.",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C016-item-V2-1",
+      "skillId": "C016",
+      "componentSlot": "item",
+      "pathId": "S-AIR-06",
+      "sourceSlot": "item",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A08-003",
+          "modality": "S",
+          "form": "can"
+        },
+        {
+          "id": "L-P06-001",
+          "modality": "S",
+          "form": "I"
+        },
+        {
+          "id": "L-P07-002",
+          "modality": "S",
+          "form": "have"
+        },
+        {
+          "id": "L-A02-005",
+          "modality": "S",
+          "form": "a"
+        },
+        {
+          "id": "L-R01-014",
+          "modality": "S",
+          "form": "tea"
+        },
+        {
+          "id": "L-P09-001",
+          "modality": "S",
+          "form": "please"
+        },
+        {
+          "id": "G31.have",
+          "modality": "S",
+          "prerequisites": {
+            "G07.a": {
+              "id": "G07.a",
+              "modality": "S"
+            }
+          }
+        },
+        {
+          "id": "F02.please",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C016|item|У стойки нужно попросить чай Ответь на английском голосом.",
+      "factKey": "{\"audio\":null,\"expected\":{\"intent\":\"request\",\"item\":\"tea\"},\"reading\":null,\"role\":\"у стойки нужно попросить чай ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "У стойки нужно попросить чай Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "request",
+          "item": "tea"
+        },
+        "options": null,
+        "model": "Can I have a tea, please?",
+        "audio": null,
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C022-number-V2-1",
+      "skillId": "C022",
+      "componentSlot": "number",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "number",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-001",
+          "modality": "L",
+          "form": "what"
+        },
+        {
+          "id": "L-T01-005",
+          "modality": "L",
+          "form": "number"
+        },
+        {
+          "id": "L-P12-002",
+          "modality": "S",
+          "form": "forty"
+        },
+        {
+          "id": "L-P10-003",
+          "modality": "S",
+          "form": "two"
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "G13.what",
+          "modality": "S",
+          "prerequisites": {
+            "G02.your": {
+              "id": "G02.your",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C022|number|Карточка: адрес 42 Hill Road Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"what number?\",\"expected\":{\"number\":42},\"reading\":null,\"role\":\"карточка: адрес 42 hill road ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 42 Hill Road Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "number": 42
+        },
+        "options": null,
+        "model": "Forty-two.",
+        "audio": "What number?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C022-number-V2-2",
+      "skillId": "C022",
+      "componentSlot": "number",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "number",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-001",
+          "modality": "L",
+          "form": "what"
+        },
+        {
+          "id": "L-T01-005",
+          "modality": "L",
+          "form": "number"
+        },
+        {
+          "id": "L-P11-007",
+          "modality": "S",
+          "form": "seventeen"
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "G13.what",
+          "modality": "S",
+          "prerequisites": {
+            "G02.your": {
+              "id": "G02.your",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C022|number|Карточка: адрес 17 King Street Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"what number?\",\"expected\":{\"number\":17},\"reading\":null,\"role\":\"карточка: адрес 17 king street ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 17 King Street Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "number": 17
+        },
+        "options": null,
+        "model": "Seventeen.",
+        "audio": "What number?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C022-number-V2-3",
+      "skillId": "C022",
+      "componentSlot": "number",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "number",
+      "chapter": 3,
+      "sourceChapter": 3,
+      "checkpoint": "CH03-E1",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-001",
+          "modality": "L",
+          "form": "what"
+        },
+        {
+          "id": "L-T01-005",
+          "modality": "L",
+          "form": "number"
+        },
+        {
+          "id": "L-P12-004",
+          "modality": "S",
+          "form": "sixty"
+        },
+        {
+          "id": "L-P10-004",
+          "modality": "S",
+          "form": "three"
+        },
+        {
+          "id": "F05.say",
+          "modality": "S",
+          "prerequisites": {
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            },
+            "F05.teens": {
+              "id": "F05.teens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "F06.compound",
+          "modality": "S",
+          "prerequisites": {
+            "F06.tens": {
+              "id": "F06.tens",
+              "modality": "R",
+              "prerequisites": {
+                "F05.digits": {
+                  "id": "F05.digits",
+                  "modality": "R"
+                }
+              }
+            },
+            "F05.digits": {
+              "id": "F05.digits",
+              "modality": "R"
+            }
+          }
+        },
+        {
+          "id": "G13.what",
+          "modality": "S",
+          "prerequisites": {
+            "G02.your": {
+              "id": "G02.your",
+              "modality": "S"
+            }
+          }
+        }
+      ],
+      "contextKey": "C022|number|Карточка: адрес 63 Park Road Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"what number?\",\"expected\":{\"number\":63},\"reading\":null,\"role\":\"карточка: адрес 63 park road ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 63 Park Road Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "number": 63
+        },
+        "options": null,
+        "model": "Sixty-three.",
+        "audio": "What number?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C002-repair-V2-1",
+      "skillId": "C002",
+      "componentSlot": "repair",
+      "pathId": "C002",
+      "sourceSlot": "repair",
+      "chapter": 3,
+      "sourceChapter": 1,
+      "checkpoint": "CH03-E2",
+      "band": "R",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-T01-005",
+          "modality": "L",
+          "form": "number"
+        },
+        {
+          "id": "L-P10-007",
+          "modality": "L",
+          "form": "six"
+        },
+        {
+          "id": "L-P09-002",
+          "modality": "S",
+          "form": "sorry"
+        },
+        {
+          "id": "F02.repair",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C002|repair|Сотрудник сообщил номер, но последнее число заглушено. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"number six.\",\"expected\":{\"intent\":\"repeat\"},\"reading\":null,\"role\":\"сотрудник сообщил номер, но последнее число заглушено. восстанови понимание и подтверди услышанное. ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Сотрудник сообщил номер, но последнее число заглушено. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "repeat"
+        },
+        "options": null,
+        "model": "Sorry?",
+        "audio": null,
+        "repair": {
+          "clearAudio": "Number six.",
+          "maskedAudio": "Number [masked].",
+          "followupFact": "six"
+        }
+      }
+    },
+    {
+      "id": "C07-C017-repair-V2-1",
+      "skillId": "C017",
+      "componentSlot": "repair",
+      "pathId": "A107",
+      "sourceSlot": "repair",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A02-007",
+          "modality": "L",
+          "form": "the"
+        },
+        {
+          "id": "L-K07-001",
+          "modality": "L",
+          "form": "station"
+        },
+        {
+          "id": "L-U05-029",
+          "modality": "S",
+          "form": "Can you repeat that?"
+        },
+        {
+          "id": "G31.repeat",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C017|repair|Часть ответа прохожего заглушена. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"the station.\",\"expected\":{\"intent\":\"repeat\"},\"reading\":null,\"role\":\"часть ответа прохожего заглушена. восстанови понимание и подтверди услышанное. ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Часть ответа прохожего заглушена. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "repeat"
+        },
+        "options": null,
+        "model": "Can you repeat that?",
+        "audio": null,
+        "repair": {
+          "clearAudio": "The station.",
+          "maskedAudio": "The [masked].",
+          "followupFact": "station"
+        }
+      }
+    },
+    {
+      "id": "C07-C017-repair-V2-2",
+      "skillId": "C017",
+      "componentSlot": "repair",
+      "pathId": "A107",
+      "sourceSlot": "repair",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-H01-005",
+          "modality": "L",
+          "form": "room number"
+        },
+        {
+          "id": "L-P10-010",
+          "modality": "L",
+          "form": "nine"
+        },
+        {
+          "id": "L-P09-002",
+          "modality": "S",
+          "form": "sorry"
+        },
+        {
+          "id": "F02.repair",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C017|repair|Номер комнаты заглушён. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"room number nine.\",\"expected\":{\"intent\":\"repeat\"},\"reading\":null,\"role\":\"номер комнаты заглушён. восстанови понимание и подтверди услышанное. ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Номер комнаты заглушён. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "repeat"
+        },
+        "options": null,
+        "model": "Sorry?",
+        "audio": null,
+        "repair": {
+          "clearAudio": "Room number nine.",
+          "maskedAudio": "Room number [masked].",
+          "followupFact": "nine"
+        }
+      }
+    },
+    {
+      "id": "C07-C017-repair-V2-3",
+      "skillId": "C017",
+      "componentSlot": "repair",
+      "pathId": "A107",
+      "sourceSlot": "repair",
+      "chapter": 3,
+      "sourceChapter": 2,
+      "checkpoint": "CH03-E2",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-P11-002",
+          "modality": "L",
+          "form": "twelve"
+        },
+        {
+          "id": "L-T01-007",
+          "modality": "L",
+          "form": "dollars"
+        },
+        {
+          "id": "L-A08-009",
+          "modality": "S",
+          "form": "Please repeat"
+        },
+        {
+          "id": "F02.repair",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C017|repair|Цена произнесена с заглушённым числом. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"twelve dollars.\",\"expected\":{\"intent\":\"repeat\"},\"reading\":null,\"role\":\"цена произнесена с заглушённым числом. восстанови понимание и подтверди услышанное. ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Цена произнесена с заглушённым числом. Восстанови понимание и подтверди услышанное. Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "intent": "repeat"
+        },
+        "options": null,
+        "model": "Please repeat.",
+        "audio": null,
+        "repair": {
+          "clearAudio": "Twelve dollars.",
+          "maskedAudio": "[masked] dollars.",
+          "followupFact": "twelve"
+        }
+      }
+    },
+    {
+      "id": "C07-C022-address-V2-1",
+      "skillId": "C022",
+      "componentSlot": "address",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "street",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-007",
+          "modality": "L",
+          "form": "which"
+        },
+        {
+          "id": "L-K07-007",
+          "modality": "L",
+          "form": "street"
+        },
+        {
+          "id": "L-K07-008",
+          "modality": "S",
+          "form": "road"
+        },
+        {
+          "id": "G13.which",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C022|address|Карточка: адрес 18 Hill Road Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"which street?\",\"expected\":{\"street\":\"hill road\"},\"reading\":null,\"role\":\"карточка: адрес 18 hill road ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 18 Hill Road Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "street": "Hill Road"
+        },
+        "options": null,
+        "model": "Hill Road.",
+        "audio": "Which street?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C022-address-V2-2",
+      "skillId": "C022",
+      "componentSlot": "address",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "street",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-007",
+          "modality": "L",
+          "form": "which"
+        },
+        {
+          "id": "L-K07-007",
+          "modality": "L",
+          "form": "street"
+        },
+        {
+          "id": "L-K07-007",
+          "modality": "S",
+          "form": "street"
+        },
+        {
+          "id": "G13.which",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C022|address|Карточка: адрес 6 King Street Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"which street?\",\"expected\":{\"street\":\"king street\"},\"reading\":null,\"role\":\"карточка: адрес 6 king street ответь на английском голосом.\"}",
+      "phase": "independent",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 6 King Street Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "street": "King Street"
+        },
+        "options": null,
+        "model": "King Street.",
+        "audio": "Which street?",
+        "repair": null
+      }
+    },
+    {
+      "id": "C07-C022-address-V2-3",
+      "skillId": "C022",
+      "componentSlot": "address",
+      "pathId": "S-TAX-02",
+      "sourceSlot": "street",
+      "chapter": 11,
+      "sourceChapter": 3,
+      "checkpoint": "CH11-E4",
+      "band": "A1",
+      "channels": [
+        "L",
+        "S"
+      ],
+      "modality": "S",
+      "dependencies": [
+        {
+          "id": "L-A03-007",
+          "modality": "L",
+          "form": "which"
+        },
+        {
+          "id": "L-K07-007",
+          "modality": "L",
+          "form": "street"
+        },
+        {
+          "id": "L-K07-008",
+          "modality": "S",
+          "form": "road"
+        },
+        {
+          "id": "G13.which",
+          "modality": "S"
+        }
+      ],
+      "contextKey": "C022|address|Карточка: адрес 27 Park Road Ответь на английском голосом.",
+      "factKey": "{\"audio\":\"which street?\",\"expected\":{\"street\":\"park road\"},\"reading\":null,\"role\":\"карточка: адрес 27 park road ответь на английском голосом.\"}",
+      "phase": "review",
+      "authorValidated": true,
+      "exactDependenciesComplete": true,
+      "fresh": true,
+      "visible": {
+        "role": "Карточка: адрес 27 Park Road Ответь на английском голосом.",
+        "reading": null,
+        "choices": null
+      },
+      "evaluatorOnly": {
+        "expected": {
+          "street": "Park Road"
+        },
+        "options": null,
+        "model": "Park Road.",
+        "audio": "Which street?",
+        "repair": null
+      }
+    }
+  ]
+}
