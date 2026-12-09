@@ -1,0 +1,128 @@
+{
+  "id": "CH03",
+  "entry": "arrivalBag",
+  "exit": "hotelArrival",
+  "next": "CH04",
+  "facts": {
+    "flight": "AB17",
+    "date": "5 May",
+    "sasha": "home",
+    "suitcase": "red",
+    "handbag": "separate",
+    "passport": "with_player",
+    "hotelAddress": "24 King Street",
+    "misheardAddress": "42 King Street",
+    "price": "20 dollars",
+    "priceIsSimulated": true,
+    "payment": "card",
+    "realCurrency": "GBP"
+  },
+  "credit": "none",
+  "scenes": [
+    {
+      "id": "S-TAX-01",
+      "requires": "arrivalBag",
+      "result": "taxiRequest",
+      "turns": [
+        [
+          "S",
+          "I need a taxi. To the hotel, please."
+        ],
+        [
+          "L",
+          "Yes."
+        ]
+      ]
+    },
+    {
+      "id": "S-TAX-02",
+      "requires": "taxiRequest",
+      "result": "taxiAddress",
+      "turns": [
+        [
+          "S",
+          "Twenty-four King Street."
+        ],
+        [
+          "L",
+          "Twenty-four King Street."
+        ]
+      ]
+    },
+    {
+      "id": "S-TAX-03",
+      "requires": "taxiAddress",
+      "result": "taxiConfirmed",
+      "turns": [
+        [
+          "L",
+          "Forty-two King Street?"
+        ],
+        [
+          "A",
+          "42 King Street"
+        ],
+        [
+          "S",
+          "No. Twenty-four King Street, please."
+        ],
+        [
+          "L",
+          "Twenty-four King Street."
+        ],
+        [
+          "A",
+          "24 King Street"
+        ]
+      ]
+    },
+    {
+      "id": "S-TAX-04",
+      "requires": "taxiConfirmed",
+      "result": "taxiFare",
+      "turns": [
+        [
+          "S",
+          "How much is it?"
+        ],
+        [
+          "L",
+          "Twenty dollars."
+        ],
+        [
+          "A",
+          "20 dollars"
+        ]
+      ]
+    },
+    {
+      "id": "S-TAX-05",
+      "requires": "taxiFare",
+      "result": "hotelArrival",
+      "turns": [
+        [
+          "S",
+          "Stop here, please. Can I pay by card?"
+        ],
+        [
+          "L",
+          "Yes."
+        ],
+        [
+          "A",
+          "20 dollars; card"
+        ]
+      ]
+    }
+  ],
+  "policy": {
+    "valid": "canonical symbolic accepted fact, not literal string matching in the application",
+    "wrong": "stay current and no commit",
+    "help": "support flag only; no progress until confirmed action",
+    "unavailable": "support flag only; no progress until supported text/visual/NPC resolution",
+    "back": "read-only review, no new commit",
+    "resume": "first uncommitted turn",
+    "payment": "one idempotent virtual payment after all S-TAX-05 facts",
+    "credit": "none"
+  }
+}
