@@ -14636,3 +14636,698 @@ REVIEW_BAG возвращает к просмотру найденных пре�
 ## Проверка и статус — редакция 09.12.2026
 
 Все исходные объекты и расписание сохранены. Повторно предметно рассмотрены 48 лексических значений и 15 грамматических целей, их исходные контексты и ответы, в том числе 117 грамматических и 474 лексических reference-кейса. Исправлены все 48 вводных словарных объяснений для новичка, 48 записей знакомства с написанием без бессмысленного сравнения с самим собой, 17 условных форм, контекстные подсказки для неоднозначных слов, полные реплики интерфейса всех пяти ситуаций и вывод из пролога. Сохранены точные evaluator/delivery, идентификаторы и область зачёта. Частичный ответ без принадлежности не выдаётся за полное решение. Не предъявлять чужие контракты раньше указанной готовности. Диагностика и условные контрольные пробы не обязательные последовательные экраны. Статус окончательной локальной сценарной проверки определяется отдельным отчётом по актуальному тексту; техническая реализация, проверенное аудио, верификаторы и фактическая нагрузка не являются результатом этой редакции.
+
+
+## Приложение: самостоятельные контракты ранних вариантов билета (09.12.2026)
+
+Полная повторная сверка выявила девять существующих контрактов этапа 07, отсутствовавших в текстовом каталоге пролога. Ни один контракт не создан заново. `one-way ticket` — контекстный вариант `one way` (R/L), `round-trip ticket` — региональный эквивалент `return ticket` (R). `last name` — поддержанное узнавание регионального эквивалента `surname`, не отдельная обязательная проверка в утверждённом банке. Поздние формы множественного числа остаются отложенными по исходному scope/06. Пробы ниже предъявляются только по точной готовности, не ранее исходной главы и не как дополнительные обязательные экраны. Игроку показывать только `visible`; `evaluator`, `delivery`, зависимости и условия — служебные. В аудировании не показывать текст стимула; отложенные пробы только после двух самостоятельных фактов и наступления срока повторения. Не менять исходные ID, оценку или маршрут.
+
+### LX07-FORM-L-P02-002-round-trip ticket-R-1
+
+```json
+{
+  "id": "LX07-FORM-L-P02-002-round-trip ticket-R-1",
+  "target": {
+    "id": "L-P02-002",
+    "modality": "R",
+    "form": "round-trip ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-002-R-1:round-trip ticket",
+  "factKey": "RLEX-L-P02-002-1:round-trip ticket",
+  "sourceContextId": "CTX-LX07-L-P02-002-R-1",
+  "sourceFactId": "RLEX-L-P02-002-1",
+  "sourceCue": "Визит: две стрелки туда и обратно",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "F04.type",
+  "formRole": "regional_equivalent",
+  "visible": {
+    "scene": "Тариф авиаперевозчика",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "билет туда и обратно",
+        "id": "option-1"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-2"
+      },
+      {
+        "item": "номер места",
+        "id": "option-3"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-4"
+      }
+    ],
+    "reading": "round-trip ticket"
+  },
+  "evaluator": {
+    "expected": "round-trip ticket",
+    "accepted": [
+      "round-trip ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "one-way ticket"
+    ],
+    "choiceId": "option-1",
+    "form": "round-trip ticket",
+    "meaning": "билет туда и обратно"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-002-round-trip ticket-R-1:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-002-round-trip ticket-R-2
+
+```json
+{
+  "id": "LX07-FORM-L-P02-002-round-trip ticket-R-2",
+  "target": {
+    "id": "L-P02-002",
+    "modality": "R",
+    "form": "round-trip ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-002-R-2:round-trip ticket",
+  "factKey": "RLEX-L-P02-002-2:round-trip ticket",
+  "sourceContextId": "CTX-LX07-L-P02-002-R-2",
+  "sourceFactId": "RLEX-L-P02-002-2",
+  "sourceCue": "Поезд: маршрут туда и возврат",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "F04.type",
+  "formRole": "regional_equivalent",
+  "visible": {
+    "scene": "Выбор билета на поезд",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "билет в один конец",
+        "id": "option-1"
+      },
+      {
+        "item": "номер места",
+        "id": "option-2"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-3"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-4"
+      }
+    ],
+    "reading": "round-trip ticket"
+  },
+  "evaluator": {
+    "expected": "round-trip ticket",
+    "accepted": [
+      "round-trip ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "one-way ticket"
+    ],
+    "choiceId": "option-4",
+    "form": "round-trip ticket",
+    "meaning": "билет туда и обратно"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-002-round-trip ticket-R-2:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-002-round-trip ticket-R-3
+
+```json
+{
+  "id": "LX07-FORM-L-P02-002-round-trip ticket-R-3",
+  "target": {
+    "id": "L-P02-002",
+    "modality": "R",
+    "form": "round-trip ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "review",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-002-R-3:round-trip ticket",
+  "factKey": "RLEX-L-P02-002-3:round-trip ticket",
+  "sourceContextId": "CTX-LX07-L-P02-002-R-3",
+  "sourceFactId": "RLEX-L-P02-002-3",
+  "sourceCue": "Автобус: две поездки, вторая домой",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "equivalent_dependency",
+  "construction": "F04.type",
+  "formRole": "regional_equivalent",
+  "visible": {
+    "scene": "Продажа билета на автобус",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "номер места",
+        "id": "option-1"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-2"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-3"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-4"
+      }
+    ],
+    "reading": "round-trip ticket"
+  },
+  "evaluator": {
+    "expected": "round-trip ticket",
+    "accepted": [
+      "round-trip ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "one-way ticket"
+    ],
+    "choiceId": "option-3",
+    "form": "round-trip ticket",
+    "meaning": "билет туда и обратно"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-002-round-trip ticket-R-3:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-R-1
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-R-1",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "R",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-1:one-way ticket",
+  "factKey": "RLEX-L-P02-001-1:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-1",
+  "sourceFactId": "RLEX-L-P02-001-1",
+  "sourceCue": "Переезд: стрелка только от дома к городу",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Выбор тарифа при переезде",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "билет в один конец",
+        "id": "option-1"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-2"
+      },
+      {
+        "item": "номер места",
+        "id": "option-3"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-4"
+      }
+    ],
+    "reading": "one-way ticket"
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-1",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-R-1:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-R-2
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-R-2",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "R",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-2:one-way ticket",
+  "factKey": "RLEX-L-P02-001-2:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-2",
+  "sourceFactId": "RLEX-L-P02-001-2",
+  "sourceCue": "Автобус: одна стрелка к станции",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Сравнение типов билетов на стойке",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "билет туда и обратно",
+        "id": "option-1"
+      },
+      {
+        "item": "номер места",
+        "id": "option-2"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-3"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-4"
+      }
+    ],
+    "reading": "one-way ticket"
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-4",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-R-2:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-R-3
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-R-3",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "R",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "review",
+  "channels": [
+    "R"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-3:one-way ticket",
+  "factKey": "RLEX-L-P02-001-3:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-3",
+  "sourceFactId": "RLEX-L-P02-001-3",
+  "sourceCue": "Паром: билет без обратного маршрута",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Карточка нового проездного документа",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "номер места",
+        "id": "option-1"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-2"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-3"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-4"
+      }
+    ],
+    "reading": "one-way ticket"
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-3",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "reading_observation",
+    "audio": null,
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-R-3:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-L-1
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-L-1",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "L",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-1:one-way ticket",
+  "factKey": "RLEX-L-P02-001-1:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-1",
+  "sourceFactId": "RLEX-L-P02-001-1",
+  "sourceCue": "Переезд: стрелка только от дома к городу",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Выбор тарифа при переезде",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "билет туда и обратно",
+        "id": "option-1"
+      },
+      {
+        "item": "номер места",
+        "id": "option-2"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-3"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-4",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "one-way ticket",
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-L-1:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-L-2
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-L-2",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "L",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "independent",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-2:one-way ticket",
+  "factKey": "RLEX-L-P02-001-2:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-2",
+  "sourceFactId": "RLEX-L-P02-001-2",
+  "sourceCue": "Автобус: одна стрелка к станции",
+  "minimumHoursAfterIndependent": 0,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Сравнение типов билетов на стойке",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "номер места",
+        "id": "option-1"
+      },
+      {
+        "item": "номер платформы",
+        "id": "option-2"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-3"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-3",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "one-way ticket",
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-L-2:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
+
+### LX07-FORM-L-P02-001-one-way ticket-L-3
+
+```json
+{
+  "id": "LX07-FORM-L-P02-001-one-way ticket-L-3",
+  "target": {
+    "id": "L-P02-001",
+    "modality": "L",
+    "form": "one-way ticket"
+  },
+  "band": "R",
+  "scope": "core",
+  "chapter": 0,
+  "phase": "review",
+  "channels": [
+    "L"
+  ],
+  "dependencies": [],
+  "contextKey": "CTX-LX07-L-P02-001-R-3:one-way ticket",
+  "factKey": "RLEX-L-P02-001-3:one-way ticket",
+  "sourceContextId": "CTX-LX07-L-P02-001-R-3",
+  "sourceFactId": "RLEX-L-P02-001-3",
+  "sourceCue": "Паром: билет без обратного маршрута",
+  "minimumHoursAfterIndependent": 24,
+  "fresh": true,
+  "authorValidated": true,
+  "exactDependenciesComplete": true,
+  "reviewScope": "author_reference_only",
+  "lexicalTransfer": "contextual_variant_role",
+  "construction": "F04.type",
+  "formRole": "fixed_context_variant",
+  "visible": {
+    "scene": "Карточка нового проездного документа",
+    "role": "Определи смысл сообщения.",
+    "prompt": "Выбери точный смысл сообщения.",
+    "choices": [
+      {
+        "item": "номер платформы",
+        "id": "option-1"
+      },
+      {
+        "item": "билет в один конец",
+        "id": "option-2"
+      },
+      {
+        "item": "билет туда и обратно",
+        "id": "option-3"
+      },
+      {
+        "item": "номер места",
+        "id": "option-4"
+      }
+    ]
+  },
+  "evaluator": {
+    "expected": "one-way ticket",
+    "accepted": [
+      "one-way ticket"
+    ],
+    "meaningAlternatives": [],
+    "wrong": [
+      "return ticket"
+    ],
+    "choiceId": "option-2",
+    "form": "one-way ticket",
+    "meaning": "в один конец (тип билета)"
+  },
+  "delivery": {
+    "mode": "audio_observation",
+    "audio": "one-way ticket",
+    "stimulusId": "LX07-FORM-L-P02-001-one-way ticket-L-3:stimulus"
+  },
+  "checkpoint": "CH00-E2"
+}
+```
