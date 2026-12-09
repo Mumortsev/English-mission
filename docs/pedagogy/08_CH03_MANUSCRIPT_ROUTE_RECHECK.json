@@ -66,5 +66,16 @@
       "rejectedBy": "chapter_boundaries"
     }
   ],
-  "method": "Ran original saved validator functions in JavaScript Code Mode on reread repository inputs; no Node CI claimed."
+  "method": "Actual saved validator functions executed in JS on current GitHub inputs; JSON deep clone equivalent for these inputs; not Node CI",
+  "inputBlobs": {
+    "08_VALIDATE_CH03_SCENARIO.mjs": "5e1fb17b8867fa9724b2de6016ab2aba1a99f6d5",
+    "08_SCENARIO_CH01_CH08.json": "fcd0819a9cb0f58a029caf8ad416e69c3c7ac2b5",
+    "07_STORY_INTEGRATION.json": "a8c099e8e3c099c7cab9530a83d6de0d8200e0a7",
+    "08_CAMPAIGN_NARRATIVE.json": "f89d0fcf30b9d4613144bc32ab37d1afaff53cce",
+    "07_LEARNING_CH03.json": "2f6bf0eac1f88a72c12bb7b7b8ed015d3b5e2c39",
+    "04_PATH_CONTRACTS_01.json": "72295d122b707fc1e6384adc861c29bd2b4fc91f",
+    "08_CH03_REFERENCE_REVIEW.json": "a15deaaf2ef61429dcb2b4e246ade981cabaa4bf",
+    "08_CH03_FULL_PLAYTHROUGH.md": "05b4db15b8842efde48a0355a6d09d675fdfca23",
+    "08_CH03_LOCAL_FLOW.json": "0e8642ae723d11d408b0845423a2342c142884ca"
+  }
 }
