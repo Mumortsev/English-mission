@@ -1,0 +1,70 @@
+{
+  "checks": [
+    "two_episodes",
+    "five_source_situations",
+    "grammar_16",
+    "lexical_71",
+    "exact_reference_paths",
+    "chapter_boundaries",
+    "narrative_boundaries",
+    "gate_unchanged",
+    "exact_flow",
+    "no_story_credit",
+    "fact_continuity",
+    "repair_order",
+    "fare_and_payment",
+    "manuscript_518_activities",
+    "form_and_bank_report",
+    "all_symbolic_states_can_finish",
+    "24_symbolic_routes"
+  ],
+  "turns": 15,
+  "states": 61,
+  "transitionInstances": 420,
+  "routes": 24,
+  "credit": "none",
+  "stageAccepted": false,
+  "negative": [
+    {
+      "name": "wrong_address",
+      "rejectedBy": "fact_continuity"
+    },
+    {
+      "name": "wrong_currency",
+      "rejectedBy": "fact_continuity"
+    },
+    {
+      "name": "wrong_early_exit",
+      "rejectedBy": "exact_flow"
+    },
+    {
+      "name": "missing_repair_turn",
+      "rejectedBy": "exact_flow"
+    },
+    {
+      "name": "wrong_correction",
+      "rejectedBy": "exact_flow"
+    },
+    {
+      "name": "changed_request",
+      "rejectedBy": "exact_flow"
+    },
+    {
+      "name": "wrong_payment",
+      "rejectedBy": "exact_flow"
+    },
+    {
+      "name": "premature_credit",
+      "rejectedBy": "no_story_credit"
+    },
+    {
+      "name": "lost_passport",
+      "rejectedBy": "fact_continuity"
+    },
+    {
+      "name": "wrong_next",
+      "rejectedBy": "chapter_boundaries"
+    }
+  ],
+  "method": "Ran original saved validator functions in JavaScript Code Mode on reread repository inputs; no Node CI claimed."
+}
