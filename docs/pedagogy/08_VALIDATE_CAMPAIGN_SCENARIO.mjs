@@ -80,8 +80,8 @@ const adaptation=[
   [
     "S-SOC-04",
     "S",
-    "I live in Westbridge. I work at the office.",
-    "Имя вымышленного города вместо York; не оценивать произношение незнакомого собственного имени."
+    "I live in London. I work at the office.",
+    "Название London вместо York; не оценивать произношение незнакомого собственного имени."
   ],
   [
     "S-WRK-01",
