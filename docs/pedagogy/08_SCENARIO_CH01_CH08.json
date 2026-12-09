@@ -6,7 +6,7 @@
   "policy": {
     "turns": "R visible reading; H supported input; L audio initially hidden; S/W expected model hidden until help; A/C expected action/fields hidden as evaluator. Learner sees goal and actual stimulus, never the expected result before action. C is copying, not writing.",
     "support": "Known material may appear naturally; unknown exact form/meaning/channel explained before request with support per 06. All story turns no credit; no new tests or language targets. Unavailable audio or microphone => text/visual/support, no L/S/I-oral evidence. Correct or explicitly supported resolution commits existing result; wrong/technical failure does not. No real transactions.",
-    "storyFacts": "CH00 ticket name via profile; CH01 fictitious code; CH02 AB17; CH03–04 hotel 24 King Street; CH05 core order tea + two sandwiches, water availability only; CH06 map has adjacent hotel/station/bank. Rehearsal A/B and independent reference facts remain unchanged.",
+    "storyFacts": "CH00 ticket name via profile; CH01 fictitious code; CH02 AB17; CH03–04 same hotel booking; 24 King Street is a simulated address stimulus only; CH05 core order tea + two sandwiches, water availability only; CH06 map has adjacent hotel/station/bank. Rehearsal A/B and independent reference facts remain unchanged.",
     "pending": "Detailed review of exact English surface prerequisites, per-scene interaction state machine, all supported paths and final author acceptance; external experts/pilot later."
   },
   "chapters": [
@@ -4134,9 +4134,9 @@
       "entryState": "arrivalBag",
       "exitState": "hotelArrival",
       "next": "CH04",
-      "openingRu": "Выход из аэропорта. Впервые нужно разговаривать с водителем без привычного переводчика; на карте отмечена гостиница.",
-      "endingRu": "Такси останавливается у гостиницы на King Street. Герой сверяет адрес и забирает чемодан.",
-      "bridgeRu": "За стеклянными дверями ресепшен. Теперь нужно получить ключ.",
+      "openingRu": "День прибытия в Лондон, 5 мая. Герой выходит из зала прибытия с возвращённым красным чемоданом, ручной сумкой, телефоном и паспортом. На телефоне сохранена прежняя бронь гостиницы. Саша остался дома. Герой вспоминает прошлую туристическую поездку и решает сам объяснить водителю, куда ехать.",
+      "endingRu": "Такси останавливается у гостиницы. После одной подтверждённой учебной оплаты герой забирает красный чемодан, проверяет ручную сумку, паспорт и телефон. Бронь сохранена, ключ ещё не получен. Герой вспоминает просьбу Саши написать после прибытия; за дверями его ждёт стойка регистрации.",
+      "bridgeRu": "За стеклянными дверями стойка регистрации: в CH04 Эмма сверит ту же бронь, прежде чем герой получит номер и ключ.",
       "assessment": {
         "paths": [],
         "outcomes": [],
@@ -4159,7 +4159,7 @@
             "arrivalBag"
           ],
           "openingRu": "На стоянке водитель Бен ждёт пункт назначения, рядом карточка гостиницы.",
-          "endingRu": "Адрес передан водителю; движение начинается только после сверки.",
+          "endingRu": "Адрес передан водителю; машина остаётся на стоянке до исправления и подтверждения адреса, затем согласования цены.",
           "learningRef": "07_LEARNING_PLACEMENT.json#CH03-E1",
           "grammar": [
             {
@@ -4657,7 +4657,7 @@
               "successRu": "Введён запрошенный адрес 24 King Street; это ещё не окончательное подтверждение.",
               "wrongRu": "При 42 или другом названии сравнить с карточкой до движения.",
               "assistedRu": "Разбить адрес на число и название, разрешить показать карточку.",
-              "authorNote": "Адрес совпадает с гостиницей CH04; не реальный адрес поездки.",
+              "authorNote": "Сохраняется та же бронь для CH04. 24 King Street используется только как условный учебный стимул; не утверждать существование гостиницы по этому адресу.",
               "source": {
                 "requires": [
                   "taxiRequest"
@@ -4699,7 +4699,7 @@
           "carry": [
             "taxiAddress"
           ],
-          "openingRu": "Бен повторяет номер дома с ошибкой. Герой замечает расхождение.",
+          "openingRu": "Бен повторяет номер дома с ошибкой; игрок сам фиксирует услышанное и сопоставляет с карточкой. До попытки не подсказывать расхождение.",
           "endingRu": "Исправленный адрес, цена и оплата подтверждены; герой у дверей гостиницы.",
           "learningRef": "07_LEARNING_PLACEMENT.json#CH03-E2",
           "grammar": [
@@ -5257,7 +5257,7 @@
                   "visibility": "author_model_or_expected_hidden"
                 }
               ],
-              "successRu": "Маршрут подтверждён по 24 King Street; движение начинается только теперь.",
+              "successRu": "Учебный адрес 24 King Street подтверждён после исправления; машина остаётся на стоянке до согласования цены.",
               "wrongRu": "Если подтвердить 42, показать расхождение после ответа; не двигаться по неверному адресу.",
               "assistedRu": "Повторить звук, дать сравнение двух номеров; текстовый обход без L.",
               "authorNote": "A09 A201: не выдавать подтверждение за исправление; сюжетный фиксированный конфликт не независимый контракт.",
@@ -5356,7 +5356,7 @@
             {
               "id": "S-TAX-05",
               "title": "Вот здесь",
-              "settingRu": "Такси подъезжает к входу с табличкой 24 King Street. Герой проверяет, совпадает ли место.",
+              "settingRu": "Такси подъезжает к входу гостиницы. Герой сверяет учебную карточку маршрута, не показывать вымышленную адресную табличку как реальный объект Лондона.",
               "goalRu": "Попроси остановиться здесь, уточни оплату картой и подтверди сумму 20 из сохранённого тарифа.",
               "turns": [
                 {
