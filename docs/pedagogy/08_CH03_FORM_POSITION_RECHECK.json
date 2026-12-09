@@ -1,0 +1,181 @@
+{
+  "scope": "Exact task ID/target form/channel cross-check of all form positions; equivalent positions cross-referenced to source variant review",
+  "stats": {
+    "forms": 126,
+    "positions": 504,
+    "linked": 497,
+    "equivalent": 7,
+    "verifiedIds": 1551
+  },
+  "bad": [],
+  "seven": [
+    {
+      "key": "L-U05-008",
+      "form": "is not",
+      "channel": "R",
+      "existing": [
+        "L-U05-008",
+        "is not",
+        "R",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-008",
+        "form": "is not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.nois"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-008",
+      "form": "is not",
+      "channel": "L",
+      "existing": [
+        "L-U05-008",
+        "is not",
+        "L",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-008",
+        "form": "is not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.nois"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-008",
+      "form": "is not",
+      "channel": "W",
+      "existing": [
+        "L-U05-008",
+        "is not",
+        "W",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-008",
+        "form": "is not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.nois"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-009",
+      "form": "are not",
+      "channel": "R",
+      "existing": [
+        "L-U05-009",
+        "are not",
+        "R",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-009",
+        "form": "are not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.noare"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-009",
+      "form": "are not",
+      "channel": "L",
+      "existing": [
+        "L-U05-009",
+        "are not",
+        "L",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-009",
+        "form": "are not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.noare"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-009",
+      "form": "are not",
+      "channel": "S",
+      "existing": [
+        "L-U05-009",
+        "are not",
+        "S",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-009",
+        "form": "are not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.noare"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    },
+    {
+      "key": "L-U05-009",
+      "form": "are not",
+      "channel": "W",
+      "existing": [
+        "L-U05-009",
+        "are not",
+        "W",
+        "sense_equivalent_variant_reviewed_not_separate_gate",
+        "equivalent_not_extra_gate"
+      ],
+      "variant": {
+        "key": "L-U05-009",
+        "form": "are not",
+        "classification": "full_contraction_equivalent",
+        "minimumMicroIds": [
+          "G12.noare"
+        ],
+        "notBeforeChapter": 3,
+        "note": "Эквивалент только для указанного смысла и подлежащего; разговорная/полная форма допустима, если сама форма не является целью.",
+        "independentCredit": false,
+        "reviewState": "author_scope_decision_context_contract_pending"
+      }
+    }
+  ]
+}
