@@ -5,7 +5,8 @@
   "scope": "18 глав, 45 эпизодов, 128 исходных ситуаций. Непрерывная художественная линия; не полные сценарии ситуаций и не итоговая приёмка.",
   "world": {
     "city": "London",
-    "fictional": true,
+    "fictional": false,
+    "storyCharactersAndTrainingPropsFictional": true,
     "firstTrip": {
       "date": "5 May",
       "flight": "AB17",
@@ -14,6 +15,8 @@
       "suitcase": "red",
       "hotel": {
         "address": "24 King Street",
+        "addressIsSimulated": true,
+        "locationPolicy": "Учебный адресный стимул, не географическое утверждение и не адрес конкретной реальной гостиницы.",
         "room": "12",
         "floor": "first floor",
         "checkout": "10:30"
